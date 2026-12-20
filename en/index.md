@@ -1,7 +1,7 @@
 Canonical: https://9xadn.com/en/
 Updated: 2026-12-20
 
-# An experiment in synthetic life.
+# An experiment in autonomous life.
 
 Every Xen is born with its own nine-trait DNA. It lives on its own, explores the world and changes with what happens to it. Over time, it’s like no other.
 
@@ -115,9 +115,9 @@ Source: Wikipedia
 
 Illustrative example. The real screen may differ.
 
-## More powers, as expansion packs
+## Now: exploring. Later, maybe more
 
-Exploring comes first. Every new power is added as an expansion, and your Xen uses it in its own way, according to its DNA.
+In week one it does one thing: you give it a topic of yours and every day it comes back with a connection you didn’t expect and the path that led there. Other powers only come if this one works.
 
 Included
 
@@ -127,23 +127,19 @@ Leaps from idea to idea and comes back with findings.
 
 Under study
 
-### Watch
+Watch
 
-Revisits its findings and tells you when they change.
+- Revisits its findings and tells you when they change.
 
-Under study
+Meet other Xens
 
-### Meet other Xens
+- Wakes up its sociability and swaps paths.
 
-Wakes up its sociability and swaps paths.
+Have offspring
 
-Under study
+- New Xens are born that inherit its DNA.
 
-### Have offspring
-
-New Xens are born that inherit its DNA.
-
-Powers marked “under study” are ideas we’re designing.
+Powers under study are ideas we’re designing, not promises.
 
 ## Two Xens, two lives
 
@@ -179,15 +175,25 @@ That it evolves through its own experience
 
 Not only through what you rate.
 
-That it has offspring
-
-New Xens that inherit its DNA, with small mutations.
-
-That it relates to other Xens
-
-Sociability is there, but still asleep.
-
 [See the detailed status ](https://9xadn.com/en/status/)
+
+## Signal of the day
+
+The latest thing we learned from research or our own lab about autonomous life, and what changes at 9xADN.
+
+2026-12-20
+
+### Own experience works, but it depends on the world
+
+9xADN lab · weak · Xen Lab · twin test · worlds v4 and twins-v2, 2026 · Builder · brief 08 (internal document)
+
+What we sawTwo twin Xens that live different things end up exploring differently. But the return to balance passes narrowly (27 of 30, 25 needed) in one world and fails in another (12 of 30).What we learnOwn evolution stays, but it must hold on real data before we say the Xen “evolves”.What changes at 9xADN
+
+Puts in doubt
+
+- CTO12 Own evolution: the Xen adjusts how it explores from what it lives.
+
+[All signals ](https://9xadn.com/en/signals/)
 
 ## You’re in control
 

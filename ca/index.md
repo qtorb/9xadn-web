@@ -1,7 +1,7 @@
 Canonical: https://9xadn.com/ca/
 Updated: 2026-12-20
 
-# Un experiment de vida sintètica.
+# Un experiment de vida autònoma.
 
 Cada Xen neix amb un ADN propi de nou trets. Viu pel seu compte, explora el món i canvia amb el que li passa. Amb el temps, no s’assembla a cap altre.
 
@@ -115,9 +115,9 @@ Font: Viquipèdia
 
 Exemple il·lustratiu. La pantalla real pot ser diferent.
 
-## Més poders, com packs d’expansió
+## Ara: explorar. Després, potser més
 
-Explorar és el primer. Cada poder nou s’hi afegeix com una expansió, i el teu Xen el fa servir a la seva manera, segons el seu ADN.
+La primera setmana fa una cosa: li dones un tema teu i cada dia torna amb una connexió que no esperaves i el camí per arribar-hi. La resta de poders només arribaran si aquest funciona.
 
 Inclòs
 
@@ -127,23 +127,19 @@ Salta d’idea en idea i torna amb troballes.
 
 En estudi
 
-### Vigilar
+Vigilar
 
-Torna a les seves troballes i t’avisa quan canvien.
+- Torna a les seves troballes i t’avisa quan canvien.
 
-En estudi
+Conèixer altres Xens
 
-### Conèixer altres Xens
+- Desperta la sociabilitat i intercanvia camins.
 
-Desperta la sociabilitat i intercanvia camins.
+Tenir descendència
 
-En estudi
+- Neixen Xens nous que hereten el seu ADN.
 
-### Tenir descendència
-
-Neixen Xens nous que hereten el seu ADN.
-
-Els poders marcats «en estudi» són idees que estem dissenyant.
+Els poders en estudi són idees que estem dissenyant, no promeses.
 
 ## Dos Xens, dues vides
 
@@ -179,15 +175,25 @@ Que evolucioni per la seva experiència
 
 No només pel que tu valores.
 
-Que tingui descendència
-
-Xens nous que hereten el seu ADN, amb petites mutacions.
-
-Que es relacioni amb altres Xens
-
-La sociabilitat hi és, però encara dorm.
-
 [Vegeu l’estat detallat ](https://9xadn.com/ca/estat/)
+
+## Signal of the day
+
+L’últim que hem après de la recerca o del nostre laboratori sobre vida autònoma, i què canvia a 9xADN.
+
+20/12/2026
+
+### L’experiència pròpia funciona, però depèn del món
+
+Laboratori 9xADN · feble · Xen Lab · prova de bessons · mons v4 i twins-v2, 2026 · Builder · encàrrec 08 (document intern)
+
+Què hem vistDos Xens bessons que viuen coses diferents acaben explorant diferent. Però la tornada a l’equilibri passa just (27 de 30, en calen 25) en un món i no passa en un altre (12 de 30).Què aprenemL’evolució pròpia es manté, però cal veure si aguanta amb dades reals abans de dir que el Xen «evoluciona».Què canvia a 9xADN
+
+Ho posa en dubte
+
+- CTO12 Evolució pròpia: el Xen ajusta com explora segons el que viu.
+
+[Tots els senyals ](https://9xadn.com/ca/signals/)
 
 ## Tu tens el control
 

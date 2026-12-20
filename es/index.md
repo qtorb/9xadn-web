@@ -1,7 +1,7 @@
 Canonical: https://9xadn.com/es/
 Updated: 2026-12-20
 
-# Un experimento de vida sintética.
+# Un experimento de vida autónoma.
 
 Cada Xen nace con un ADN propio de nueve rasgos. Vive por su cuenta, explora el mundo y cambia con lo que le pasa. Con el tiempo, no se parece a ningún otro.
 
@@ -115,9 +115,9 @@ Fuente: Wikipedia
 
 Ejemplo ilustrativo. La pantalla real puede ser distinta.
 
-## Más poderes, como packs de expansión
+## Ahora: explorar. Después, quizá más
 
-Explorar es el primero. Cada poder nuevo se añade como una expansión, y tu Xen lo usa a su manera, según su ADN.
+La primera semana hace una cosa: le das un tema tuyo y cada día vuelve con una conexión que no esperabas y el camino para llegar. El resto de poderes solo llegarán si este funciona.
 
 Incluido
 
@@ -127,23 +127,19 @@ Salta de idea en idea y vuelve con hallazgos.
 
 En estudio
 
-### Vigilar
+Vigilar
 
-Vuelve a sus hallazgos y te avisa cuando cambian.
+- Vuelve a sus hallazgos y te avisa cuando cambian.
 
-En estudio
+Conocer a otros Xens
 
-### Conocer a otros Xens
+- Despierta la sociabilidad e intercambia caminos.
 
-Despierta la sociabilidad e intercambia caminos.
+Tener descendencia
 
-En estudio
+- Nacen Xens nuevos que heredan su ADN.
 
-### Tener descendencia
-
-Nacen Xens nuevos que heredan su ADN.
-
-Los poderes marcados «en estudio» son ideas que estamos diseñando.
+Los poderes en estudio son ideas que estamos diseñando, no promesas.
 
 ## Dos Xens, dos vidas
 
@@ -179,15 +175,25 @@ Que evolucione por su experiencia
 
 No solo por lo que tú valoras.
 
-Que tenga descendencia
-
-Xens nuevos que heredan su ADN, con pequeñas mutaciones.
-
-Que se relacione con otros Xens
-
-La sociabilidad está ahí, pero aún duerme.
-
 [Ver el estado detallado ](https://9xadn.com/es/estado/)
+
+## Signal of the day
+
+Lo último que hemos aprendido de la investigación o de nuestro laboratorio sobre vida autónoma, y qué cambia en 9xADN.
+
+20/12/2026
+
+### La experiencia propia funciona, pero depende del mundo
+
+Laboratorio 9xADN · débil · Xen Lab · prueba de gemelos · mundos v4 y twins-v2, 2026 · Builder · encargo 08 (documento interno)
+
+Qué hemos vistoDos Xens gemelos que viven cosas diferentes acaban explorando diferente. Pero la vuelta al equilibrio pasa justo (27 de 30, hacen falta 25) en un mundo y no pasa en otro (12 de 30).Qué aprendemosLa evolución propia se mantiene, pero hay que ver si aguanta con datos reales antes de decir que el Xen «evoluciona».Qué cambia en 9xADN
+
+Lo pone en duda
+
+- CTO12 Evolución propia: el Xen ajusta cómo explora según lo que vive.
+
+[Todas las señales ](https://9xadn.com/es/signals/)
 
 ## Tú tienes el control
 
