@@ -3,115 +3,71 @@ Updated: 2026-12-20
 
 # What’s real today and what’s next
 
-We’d rather say it plainly. The core is built and tested on a test graph; the live Wikidata connection and the daily cycle on the server are today’s work.
+We’d rather say it plainly. The core is built and tested; Wikidata is the engine’s test bench. From 23 to 28 December, the first Xen reads real projects and goes through both proofs: model swap and migration.
 
 Updated on 2026-12-20
 
-## Done 6
+## Done (5)
 
-Exploration core
+- A core that decides — Quality gate, honest silence, source failure and replay, with tests
 
-Quality gate, honest silence, source failure and replay, with tests
+- Persistent log — It can stop and resume and the log stays identical
 
-Persistent journal
+- Works without a model — No decision is made by an AI
 
-It can stop and resume and the journal stays identical
+- Architecture rule — A test that stops the core from touching the world
 
-Graph lab
+- Test server — EU VPS: key-only SSH, firewall and daily backup
 
-Engine vs chance over 30 seeds, on synthetic data
+## In progress (4)
 
-Local app
+- Reading real projects — From 23 Dec, read-only: qtorb/9xadn and qtorb/rosmarops-web
 
-PWA with the core in WebAssembly and encrypted backup
+- Model proof — 24 Dec: swap it and switch it off midway without losing judgement
 
-Architecture rule
+- Portable file — Doesn’t exist yet. Migration proof on 26–27 Dec, verified byte for byte
 
-A test that stops the core from touching the world
+- Both proofs, on Signals — 28 Dec, pass or fail
 
-Test server
+## Planned (3)
 
-EU VPS ready: key-only SSH, firewall and daily backup
+- 14-day validation — 30 Dec to 12 Jan, on Albert’s projects
 
-## In progress 4
+- Optional model — Swappable; it only explains and ranks, never decides
 
-Own experience
-
-The Xen adjusts how it explores based on what it lives through, within the limits of its DNA
-
-Live Wikidata and Wikipedia
-
-Recording every observation
-
-Daily cycle on the server
-
-Starts the 7-real-days counter
-
-.9x backup v2
-
-The same backup opens the same way on the server and in the browser
-
-## Planned 3
-
-AI that drafts
-
-Optional and swappable, never decides
-
-Powers as packs
-
-Watching a topic, meeting other Xens and offspring, under study
-
-Accounts with 2FA
-
-Password and memory recovery from day one
+- Accounts with 2FA — Password and memory recovery from day one
 
 ## What a Xen doesn’t do
 
-- It doesn’t install or copy itself onto other machines. Offspring is only considered inside your device and with your permission.
+- It doesn’t install or copy itself onto other machines.
 
 - It doesn’t run anything it reads. It only stores data.
 
-- It doesn’t use an AI to decide where to go.
+- It doesn’t write or change anything in your projects: it only reads.
+
+- It doesn’t use an AI to decide.
 
 ## What’s already real and what we’re testing
 
 ### Already works
 
-Born with unique DNA
+- Has its own judgement — Nine traits, fixed at the start, that weigh on every decision.
 
-Nine traits that shape its character.
+- Decides with rules that explain themselves — No AI. For now, on the test bench.
 
-Explores with rules that explain themselves
-
-No AI. For now, on test data.
-
-Every step is written down
-
-Its journal can be replayed and checked.
-
-It’s yours
-
-You take your Xen and its memory with you in an encrypted copy.
+- Every step is written down — Its log can be replayed and checked.
 
 ### What we want to find out with you
 
-That it lives on its own, day after day
+- That it works on its own, day after day — Without you telling it anything.
 
-Without you telling it anything.
+- That it outlives the model — Swap it or switch it off without losing judgement.
 
-That it evolves through its own experience
+- That you can take it with you — The portable file doesn’t exist yet.
 
-Not only through what you rate.
-
-That it has offspring
-
-New Xens that inherit its DNA, with small mutations.
-
-That it relates to other Xens
-
-Sociability is there, but still asleep.
+- That it tells you what matters — About your projects, sourced and without noise.
 
 [How a Xen works inside ](https://9xadn.com/en/how-it-works/)
 
 ---
-When can I bring a Xen to life? https://9xadn.com/en/status/#llista · hola@9xadn.com
+First, 10 people with live projects https://9xadn.com/en/status/#llista · hola@9xadn.com

@@ -1,219 +1,115 @@
 Canonical: https://9xadn.com/en/
 Updated: 2026-12-20
 
-# An experiment in autonomous life.
+# We’re building the organism that outlives the models.
 
-Every Xen is born with its own nine-trait DNA. It lives on its own, explores the world and changes with what happens to it. Over time, it’s like no other.
+Artificial life that’s yours. It doesn’t wait for orders.
 
-[I want my Xen ](#llista)
+[Tell me when I can try it ](#llista)[First proof: December. Follow it on Signals.](https://9xadn.com/en/signals/)
 
-Curiosity
+Why
 
-82
+## Agents die when the model changes. A Xen doesn’t.
 
-Looks for what’s new and doesn’t repeat itself.
+We don’t bring agents to life: we build the organism that outlives the models.
 
-Prudence
+### An agent
 
-41
+Lives inside the model or the platform. When they change, it starts from zero.
 
-Avoids the generic and picks its findings carefully.
+### A Xen
 
-Persistence
+Identity, memory, judgement and agenda live outside the model. The model is a spare part, not the owner.
 
-67
+9xADN is an open lab for personal artificial life. We build Xens: digital organisms that decide on their own what to look at, keep their identity, memory, judgement and agenda outside any AI model, and earn each step of autonomy with proof. The model is a spare part, not the owner. It isn’t synthetic biology or an AI chat, and it isn’t fully autonomous yet.
 
-Follows a branch before switching.
+This is the thesis we’re testing this December.
 
-Plasticity
+Today, for real
 
-58
+## What it did today
 
-How fast it changes with what it lives through.
+Example of a Xen’s log:
 
-Sociability
+- 06:00 — I looked at qtorb/9xadn because a PR was merged yesterday.
 
-30
+- 06:03 — I looked at qtorb/rosmarops-web: an alert has been open for 9 days.
 
-Still asleep. It will wake up with other Xens.
+- 06:05 — Issues: nothing today.
 
-Specialisation
+Example. The first real log will appear when Xen #1 runs its first cycle.
 
-36
+Four pillars, each with its proof
 
-How far it strays from your topic.
+### Autonomous
 
-Retention
+Its own agenda and a daily cycle that runs by itself.
 
-71
+In testing
 
-How long it remembers before forgetting.
+### Free
 
-Efficiency
+Works without a model. Every change, on Signals.
 
-49
+Works today
 
-How many steps it takes each day.
+### Yours
 
-Autonomy
+Identity, memory and judgement in a file you take with you.
 
-63
+Doesn’t exist yet
 
-How often it retraces its path and tries another.
+### Provable
 
-Sample DNA. Every Xen is born with its own.
+Every finding with source, path and replay.
 
-## What no chatbot or agent does
-
-Waits for you to ask
-
-Takes the initiative
-
-Decides where to go, within the limits you set.
-
-Every conversation starts from scratch
-
-Remembers the whole path
-
-Every leap adds to a journey that grows week after week.
-
-Is the same for everyone
-
-Evolves with what it lives through
-
-What you keep and what you skip reshapes its judgement. Yours and someone else’s drift apart.
-
-Depends on a model you don’t own
-
-Is yours, with or without AI
-
-It works without AI. You can take your Xen and its memory with you.
-
-## First power: exploring
-
-You give it a topic once. It leaps from idea to idea according to its DNA and comes back with a finding and the whole path. A cautious Xen and a bold one would never take the same path.
-
-9xYour Xen · 2 h ago
-
-Finding · step 12 of 12
-
-### Fabriano, 1282
-
-More than 700 years ago, papermakers were already marking every sheet so people could tell where it came from.
-
-- AI and forgeries
-
-- Stalin’s retouched photos
-
-- Where an image comes from
-
-- Digital watermark
-
-- Fabriano, 1282
-
-Source: Wikipedia
-
-Illustrative example. The real screen may differ.
-
-## Now: exploring. Later, maybe more
-
-In week one it does one thing: you give it a topic of yours and every day it comes back with a connection you didn’t expect and the path that led there. Other powers only come if this one works.
-
-Included
-
-### Explore
-
-Leaps from idea to idea and comes back with findings.
-
-Under study
-
-Watch
-
-- Revisits its findings and tells you when they change.
-
-Meet other Xens
-
-- Wakes up its sociability and swaps paths.
-
-Have offspring
-
-- New Xens are born that inherit its DNA.
-
-Powers under study are ideas we’re designing, not promises.
-
-## Two Xens, two lives
-
-Two Xens start from the same topic and end up in very different places. Each learns from what its person keeps and lets go. Week after week, yours traces a journey no other has taken. That’s what we want to find out with you.
-
-## What’s already real and what we’re testing
-
-### Already works
-
-Born with unique DNA
-
-Nine traits that shape its character.
-
-Explores with rules that explain themselves
-
-No AI. For now, on test data.
-
-Every step is written down
-
-Its journal can be replayed and checked.
-
-It’s yours
-
-You take your Xen and its memory with you in an encrypted copy.
-
-### What we want to find out with you
-
-That it lives on its own, day after day
-
-Without you telling it anything.
-
-That it evolves through its own experience
-
-Not only through what you rate.
+Works today
 
 [See the detailed status ](https://9xadn.com/en/status/)
 
+The December proof
+
+## With dates, not adjectives
+
+- 23 Dec — Xen #1 starts reading qtorb/9xadn and qtorb/rosmarops-web, read-only.
+
+- 24 Dec — Model proof: we swap the model and switch it off midway. The judgement must not be lost.
+
+- 26–27 Dec — Migration proof: the Xen moves to another machine and carries on, verified byte for byte.
+
+- 28 Dec — We publish both proofs on Signals, whether they pass or not.
+
+Planned. If a date moves, we’ll say so here.
+
+The product
+
+## Your Xen is yours
+
+It will live on your projects, read-only.
+
+The lab
+
+## 9xADN is open
+
+What we learn from all Xens belongs to everyone, on Signals.
+
 ## Signal of the day
 
-The latest thing we learned from research or our own lab about autonomous life, and what changes at 9xADN.
+The latest thing we learned from research or our own lab about artificial life, and what changes at 9xADN.
 
-2026-12-20
-
-### Own experience works, but it depends on the world
-
-9xADN lab · weak · Xen Lab · twin test · worlds v4 and twins-v2, 2026 · Builder · brief 08 (internal document)
-
-What we sawTwo twin Xens that live different things end up exploring differently. But the return to balance passes narrowly (27 of 30, 25 needed) in one world and fails in another (12 of 30).What we learnOwn evolution stays, but it must hold on real data before we say the Xen “evolves”.What changes at 9xADN
-
-Puts in doubt
-
-- CTO12 Own evolution: the Xen adjusts how it explores from what it lives.
+- 2026-12-20 — Own experience works, but it depends on the world — 9xADN lab · weak · Xen Lab · twin test · worlds v4 and twins-v2, 2026 · Builder · brief 08 (internal document) What we sawTwo twin Xens that live different things end up exploring differently. But the return to balance passes narrowly (27 of 30, 25 needed) in one world and fails in another (12 of 30).What we learnOwn evolution stays, but it must hold on real data before we say the Xen “evolves”.What changes at 9xADN — Puts in doubt — CTO12 Own evolution: the Xen adjusts how it explores from what it lives.
 
 [All signals ](https://9xadn.com/en/signals/)
 
-## You’re in control
+With permission
 
-### You always know where it comes from
+## Autonomous, but with permission
 
-Every finding carries its source and the path that led there.
+It only reads. It doesn’t write, send or run anything. It never gets into your accounts.
 
-### You can stop it
-
-You choose where it may go and pause it whenever you like.
-
-### Rules you can understand
-
-Its judgement can be explained. AI, if you add it, is optional.
-
-### It’s yours
-
-You can take your Xen and everything it remembers with you.
+Designed this way from day one.
 
 [How a Xen works inside ](https://9xadn.com/en/how-it-works/)
 
 ---
-When can I bring a Xen to life? https://9xadn.com/en/#llista · hola@9xadn.com
+First, 10 people with live projects https://9xadn.com/en/#llista · hola@9xadn.com

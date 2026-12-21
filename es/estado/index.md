@@ -3,115 +3,71 @@ Updated: 2026-12-20
 
 # Qué es real hoy y qué viene
 
-Preferimos decirlo claro. El núcleo está hecho y probado sobre un grafo de pruebas; la conexión con Wikidata en directo y el ciclo diario en el servidor son el trabajo de ahora.
+Preferimos decirlo claro. El núcleo está hecho y probado; Wikidata es el banco de pruebas del motor. Del 23 al 28 de diciembre, el primer Xen lee proyectos reales y pasa las dos pruebas: cambio de modelo y migración.
 
 Actualizado el 2026-12-20
 
-## Hecho 6
+## Hecho (5)
 
-Núcleo de exploración
+- Núcleo que decide — Puerta de calidad, silencio honesto, fuente fallida y reproducción, con pruebas
 
-Puerta de calidad, silencio honesto, fuente fallida y reproducción, con pruebas
+- Registro persistente — Se puede parar y reanudar y el registro queda idéntico
 
-Diario persistente
+- Funciona sin modelo — Ninguna decisión la toma una IA
 
-Se puede parar y reanudar y el diario queda idéntico
+- Regla de arquitectura — Una prueba que impide que el núcleo toque el mundo
 
-Lab de grafo
+- Servidor de la prueba — VPS en la UE: solo SSH con clave, cortafuegos y copia diaria
 
-Motor contra azar en 30 semillas, sobre datos sintéticos
+## En construcción (4)
 
-App local
+- Leer proyectos reales — Desde el 23/12, solo en lectura: qtorb/9xadn y qtorb/rosmarops-web
 
-PWA con el núcleo en WebAssembly y copia cifrada
+- Prueba del modelo — 24/12: cambiarlo y apagarlo a medio camino sin perder el criterio
 
-Regla de arquitectura
+- Archivo portable — Aún no existe. Prueba de migración el 26–27/12, verificada byte a byte
 
-Una prueba que impide que el núcleo toque el mundo
+- Las dos pruebas, en Signals — 28/12, salgan bien o no
 
-Servidor de la prueba
+## Previsto (3)
 
-VPS en la UE preparado: solo SSH con clave, cortafuegos y copia diaria
+- Validación de 14 días — Del 30/12 al 12/1, sobre los proyectos de Albert
 
-## En construcción 4
+- Modelo opcional — Sustituible; solo explica y ordena, nunca decide
 
-Experiencia propia
-
-El Xen ajusta cómo explora según lo que vive, dentro de los límites de su ADN
-
-Wikidata y Wikipedia en directo
-
-Con grabación de cada observación
-
-Ciclo diario en el servidor
-
-Empieza el contador de 7 días reales
-
-Copia .9x v2
-
-La misma copia se abre igual en el servidor y en el navegador
-
-## Previsto 3
-
-IA que redacta
-
-Opcional y sustituible, nunca decide
-
-Poderes como packs
-
-Vigilar un tema, conocer a otros Xens y descendencia, en estudio
-
-Cuentas con 2FA
-
-Recuperación de la contraseña y de la memoria desde el primer día
+- Cuentas con 2FA — Recuperación de la contraseña y de la memoria desde el primer día
 
 ## Lo que el Xen no hace
 
-- No se instala ni se copia en otros equipos. La descendencia solo se contempla dentro de tu dispositivo y con tu permiso.
+- No se instala ni se copia en otros equipos.
 
 - No ejecuta nada de lo que lee. Solo guarda datos.
 
-- No usa una IA para decidir adónde va.
+- No escribe ni toca nada en tus proyectos: solo lee.
+
+- No usa una IA para decidir.
 
 ## Qué ya es real y qué estamos probando
 
 ### Ya funciona
 
-Nace con un ADN único
+- Tiene un criterio propio — Nueve rasgos, fijados al inicio, que pesan en cada decisión.
 
-Nueve rasgos que marcan su carácter.
+- Decide con reglas que se explican — Sin IA. Ahora, sobre el banco de pruebas.
 
-Explora con reglas que se explican
-
-Sin IA. Por ahora, sobre datos de prueba.
-
-Cada paso queda escrito
-
-Su diario se puede reproducir y comprobar.
-
-Es tuyo
-
-El Xen y su memoria te los llevas en una copia cifrada.
+- Cada paso queda escrito — Su registro se puede volver a reproducir y comprobar.
 
 ### Lo que queremos descubrir contigo
 
-Que viva solo, día tras día
+- Que trabaje solo, día tras día — Sin que le digas nada.
 
-Sin que le digas nada.
+- Que sobreviva al modelo — Cambiarlo o apagarlo sin perder el criterio.
 
-Que evolucione por su experiencia
+- Que te lo lleves — El archivo portable aún no existe.
 
-No solo por lo que tú valoras.
-
-Que tenga descendencia
-
-Xens nuevos que heredan su ADN, con pequeñas mutaciones.
-
-Que se relacione con otros Xens
-
-La sociabilidad está ahí, pero aún duerme.
+- Que te diga cosas que hacen falta — Sobre tus proyectos, con fuente y sin ruido.
 
 [Cómo funciona un Xen por dentro ](https://9xadn.com/es/como-funciona/)
 
 ---
-¿Cuándo podré hacer nacer un Xen? https://9xadn.com/es/estado/#llista · hola@9xadn.com
+Primero, 10 personas con proyectos vivos https://9xadn.com/es/estado/#llista · hola@9xadn.com

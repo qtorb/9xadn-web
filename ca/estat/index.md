@@ -3,115 +3,71 @@ Updated: 2026-12-20
 
 # Què és real avui i què ve
 
-Preferim dir-ho clar. El nucli està fet i provat sobre un graf de proves; la connexió amb Wikidata en directe i el cicle diari al servidor són la feina d’ara.
+Preferim dir-ho clar. El nucli està fet i provat; Wikidata és el banc de proves del motor. Del 23 al 28 de desembre, el primer Xen llegeix projectes reals i passa les dues proves: canvi de model i migració.
 
 Actualitzat el 2026-12-20
 
-## Fet 6
+## Fet (5)
 
-Nucli d’exploració
+- Nucli que decideix — Porta de qualitat, silenci honest, font fallida i reproducció, amb proves
 
-Porta de qualitat, silenci honest, font fallida i reproducció, amb proves
+- Registre persistent — Es pot aturar i reprendre i el registre queda idèntic
 
-Diari persistent
+- Funciona sense model — Cap decisió la pren una IA
 
-Es pot aturar i reprendre i el diari queda idèntic
+- Regla d’arquitectura — Una prova que impedeix que el nucli toqui el món
 
-Lab de graf
+- Servidor de la prova — VPS a la UE: només SSH amb clau, tallafoc i còpia diària
 
-Motor contra atzar en 30 llavors, sobre dades sintètiques
+## En construcció (4)
 
-App local
+- Llegir projectes reals — Des del 23/12, en només lectura: qtorb/9xadn i qtorb/rosmarops-web
 
-PWA amb el nucli en WebAssembly i còpia xifrada
+- Prova del model — 24/12: canviar-lo i apagar-lo a mig camí sense perdre el criteri
 
-Regla d’arquitectura
+- Fitxer portable — Encara no existeix. Prova de migració el 26–27/12, verificada byte a byte
 
-Una prova que impedeix que el nucli toqui el món
+- Les dues proves, a Signals — 28/12, surtin bé o no
 
-Servidor de la prova
+## Previst (3)
 
-VPS a la UE preparat: només SSH amb clau, tallafoc i còpia diària
+- Validació de 14 dies — Del 30/12 al 12/1, sobre els projectes de l’Albert
 
-## En construcció 4
+- Model opcional — Substituïble; només explica i ordena, mai decideix
 
-Experiència pròpia
-
-El Xen ajusta com explora segons el que viu, dins dels límits del seu ADN
-
-Wikidata i Wikipedia en directe
-
-Amb gravació de cada observació
-
-Cicle diari al servidor
-
-Comença el comptador de 7 dies reals
-
-Còpia .9x v2
-
-La mateixa còpia s’obre igual al servidor i al navegador
-
-## Previst 3
-
-IA que redacta
-
-Opcional i substituïble, mai decideix
-
-Poders com a packs
-
-Vigilar un tema, conèixer altres Xens i descendència, en estudi
-
-Comptes amb 2FA
-
-Recuperació de la contrasenya i de la memòria des del primer dia
+- Comptes amb 2FA — Recuperació de la contrasenya i de la memòria des del primer dia
 
 ## El que el Xen no fa
 
-- No s’instal·la ni es copia en altres equips. La descendència només es contempla dins del teu dispositiu i amb el teu permís.
+- No s’instal·la ni es copia en altres equips.
 
 - No executa res del que llegeix. Només en guarda dades.
 
-- No fa servir una IA per decidir on va.
+- No escriu ni toca res als teus projectes: només llegeix.
+
+- No fa servir una IA per decidir.
 
 ## Què ja és real i què estem provant
 
 ### Ja funciona
 
-Neix amb un ADN únic
+- Té un criteri propi — Nou trets, fixats a l’inici, que pesen en cada decisió.
 
-Nou trets que en marquen el caràcter.
+- Decideix amb regles que s’expliquen — Sense IA. Ara, sobre el banc de proves.
 
-Explora amb regles que s’expliquen
-
-Sense IA. Ara mateix, sobre dades de prova.
-
-Cada pas queda escrit
-
-El seu diari es pot tornar a reproduir i comprovar.
-
-És teu
-
-El Xen i la seva memòria te’ls endus en una còpia xifrada.
+- Cada pas queda escrit — El seu registre es pot tornar a reproduir i comprovar.
 
 ### El que volem descobrir amb tu
 
-Que visqui sol, dia rere dia
+- Que treballi sol, dia rere dia — Sense que li diguis res.
 
-Sense que li diguis res.
+- Que sobrevisqui al model — Canviar-lo o apagar-lo sense perdre el criteri.
 
-Que evolucioni per la seva experiència
+- Que te l’emportis — El fitxer portable encara no existeix.
 
-No només pel que tu valores.
-
-Que tingui descendència
-
-Xens nous que hereten el seu ADN, amb petites mutacions.
-
-Que es relacioni amb altres Xens
-
-La sociabilitat hi és, però encara dorm.
+- Que et digui coses que fan falta — Sobre els teus projectes, amb font i sense soroll.
 
 [Com funciona un Xen per dins ](https://9xadn.com/ca/com-funciona/)
 
 ---
-Quan podré fer néixer un Xen? https://9xadn.com/ca/estat/#llista · hola@9xadn.com
+Primer, 10 persones amb projectes vius https://9xadn.com/ca/estat/#llista · hola@9xadn.com

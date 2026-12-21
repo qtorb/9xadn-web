@@ -1,219 +1,115 @@
 Canonical: https://9xadn.com/ca/
 Updated: 2026-12-20
 
-# Un experiment de vida autònoma.
+# Construïm l’organisme que sobreviu als models.
 
-Cada Xen neix amb un ADN propi de nou trets. Viu pel seu compte, explora el món i canvia amb el que li passa. Amb el temps, no s’assembla a cap altre.
+Vida artificial que és teva. No espera ordres.
 
-[Vull el meu Xen ](#llista)
+[Avisa’m quan el pugui provar ](#llista)[Primera prova: desembre. La seguirem a Signals.](https://9xadn.com/ca/signals/)
 
-Curiositat
+Per què
 
-82
+## Els agents moren quan canvia el model. Un Xen, no.
 
-Busca el que és nou i no es repeteix.
+No donem vida als agents: construïm l’organisme que sobreviu als models.
 
-Prudència
+### Un agent
 
-41
+Viu dins del model o de la plataforma. Quan canvien, comença de zero.
 
-Evita el que és genèric i tria bé les troballes.
+### Un Xen
 
-Persistència
+Identitat, memòria, criteri i agenda viuen fora del model. El model és un recanvi, no l’amo.
 
-67
+9xADN és un laboratori obert de vida artificial personal. Hi construïm els Xens: organismes digitals que decideixen sols què mirar, guarden la seva identitat, memòria, criteri i agenda fora de qualsevol model d’IA i es guanyen cada grau d’autonomia amb proves. El model és un recanvi, no l’amo. No és biologia sintètica ni un xat d’IA, i encara no és del tot autònom.
 
-Segueix una branca abans de canviar.
+És la tesi que posem a prova aquest desembre.
 
-Plasticitat
+Avui, de debò
 
-58
+## Què ha fet avui
 
-Com de ràpid canvia pel que viu.
+Exemple del registre d’un Xen:
 
-Sociabilitat
+- 06:00 — He mirat qtorb/9xadn perquè ahir es va fusionar una PR.
 
-30
+- 06:03 — He mirat qtorb/rosmarops-web: hi ha una alerta oberta fa 9 dies.
 
-Encara dorm. Despertarà amb altres Xens.
+- 06:05 — Issues: avui no hi ha res.
 
-Especialització
+Exemple. El primer registre real sortirà quan el Xen #1 faci el primer cicle.
 
-36
+Quatre pilars, cadascun amb la seva prova
 
-Quant s’allunya del teu tema.
+### Autònom
 
-Conservació
+Agenda pròpia i cicle diari que corre sol.
 
-71
+En prova
 
-Quant temps recorda abans d’oblidar.
+### Lliure
 
-Eficiència
+Funciona sense model. Cada canvi, a Signals.
 
-49
+Ja funciona
 
-Quants passos fa cada dia.
+### Teu
 
-Autonomia
+Identitat, memòria i criteri en un fitxer que t’emportes.
 
-63
+Encara no existeix
 
-Quantes vegades desfà el camí i en prova un altre.
+### Demostrable
 
-ADN d’exemple. Cada Xen neix amb el seu.
+Cada troballa amb font, camí i reproducció.
 
-## El que no fa cap xat ni cap agent
-
-Espera que li demanis alguna cosa
-
-Pren la iniciativa
-
-Decideix per on anar, dins dels límits que tu poses.
-
-Cada conversa comença de zero
-
-Recorda tot el camí
-
-Cada salt s’afegeix a un recorregut que creix setmana rere setmana.
-
-És igual per a tothom
-
-Evoluciona amb el que viu
-
-El que guardes i el que descartes li canvia el criteri. El teu i el d’un altre s’allunyen.
-
-Depèn d’un model que no és teu
-
-És teu, amb IA o sense
-
-Funciona sense IA. El Xen i la seva memòria te’ls pots endur.
-
-## Primer poder: explorar
-
-Li dius un tema una vegada. Ell salta d’idea en idea segons el seu ADN i torna amb una troballa i el camí sencer. Un Xen prudent i un d’atrevit no farien mai el mateix camí.
-
-9xEl teu Xen · fa 2 h
-
-Troballa · pas 12 de 12
-
-### Fabriano, 1282
-
-Fa més de 700 anys, els paperers ja marcaven cada full perquè se’n sabés l’origen.
-
-- IA i falsificacions
-
-- Retocs de Stalin
-
-- Origen d’una imatge
-
-- Marca d’aigua digital
-
-- Fabriano, 1282
-
-Font: Viquipèdia
-
-Exemple il·lustratiu. La pantalla real pot ser diferent.
-
-## Ara: explorar. Després, potser més
-
-La primera setmana fa una cosa: li dones un tema teu i cada dia torna amb una connexió que no esperaves i el camí per arribar-hi. La resta de poders només arribaran si aquest funciona.
-
-Inclòs
-
-### Explorar
-
-Salta d’idea en idea i torna amb troballes.
-
-En estudi
-
-Vigilar
-
-- Torna a les seves troballes i t’avisa quan canvien.
-
-Conèixer altres Xens
-
-- Desperta la sociabilitat i intercanvia camins.
-
-Tenir descendència
-
-- Neixen Xens nous que hereten el seu ADN.
-
-Els poders en estudi són idees que estem dissenyant, no promeses.
-
-## Dos Xens, dues vides
-
-Dos Xens surten del mateix tema i acaben en llocs molt diferents. Cadascun aprèn del que la seva persona guarda i deixa passar. Setmana rere setmana, el teu dibuixa un recorregut que cap altre ha fet. Això és el que volem comprovar amb tu.
-
-## Què ja és real i què estem provant
-
-### Ja funciona
-
-Neix amb un ADN únic
-
-Nou trets que en marquen el caràcter.
-
-Explora amb regles que s’expliquen
-
-Sense IA. Ara mateix, sobre dades de prova.
-
-Cada pas queda escrit
-
-El seu diari es pot tornar a reproduir i comprovar.
-
-És teu
-
-El Xen i la seva memòria te’ls endus en una còpia xifrada.
-
-### El que volem descobrir amb tu
-
-Que visqui sol, dia rere dia
-
-Sense que li diguis res.
-
-Que evolucioni per la seva experiència
-
-No només pel que tu valores.
+Ja funciona
 
 [Vegeu l’estat detallat ](https://9xadn.com/ca/estat/)
 
+La prova de desembre
+
+## Amb data, no amb adjectius
+
+- 23/12 — El Xen #1 comença a llegir qtorb/9xadn i qtorb/rosmarops-web, només en lectura.
+
+- 24/12 — Prova del model: el canviem i l’apaguem a mig camí. El criteri no s’ha de perdre.
+
+- 26–27/12 — Prova de migració: el Xen passa a una altra màquina i continua, verificat byte a byte.
+
+- 28/12 — Publiquem les dues proves a Signals, tant si surten bé com si no.
+
+Previst. Si una data es mou, ho direm aquí.
+
+El producte
+
+## El teu Xen és teu
+
+Viurà sobre els teus projectes, en només lectura.
+
+El laboratori
+
+## 9xADN és obert
+
+El que aprenem de tots els Xens és de tots, a Signals.
+
 ## Signal of the day
 
-L’últim que hem après de la recerca o del nostre laboratori sobre vida autònoma, i què canvia a 9xADN.
+L’últim que hem après de la recerca o del nostre laboratori sobre vida artificial, i què canvia a 9xADN.
 
-20/12/2026
-
-### L’experiència pròpia funciona, però depèn del món
-
-Laboratori 9xADN · feble · Xen Lab · prova de bessons · mons v4 i twins-v2, 2026 · Builder · encàrrec 08 (document intern)
-
-Què hem vistDos Xens bessons que viuen coses diferents acaben explorant diferent. Però la tornada a l’equilibri passa just (27 de 30, en calen 25) en un món i no passa en un altre (12 de 30).Què aprenemL’evolució pròpia es manté, però cal veure si aguanta amb dades reals abans de dir que el Xen «evoluciona».Què canvia a 9xADN
-
-Ho posa en dubte
-
-- CTO12 Evolució pròpia: el Xen ajusta com explora segons el que viu.
+- 20/12/2026 — L’experiència pròpia funciona, però depèn del món — Laboratori 9xADN · feble · Xen Lab · prova de bessons · mons v4 i twins-v2, 2026 · Builder · encàrrec 08 (document intern) Què hem vistDos Xens bessons que viuen coses diferents acaben explorant diferent. Però la tornada a l’equilibri passa just (27 de 30, en calen 25) en un món i no passa en un altre (12 de 30).Què aprenemL’evolució pròpia es manté, però cal veure si aguanta amb dades reals abans de dir que el Xen «evoluciona».Què canvia a 9xADN — Ho posa en dubte — CTO12 Evolució pròpia: el Xen ajusta com explora segons el que viu.
 
 [Tots els senyals ](https://9xadn.com/ca/signals/)
 
-## Tu tens el control
+Amb permís
 
-### Sempre saps d’on surt
+## Autònom, però amb permís
 
-Cada troballa porta la seva font i el camí per arribar-hi.
+Només llegeix. No escriu, no envia, no executa. Mai entra als teus comptes.
 
-### El pots aturar
-
-Tries per on pot anar i el poses en pausa quan vulguis.
-
-### Regles que s’entenen
-
-El seu criteri es pot explicar. La IA, si n’hi poses, és opcional.
-
-### És teu
-
-El Xen i tot el que recorda te’ls pots endur.
+Dissenyat així des del primer dia.
 
 [Com funciona un Xen per dins ](https://9xadn.com/ca/com-funciona/)
 
 ---
-Quan podré fer néixer un Xen? https://9xadn.com/ca/#llista · hola@9xadn.com
+Primer, 10 persones amb projectes vius https://9xadn.com/ca/#llista · hola@9xadn.com

@@ -3,9 +3,7 @@ Updated: 2026-12-20
 
 # Cómo funciona un Xen por dentro
 
-En el centro hay un núcleo pequeño y previsible que decide. Fuera, todo lo que toca el mundo: las fuentes, la memoria, la copia y, si algún día la hay, la IA. Cada pieza de fuera se puede cambiar o apagar sin que el Xen pierda quién es.
-
-HechoEn construcciónPrevisto
+En el centro hay un núcleo pequeño y previsible que decide. Fuera, todo lo que toca el mundo: las fuentes, la memoria, la copia y, si algún día la hay, la IA. Cada pieza de fuera se puede cambiar o apagar sin que el Xen pierda quién es. Hoy el motor se prueba sobre Wikidata, que es el banco de pruebas. Desde el 23/12, el primer Xen leerá también proyectos reales de GitHub, solo en lectura.
 
 Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: solo recibe observaciones y devuelve decisiones.
 
@@ -13,75 +11,25 @@ Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vie
 
 Una vez al día el Xen se despierta, mira dónde estaba y da unos cuantos saltos por un mapa público de ideas. Nadie le dice adónde ir. Lo que encuentre, o lo que no, queda escrito.
 
-1
+- 1 — ciclo al día, a hora fija — Si el servidor estaba apagado, el ciclo se hace al volver y queda marcado como recuperado.
 
-ciclo al día, a hora fija
+- 60 — peticiones como máximo por ciclo — Un presupuesto pequeño y fijo: respeta las fuentes públicas y obliga al Xen a elegir.
 
-Si el servidor estaba apagado, el ciclo se hace al volver y queda marcado como recuperado.
+- 0 — decisiones tomadas por una IA — El salto lo elige el núcleo con reglas escritas. Hoy el Xen funciona sin ningún modelo de IA.
 
-60
+- Se despierta — Un temporizador del sistema lo pone en marcha. El reloj solo lo lee la capa de fuera; el núcleo recibe el día como un dato. — systemd — puerto Reloj
 
-peticiones como máximo por ciclo
+- Recuerda dónde estaba — Lee su registro y lo reproduce desde el principio: qué temas ha visitado, cómo ha cambiado y cuánto presupuesto le queda. — puerto Registro — Replay
 
-Un presupuesto pequeño y fijo: respeta las fuentes públicas y obliga al Xen a elegir.
+- Dice qué necesita ver — El núcleo no sale a buscar nada. Dice qué entidades necesita, y la capa de fuera las pide a Wikidata en lotes, con las relaciones que entran y las que salen. — Need — Wikidata API — puerto Grafo
 
-0
+- Elige el siguiente salto — Primero descarta el ruido: listas, desambiguaciones, temas demasiado genéricos como «país» o «año» y nodos conectados a todo. Después puntúa los candidatos con unas reglas versionadas que pesan distinto según el criterio inicial de cada Xen. Si hay empate, decide una semilla fija, no el azar del momento. — Step — puerta de calidad — reglas versionadas
 
-decisiones tomadas por una IA
+- Decide cómo acaba el ciclo — Hallazgo — un tema que cumple las condiciones, con todo el camino — Sigue — un salto más, si queda presupuesto — Sin hallazgo — hoy no ha encontrado nada que valga la pena, y lo dice — Fuente fallida — no ha podido consultar la fuente, y lo dice distinto
 
-El salto lo elige el núcleo con reglas escritas. Hoy el Xen funciona sin ningún modelo de IA.
+- Lo escribe en el registro — Añade la decisión y las observaciones que ha usado. Nunca sobrescribe: cada escritura comprueba la versión anterior. Si hay hallazgo, añade el título, el resumen y el enlace de Wikipedia con su licencia. — puerto Registro — puerto Páginas
 
-Se despierta
-
-Un temporizador del sistema lo pone en marcha. El reloj solo lo lee la capa de fuera; el núcleo recibe el día como un dato.
-
-systemdpuerto Reloj
-
-Recuerda dónde estaba
-
-Lee su diario y lo reproduce desde el principio: qué temas ha visitado, cómo ha cambiado y cuánto presupuesto le queda.
-
-puerto DiarioReplay
-
-Dice qué necesita ver
-
-El núcleo no sale a buscar nada. Dice qué entidades necesita, y la capa de fuera las pide a Wikidata en lotes, con las relaciones que entran y las que salen.
-
-NeedWikidata APIpuerto Grafo
-
-Elige el siguiente salto
-
-Primero descarta el ruido: listas, desambiguaciones, temas demasiado genéricos como «país» o «año» y nodos conectados a todo. Después puntúa los candidatos con unas reglas versionadas que pesan distinto según el ADN de cada Xen. Si hay empate, decide una semilla fija, no el azar del momento.
-
-Steppuerta de calidadreglas versionadas
-
-Decide cómo acaba el ciclo
-
-Hallazgo
-
-un tema que cumple las condiciones, con todo el camino
-
-Sigue
-
-un salto más, si queda presupuesto
-
-Sin hallazgo
-
-hoy no ha encontrado nada que valga la pena, y lo dice
-
-Fuente fallida
-
-no ha podido consultar la fuente, y lo dice distinto
-
-Lo escribe en el diario
-
-Añade la decisión y las observaciones que ha usado. Nunca sobrescribe: cada escritura comprueba la versión anterior. Si hay hallazgo, añade el título, el resumen y el enlace de Wikipedia con su licencia.
-
-puerto Diariopuerto Páginas
-
-Tú das tu opinión
-
-«Sigue», «guarda», «por aquí no» o «ya lo sabía». La respuesta también va al diario y pesa en los ciclos siguientes. Al día siguiente el Xen vuelve al paso 1.
+- Tú das tu opinión — «Sigue», «guarda», «por aquí no» o «ya lo sabía». La respuesta también va al diario y pesa en los ciclos siguientes. Al día siguiente el Xen vuelve al paso 1.
 
 ## Por qué puedes fiarte
 
@@ -89,15 +37,15 @@ La confianza no se pide: se construye con mecanismos que se pueden comprobar. Ca
 
 ### Se puede reproducir, byte a byte
 
-Mismo diario, mismas observaciones y misma semilla dan exactamente el mismo recorrido. El diario guarda lo que el Xen vio, así que reproducirlo no necesita red aunque Wikidata haya cambiado.
+Mismo registro, mismas observaciones y misma semilla dan exactamente el mismo recorrido. El registro guarda lo que el Xen vio, así que reproducirlo no necesita red aunque Wikidata haya cambiado.
 
-Una orden de verificación rehace todo el recorrido desde cero y lo compara con el diario.
+Una orden de verificación rehace todo el recorrido desde cero y lo compara con el registro.
 
 ### Cada salto tiene un porqué
 
 Las relaciones salen de una lista cerrada de tipos de Wikidata, cada uno con una frase: «es un tipo de», «forma parte de», «influyó en». No hay cajas negras entre un tema y el siguiente.
 
-Las reglas tienen versión y huella: si cambian, el diario lo sabe.
+Las reglas tienen versión y huella: si cambian, el registro lo sabe.
 
 ### La IA no manda
 
@@ -137,7 +85,7 @@ App web instalable (PWA)React 19 + TypeScriptService worker, funciona sin conexi
 
 Go puro, sin red, disco ni reloj
 
-GoGo → WebAssemblyreglas versionadasdesempate con semilla (PCG)reproducción del diario
+GoGo → WebAssemblyreglas versionadasdesempate con semilla (PCG)reproducción del registro
 
 ### Memoria y copia
 
@@ -153,13 +101,13 @@ Wikidata (CC0)Wikipedia (CC BY-SA)grafo sintético de pruebasIA opcional y susti
 
 ### Servidor de la prueba
 
-Para el primer Xen real, durante la prueba de 7 días
+Para el primer Xen real, durante la prueba de diciembre
 
 VPS en la UE (Estrasburgo)Ubuntu 26.04 LTSsystemd aisladosolo SSH con clavecortafuegos cerrado de entrada
 
-Las piezas con borde discontinuo están en construcción o previstas. El servidor no publica nada en internet: no tiene web ni API, y solo sale hacia Wikidata y Wikipedia.
+Las piezas con borde discontinuo están en construcción o previstas. El servidor no publica nada en internet: no tiene web ni API. Hoy solo sale hacia Wikidata y Wikipedia; desde el 23/12, también hacia GitHub, solo en lectura.
 
 Basado en el código y los documentos técnicos del repositorio de 9xADN (motor de exploración, arquitectura hexagonal, despliegue en el servidor y diseño de la app), en diciembre de 2026. Las cifras del Lab son de datos sintéticos y muestran capacidad técnica, no valor para las personas.
 
 ---
-¿Cuándo podré hacer nacer un Xen? https://9xadn.com/es/como-funciona/#llista · hola@9xadn.com
+Primero, 10 personas con proyectos vivos https://9xadn.com/es/como-funciona/#llista · hola@9xadn.com
