@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/en/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 # We’re building the organism that outlives the models.
 
@@ -37,7 +37,7 @@ Example of a Xen’s log:
 
 - 06:05 — Issues: nothing today.
 
-Example. The first real log will appear when Xen #1 runs its first cycle.
+Example. Xen #1 has been working every day since 21 Dec; we haven’t published its real log yet.
 
 Four pillars, each with its proof
 
@@ -71,7 +71,7 @@ The December proof
 
 ## With dates, not adjectives
 
-- 23 Dec — Xen #1 starts reading qtorb/9xadn and qtorb/rosmarops-web, read-only.
+- 21 Dec — Done: Xen #1 starts working every day on qtorb/9xadn and qtorb/rosmarops-web, read-only.
 
 - 24 Dec — Model proof: we swap the model and switch it off midway. The judgement must not be lost.
 
@@ -79,7 +79,7 @@ The December proof
 
 - 28 Dec — We publish both proofs on Signals, whether they pass or not.
 
-Planned. If a date moves, we’ll say so here.
+The rest is planned. If a date moves, we’ll say so here.
 
 The product
 

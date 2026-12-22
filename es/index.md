@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/es/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 # Construimos el organismo que sobrevive a los modelos.
 
@@ -37,7 +37,7 @@ Ejemplo del registro de un Xen:
 
 - 06:05 — Issues: hoy no hay nada.
 
-Ejemplo. El primer registro real saldrá cuando el Xen #1 haga su primer ciclo.
+Ejemplo. El Xen #1 trabaja cada día desde el 21/12; su registro real aún no lo hemos publicado.
 
 Cuatro pilares, cada uno con su prueba
 
@@ -71,7 +71,7 @@ La prueba de diciembre
 
 ## Con fecha, no con adjetivos
 
-- 23/12 — El Xen #1 empieza a leer qtorb/9xadn y qtorb/rosmarops-web, solo en lectura.
+- 21/12 — Hecho: el Xen #1 empieza a trabajar cada día sobre qtorb/9xadn y qtorb/rosmarops-web, solo en lectura.
 
 - 24/12 — Prueba del modelo: lo cambiamos y lo apagamos a medio camino. El criterio no debe perderse.
 
@@ -79,7 +79,7 @@ La prueba de diciembre
 
 - 28/12 — Publicamos las dos pruebas en Signals, salgan bien o no.
 
-Previsto. Si una fecha se mueve, lo diremos aquí.
+El resto está previsto. Si una fecha se mueve, lo diremos aquí.
 
 El producto
 
