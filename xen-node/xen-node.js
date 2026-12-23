@@ -1,12 +1,12 @@
 "use strict";
 // xen-node: detecta el sistema del visitant, canvia de pestanya i copia les ordres.
 (function () {
-  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.1.0/";
+  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.1.1/";
   const OS = {
-    "windows": { nom: "Windows (amd64)", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", suma: "030421757657145c91c75f68f3abfd3f673c7731239dd3c80dc8f3b72a01df5b", guia: "windows" },
-    "mac-arm": { nom: "macOS · Apple Silicon (arm64)", fitxer: "xen-node-darwin-arm64", boto: "Descarrega per a macOS", suma: "d0b78ec27269ba1539295616bff5a490084c718e03b7c5eeae0146f6c50d873c", guia: "mac" },
-    "mac-intel": { nom: "macOS · Intel (amd64)", fitxer: "xen-node-darwin-amd64", boto: "Descarrega per a macOS", suma: "6ac68bdb989811673c913a7f24c0dc505bda146699dc6489f6b4924006f1ba37", guia: "mac" },
-    "linux": { nom: "Linux (amd64)", fitxer: "xen-node-linux-amd64", boto: "Descarrega per a Linux", suma: "768c278bf0f0ec2df14a015d7fdf777d93ee7b35b1ad0429c1c2a3fc06177327", guia: "linux" },
+    "windows": { nom: "Windows (amd64)", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", suma: "78902b2e3939e8854f62e6606a0e342d099436c423d5fc1825d8375afa7825b4", guia: "windows" },
+    "mac-arm": { nom: "macOS · Apple Silicon (arm64)", fitxer: "xen-node-darwin-arm64", boto: "Descarrega per a macOS", suma: "e84f882588f43a20dad7fa93f2cfe625ec30b7de4d2c6c219f8ef944a88bc61c", guia: "mac" },
+    "mac-intel": { nom: "macOS · Intel (amd64)", fitxer: "xen-node-darwin-amd64", boto: "Descarrega per a macOS", suma: "19e0613379deb33df82103c289ec6b93e8edc4db3ec9267c391f68cc4b9c1b48", guia: "mac" },
+    "linux": { nom: "Linux (amd64)", fitxer: "xen-node-linux-amd64", boto: "Descarrega per a Linux", suma: "f26f963943d8cbca82b204274ab76d263306ee8d5d859fb2e20b1736c70d1cde", guia: "linux" },
   };
 
   function tria(os, detectat) {
