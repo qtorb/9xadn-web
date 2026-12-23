@@ -65,3 +65,6 @@
 .b-detall summary::-webkit-details-marker{display:none}.b-detall summary::after{content:"+";font-size:24px;font-weight:500}.b-detall[open] summary::after{content:"–"}
 .b-detall .b-llegit{margin-top:4px}.b-detall .b-h3{margin-top:28px}
 .b-dt:empty{display:none}
+
+/* Enllaços cap a la demo de brots i xen-node: mateix aspecte que els botons. */
+.b-seguent a.b1,.b-seguent a.b2{display:inline-flex;align-items:center;text-decoration:none}
