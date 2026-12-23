@@ -1,0 +1,47 @@
+/* xen-node: descàrrega i primers passos. La base és /estil.css. */
+[hidden]{display:none!important}
+.x-hero{padding-bottom:clamp(36px,5vw,72px)}
+.x-hero .top{margin-bottom:clamp(24px,4vw,48px)}
+.x-hero h1{font-size:clamp(38px,6vw,68px);max-width:13em}
+.x-hero .lead{margin-top:20px}
+.x-avis{margin-top:22px;font-size:16px;max-width:44em}
+.x-avis a{font-weight:700}
+.x-band{padding-block:clamp(36px,5vw,80px)}
+.x-band h2{font-size:clamp(28px,4vw,44px)}
+.steps3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.steps3{grid-template-columns:minmax(0,1fr)}.steps3 li{padding:18px 20px}}
+.x-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.x-tab{min-height:44px;padding:6px 18px;border-radius:999px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 15px/1.2 "Inter Tight",system-ui,sans-serif;cursor:pointer}
+.x-tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.x-dl{margin-top:20px;border-radius:28px;background:var(--water);padding:clamp(22px,3vw,36px);display:grid;gap:10px}
+.x-dl .k{font-size:14px;font-weight:700;opacity:.8}
+.x-dl h3{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.025em}
+.x-dl .go{margin-top:14px;justify-self:start}
+.x-dl .fitxer{font-size:15px}
+.x-suma{font-size:13.5px;color:var(--soft);overflow-wrap:anywhere}
+.x-suma code{font-weight:500}
+.x-altres{margin-top:22px;border-top:1px solid light-dark(#d9dce0,#2c3034)}
+.x-altres summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer;list-style:none}
+.x-altres summary::-webkit-details-marker{display:none}
+.x-altres summary::after{content:"+";font-size:24px;font-weight:500}
+.x-altres[open] summary::after{content:"–"}
+.x-files{list-style:none;margin:0;padding:0}
+.x-files li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:14px 0;border-top:1px solid light-dark(#d9dce0,#2c3034)}
+.x-files li:first-child{border-top:0}
+.x-files a{font-weight:700}
+.x-files .x-suma{grid-column:1/-1}
+.x-nota{font-size:15px;color:var(--soft);margin-top:18px;max-width:46em}
+@media(max-width:520px){.x-files li{grid-template-columns:minmax(0,1fr)}}
+.x-pas{margin-top:clamp(28px,4vw,48px)}
+.x-pas h3{font-size:clamp(22px,2.6vw,28px);display:flex;gap:12px;align-items:baseline}
+.x-pas h3 .num{color:var(--tq);font-size:1.3em;letter-spacing:-.04em}
+.x-pas p{margin-top:8px;color:var(--soft);max-width:46em}
+.x-codi{position:relative;margin-top:14px;border-radius:18px;background:#0b0b0b;color:#f1f2f3;overflow:hidden}
+.x-codi pre{margin:0;padding:18px 20px;padding-right:110px;overflow-x:auto;font:500 14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre}
+.x-copia{position:absolute;top:10px;right:10px;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid #4fd8cf;background:transparent;color:#4fd8cf;font:700 14px/1 "Inter Tight",system-ui,sans-serif;cursor:pointer}
+.x-copia:focus-visible{outline-color:#4fd8cf}
+@media(max-width:520px){.x-codi pre{padding:56px 16px 16px;font-size:13px}}
+.x-ordre{margin-top:22px}
+.x-ordre h4{margin:0 0 4px;font-size:17px}
+.b2{min-height:48px;padding:8px 24px;border-radius:999px;font:700 16px/1.2 "Inter Tight",system-ui,sans-serif;cursor:pointer;border:2px solid var(--ink);background:transparent;color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
+.x-sec{display:inline-flex;align-items:center;min-height:48px;font-weight:700;text-underline-offset:4px}
