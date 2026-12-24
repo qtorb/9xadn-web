@@ -1,55 +1,58 @@
 "use strict";
-// xen-node: detecta el sistema del visitant, canvia de pestanya i copia les ordres.
+// xen-node: detecta si el visitant és en un mòbil o tauleta, o el sistema de l'ordinador,
+// canvia la descàrrega i copia l'enllaç o les ordres.
 (function () {
-  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/";
+  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/";
+  const ENLLAC = "https://9xadn.com/xen-node/";
   const OS = {
-    "windows": { nom: "Windows (amd64)", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", suma: "e16e21d0703a2ee692e1eb88b425044f6a99583d1ea07440a14396a6ba8eff20", guia: "windows" },
-    "mac-arm": { nom: "macOS · Apple Silicon (arm64)", fitxer: "xen-node-darwin-arm64", boto: "Descarrega per a macOS", suma: "597bfbc8dbb03fbfe61c6abf2fe79ad6b0c6d58508b4b0422ec105a02a14eaa9", guia: "mac" },
-    "mac-intel": { nom: "macOS · Intel (amd64)", fitxer: "xen-node-darwin-amd64", boto: "Descarrega per a macOS", suma: "0ed6bfe653ef6be0350e9e3051382e1679cd54671c92eb61622b9f7928b63d1f", guia: "mac" },
-    "linux": { nom: "Linux (amd64)", fitxer: "xen-node-linux-amd64", boto: "Descarrega per a Linux", suma: "775e57a0ddabb583db7e54ca39ea1226f18d7014840759cbf53c5340433ec510", guia: "linux" },
+    "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", avis: "windows" },
+    "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "xen-node-darwin-arm64", boto: "Descarrega per a macOS", avis: "mac" },
+    "mac-intel": { nom: "macOS · Intel", fitxer: "xen-node-darwin-amd64", boto: "Descarrega per a macOS", avis: "mac" },
+    "linux": { nom: "Linux", fitxer: "xen-node-linux-amd64", boto: "Descarrega per a Linux", avis: "" },
   };
 
   function tria(os, detectat) {
     const o = OS[os];
     if (!o) return;
-    for (const t of document.querySelectorAll(".x-tab")) {
-      const sel = t.dataset.os === os;
-      t.setAttribute("aria-selected", sel ? "true" : "false");
-      t.tabIndex = sel ? 0 : -1;
+    for (const b of document.querySelectorAll(".x-tria")) {
+      b.setAttribute("aria-pressed", b.dataset.os === os ? "true" : "false");
     }
-    document.getElementById("dl").setAttribute("aria-labelledby", "tab-" + os);
-    document.getElementById("dl-k").textContent = detectat ? "Detectat: el teu sistema" : "Descàrrega";
+    document.getElementById("dl-k").textContent = detectat ? "Detectat: el teu sistema" : "Descàrrega per a";
     document.getElementById("dl-nom").textContent = o.nom;
     document.getElementById("dl-fitxer").textContent = o.fitxer;
     const a = document.getElementById("dl-enllac");
     a.href = BASE + o.fitxer;
     a.firstChild.textContent = o.boto + " ";
-    document.getElementById("dl-suma").textContent = o.suma;
-    const win = o.guia === "windows";
-    document.querySelector('[data-guia="windows"]').hidden = !win;
-    document.querySelector('[data-guia="unix"]').hidden = win;
-    if (!win) {
-      document.querySelector('[data-unix="mac"]').hidden = o.guia !== "mac";
-      document.querySelector('[data-unix="linux"]').hidden = o.guia !== "linux";
+    for (const c of document.querySelectorAll(".x-avis-os")) {
+      c.classList.toggle("x-destacat", !!o.avis && c.dataset.avis === o.avis);
     }
+  }
+
+  function esMobil() {
+    const ua = navigator.userAgent || "";
+    const p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+    const s = (p + " " + ua).toLowerCase();
+    if (/android|iphone|ipad|ipod|windows phone|mobile|tablet|silk|kindle/.test(s)) return true;
+    if (navigator.userAgentData && navigator.userAgentData.mobile) return true;
+    // iPadOS es presenta com un Mac d'escriptori, però té pantalla tàctil.
+    if (/mac/.test(s) && navigator.maxTouchPoints > 1) return true;
+    return false;
   }
 
   function detecta() {
     const ua = navigator.userAgent || "";
     const p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
     const s = (p + " " + ua).toLowerCase();
-    if (/android|iphone|ipad|ipod/.test(s)) return null;
     if (/win/.test(s)) return "windows";
     if (/mac/.test(s)) return "mac-arm";
     if (/linux|x11|cros/.test(s)) return "linux";
     return null;
   }
 
-  async function copia(btn) {
-    const pre = document.getElementById(btn.dataset.copia);
-    const text = pre ? pre.textContent : "";
+  async function escriuPortaretalls(text) {
     try {
       await navigator.clipboard.writeText(text);
+      return true;
     } catch (e) {
       const ta = document.createElement("textarea");
       ta.value = text;
@@ -58,26 +61,48 @@
       ta.style.opacity = "0";
       document.body.append(ta);
       ta.select();
-      try { document.execCommand("copy"); } catch (e2) { /* sense porta-retalls */ }
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
       ta.remove();
+      return ok;
     }
+  }
+
+  async function copia(btn) {
+    const pre = document.getElementById(btn.dataset.copia);
+    await escriuPortaretalls(pre ? pre.textContent : "");
     btn.textContent = "Copiat";
     setTimeout(() => { btn.textContent = "Copia"; }, 1800);
   }
 
+  async function copiaEnllac(btn) {
+    const ok = await escriuPortaretalls(ENLLAC);
+    btn.textContent = ok ? "Enllaç copiat" : "Copia’l a mà: 9xadn.com/xen-node";
+    setTimeout(() => { btn.textContent = "Copia l’enllaç"; }, 2400);
+  }
+
   window.addEventListener("DOMContentLoaded", () => {
-    const tabs = Array.from(document.querySelectorAll(".x-tab"));
-    for (const t of tabs) t.addEventListener("click", () => tria(t.dataset.os, false));
-    document.querySelector(".x-tabs").addEventListener("keydown", (e) => {
-      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-      const i = tabs.indexOf(document.activeElement);
-      if (i < 0) return;
-      const j = (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length;
-      tabs[j].focus();
-      tria(tabs[j].dataset.os, false);
-      e.preventDefault();
-    });
+    for (const b of document.querySelectorAll(".x-tria")) {
+      b.addEventListener("click", () => {
+        tria(b.dataset.os, false);
+        document.getElementById("altres-sys").open = false;
+        document.getElementById("dl-enllac").focus();
+      });
+    }
     for (const b of document.querySelectorAll(".x-copia")) b.addEventListener("click", () => copia(b));
+    document.getElementById("copia-enllac").addEventListener("click", (e) => copiaEnllac(e.currentTarget));
+    document.getElementById("mostra-dl").addEventListener("click", () => {
+      document.getElementById("dl").hidden = false;
+      document.getElementById("dl-enllac").focus();
+    });
+
+    if (esMobil()) {
+      document.getElementById("mobil").hidden = false;
+      document.getElementById("dl").hidden = true;
+      tria("windows", false);
+      document.getElementById("dl-k").textContent = "Descàrrega per a";
+      return;
+    }
     const d = detecta();
     tria(d || "windows", !!d);
   });

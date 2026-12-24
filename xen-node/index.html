@@ -5,125 +5,135 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>xen-node · Descarrega el node del Protocol de Brots .9x · 9xADN</title>
-<meta name="description" content="Descarrega xen-node per a Windows, macOS o Linux i posa en marxa dos nodes personals que es passen brots .9x només amb el teu permís.">
+<title>xen-node · Controla els teus assistents d’IA i les teves carpetes · 9xADN</title>
+<meta name="description" content="Descarrega xen-node per a Windows, macOS o Linux: controla els teus assistents d’IA i les teves carpetes des del teu ordinador. Res no passa sense el teu sí.">
 <link rel="canonical" href="https://9xadn.com/xen-node/">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#00a39a" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="xen-node · 9xADN"><meta property="og:image" content="https://9xadn.com/og/ca.png">
 <link rel="stylesheet" href="/estil.css">
-<link rel="stylesheet" href="xen-node.css?v=1">
-<script src="xen-node.js?v=3" defer></script>
+<link rel="stylesheet" href="xen-node.css?v=2">
+<script src="xen-node.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#descarrega">Vés a la descàrrega</a>
 <header class="hero band x-hero"><div class="wrap">
-<div class="top"><a class="brand" href="/ca/" aria-label="9xADN"><span class="m" aria-hidden="true">9<i>x</i></span><span>9xADN</span></a><span class="badge">v0.2.1 · proves</span>
+<div class="top"><a class="brand" href="/ca/" aria-label="9xADN"><span class="m" aria-hidden="true">9<i>x</i></span><span>9xADN</span></a><span class="badge">v0.2.2 · proves</span>
 <nav class="menu" aria-label="9xADN"><a href="/beta/">Beta</a><a href="/beta/brots/">Demo del panell</a><a href="/ca/com-funciona/">Com funciona</a></nav></div>
-<h1>xen-node: els teus dispositius, parlant en brots <code>.9x</code>.</h1>
-<p class="lead">Un programa petit que corre al teu ordinador. Connecta els teus propis dispositius a través d’una carpeta compartida, i cap brot no es mou sense la teva aprovació.</p>
+<h1>Controla els teus assistents d’IA i les teves carpetes des del teu ordinador. Res no passa sense el teu sí.</h1>
+<p class="lead"><b>xen-node</b> és un programa petit que s’obre amb un doble clic i et mostra 9xADN al navegador. Tu decideixes què es fa.</p>
+<ul class="x-beneficis">
+<li><b>Còpies de carpetes només amb la teva aprovació.</b> Et proposa què copiar i no ho fa fins que dius que sí.</li>
+<li><b>Els teus assistents d’IA, sota control.</b> Claude, Cursor i altres et demanen permís abans d’actuar, i els pots aturar tots alhora.</li>
+<li><b>Tot privat, al teu ordinador.</b> Les teves dades es queden a casa teva, sense cap núvol de tercers.</li>
+</ul>
 <p class="x-avis">Prefereixes veure com funciona abans d’instal·lar res? <a href="/beta/brots/">Prova la demo interactiva del panell →</a></p>
 </div></header>
 <main>
 <section class="band x-band" id="descarrega"><div class="wrap">
 <p class="kick">Descàrrega</p>
-<h2>Tria el teu sistema</h2>
-<div class="x-tabs" role="tablist" aria-label="Sistema operatiu">
-<button type="button" class="x-tab" role="tab" id="tab-windows" aria-controls="dl" aria-selected="true" data-os="windows">Windows</button>
-<button type="button" class="x-tab" role="tab" id="tab-mac-arm" aria-controls="dl" aria-selected="false" data-os="mac-arm">macOS · Apple Silicon</button>
-<button type="button" class="x-tab" role="tab" id="tab-mac-intel" aria-controls="dl" aria-selected="false" data-os="mac-intel">macOS · Intel</button>
-<button type="button" class="x-tab" role="tab" id="tab-linux" aria-controls="dl" aria-selected="false" data-os="linux">Linux</button>
+<h2>Descarrega xen-node</h2>
+
+<div class="x-mobil" id="mobil" hidden>
+<h3>Aquest programa és per a l’ordinador.</h3>
+<p>Obre aquest enllaç des del teu PC o Mac i descarrega’l allà:</p>
+<p class="x-enllac"><code>9xadn.com/xen-node</code></p>
+<button type="button" class="go x-copia-enllac" id="copia-enllac">Copia l’enllaç</button>
+<p class="x-petit"><button type="button" class="x-mostra-dl" id="mostra-dl">Tot i així, vull veure les descàrregues per a ordinador</button></p>
 </div>
-<div class="x-dl" id="dl" role="tabpanel" aria-labelledby="tab-windows">
+
+<div class="x-dl" id="dl">
 <span class="k" id="dl-k">Per al teu ordinador</span>
-<h3 id="dl-nom">Windows (amd64)</h3>
-<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · v0.2.1</span>
-<a class="go" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/xen-node-windows-amd64.exe" download>Descarrega per a Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-<span class="x-suma">SHA-256 <code id="dl-suma">e16e21d0703a2ee692e1eb88b425044f6a99583d1ea07440a14396a6ba8eff20</code></span>
-</div>
-<details class="x-altres"><summary>Tots els fitxers i sumes de verificació</summary>
-<ul class="x-files">
-<li><span>Windows (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/xen-node-windows-amd64.exe">xen-node-windows-amd64.exe</a><span class="x-suma">SHA-256 <code>e16e21d0703a2ee692e1eb88b425044f6a99583d1ea07440a14396a6ba8eff20</code></span></li>
-<li><span>macOS Apple Silicon (arm64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/xen-node-darwin-arm64">xen-node-darwin-arm64</a><span class="x-suma">SHA-256 <code>597bfbc8dbb03fbfe61c6abf2fe79ad6b0c6d58508b4b0422ec105a02a14eaa9</code></span></li>
-<li><span>macOS Intel (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/xen-node-darwin-amd64">xen-node-darwin-amd64</a><span class="x-suma">SHA-256 <code>0ed6bfe653ef6be0350e9e3051382e1679cd54671c92eb61622b9f7928b63d1f</code></span></li>
-<li><span>Linux (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/xen-node-linux-amd64">xen-node-linux-amd64</a><span class="x-suma">SHA-256 <code>775e57a0ddabb583db7e54ca39ea1226f18d7014840759cbf53c5340433ec510</code></span></li>
-<li><span>Sumes de verificació</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.1/SHA256SUMS.txt">SHA256SUMS.txt</a></li>
+<h3 id="dl-nom">Windows</h3>
+<a class="go x-gran" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-windows-amd64.exe" download>Descarrega per a Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · v0.2.2 · un sol fitxer, sense instal·lador</span>
+<details class="x-altres-sys" id="altres-sys"><summary>Altres sistemes</summary>
+<ul class="x-triats">
+<li><button type="button" class="x-tria" data-os="windows">Windows</button></li>
+<li><button type="button" class="x-tria" data-os="mac-arm">macOS · Apple Silicon</button></li>
+<li><button type="button" class="x-tria" data-os="mac-intel">macOS · Intel</button></li>
+<li><button type="button" class="x-tria" data-os="linux">Linux</button></li>
 </ul>
-<p class="x-nota">Per comprovar la descàrrega: a Windows, <code>Get-FileHash .\xen-node.exe -Algorithm SHA256</code>; a macOS, <code>shasum -a 256 xen-node</code>; a Linux, <code>sha256sum xen-node</code>. Ha de coincidir amb la suma de dalt.</p>
+<p class="x-nota">Tens un Mac? Si és del 2020 o posterior, normalment és Apple Silicon. Si no ho saps, mira el menú de la poma → <b>Quant a aquest Mac</b>: si hi diu «Xip», és Apple Silicon; si hi diu «Processador», és Intel.</p>
 </details>
-<p class="x-nota">Novetats de la v0.2.1: l’<b>«Empremta»</b> és ara una cabina única per als teus agents: hi veus les propostes MCP pendents i les aproves o denegues amb <b>Aprova</b> / <b>Denega</b>, els <i>leases</i> d’intents actius (sense els tokens) i la memòria compartida. A més, <code>xen-node audita</code> revisa un repositori Git, només en lectura i també des del panell, i t’avisa si dos o més agents han tocat els mateixos fitxers.</p>
-<p class="x-nota">Versió de proves (v0.2.1), sense signatura de codi: Windows SmartScreen o macOS Gatekeeper poden avisar-te la primera vegada que l’obris. Les claus privades es queden sempre a la carpeta del node, al teu equip.</p>
+</div>
+
+<p class="x-nota">Versió de proves (v0.2.2), sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris. <a href="#avisos">Com passar l’avís →</a></p>
 </div></section>
 
 <section class="band fog x-band" id="passos"><div class="wrap">
-<p class="kick">Primers passos</p>
-<h2>Tres passos, pocs minuts</h2>
+<p class="kick">Després de descarregar</p>
+<h2>Tres passos, sense terminal</h2>
 <ol class="steps steps3">
-<li><b>Descarrega el binari</b><p>Un sol fitxer, sense instal·lador ni dependències.</p></li>
-<li><b>Arrenca el teu primer node</b><p>Crea dos nodes de prova i aparella’ls en una carpeta compartida.</p></li>
-<li><b>Obre el panell local</b><p>A <code>127.0.0.1:8790</code>, només al teu equip: aprova, fes un pols i prova «Atura tot».</p></li>
+<li><b>Descarrega xen-node</b><p>Descarrega’l per al teu ordinador amb el botó de dalt.</p></li>
+<li><b>Fes-hi doble clic</b><p>Obre el fitxer descarregat amb un doble clic. 9xADN s’obrirà automàticament al teu navegador.</p></li>
+<li><b>Segueix l’assistent</b><p>L’assistent de 3 passos t’ajuda a triar una carpeta o a connectar els teus assistents d’IA.</p></li>
 </ol>
 </div></section>
 
-<section class="band x-band" id="guia"><div class="wrap">
-<p class="kick">Pas a pas</p>
-<h2>La primera prova, amb dos nodes al mateix equip</h2>
-<p class="sub">Fes-ho des de la carpeta on hagis desat la descàrrega. Pots canviar de sistema amb les pestanyes de dalt.</p>
-
-<div data-guia="windows">
-<div class="x-pas"><h3><span class="num">1</span> Prepara el binari (PowerShell)</h3><p>Obre PowerShell a la carpeta <code>Descàrregues</code> i reanomena el fitxer.</p><div class="x-codi"><button type="button" class="x-copia" data-copia="w1">Copia</button><pre id="w1"><code>cd $HOME\Downloads
-Rename-Item .\xen-node-windows-amd64.exe xen-node.exe</code></pre></div></div>
-<div class="x-pas"><h3><span class="num">2</span> Crea dos nodes, aparella’ls i germina el primer brot</h3><p><code>--propietari</code> ha de tenir com a mínim 8 caràcters. El brot queda pendent de la teva aprovació.</p><div class="x-codi"><button type="button" class="x-copia" data-copia="w2">Copia</button><pre id="w2"><code>$base = ".\prova-9x"
-$bustia = "$base\bustia"
-New-Item -ItemType Directory -Force $bustia | Out-Null
-
-$a = .\xen-node.exe inicialitza --casa "$base\node-a" --node "dispositiu:node-a" --propietari "albert-9xadn" --classe dispositiu | ConvertFrom-Json
-$b = .\xen-node.exe inicialitza --casa "$base\node-b" --node "dispositiu:node-b" --propietari "albert-9xadn" --classe dispositiu | ConvertFrom-Json
-
-.\xen-node.exe aparella --casa "$base\node-a" --bustia $bustia --node $b.node --x25519 $b.x25519 --ed25519 $b.ed25519 --classe dispositiu
-.\xen-node.exe aparella --casa "$base\node-b" --bustia $bustia --node $a.node --x25519 $a.x25519 --ed25519 $a.ed25519 --classe dispositiu
-
-.\xen-node.exe germina --casa "$base\node-a" --bustia $bustia --desti "dispositiu:node-b" --proposit "prova local del primer brot" --ttl 3</code></pre></div></div>
-<div class="x-pas"><h3><span class="num">3</span> Obre el panell local</h3><p>Quan quedi escoltant, obre <a href="http://127.0.0.1:8790">http://127.0.0.1:8790</a> al navegador. Aprova el brot i prem «Fes un pols ara».</p><div class="x-codi"><button type="button" class="x-copia" data-copia="w3">Copia</button><pre id="w3"><code>.\xen-node.exe panell --casa ".\prova-9x\node-a" --bustia ".\prova-9x\bustia" --addr 127.0.0.1:8790</code></pre></div></div>
-<div class="x-ordre"><h4>Si ho prefereixes des de la línia d’ordres</h4><p class="x-nota">L’identificador de la sol·licitud surt a la resposta de <code>germina</code> i al panell.</p><div class="x-codi"><button type="button" class="x-copia" data-copia="w4">Copia</button><pre id="w4"><code>.\xen-node.exe aprova --casa ".\prova-9x\node-a" --bustia ".\prova-9x\bustia" --solicitud &lt;id-de-la-sol·licitud> --decisio aprova
-.\xen-node.exe pols --casa ".\prova-9x\node-a" --bustia ".\prova-9x\bustia"
-.\xen-node.exe pols --casa ".\prova-9x\node-b" --bustia ".\prova-9x\bustia"
-.\xen-node.exe estat --casa ".\prova-9x\node-b" --bustia ".\prova-9x\bustia"</code></pre></div></div>
+<section class="band x-band" id="avisos"><div class="wrap">
+<p class="kick">Si el teu ordinador t’avisa</p>
+<h2>És normal: encara no està signat</h2>
+<p class="sub">Com que és una versió de proves, el sistema pot demanar-te confirmació. Pots continuar així, sense escriure cap ordre:</p>
+<div class="x-avisos">
+<div class="x-avis-os" data-avis="windows">
+<h3>Windows</h3>
+<p>Si surt una pantalla blava que diu <b>«Windows ha protegit el PC»</b>:</p>
+<ol>
+<li>Fes clic a <b>«Més informació»</b>.</li>
+<li>Fes clic a <b>«Executa igualment»</b>.</li>
+</ol>
 </div>
+<div class="x-avis-os" data-avis="mac">
+<h3>macOS</h3>
+<p>Si diu que <b>«No es pot obrir…»</b> perquè no es pot verificar el desenvolupador:</p>
+<ol>
+<li>Fes <b>clic dret</b> (o Control + clic) sobre el fitxer.</li>
+<li>Tria <b>«Obre»</b>.</li>
+<li>Torna a fer clic a <b>«Obre»</b>.</li>
+</ol>
+<p class="x-nota">En versions recents de macOS també pots anar a <b>Configuració del Sistema → Privadesa i seguretat</b> i prémer <b>«Obre igualment»</b>.</p>
+</div>
+</div>
+</div></section>
 
-<div data-guia="unix" hidden>
-<div class="x-pas"><h3><span class="num">1</span> Prepara el binari (Terminal)</h3>
-<div data-unix="mac"><div class="x-codi"><button type="button" class="x-copia" data-copia="m1">Copia</button><pre id="m1"><code>cd ~/Downloads
-# Tria el teu Mac: Apple Silicon (arm64) o Intel (amd64)
-mv xen-node-darwin-arm64 xen-node
+<section class="band fog x-band" id="avancat"><div class="wrap">
+<details class="x-altres x-avancat"><summary>Per a usuaris avançats (terminal, SHA-256 i múltiples dispositius)</summary>
+
+<h3 class="x-h3">Tots els fitxers i sumes de verificació · v0.2.2</h3>
+<ul class="x-files">
+<li><span>Windows (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-windows-amd64.exe">xen-node-windows-amd64.exe</a><span class="x-suma">SHA-256 <code>96df802ce955615ce98006ef6464a0a68a5730c574c5abc6e186d053e34f4119</code></span></li>
+<li><span>macOS Apple Silicon (arm64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-darwin-arm64">xen-node-darwin-arm64</a><span class="x-suma">SHA-256 <code>4333a33b7704a28bf9f5b6d743462ab247e2b3590ad9d3d3d6894d52378710d4</code></span></li>
+<li><span>macOS Intel (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-darwin-amd64">xen-node-darwin-amd64</a><span class="x-suma">SHA-256 <code>fccf3cde6aca0e38c7d0902c05b67f6a65aa8a6bcd01814082e99d278f701572</code></span></li>
+<li><span>Linux (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-linux-amd64">xen-node-linux-amd64</a><span class="x-suma">SHA-256 <code>9c431c39aa02ab0774970b80c32a0fd14738d22de168debed69d35ad156ac91f</code></span></li>
+<li><span>Sumes de verificació</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/SHA256SUMS.txt">SHA256SUMS.txt</a></li>
+</ul>
+<p class="x-nota">Per comprovar la descàrrega: a Windows, <code>Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256</code>; a macOS, <code>shasum -a 256 xen-node-darwin-*</code>; a Linux, <code>sha256sum -c SHA256SUMS.txt</code>. Ha de coincidir amb la suma de dalt.</p>
+
+<h3 class="x-h3">Des de la terminal</h3>
+<p class="x-nota">Sense arguments, <code>xen-node</code> arrenca el mode aplicació: prepara la carpeta privada de l’usuari, obre el panell local a <code>127.0.0.1</code> i obre el navegador. Totes les ordres de la CLI continuen demanant <code>--casa</code> i <code>--bustia</code>.</p>
+<div class="x-codi"><button type="button" class="x-copia" data-copia="t-win">Copia</button><pre id="t-win"><code># Windows (PowerShell), des de la carpeta Descàrregues
+cd $HOME\Downloads
+Rename-Item .\xen-node-windows-amd64.exe xen-node.exe
+.\xen-node.exe            # mode aplicació: obre el panell al navegador
+.\xen-node.exe --help</code></pre></div>
+<div class="x-codi"><button type="button" class="x-copia" data-copia="t-unix">Copia</button><pre id="t-unix"><code># macOS / Linux, des de la carpeta Baixades
+cd ~/Downloads
+mv xen-node-darwin-arm64 xen-node   # o xen-node-darwin-amd64 / xen-node-linux-amd64
 chmod +x xen-node
-xattr -d com.apple.quarantine xen-node 2>/dev/null || true</code></pre></div><p>Si macOS diu que no pot verificar el desenvolupador, la línia <code>xattr</code> treu la marca de quarantena de la descàrrega.</p></div>
-<div data-unix="linux" hidden><div class="x-codi"><button type="button" class="x-copia" data-copia="l1">Copia</button><pre id="l1"><code>cd ~/Downloads
-mv xen-node-linux-amd64 xen-node
-chmod +x xen-node</code></pre></div></div></div>
-<div class="x-pas"><h3><span class="num">2</span> Crea dos nodes, aparella’ls i germina el primer brot</h3><p><code>--propietari</code> ha de tenir com a mínim 8 caràcters. El brot queda pendent de la teva aprovació.</p><div class="x-codi"><button type="button" class="x-copia" data-copia="u2">Copia</button><pre id="u2"><code>base=./prova-9x
-bustia=$base/bustia
-mkdir -p "$bustia"
+./xen-node               # mode aplicació: obre el panell al navegador
+./xen-node --help</code></pre></div>
+<p class="x-nota">A macOS, si Gatekeeper encara el bloqueja, també pots treure la marca de quarantena amb <code>xattr -d com.apple.quarantine xen-node</code>.</p>
 
-./xen-node inicialitza --casa "$base/node-a" --node "dispositiu:node-a" --propietari "albert-9xadn" --classe dispositiu > "$base/a.json"
-./xen-node inicialitza --casa "$base/node-b" --node "dispositiu:node-b" --propietari "albert-9xadn" --classe dispositiu > "$base/b.json"
+<h3 class="x-h3">Entre diversos dispositius</h3>
+<p class="x-nota">Per connectar dos dispositius teus, crea un node a cada un amb <code>inicialitza</code>, aparella’ls amb <code>aparella</code> i posa la bústia dins d’una carpeta que ja sincronitzis (Dropbox, iCloud o Syncthing). Els brots <code>.9x</code> viatgen xifrats d’extrem a extrem, i des de la v0.2.2 també hi viatgen la memòria compartida i els resums dels <i>leases</i> dels assistents d’IA, mai els tokens ni els valors.</p>
+<div class="x-codi"><button type="button" class="x-copia" data-copia="t-multi">Copia</button><pre id="t-multi"><code>./xen-node inicialitza --casa ./node --node "dispositiu:portatil" --propietari "el-meu-nom" --classe dispositiu
+./xen-node aparella --casa ./node --bustia ./bustia-compartida --node &lt;node-de-l-altre&gt; --x25519 &lt;clau&gt; --ed25519 &lt;clau&gt; --classe dispositiu
+./xen-node panell --casa ./node --bustia ./bustia-compartida --addr 127.0.0.1:8790</code></pre></div>
 
-camp() { sed -n "s/.*\"$2\": \"\([^\"]*\)\".*/\1/p" "$1"; }
-
-./xen-node aparella --casa "$base/node-a" --bustia "$bustia" --node "$(camp "$base/b.json" node)" --x25519 "$(camp "$base/b.json" x25519)" --ed25519 "$(camp "$base/b.json" ed25519)" --classe dispositiu
-./xen-node aparella --casa "$base/node-b" --bustia "$bustia" --node "$(camp "$base/a.json" node)" --x25519 "$(camp "$base/a.json" x25519)" --ed25519 "$(camp "$base/a.json" ed25519)" --classe dispositiu
-
-./xen-node germina --casa "$base/node-a" --bustia "$bustia" --desti "dispositiu:node-b" --proposit "prova local del primer brot" --ttl 3</code></pre></div></div>
-<div class="x-pas"><h3><span class="num">3</span> Obre el panell local</h3><p>Quan quedi escoltant, obre <a href="http://127.0.0.1:8790">http://127.0.0.1:8790</a> al navegador. Aprova el brot i prem «Fes un pols ara».</p><div class="x-codi"><button type="button" class="x-copia" data-copia="u3">Copia</button><pre id="u3"><code>./xen-node panell --casa ./prova-9x/node-a --bustia ./prova-9x/bustia --addr 127.0.0.1:8790</code></pre></div></div>
-<div class="x-ordre"><h4>Si ho prefereixes des de la línia d’ordres</h4><p class="x-nota">L’identificador de la sol·licitud surt a la resposta de <code>germina</code> i al panell.</p><div class="x-codi"><button type="button" class="x-copia" data-copia="u4">Copia</button><pre id="u4"><code>./xen-node aprova --casa ./prova-9x/node-a --bustia ./prova-9x/bustia --solicitud &lt;id-de-la-sol·licitud> --decisio aprova
-./xen-node pols --casa ./prova-9x/node-a --bustia ./prova-9x/bustia
-./xen-node pols --casa ./prova-9x/node-b --bustia ./prova-9x/bustia
-./xen-node estat --casa ./prova-9x/node-b --bustia ./prova-9x/bustia</code></pre></div></div>
-</div>
-
-<p class="x-nota">Per fer-ho entre dos dispositius reals, posa la bústia dins d’una carpeta que ja sincronitzis (Dropbox, iCloud o Syncthing) i repeteix <code>inicialitza</code> a cada dispositiu.</p>
-<div class="acts"><a class="go" href="/beta/brots/">Prova la demo interactiva <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="x-sec" href="https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.1">Versió a GitHub</a></div>
+<div class="acts"><a class="go" href="/beta/brots/">Prova la demo interactiva <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="x-sec" href="https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.2">Versió a GitHub</a></div>
+</details>
 </div></section>
 </main>
 <footer class="foot band"><div class="wrap">
