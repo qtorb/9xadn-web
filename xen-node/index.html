@@ -5,28 +5,31 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>xen-node · Controla els teus assistents d’IA i les teves carpetes · 9xADN</title>
-<meta name="description" content="Descarrega xen-node per a Windows, macOS o Linux: controla els teus assistents d’IA i les teves carpetes des del teu ordinador. Res no passa sense el teu sí.">
+<title>xen-node v0.2.3 · Memòria compartida i control local per als teus assistents d’IA · 9xADN</title>
+<meta name="description" content="Descarrega xen-node v0.2.3 per a Windows, macOS o Linux: la memòria local compartida i el panell de control de 9xADN per als assistents d’IA que es connecten al seu servidor MCP. Sense núvol obligatori ni telemetria.">
 <link rel="canonical" href="https://9xadn.com/xen-node/">
+<link rel="alternate" hreflang="ca" href="https://9xadn.com/xen-node/">
+<link rel="alternate" hreflang="x-default" href="https://9xadn.com/xen-node/">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#00a39a" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="xen-node · 9xADN"><meta property="og:image" content="https://9xadn.com/og/ca.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="9xADN"><meta property="og:title" content="xen-node v0.2.3 · Memòria compartida i control local per als teus assistents d’IA · 9xADN"><meta property="og:description" content="Descarrega xen-node v0.2.3 per a Windows, macOS o Linux: la memòria local compartida i el panell de control de 9xADN per als assistents d’IA que es connecten al seu servidor MCP. Sense núvol obligatori ni telemetria."><meta property="og:url" content="https://9xadn.com/xen-node/"><meta property="og:image" content="https://9xadn.com/og/ca.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="xen-node v0.2.3 · Memòria compartida i control local per als teus assistents d’IA · 9xADN"><meta name="twitter:description" content="Descarrega xen-node v0.2.3 per a Windows, macOS o Linux: la memòria local compartida i el panell de control de 9xADN per als assistents d’IA que es connecten al seu servidor MCP. Sense núvol obligatori ni telemetria."><meta name="twitter:image" content="https://9xadn.com/og/ca.png">
 <link rel="stylesheet" href="/estil.css">
-<link rel="stylesheet" href="xen-node.css?v=3">
+<link rel="stylesheet" href="xen-node.css?v=4">
 <script src="xen-node.js?v=6" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://9xadn.com/xen-node/#xen-node","name":"9xADN (xen-node)","softwareVersion":"0.2.3","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","inLanguage":"ca","description":"xen-node és el programa local de 9xADN: memòria compartida en fitxers .9x i servidor MCP local perquè els assistents d’IA proposin accions que l’usuari aprova o rebutja al panell. Sense núvol obligatori ni telemetria.","url":"https://9xadn.com/xen-node/","downloadUrl":"https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.3","dateModified":"2026-12-24","author":{"@type":"Person","name":"Albert Garcia Pujadas","url":"https://www.qtorb.com/"},"publisher":{"@type":"Organization","name":"9xADN","url":"https://9xadn.com/"}},{"@type":"FAQPage","@id":"https://9xadn.com/xen-node/#faq","inLanguage":"ca","mainEntity":[{"@type":"Question","name":"Què és xen-node?","acceptedAnswer":{"@type":"Answer","text":"xen-node és el programa local de 9xADN per a Windows, macOS i Linux. Dona als teus assistents d’IA una memòria compartida al teu ordinador i un panell on aproves o rebutges les accions que et proposen a través del seu servidor MCP local. La versió actual és la v0.2.3, una versió de proves."}},{"@type":"Question","name":"Com funciona el govern cooperatiu MCP?","acceptedAnswer":{"@type":"Answer","text":"Els assistents es connecten al servidor MCP local de 9xADN. Hi poden llegir i desar la memòria compartida, reservar un recurs perquè dos no hi treballin alhora i proposar accions. Les accions proposades esperen que les aprovis o les rebutgis al panell; l’assistent mai no les aprova."}},{"@type":"Question","name":"9xADN impedeix que una IA toqui els meus fitxers?","acceptedAnswer":{"@type":"Answer","text":"No del tot. 9xADN governa el que passa pel seu servidor MCP, de manera cooperativa. No és un antivirus ni un bloqueig del sistema operatiu: si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura."}},{"@type":"Question","name":"Què fa el botó «Atura tot»?","acceptedAnswer":{"@type":"Answer","text":"Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves de recursos i les propostes d’acció que li arriben pel MCP. No tanca els teus assistents."}},{"@type":"Question","name":"Les meves dades surten del meu ordinador?","acceptedAnswer":{"@type":"Answer","text":"9xADN no té cap núvol obligatori ni telemetria, i la memòria .9x viu al teu ordinador. Si sincronitzes entre els teus dispositius, els brots .9x viatgen xifrats d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre."}},{"@type":"Question","name":"Per què Windows o macOS m’avisen quan l’obro?","acceptedAnswer":{"@type":"Answer","text":"Perquè la v0.2.3 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#descarrega">Vés a la descàrrega</a>
 <header class="hero band x-hero"><div class="wrap">
 <div class="top"><a class="brand" href="/ca/" aria-label="9xADN"><span class="m" aria-hidden="true">9<i>x</i></span><span>9xADN</span></a><span class="badge">v0.2.3 · proves</span>
 <nav class="menu" aria-label="9xADN"><a href="/beta/">Beta</a><a href="/beta/brots/">Demo del panell</a><a href="/ca/com-funciona/">Com funciona</a></nav></div>
-<h1>Controla els teus assistents d’IA i les teves carpetes des del teu ordinador. Res no passa sense el teu sí.</h1>
-<p class="lead"><b>xen-node</b> és un programa petit que s’obre amb un doble clic i et mostra 9xADN al navegador. Tu decideixes què es fa.</p>
+<h1>La memòria compartida i el panell de control local per als teus assistents d’IA.</h1>
+<p class="lead"><b>xen-node</b> és el programa local de 9xADN: s’obre amb un doble clic i et mostra el panell al navegador. Canvia d’IA sense començar de zero i decideix què fan quan treballen junts.</p>
 <ul class="x-beneficis">
-<li><b>Còpies de carpetes només amb la teva aprovació.</b> Et proposa què copiar i no ho fa fins que dius que sí.</li>
-<li><b>Els teus assistents d’IA, sota control.</b> Claude, Cursor i altres et demanen permís abans d’actuar, i els pots aturar tots alhora.</li>
-<li><b>Tot privat, al teu ordinador.</b> Les teves dades es queden a casa teva, sense cap núvol de tercers.</li>
+<li><b>Una memòria compartida entre assistents.</b> El que deses amb una IA, una altra ho pot llegir via MCP, sense copiar i enganxar. Cada entrada registra quin agent l’ha escrita.</li>
+<li><b>Control cooperatiu via MCP.</b> Les accions que Claude, Cursor o altres et proposen a través del servidor MCP de 9xADN esperen el teu sí al panell. No és un antivirus: si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura. «Atura tot» pausa la coordinació i bloqueja les escriptures, les reserves i les propostes que passen per 9xADN.</li>
+<li><b>Local, sense núvol obligatori ni telemetria.</b> La memòria <code>.9x</code> viu al teu ordinador. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.</li>
 </ul>
 <p class="x-avis">Prefereixes veure com funciona abans d’instal·lar res? <a href="/beta/brots/">Prova la demo interactiva del panell →</a></p>
 </div></header>
@@ -152,6 +155,19 @@ chmod +x xen-node
 <div class="acts"><a class="go" href="/beta/brots/">Prova la demo interactiva <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="x-sec" href="https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.3">Versió a GitHub</a></div>
 </details>
 </div></section>
+<section class="band fog x-band" id="preguntes"><div class="wrap">
+<p class="kick">Preguntes freqüents</p>
+<h2>Què fa 9xADN, i què no fa</h2>
+<div class="faq x-faq">
+<details><summary>Què és xen-node?</summary><p>xen-node és el programa local de 9xADN per a Windows, macOS i Linux. Dona als teus assistents d’IA una memòria compartida al teu ordinador i un panell on aproves o rebutges les accions que et proposen a través del seu servidor MCP local. La versió actual és la v0.2.3, una versió de proves.</p></details>
+<details><summary>Com funciona el govern cooperatiu MCP?</summary><p>Els assistents es connecten al servidor MCP local de 9xADN. Hi poden llegir i desar la memòria compartida, reservar un recurs perquè dos no hi treballin alhora i proposar accions. Les accions proposades esperen que les aprovis o les rebutgis al panell; l’assistent mai no les aprova.</p></details>
+<details><summary>9xADN impedeix que una IA toqui els meus fitxers?</summary><p>No del tot. 9xADN governa el que passa pel seu servidor MCP, de manera cooperativa. No és un antivirus ni un bloqueig del sistema operatiu: si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.</p></details>
+<details><summary>Què fa el botó «Atura tot»?</summary><p>Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves de recursos i les propostes d’acció que li arriben pel MCP. No tanca els teus assistents.</p></details>
+<details><summary>Les meves dades surten del meu ordinador?</summary><p>9xADN no té cap núvol obligatori ni telemetria, i la memòria .9x viu al teu ordinador. Si sincronitzes entre els teus dispositius, els brots .9x viatgen xifrats d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.</p></details>
+<details><summary>Per què Windows o macOS m’avisen quan l’obro?</summary><p>Perquè la v0.2.3 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS.</p></details>
+</div>
+</div></section>
+
 </main>
 <footer class="foot band"><div class="wrap">
 <div><span class="m" aria-hidden="true">9<i>x</i></span><p>9xADN és un projecte en fase de proves. La imatge i les funcions poden canviar.</p><p>Un projecte d’<a href="https://www.qtorb.com/" rel="author">Albert Garcia Pujadas</a>.</p></div>

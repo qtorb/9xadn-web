@@ -276,3 +276,22 @@ html:has(.nav){scroll-padding-top:80px}
 .dlget.sec .dln{color:var(--soft)}
 .dlget.sec .more{margin-top:10px}
 @media(max-width:600px){.dlget{margin-top:28px;padding-top:22px}.dlrow{flex-direction:column;align-items:stretch}.dlb{width:100%}}
+
+/* proposta de valor: pilars, govern MCP, límits i preguntes freqüents a la home */
+.pils.tres,.steps.tres{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pils.tres{margin-top:32px}
+.pils h3{font-size:22px}
+.lead.def{margin-top:18px;max-width:40em}
+.limits{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.limits li{background:#1b1e21;border-radius:20px;padding:22px 24px;color:#d4d6d9;font-size:17px;line-height:1.5}
+.limits b{display:block;color:#f1f2f3;font-size:20px;letter-spacing:-.015em;margin-bottom:6px}
+.enllacos{display:flex;flex-wrap:wrap;gap:8px 32px}
+.faq{margin-top:28px;max-width:52em;border-top:1.5px solid var(--ghost)}
+.faq details{border-bottom:1.5px solid var(--ghost)}
+.faq summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;font-weight:700;font-size:19px;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;font-weight:500;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.faq details p{margin:0 0 18px;color:var(--soft);max-width:46em}
+@media(max-width:900px){.pils.tres,.steps.tres{grid-template-columns:minmax(0,1fr)}.limits{grid-template-columns:1fr}}

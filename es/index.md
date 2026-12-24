@@ -1,115 +1,139 @@
 Canonical: https://9xadn.com/es/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
-# Pon en marcha tu propio organismo digital.
+# La memoria local compartida y el panel de control para tus asistentes de IA.
 
-Autónomo, con tu permiso.
+Cambia de IA sin empezar de cero y decide qué hacen cuando trabajan juntos.
 
-Dale un repositorio público de GitHub. Lo mira en tu navegador y te enseña qué ha encontrado, con la prueba. Solo lee y decide sin ningún LLM. Esta beta todavía no trabaja sola cada día.
+**¿Qué es 9xADN?** 9xADN es un programa local, **xen-node**, para Windows, macOS y Linux. Da a tus asistentes de IA (Claude Desktop, Cursor y otros clientes MCP) una memoria compartida en tu ordenador y un panel donde apruebas o rechazas las acciones que te proponen a través de él. Versión de pruebas v0.2.3.
+[Ver la demo interactiva ](https://9xadn.com/beta/brots/) · [Cómo instalarlo paso a paso](https://9xadn.com/xen-node/)
 
-[Prueba la beta en el navegador ](https://9xadn.com/beta/?l=es)[Beta abierta desde el 23 de diciembre. Con cuenta, todavía no: abrirá cuando esté probada.](#llista)
+Nuevo · xen-node v0.2.3 · versión de pruebas[Descargar para Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/xen-node-windows-amd64.exe)[Descargar para Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-macos-apple-silicon.zip)[Descargar para Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-linux-amd64.deb)
 
-Por qué
+Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/xen-node/) y comprobar la suma SHA-256.
 
-## Un agente depende del modelo o de la plataforma. Un organismo no debe hacerlo.
+En pocas palabras
 
-No damos vida a los agentes: construimos el organismo que sobrevive a los modelos.
+## ¿Qué es 9xADN?
 
-### Un agente
+9xADN es la memoria local compartida y el panel de control para tus asistentes de IA. Funciona en tu ordenador con **xen-node**, un programa pequeño que se abre con doble clic y muestra el panel en el navegador. Los asistentes se conectan mediante un servidor MCP local. La memoria se guarda en brotes `.9x`, cifrados de extremo a extremo cuando viajan entre tus propios dispositivos.
 
-Suele vivir dentro de una plataforma. Algunos ya conservan la memoria cuando cambia el modelo; el criterio y las decisiones todavía los pone el modelo.
+9xADN no tiene ninguna nube obligatoria ni telemetría. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
-### Un organismo
+Tres pilares
 
-Identidad, memoria, criterio y agenda viven fuera del modelo. El modelo es un recambio, no el amo.
+## Memoria tuya, continuidad entre IAs y tu última palabra
 
-9xADN es un laboratorio abierto de vida artificial personal. En él construimos organismos digitales que deciden solos qué mirar, guardan su identidad, memoria, criterio y agenda fuera de cualquier modelo de IA y se ganan cada grado de autonomía con pruebas. El modelo es un recambio, no el amo. No es biología sintética ni un chat de IA, y aún no es del todo autónomo.
+### Memoria tuya e independiente
 
-Es la tesis que ponemos a prueba este diciembre.
+Tus decisiones, criterios y contexto se guardan en archivos `.9x` en tu ordenador, no encerrados en la nube de un solo proveedor de IA.
 
-Hoy, de verdad
+### Continuidad multi-LLM
 
-## Qué ha hecho hoy
+Lo que trabajas con una IA lo puede retomar otra vía MCP, sin copiar y pegar. Cada entrada de la memoria registra qué agente la escribió, desde qué dispositivo y cuándo.
 
-Ejemplo del registro de un organismo:
+### Supervisión humana directa
 
-- 06:00 — He mirado qtorb/9xadn porque ayer se fusionó una PR.
+Las acciones que los asistentes proponen a través de 9xADN esperan tu sí en un solo panel. El botón «Atura tot» pausa la coordinación: bloquea las escrituras, las reservas y las propuestas que pasan por 9xADN.
 
-- 06:03 — He mirado qtorb/rosmarops-web: hay una alerta abierta hace 9 días.
+Gobierno cooperativo
 
-- 06:05 — Issues: hoy no hay nada.
+## ¿Cómo funciona el gobierno cooperativo MCP?
 
-Ejemplo. El primer organismo trabaja cada día desde el 21/12; su registro real aún no lo hemos publicado.
+Es como un control de tráfico aéreo, no como una prisión: 9xADN no mata procesos ni bloquea el sistema operativo. Los asistentes que se conectan a su servidor MCP local le proponen las acciones, y eres tú quien decide.
 
-Cuatro pilares, cada uno con su prueba
+- **Conecta**
 
-### Autónomo
+Vincula tus clientes MCP (Claude Desktop, Cursor…) al servidor MCP local de 9xADN.
+- **Comparte**
 
-Agenda propia y ciclo diario que corre solo.
+Los asistentes leen y guardan la memoria compartida, y reservan un recurso antes de trabajar en él para que dos no se pisen.
+- **Decide**
 
-En prueba
+Cuando un asistente propone una acción, la ves en el panel y la apruebas o la rechazas. Con «Atura tot» pausas toda la coordinación que pasa por 9xADN.
 
-### Libre
+Transparencia
 
-Funciona sin modelo. Cada cambio, en Signals.
+## ¿Qué no es 9xADN?
 
-Ya funciona
+- **No es un antivirus ni un bloqueo del sistema operativo.** El control es cooperativo: solo gobierna lo que pasa por su servidor MCP. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
+- **«Atura tot» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan por el MCP.
+- **No es una herramienta de copias de seguridad de carpetas.** Las carpetas son solo el lugar donde viven tus datos; el valor es la memoria compartida y el control de tus asistentes.
+- **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a una IA remota llega a ese proveedor como siempre.
 
-### Tuyo
+La arquitectura
 
-Identidad, memoria y criterio en un archivo que te llevas.
+## Por debajo, un organismo de brotes .9x
 
-Aún no existe
+La memoria de 9xADN vive en brotes `.9x`: piezas pequeñas con identidad propia que se pueden verificar y replicar entre tus propios dispositivos, a través de una carpeta que ya sincronices y cifradas de extremo a extremo. Por eso tu memoria es local y tuya, y no depende de la nube de un solo proveedor de IA.
 
-### Demostrable
+La visión de los organismos digitales y el laboratorio abierto siguen en la demo interactiva del panel de brotes y en Signals.
+[Demo interactiva del panel de brotes ](https://9xadn.com/beta/brots/) · [El laboratorio, en Signals ](https://9xadn.com/es/signals/)
 
-Cada hallazgo con fuente, camino y reproducción.
+Nuevo · versión de pruebas
 
-Ya funciona
+## Descarga xen-node v0.2.3
 
-[Ver el estado detallado ](https://9xadn.com/es/estado/)
+El programa local de 9xADN para Windows, macOS y Linux. Versión de pruebas, sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez.[Descargar para Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/xen-node-windows-amd64.exe)[Descargar para Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-macos-apple-silicon.zip)[Descargar para Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-linux-amd64.deb)
 
-La prueba de diciembre
-
-## Con fecha, no con adjetivos
-
-- 21/12 — Hecho: el primer organismo empieza a trabajar cada día sobre qtorb/9xadn y qtorb/rosmarops-web, solo en lectura.
-
-- 23/12 — Hecho: se abre la beta. Funciona en el navegador, con un repositorio público y sin cuenta.
-
-- Ahora — En marcha: beta con cuenta. Un organismo que trabaja solo cada día, con 50 plazas y solo repositorios públicos.
-
-La prueba de migración está aplazada, aún sin fecha. Si una fecha se mueve, lo diremos aquí.
-
-El producto
-
-## Tu organismo es tuyo
-
-Vivirá sobre tus proyectos, solo en lectura.
-
-El laboratorio
-
-## 9xADN es abierto
-
-Lo que aprendemos de todos los organismos es de todos, en Signals.
+Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/xen-node/) y comprobar la suma SHA-256.[Prueba la demo del panel de brotes ](https://9xadn.com/beta/brots/)
 
 ## La última señal
 
 Lo último que hemos aprendido de la investigación o de nuestro laboratorio sobre vida artificial, y qué cambia en 9xADN.
 
-- 21/12/2026 — Cambiar de modelo: ARTEX, Letta y el organismo — Comparativa de la semana · débil · ARTEX: análisis de seguridad · Letta: documentación oficial, 2026 · [Akin Gump, 1/12/2026](https://www.akingump.com/en/insights/alerts/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization) · [Sophos](https://www.sophos.com/en-us/cybersecurity-explained/what-is-artex) · [Letta FAQ](https://docs.letta.com/reference/faq) Qué hemos vistoARTEX, un marco de agentes de IA de código abierto reutilizado en ataques en 2026, no trae modelo propio: según los análisis publicados, cuando un modelo se niega a hacer algo, usa otro. Letta hace agentes que conservan la memoria cuando se cambia de modelo. Había creado un formato de archivo abierto para moverlos (.af), pero en 2026 lo retiró de sus productos. Tu organismo, hoy, decide sin ningún modelo de IA. La prueba de apagarle o cambiarle el modelo la hicimos el 23/12, en laboratorio. Hasta que no publiquemos el resultado, no decimos que el cambio no le mueva ningún permiso.Qué aprendemosCambiar de modelo no es ningún mérito por sí solo. Lo que cuenta es qué se conserva y qué no se puede mover: permisos, fuentes y presupuesto. Propusimos al CTO añadirlo a la prueba del modelo: si un modelo se niega, el organismo calla y lo registra, y nunca busca otro para hacer lo mismo.Qué cambia en 9xADN — Lo pone a prueba — D04 Identidad portable, IA voluntaria y sustituible. — La decisión ya estaba tomada antes. — Corregido el 23/12/2026. — 22/12: decíamos que Letta tiene un formato de archivo abierto para mover agentes; lo retiró de sus productos en 2026. 23/12: decíamos que la prueba del modelo era el 24/12; la hicimos el 23/12, en laboratorio, y el resultado aún no está publicado.
+- 21/12/2026 — 
+### Cambiar de modelo: ARTEX, Letta y el organismo
+
+Comparativa de la semana · débil · ARTEX: análisis de seguridad · Letta: documentación oficial, 2026 · [Akin Gump, 1/12/2026](https://www.akingump.com/en/insights/alerts/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization) · [Sophos](https://www.sophos.com/en-us/cybersecurity-explained/what-is-artex) · [Letta FAQ](https://docs.letta.com/reference/faq)
+
+**Qué hemos visto**
+ARTEX, un marco de agentes de IA de código abierto reutilizado en ataques en 2026, no trae modelo propio: según los análisis publicados, cuando un modelo se niega a hacer algo, usa otro. Letta hace agentes que conservan la memoria cuando se cambia de modelo. Había creado un formato de archivo abierto para moverlos (.af), pero en 2026 lo retiró de sus productos. Tu organismo, hoy, decide sin ningún modelo de IA. La prueba de apagarle o cambiarle el modelo la hicimos el 23/12, en laboratorio. Hasta que no publiquemos el resultado, no decimos que el cambio no le mueva ningún permiso.
+
+**Qué aprendemos**
+Cambiar de modelo no es ningún mérito por sí solo. Lo que cuenta es qué se conserva y qué no se puede mover: permisos, fuentes y presupuesto. Propusimos al CTO añadirlo a la prueba del modelo: si un modelo se niega, el organismo calla y lo registra, y nunca busca otro para hacer lo mismo.
+
+**Qué cambia en 9xADN**
+
+- **Lo pone a prueba** `D04` Identidad portable, IA voluntaria y sustituible. La decisión ya estaba tomada antes.
+
+**Corregido el 23/12/2026.** 22/12: decíamos que Letta tiene un formato de archivo abierto para mover agentes; lo retiró de sus productos en 2026. 23/12: decíamos que la prueba del modelo era el 24/12; la hicimos el 23/12, en laboratorio, y el resultado aún no está publicado.
 
 [Todas las señales ](https://9xadn.com/es/signals/)
 
-Con permiso
+Preguntas frecuentes
 
-## Autónomo, pero con permiso
+## Preguntas sobre 9xADN
 
-Solo lee. No escribe, no envía, no ejecuta. Nunca entra en tus cuentas.
+### ¿Qué es 9xADN?
 
-Diseñado así desde el primer día.
+9xADN es la memoria local compartida y el panel de control para tus asistentes de IA. Funciona en tu ordenador con xen-node, disponible para Windows, macOS y Linux en versión de pruebas v0.2.3.
 
-[Cómo funciona un organismo por dentro ](https://9xadn.com/es/como-funciona/)
+### ¿Cómo funciona el gobierno cooperativo MCP?
+
+Los asistentes se conectan al servidor MCP local de 9xADN. Pueden leer y guardar la memoria compartida, reservar un recurso para que dos no trabajen en él a la vez y proponer acciones. Las acciones propuestas esperan a que las apruebes o las rechaces en el panel; el asistente nunca las aprueba.
+
+### ¿9xADN impide que una IA toque mis archivos?
+
+No del todo. 9xADN gobierna lo que pasa por su servidor MCP, de forma cooperativa. No es un antivirus ni un bloqueo del sistema operativo: si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
+
+### ¿Qué hace el botón «Atura tot»?
+
+Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras en la memoria compartida, las reservas de recursos y las propuestas de acción que le llegan por el MCP.
+
+### ¿Mis datos salen de mi ordenador?
+
+9xADN no tiene ninguna nube obligatoria ni telemetría, y la memoria .9x vive en tu ordenador. Si sincronizas entre tus dispositivos, los brotes .9x viajan cifrados de extremo a extremo por una carpeta que ya sincronices. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+
+### ¿Dónde queda la idea de organismo digital?
+
+Es la arquitectura de fondo: la memoria vive en brotes .9x que se pueden verificar y replicar entre tus dispositivos. El laboratorio abierto y la demo interactiva están en /beta/brots/.
+
+9x
+
+## Beta con cuenta: te aviso cuando abra
+
+Habrá 50 plazas y solo leerá repositorios públicos de GitHub. Abrirá cuando esté lista y probada. Deja tu correo y te avisaré cuando puedas probarla.
 
 ---
-Beta con cuenta: te aviso cuando abra https://9xadn.com/es/#llista · hola@9xadn.com
+Beta con cuenta: https://9xadn.com/es/#llista · hola@9xadn.com
