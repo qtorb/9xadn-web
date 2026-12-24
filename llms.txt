@@ -1,12 +1,12 @@
 # 9xADN
 
-> 9xADN is the local shared memory and control panel for your AI assistants. Switch AI without starting from scratch, and decide what they do when they work together. It runs on your computer as xen-node (test version v0.2.3, for Windows, macOS and Linux). 9xADN is also an open lab for personal artificial life («vida artificial personal»): the digital-organism idea is the architecture underneath, and the lab continues at https://9xadn.com/beta/brots/ and on Signals.
+> 9xADN is the local shared memory and control panel for your AI assistants. Switch AI without starting from scratch, and decide what they do when they work together. It runs on your computer as xen-node (test version v0.2.4, for Windows, macOS and Linux). 9xADN is also an open lab for personal artificial life («vida artificial personal»): the digital-organism idea is the architecture underneath, and the lab continues at https://9xadn.com/beta/brots/ and on Signals.
 
 Definition: 9xADN is a local program, xen-node, that gives AI assistants (Claude Desktop, Cursor and other MCP clients) a shared memory on your computer, stored in .9x files, and a panel where you approve or reject the actions they propose through its local MCP server. Each memory entry records which agent wrote it, from which device and when. 9xADN has no mandatory cloud and no telemetry.
 
 How cooperative MCP governance works: assistants connect to 9xADN's local MCP server. Through it they can read and save the shared memory, reserve a resource (an intent lease) so two agents do not work on it at once, and propose actions. A proposed action opens an approval request; only the owner approves or rejects it, in the panel. The model proposes, 9xADN enforces.
 
-What 9xADN is NOT: not an antivirus or an operating-system block (control is cooperative and covers only what goes through its MCP server; if an assistant has direct disk access outside 9xADN, the system does not stop it); the “Atura tot” button pauses coordination by refusing writes to the shared memory, resource reservations and action proposals that reach 9xADN through MCP, and does not close the assistants; not a folder backup tool (folders are just where your data lives); not a cloud. Whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual. Known limit: v0.2.3 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened.
+What 9xADN is NOT: not an antivirus or an operating-system block (control is cooperative and covers only what goes through its MCP server; if an assistant has direct disk access outside 9xADN, the system does not stop it); the “Atura tot” button pauses coordination by refusing writes to the shared memory, resource reservations and action proposals that reach 9xADN through MCP, and does not close the assistants; not a folder backup tool (folders are just where your data lives); not a cloud. Whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual. Known limit: v0.2.4 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened.
 
 Background, the open lab: 9xADN builds digital organisms that decide on their own what to look at, keep their identity, memory, judgement and agenda outside any AI model, and earn each step of autonomy with proof. The model is a spare part, not the owner. It isn’t synthetic biology or an AI chat, and it isn’t fully autonomous yet.
 
@@ -19,7 +19,7 @@ Every page has a Markdown twin at the same URL plus `index.md`.
 ## Start here
 
 - [9xADN home](https://9xadn.com/en/index.md): shared memory and local control for your AI assistants, the three pillars, cooperative MCP governance, limits and FAQ
-- [Download xen-node v0.2.3](https://9xadn.com/xen-node/): Windows, macOS and Linux downloads, SHA-256 sums and install steps
+- [Download xen-node v0.2.4](https://9xadn.com/xen-node/): Windows, macOS and Linux downloads, SHA-256 sums and install steps
 - [Interactive sprout panel demo](https://9xadn.com/beta/brots/): the .9x organism lab, in the browser
 - [How an organism works inside](https://9xadn.com/en/how-it-works/index.md): hexagonal architecture, daily cycle in seven steps, why you can trust it, the stack
 - [Signals](https://9xadn.com/en/signals/index.md): what we see in research and in our own lab about artificial life, and what changes at 9xADN, dated and sourced; data at https://9xadn.com/dades/signals.json (CC BY 4.0)
