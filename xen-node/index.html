@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="xen-node · 9xADN"><meta property="og:image" content="https://9xadn.com/og/ca.png">
 <link rel="stylesheet" href="/estil.css">
-<link rel="stylesheet" href="xen-node.css?v=2">
-<script src="xen-node.js?v=4" defer></script>
+<link rel="stylesheet" href="xen-node.css?v=3">
+<script src="xen-node.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#descarrega">Vés a la descàrrega</a>
@@ -47,7 +47,8 @@
 <span class="k" id="dl-k">Per al teu ordinador</span>
 <h3 id="dl-nom">Windows</h3>
 <a class="go x-gran" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-windows-amd64.exe" download>Descarrega per a Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · v0.2.2 · un sol fitxer, sense instal·lador</span>
+<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · <span id="dl-desc">v0.2.2 · un sol fitxer, sense instal·lador</span></span>
+<p class="x-linux-alt" id="linux-alt" hidden>Fas servir Fedora, Arch, openSUSE o una altra distribució? <a id="linux-tar" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/9xADN-linux-amd64.tar.gz">Descarrega 9xADN-linux-amd64.tar.gz</a></p>
 <details class="x-altres-sys" id="altres-sys"><summary>Altres sistemes</summary>
 <ul class="x-triats">
 <li><button type="button" class="x-tria" data-os="windows">Windows</button></li>
@@ -67,7 +68,12 @@
 <h2>Tres passos, sense terminal</h2>
 <ol class="steps steps3">
 <li><b>Descarrega xen-node</b><p>Descarrega’l per al teu ordinador amb el botó de dalt.</p></li>
-<li><b>Fes-hi doble clic</b><p>Obre el fitxer descarregat amb un doble clic. 9xADN s’obrirà automàticament al teu navegador.</p></li>
+<li><b>Obre’l amb un doble clic</b>
+<p data-pas="windows">Fes doble clic a <code>xen-node-windows-amd64.exe</code>. 9xADN s’obrirà automàticament al teu navegador.</p>
+<p data-pas="mac">Fes doble clic al <code>.zip</code> per descomprimir <b>9xADN.app</b>. Després fes <b>clic dret sobre 9xADN.app → «Obre» → «Obre»</b>, i 9xADN s’obrirà al teu navegador, sense cap finestra de terminal.</p>
+<p data-pas="linux">Amb el <code>.deb</code> (Ubuntu, Debian, Mint), fes-hi doble clic per instal·lar-lo i obre <b>9xADN</b> des del menú d’aplicacions. Amb el <code>.tar.gz</code> (Fedora, Arch…), descomprimeix-lo i fes doble clic a <code>install-desktop.sh</code> o a <code>xen-node</code>: ja porten el permís d’execució.</p>
+<p data-pas="tots">Obre el fitxer descarregat amb un doble clic. 9xADN s’obrirà automàticament al teu navegador.</p>
+</li>
 <li><b>Segueix l’assistent</b><p>L’assistent de 3 passos t’ajuda a triar una carpeta o a connectar els teus assistents d’IA.</p></li>
 </ol>
 </div></section>
@@ -75,11 +81,11 @@
 <section class="band x-band" id="avisos"><div class="wrap">
 <p class="kick">Si el teu ordinador t’avisa</p>
 <h2>És normal: encara no està signat</h2>
-<p class="sub">Com que és una versió de proves, el sistema pot demanar-te confirmació. Pots continuar així, sense escriure cap ordre:</p>
-<div class="x-avisos">
+<p class="sub">Com que és una versió de proves, Windows i macOS poden demanar-te confirmació; pots continuar així, sense escriure cap ordre. A Linux no cal cap avís:</p>
+<div class="x-avisos x-avisos3">
 <div class="x-avis-os" data-avis="windows">
 <h3>Windows</h3>
-<p>Si surt una pantalla blava que diu <b>«Windows ha protegit el PC»</b>:</p>
+<p>Fes doble clic al <code>.exe</code>. Si surt una pantalla blava que diu <b>«Windows ha protegit el PC»</b>:</p>
 <ol>
 <li>Fes clic a <b>«Més informació»</b>.</li>
 <li>Fes clic a <b>«Executa igualment»</b>.</li>
@@ -87,13 +93,20 @@
 </div>
 <div class="x-avis-os" data-avis="mac">
 <h3>macOS</h3>
-<p>Si diu que <b>«No es pot obrir…»</b> perquè no es pot verificar el desenvolupador:</p>
+<p>Fes doble clic al <code>.zip</code> per descomprimir <b>9xADN.app</b>. Si diu que <b>«No es pot obrir…»</b> perquè Apple no pot verificar-ne el desenvolupador:</p>
 <ol>
-<li>Fes <b>clic dret</b> (o Control + clic) sobre el fitxer.</li>
+<li>Fes <b>clic dret</b> (o Control + clic) sobre <b>9xADN.app</b>.</li>
 <li>Tria <b>«Obre»</b>.</li>
 <li>Torna a fer clic a <b>«Obre»</b>.</li>
 </ol>
-<p class="x-nota">En versions recents de macOS també pots anar a <b>Configuració del Sistema → Privadesa i seguretat</b> i prémer <b>«Obre igualment»</b>.</p>
+<p class="x-nota">A macOS Sequoia, si Apple t’ho impedeix, ves a <b>Ajustos del sistema → Privacitat i seguretat</b> i prem <b>«Obre igualment»</b>. No s’obre cap finestra de terminal.</p>
+</div>
+<div class="x-avis-os" data-avis="linux">
+<h3>Linux</h3>
+<ul class="x-llista">
+<li><b>Ubuntu, Debian, Mint (<code>.deb</code>):</b> fes doble clic al fitxer per instal·lar-lo i obre <b>9xADN</b> des del menú d’aplicacions.</li>
+<li><b>Fedora, Arch, openSUSE… (<code>.tar.gz</code>):</b> descomprimeix-lo i fes doble clic a <code>install-desktop.sh</code> (l’afegeix al menú d’aplicacions només per a tu, sense contrasenya d’administrador) o a <code>xen-node</code>. Ja porten el permís d’execució.</li>
+</ul>
 </div>
 </div>
 </div></section>
@@ -104,12 +117,16 @@
 <h3 class="x-h3">Tots els fitxers i sumes de verificació · v0.2.2</h3>
 <ul class="x-files">
 <li><span>Windows (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-windows-amd64.exe">xen-node-windows-amd64.exe</a><span class="x-suma">SHA-256 <code>96df802ce955615ce98006ef6464a0a68a5730c574c5abc6e186d053e34f4119</code></span></li>
-<li><span>macOS Apple Silicon (arm64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-darwin-arm64">xen-node-darwin-arm64</a><span class="x-suma">SHA-256 <code>4333a33b7704a28bf9f5b6d743462ab247e2b3590ad9d3d3d6894d52378710d4</code></span></li>
-<li><span>macOS Intel (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-darwin-amd64">xen-node-darwin-amd64</a><span class="x-suma">SHA-256 <code>fccf3cde6aca0e38c7d0902c05b67f6a65aa8a6bcd01814082e99d278f701572</code></span></li>
-<li><span>Linux (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-linux-amd64">xen-node-linux-amd64</a><span class="x-suma">SHA-256 <code>9c431c39aa02ab0774970b80c32a0fd14738d22de168debed69d35ad156ac91f</code></span></li>
+<li><span>macOS Apple Silicon · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/9xADN-macos-apple-silicon.zip">9xADN-macos-apple-silicon.zip</a><span class="x-suma">SHA-256 <code>cf040b1497fc892c0ee10128619820e2fb29698970e5829c54f17b602ed32161</code></span></li>
+<li><span>macOS Intel · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/9xADN-macos-intel.zip">9xADN-macos-intel.zip</a><span class="x-suma">SHA-256 <code>85e2168f974467ea253a3bf9bd5611df0d9eadcbce4cfd54e10cc1b41928c94c</code></span></li>
+<li><span>Linux · Ubuntu, Debian, Mint (.deb)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/9xADN-linux-amd64.deb">9xADN-linux-amd64.deb</a><span class="x-suma">SHA-256 <code>5bf4dbabc99a24523fd179c5459f596fcc16b9e6385c911f8a745234dd7aa3fe</code></span></li>
+<li><span>Linux · altres distribucions (.tar.gz)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/9xADN-linux-amd64.tar.gz">9xADN-linux-amd64.tar.gz</a><span class="x-suma">SHA-256 <code>ee7f374b3b82aa7a4327ba732684db06123d56f618ee650fc4e9c606edca5993</code></span></li>
+<li><span>macOS Apple Silicon · binari per a la terminal (arm64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-darwin-arm64">xen-node-darwin-arm64</a><span class="x-suma">SHA-256 <code>4333a33b7704a28bf9f5b6d743462ab247e2b3590ad9d3d3d6894d52378710d4</code></span></li>
+<li><span>macOS Intel · binari per a la terminal (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-darwin-amd64">xen-node-darwin-amd64</a><span class="x-suma">SHA-256 <code>fccf3cde6aca0e38c7d0902c05b67f6a65aa8a6bcd01814082e99d278f701572</code></span></li>
+<li><span>Linux · binari per a la terminal (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/xen-node-linux-amd64">xen-node-linux-amd64</a><span class="x-suma">SHA-256 <code>9c431c39aa02ab0774970b80c32a0fd14738d22de168debed69d35ad156ac91f</code></span></li>
 <li><span>Sumes de verificació</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/SHA256SUMS.txt">SHA256SUMS.txt</a></li>
 </ul>
-<p class="x-nota">Per comprovar la descàrrega: a Windows, <code>Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256</code>; a macOS, <code>shasum -a 256 xen-node-darwin-*</code>; a Linux, <code>sha256sum -c SHA256SUMS.txt</code>. Ha de coincidir amb la suma de dalt.</p>
+<p class="x-nota">Per comprovar la descàrrega: a Windows, <code>Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256</code>; a macOS, <code>shasum -a 256 9xADN-macos-*.zip</code>; a Linux, <code>sha256sum -c SHA256SUMS.txt</code>. Ha de coincidir amb la suma de dalt.</p>
 
 <h3 class="x-h3">Des de la terminal</h3>
 <p class="x-nota">Sense arguments, <code>xen-node</code> arrenca el mode aplicació: prepara la carpeta privada de l’usuari, obre el panell local a <code>127.0.0.1</code> i obre el navegador. Totes les ordres de la CLI continuen demanant <code>--casa</code> i <code>--bustia</code>.</p>
