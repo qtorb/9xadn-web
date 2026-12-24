@@ -14,8 +14,8 @@
 <meta name="theme-color" content="#00a39a" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website"><meta property="og:site_name" content="9xADN"><meta property="og:title" content="xen-node v0.2.3 · Memòria compartida i control local per als teus assistents d’IA · 9xADN"><meta property="og:description" content="Descarrega xen-node v0.2.3 per a Windows, macOS o Linux: la memòria local compartida i el panell de control de 9xADN per als assistents d’IA que es connecten al seu servidor MCP. Sense núvol obligatori ni telemetria."><meta property="og:url" content="https://9xadn.com/xen-node/"><meta property="og:image" content="https://9xadn.com/og/ca.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="xen-node v0.2.3 · Memòria compartida i control local per als teus assistents d’IA · 9xADN"><meta name="twitter:description" content="Descarrega xen-node v0.2.3 per a Windows, macOS o Linux: la memòria local compartida i el panell de control de 9xADN per als assistents d’IA que es connecten al seu servidor MCP. Sense núvol obligatori ni telemetria."><meta name="twitter:image" content="https://9xadn.com/og/ca.png">
-<link rel="stylesheet" href="/estil.css">
-<link rel="stylesheet" href="xen-node.css?v=4">
+<link rel="stylesheet" href="/estil.css?v=hub1">
+<link rel="stylesheet" href="xen-node.css?v=5">
 <script src="xen-node.js?v=6" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://9xadn.com/xen-node/#xen-node","name":"9xADN (xen-node)","softwareVersion":"0.2.3","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","inLanguage":"ca","description":"xen-node és el programa local de 9xADN: memòria compartida en fitxers .9x i servidor MCP local perquè els assistents d’IA proposin accions que l’usuari aprova o rebutja al panell. Sense núvol obligatori ni telemetria.","url":"https://9xadn.com/xen-node/","downloadUrl":"https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.3","dateModified":"2026-12-24","author":{"@type":"Person","name":"Albert Garcia Pujadas","url":"https://www.qtorb.com/"},"publisher":{"@type":"Organization","name":"9xADN","url":"https://9xadn.com/"}},{"@type":"FAQPage","@id":"https://9xadn.com/xen-node/#faq","inLanguage":"ca","mainEntity":[{"@type":"Question","name":"Què és xen-node?","acceptedAnswer":{"@type":"Answer","text":"xen-node és el programa local de 9xADN per a Windows, macOS i Linux. Dona als teus assistents d’IA una memòria compartida al teu ordinador i un panell on aproves o rebutges les accions que et proposen a través del seu servidor MCP local. La versió actual és la v0.2.3, una versió de proves."}},{"@type":"Question","name":"Com funciona el govern cooperatiu MCP?","acceptedAnswer":{"@type":"Answer","text":"Els assistents es connecten al servidor MCP local de 9xADN. Hi poden llegir i desar la memòria compartida, reservar un recurs perquè dos no hi treballin alhora i proposar accions. Les accions proposades esperen que les aprovis o les rebutgis al panell; l’assistent mai no les aprova."}},{"@type":"Question","name":"9xADN impedeix que una IA toqui els meus fitxers?","acceptedAnswer":{"@type":"Answer","text":"No del tot. 9xADN governa el que passa pel seu servidor MCP, de manera cooperativa. No és un antivirus ni un bloqueig del sistema operatiu: si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura."}},{"@type":"Question","name":"Què fa el botó «Atura tot»?","acceptedAnswer":{"@type":"Answer","text":"Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves de recursos i les propostes d’acció que li arriben pel MCP. No tanca els teus assistents."}},{"@type":"Question","name":"Les meves dades surten del meu ordinador?","acceptedAnswer":{"@type":"Answer","text":"9xADN no té cap núvol obligatori ni telemetria, i la memòria .9x viu al teu ordinador. Si sincronitzes entre els teus dispositius, els brots .9x viatgen xifrats d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre."}},{"@type":"Question","name":"Per què Windows o macOS m’avisen quan l’obro?","acceptedAnswer":{"@type":"Answer","text":"Perquè la v0.2.3 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS."}}]}]}</script>
 </head>
@@ -34,6 +34,55 @@
 <p class="x-avis">Prefereixes veure com funciona abans d’instal·lar res? <a href="/beta/brots/">Prova la demo interactiva del panell →</a></p>
 </div></header>
 <main>
+<section class="band hub-sec" id="hub" aria-labelledby="hub-t"><div class="wrap">
+<p class="kick">D’un cop d’ull</p>
+<h2 id="hub-t">Com treballen junts els teus assistents amb 9xADN</h2>
+<p class="sub">Exemple: Claude Desktop desa un criteri a la memòria compartida i Cursor el vol aplicar. 9xADN, al teu ordinador, t’ensenya la proposta i espera la teva decisió.</p>
+<figure class="hub" aria-labelledby="hub-cap">
+<div class="hub-win" aria-hidden="true">
+ <div class="hub-tb"><span class="hub-dots"><i></i><i></i><i></i></span><span class="hub-tt">9xADN · El teu ordinador</span><span class="hub-dots"></span></div>
+ <div class="hub-hd"><span class="m">9<i>x</i></span><span class="hub-pend"><i></i>1 acció espera el teu sí</span></div>
+ <div class="hub-stage">
+  <svg class="hub-lines hub-ld" viewBox="0 0 1000 440" preserveAspectRatio="none" focusable="false">
+   <path class="tl" d="M296 84 C 420 84, 440 196, 556 212" vector-effect="non-scaling-stroke"/>
+   <path class="tl" d="M300 204 L 556 204" vector-effect="non-scaling-stroke"/>
+   <path class="al" d="M300 236 L 548 236" vector-effect="non-scaling-stroke"/>
+   <path class="gl" d="M296 356 C 420 356, 440 244, 556 228" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <div class="hub-cl">
+   <div class="hub-card"><span class="hub-av cl">C</span><div><b>Claude Desktop</b><span class="hub-st"><i class="d-t"></i>Ha desat un criteri a la memòria compartida</span></div></div>
+   <div class="hub-card wait"><span class="hub-av cu">Cu</span><div><b>Cursor</b><span class="hub-st"><i class="d-a"></i>Espera el teu sí per aplicar-lo</span></div></div>
+   <div class="hub-card alt"><span class="hub-av al">+</span><div><b>+ Altres clients MCP</b><span class="hub-st">Es connecten al mateix node local</span></div></div>
+  </div>
+  <div class="hub-lk hub-lk1">
+   <span class="hub-lbl t l1">Comparteix memòria</span>
+   <span class="hub-lbl t l2">Llegeix la memòria</span>
+   <span class="hub-lbl a l3">Demana permís</span><i class="hub-aha"></i>
+  <svg class="hub-lines hub-lm" viewBox="0 0 360 160" preserveAspectRatio="none" focusable="false">
+   <path class="tl" d="M40 0 L 40 160" vector-effect="non-scaling-stroke"/>
+   <path class="tl" d="M180 14 L 180 160" vector-effect="non-scaling-stroke"/>
+   <path class="al" d="M320 0 L 320 146" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <svg class="hub-lines hub-lm hub-lm2" viewBox="0 0 360 110" preserveAspectRatio="none" focusable="false">
+   <path class="gl" d="M180 0 L 180 110" vector-effect="non-scaling-stroke"/>
+  </svg>
+  </div>
+  <div class="hub-lk hub-lk2" aria-hidden="true"><svg class="hub-lines hub-lm" viewBox="0 0 360 70" preserveAspectRatio="none" focusable="false"><path class="gl" d="M180 0 L 180 70" vector-effect="non-scaling-stroke"/></svg></div>
+  <div class="hub-node"><span class="hub-ring"><span class="m">9<i>x</i></span><small>Al teu ordinador</small><span class="hub-tag">.9x local</span></span></div>
+ </div>
+ <ul class="hub-leg"><li><i></i>Memòria compartida</li><li><i class="am"></i>Espera el teu sí</li></ul>
+ <div class="hub-dec">
+  <p class="hub-dl"><span class="hub-n">1</span>Pendent de la teva decisió</p>
+  <div class="hub-card-dec">
+   <div class="hub-db"><p class="hub-meta"><span class="hub-av cu">Cu</span><b>Cursor</b> · proposa una acció</p><p class="hub-q">«Aplicar el criteri que Claude ha desat a la memòria compartida»</p></div>
+   <div class="hub-btns"><span class="hub-b rej">Rebutja</span><span class="hub-b ok">✓ Aprova</span><span class="hub-b pau"><i></i>Pausa</span></div>
+  </div>
+ </div>
+</div>
+<figcaption id="hub-cap">Diagrama d’exemple: Claude Desktop desa un criteri a la memòria compartida .9x de 9xADN, al teu ordinador. Cursor llegeix aquesta memòria i demana permís per aplicar el criteri. La proposta apareix al panell, on tu decideixes: Aprova, Rebutja o Pausa. Altres clients MCP es poden connectar al mateix node local.</figcaption>
+</figure>
+</div></section>
+
 <section class="band x-band" id="descarrega"><div class="wrap">
 <p class="kick">Descàrrega</p>
 <h2>Descarrega xen-node</h2>
