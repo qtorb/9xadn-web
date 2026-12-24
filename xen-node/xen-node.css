@@ -45,7 +45,7 @@
 .x-ordre h4{margin:0 0 4px;font-size:17px}
 .b2{min-height:48px;padding:8px 24px;border-radius:999px;font:700 16px/1.2 "Inter Tight",system-ui,sans-serif;cursor:pointer;border:2px solid var(--ink);background:transparent;color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
 .x-sec{display:inline-flex;align-items:center;min-height:48px;font-weight:700;text-underline-offset:4px}
-/* v0.2.2: descàrrega per a persones no tècniques */
+/* v0.2.3: descàrrega per a persones no tècniques */
 .x-beneficis{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:60em}
 .x-beneficis li{border-radius:20px;padding:16px 18px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.08));font-size:16px;line-height:1.45}
 .x-beneficis b{display:block;margin-bottom:4px}
@@ -70,7 +70,7 @@
 .x-avis-os p{color:var(--soft)}
 .x-avancat>.x-h3{margin-top:32px;font-size:clamp(20px,2.4vw,24px)}
 .x-avancat .acts{margin-bottom:8px}
-/* v0.2.2: paquets natius per a macOS i Linux */
+/* v0.2.3: paquets natius per a macOS i Linux */
 .x-linux-alt{margin:4px 0 0;font-size:15px}
 .x-linux-alt a{font-weight:700}
 .x-avisos3{grid-template-columns:repeat(3,minmax(0,1fr))}

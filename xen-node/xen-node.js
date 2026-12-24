@@ -2,13 +2,13 @@
 // xen-node: detecta si el visitant és en un mòbil o tauleta, o el sistema de l'ordinador,
 // canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
 (function () {
-  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/";
+  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.3/";
   const ENLLAC = "https://9xadn.com/xen-node/";
   const OS = {
-    "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.2.2 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
-    "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.2.2 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-    "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.2.2 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-    "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.2.2 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
+    "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.2.3 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
+    "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.2.3 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+    "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.2.3 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+    "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.2.3 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
   };
 
   function tria(os, detectat) {
