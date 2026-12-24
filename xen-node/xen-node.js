@@ -1,14 +1,14 @@
 "use strict";
 // xen-node: detecta si el visitant és en un mòbil o tauleta, o el sistema de l'ordinador,
-// canvia la descàrrega i copia l'enllaç o les ordres.
+// canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
 (function () {
   const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.2/";
   const ENLLAC = "https://9xadn.com/xen-node/";
   const OS = {
-    "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", avis: "windows" },
-    "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "xen-node-darwin-arm64", boto: "Descarrega per a macOS", avis: "mac" },
-    "mac-intel": { nom: "macOS · Intel", fitxer: "xen-node-darwin-amd64", boto: "Descarrega per a macOS", avis: "mac" },
-    "linux": { nom: "Linux", fitxer: "xen-node-linux-amd64", boto: "Descarrega per a Linux", avis: "" },
+    "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.2.2 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
+    "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.2.2 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+    "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.2.2 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+    "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.2.2 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
   };
 
   function tria(os, detectat) {
@@ -20,11 +20,16 @@
     document.getElementById("dl-k").textContent = detectat ? "Detectat: el teu sistema" : "Descàrrega per a";
     document.getElementById("dl-nom").textContent = o.nom;
     document.getElementById("dl-fitxer").textContent = o.fitxer;
+    document.getElementById("dl-desc").textContent = o.desc;
     const a = document.getElementById("dl-enllac");
     a.href = BASE + o.fitxer;
     a.firstChild.textContent = o.boto + " ";
+    document.getElementById("linux-alt").hidden = os !== "linux";
     for (const c of document.querySelectorAll(".x-avis-os")) {
-      c.classList.toggle("x-destacat", !!o.avis && c.dataset.avis === o.avis);
+      c.classList.toggle("x-destacat", c.dataset.avis === o.avis);
+    }
+    for (const p of document.querySelectorAll("[data-pas]")) {
+      p.hidden = p.dataset.pas !== o.pas;
     }
   }
 
@@ -101,9 +106,15 @@
       document.getElementById("dl").hidden = true;
       tria("windows", false);
       document.getElementById("dl-k").textContent = "Descàrrega per a";
+      for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";
+      for (const c of document.querySelectorAll(".x-avis-os")) c.classList.remove("x-destacat");
       return;
     }
     const d = detecta();
-    tria(d || "windows", !!d);
+    if (d) tria(d, true);
+    else {
+      tria("windows", false);
+      for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";
+    }
   });
 })();

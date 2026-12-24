@@ -70,3 +70,9 @@
 .x-avis-os p{color:var(--soft)}
 .x-avancat>.x-h3{margin-top:32px;font-size:clamp(20px,2.4vw,24px)}
 .x-avancat .acts{margin-bottom:8px}
+/* v0.2.2: paquets natius per a macOS i Linux */
+.x-linux-alt{margin:4px 0 0;font-size:15px}
+.x-linux-alt a{font-weight:700}
+.x-avisos3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.x-avisos3{grid-template-columns:minmax(0,1fr)}}
+.x-llista{margin:12px 0 0;padding-left:1.2em;display:grid;gap:8px;color:var(--soft)}
