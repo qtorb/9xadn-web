@@ -76,3 +76,6 @@
 .x-avisos3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.x-avisos3{grid-template-columns:minmax(0,1fr)}}
 .x-llista{margin:12px 0 0;padding-left:1.2em;display:grid;gap:8px;color:var(--soft)}
+
+/* proposta de valor: preguntes freqüents */
+.x-faq{background:transparent}
