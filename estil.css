@@ -259,3 +259,20 @@ html:has(.nav){scroll-padding-top:80px}
 @media(max-width:900px){.pils,.cal{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.cmps,.two,.pils,.cal{grid-template-columns:1fr}.stl{font-size:14px}.hx{padding-top:28px}}
 
+/* botons de descàrrega de xen-node a la home (patró de fila per sistema) */
+.dlget{margin-top:36px;padding-top:28px;border-top:1.5px solid light-dark(rgba(11,11,11,.22),rgba(241,242,243,.22))}
+.dlk{font-size:14px;font-weight:700;letter-spacing:.01em;margin-bottom:14px;opacity:.85}
+.dlrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dlb{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1.5px solid currentColor;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.08));color:inherit;font-weight:700;font-size:17px;line-height:1.2;text-decoration:none;transition:transform .15s}
+.dlb:hover{transform:translateY(-1px);background:light-dark(rgba(255,255,255,.8),rgba(255,255,255,.16))}
+.dlb svg{flex:none;width:20px;height:20px;fill:currentColor}
+.dln{margin-top:14px;font-size:15px;line-height:1.55;max-width:62ch}
+.dln a{font-weight:600}
+.dlget.sec{margin-top:28px;padding-top:0;border-top:0}
+.dlget.sec .dlb{background:transparent;color:var(--ink)}
+.dlget.sec .dlb:hover{background:var(--fog)}
+.dlget.sec .dlb:first-child{background:#0b0b0b;border-color:#0b0b0b;color:#fff}
+.dlget.sec .dlb:first-child:hover{background:#0b0b0b;opacity:.9}
+.dlget.sec .dln{color:var(--soft)}
+.dlget.sec .more{margin-top:10px}
+@media(max-width:600px){.dlget{margin-top:28px;padding-top:22px}.dlrow{flex-direction:column;align-items:stretch}.dlb{width:100%}}
