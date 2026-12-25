@@ -27,32 +27,7 @@ Interactive demo
 
 Interactive simulation with example data (project Tramuntana). It doesn’t connect to any assistant or save anything: it replays, step by step, what 9xADN does on your computer.
 
-1Save a rule with Claude2Switch to Grok Build3Decide
-
-9xADN · Your computerInteractive simulation · example data · project Tramuntana
-
-9*x*Shared memoryShared memory1 action is waiting for your approvalProposal approvedProposal rejectedCoordination paused
-
-C
-
-**Claude Desktop**Saved a rule for project TramuntanaThe Tramuntana rule is now in the shared memoryThe Tramuntana rule is in the shared memory
-
-GB
-
-**Grok Build**Hasn’t read the memory yetRead the Tramuntana rule, without copy and pasteWaiting for your approval to apply the changeThe proposal got your approvalThe proposal was rejectedPaused: the proposal is still waiting
-
-+
-
-**+ Other compatible assistants**They connect to the same 9xADN on your computer
-
-Saves the ruleShares memoryShares memory
-Reads memory
-Asks for permission
-
-9*x*On your computerlocal .9x · 0 noteslocal .9x · 1 shared notelocal .9x · 1 shared note
-
-- Shared memory
-- Waiting for your approval
+Simulation with example data from project Tramuntana. Scene 1: Claude Desktop saves a rule to the shared .9x memory. Scene 2: Grok Build reads that note without copy and paste. Scene 3: Grok Build proposes replacing “AI training” with “AI adoption programme”, and you choose Approve, Reject or Pause.
 
 Scene 1 · Save a rule with Claude
 
@@ -183,7 +158,7 @@ MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok 
 
 ### Does it work with ChatGPT or Gemini?
 
-9xADN works directly with Claude Desktop, Grok Build and any desktop assistant that supports local MCP servers. ChatGPT on the web and Gemini on the web have no direct local MCP connection today, so there you can copy a summary across manually.
+9xADN works directly with Claude Desktop, Grok Build and any desktop assistant that supports local MCP servers. ChatGPT on the web and Gemini on the web have no direct local MCP connection today. There, use the 1-click “Copy Markdown summary” button in the panel and paste the summary into the chat.
 
 ### Is it free? Is it open source?
 
@@ -191,7 +166,7 @@ It is a free test release (v0.02.11). The source code is public at github.com/qt
 
 ### How is it different from each AI’s built-in memory?
 
-Built-in memory stays locked inside one provider. 9xADN keeps your notes in local .9x files on your computer, so several assistants can read the same context.
+Exporting a memory once is not the same as working from one live shared memory updated across assistants on your computer. 9xADN keeps your notes in local .9x files, so several assistants can read and update the same context.
 
 ### Does the assistant read the memory automatically?
 

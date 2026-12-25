@@ -9,3 +9,5 @@ Disallow: /app/
 Disallow: /i/
 
 Sitemap: https://9xadn.com/sitemap.xml
+
+# LLMS.txt: https://9xadn.com/llms.txt

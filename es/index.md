@@ -27,32 +27,7 @@ Demo interactiva
 
 Simulación interactiva con datos de ejemplo (proyecto Tramuntana). No se conecta a ningún asistente ni guarda nada: reproduce, paso a paso, lo que hace 9xADN en tu ordenador.
 
-1Guarda un criterio con Claude2Cambia a Grok Build3Decide
-
-9xADN · Tu ordenadorSimulación interactiva · datos de ejemplo · proyecto Tramuntana
-
-9*x*Memoria compartidaMemoria compartida1 acción espera tu síPropuesta aprobadaPropuesta rechazadaCoordinación pausada
-
-C
-
-**Claude Desktop**Ha guardado un criterio del proyecto TramuntanaEl criterio de Tramuntana ya está en la memoria compartidaEl criterio de Tramuntana está en la memoria compartida
-
-GB
-
-**Grok Build**Todavía no ha leído la memoriaHa leído el criterio de Tramuntana, sin copiar y pegarEspera tu sí para aplicar el cambioLa propuesta ha recibido tu síLa propuesta se ha rechazadoEn pausa: la propuesta sigue esperando
-
-+
-
-**+ Otros asistentes compatibles**Se conectan al mismo 9xADN de tu ordenador
-
-Guarda el criterioComparte memoriaComparte memoria
-Lee la memoria
-Pide permiso
-
-9*x*En tu ordenador.9x local · 0 notas.9x local · 1 nota compartida.9x local · 1 nota compartida
-
-- Memoria compartida
-- Espera tu sí
+Simulación con datos de ejemplo del proyecto Tramuntana. Escena 1: Claude Desktop guarda un criterio en la memoria compartida .9x. Escena 2: Grok Build lee esa nota sin copiar y pegar. Escena 3: Grok Build propone sustituir «formación en IA» por «programa de adopción de la IA» y tú eliges Aprueba, Rechaza o Pausa.
 
 Escena 1 · Guarda un criterio con Claude
 
@@ -183,7 +158,7 @@ MCP es el protocolo abierto que permite que aplicaciones de IA de escritorio com
 
 ### ¿Funciona con ChatGPT o Gemini?
 
-9xADN funciona directamente con Claude Desktop, Grok Build y cualquier asistente de escritorio compatible con servidores MCP locales. ChatGPT web y Gemini web hoy no tienen conexión MCP local directa; allí puedes copiar un resumen manualmente.
+9xADN funciona directamente con Claude Desktop, Grok Build y cualquier asistente de escritorio compatible con servidores MCP locales. ChatGPT web y Gemini web hoy no tienen conexión MCP local directa. Allí, usa el botón de un clic «Copiar resumen en Markdown» del panel y pega el resumen en el chat.
 
 ### ¿Es gratis? ¿Es código abierto?
 
@@ -191,7 +166,7 @@ Es una versión de pruebas gratuita (v0.02.11). El código fuente es público en
 
 ### ¿En qué se diferencia de la memoria integrada de cada IA?
 
-La memoria integrada se queda encerrada dentro de un solo proveedor. 9xADN guarda tus notas en archivos .9x locales en tu ordenador, para que varios asistentes puedan leer el mismo contexto.
+Exportar una memoria una vez no es lo mismo que trabajar con una misma memoria compartida y viva, actualizada entre asistentes en tu ordenador. 9xADN guarda tus notas en archivos .9x locales, para que varios asistentes puedan leer y actualizar el mismo contexto.
 
 ### ¿El asistente la lee automáticamente?
 
