@@ -27,32 +27,7 @@ Demo interactiva
 
 Simulació interactiva amb dades d’exemple (projecte Tramuntana). No es connecta a cap assistent ni desa res: reprodueix, pas a pas, el que fa 9xADN al teu ordinador.
 
-1Desa un criteri amb Claude2Canvia a Grok Build3Decideix
-
-9xADN · El teu ordinadorSimulació interactiva · dades d’exemple · projecte Tramuntana
-
-9*x*Memòria compartidaMemòria compartida1 acció espera el teu síProposta aprovadaProposta rebutjadaCoordinació pausada
-
-C
-
-**Claude Desktop**Ha desat un criteri del projecte TramuntanaEl criteri de Tramuntana ja és a la memòria compartidaEl criteri de Tramuntana és a la memòria compartida
-
-GB
-
-**Grok Build**Encara no ha llegit la memòriaHa llegit el criteri de Tramuntana, sense copiar i enganxarEspera el teu sí per aplicar el canviLa proposta ha rebut el teu síLa proposta s’ha rebutjatEn pausa: la proposta continua esperant
-
-+
-
-**+ Altres assistents compatibles**Es connecten al mateix 9xADN del teu ordinador
-
-Desa el criteriComparteix memòriaComparteix memòria
-Llegeix la memòria
-Demana permís
-
-9*x*Al teu ordinador.9x local · 0 notes.9x local · 1 nota compartida.9x local · 1 nota compartida
-
-- Memòria compartida
-- Espera el teu sí
+Simulació amb dades d’exemple del projecte Tramuntana. Escena 1: Claude Desktop desa un criteri a la memòria compartida .9x. Escena 2: Grok Build llegeix aquesta nota sense copiar i enganxar. Escena 3: Grok Build proposa substituir «formació en IA» per «programa d’adopció de la IA» i tu tries Aprova, Rebutja o Pausa.
 
 Escena 1 · Desa un criteri amb Claude
 
@@ -183,7 +158,7 @@ MCP és el protocol obert que permet que aplicacions d’IA d’escriptori com C
 
 ### Funciona amb ChatGPT o Gemini?
 
-9xADN funciona directament amb Claude Desktop, Grok Build i qualsevol assistent d’escriptori compatible amb servidors MCP locals. ChatGPT web i Gemini web avui no tenen connexió MCP local directa; allà hi pots copiar un resum manualment.
+9xADN funciona directament amb Claude Desktop, Grok Build i qualsevol assistent d’escriptori compatible amb servidors MCP locals. ChatGPT web i Gemini web avui no tenen connexió MCP local directa. Allà, fes servir el botó d’un clic «Copia resum en Markdown» del panell i enganxa el resum al xat.
 
 ### És gratuït? És codi obert?
 
@@ -191,7 +166,7 @@ MCP és el protocol obert que permet que aplicacions d’IA d’escriptori com C
 
 ### En què es diferencia de la memòria integrada de cada IA?
 
-La memòria integrada es queda tancada dins d’un sol proveïdor. 9xADN guarda les teves notes en fitxers .9x locals al teu ordinador, perquè diversos assistents puguin llegir el mateix context.
+Exportar una memòria un cop no és el mateix que treballar amb una mateixa memòria compartida i viva, actualitzada entre assistents al teu ordinador. 9xADN guarda les teves notes en fitxers .9x locals, perquè diversos assistents puguin llegir i actualitzar el mateix context.
 
 ### L’assistent la llegeix automàticament?
 
