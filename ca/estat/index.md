@@ -3,14 +3,14 @@ Updated: 2026-12-25
 
 # Què és real avui i què ve
 
-Preferim dir-ho clar. Avui pots descarregar **xen-node v0.2.6** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell Hub on aproves, rebutges o pauses el que els teus assistents d’IA proposen via MCP. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
-[Descarrega xen-node v0.2.6 ](https://9xadn.com/ca/xen-node/)[Com funciona](https://9xadn.com/ca/com-funciona/)
+Preferim dir-ho clar. Avui pots descarregar **xen-node v0.02.7** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell Hub on aproves, rebutges o pauses el que els teus assistents d’IA proposen via MCP. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+[Descarrega xen-node v0.02.7 ](https://9xadn.com/ca/xen-node/)[Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 25/12/2026
 
 ## Publicat avui 16
 
-- **xen-node v0.2.6 per a Windows, macOS i Linux** — Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
+- **xen-node v0.02.7 per a Windows, macOS i Linux** — Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 
 - **Panell Hub visual** — El panell mostra els assistents connectats al voltant del teu node local; quan hi ha una acció pendent, la targeta de decisió surt per sobre del Hub.
 
@@ -26,25 +26,25 @@ Actualitzat el 25/12/2026
 
 - **Memòria editable + «Només lectura»** — Des del panell pots llegir, crear, editar i esborrar les notes de la memòria compartida .9x, i marcar criteris com a «Només lectura»: els assistents els poden llegir via MCP, però no sobreescriure.
 
-- **Connexió MCP en 1 clic** — Connecta Claude Desktop o Cursor des del panell, sense editar JSON. Abans desa una còpia de seguretat amb data (.9xadn.bak) de la configuració i conserva els altres servidors.
+- **Connexió MCP en 1 clic** — Connecta Claude Desktop o Grok Build des del panell, sense editar JSON. Abans desa una còpia de seguretat amb data (.9xadn.bak) de la configuració i conserva els altres servidors.
 
 - **Panell en CA · ES · EN** — El panell de xen-node es pot fer servir en català, castellà i anglès amb el selector d’idioma de la barra superior.
 
-- **Novetats de la v0.2.6 · Onboarding guiat en 4 passos** — El primer ús guia per la memòria compartida: connectar el primer assistent, reiniciar-lo, crear la primera nota compartida i comprovar que es pot llegir.
+- **Novetats de la v0.02.7 · Onboarding guiat en 4 passos** — El primer ús guia per la memòria compartida: connectar el primer assistent, reiniciar-lo, crear la primera nota compartida i comprovar que es pot llegir.
 
-- **Novetats de la v0.2.6 · Estats de connexió honestos i «Desconnecta»** — El panell distingeix «No configurat», «Configurat · pendent de comprovació» i «Connexió verificada», segons l’activitat MCP real. «Desconnecta» treu només l’entrada de 9xADN de la configuració de l’assistent, amb còpia de seguretat.
+- **Novetats de la v0.02.7 · Estats de connexió honestos i «Desconnecta»** — El panell distingeix «No configurat», «Configurat · pendent de comprovació» i «Connexió verificada», segons l’activitat MCP real. «Desconnecta» treu només l’entrada de 9xADN de la configuració de l’assistent, amb còpia de seguretat.
 
-- **Novetats de la v0.2.6 · Quadern de memòria amb notes protegides** — La memòria es presenta com un quadern de notes del dia a dia, amb «Títol de la nota». Pots marcar una nota amb «Impedeix que els assistents modifiquin aquesta nota», i queda amb la insígnia «Protegida contra canvis de les IA».
+- **Novetats de la v0.02.7 · Quadern de memòria amb notes protegides** — La memòria es presenta com un quadern de notes del dia a dia, amb «Títol de la nota». Pots marcar una nota amb «Impedeix que els assistents modifiquin aquesta nota», i queda amb la insígnia «Protegida contra canvis de les IA».
 
-- **Novetats de la v0.2.6 · Contrast WCAG 2.2 AA** — Botons primaris i enllaços amb contrast suficient per a AA, i controls d’almenys 44 px.
+- **Novetats de la v0.02.7 · Contrast WCAG 2.2 AA** — Botons primaris i enllaços amb contrast suficient per a AA, i controls d’almenys 44 px.
 
-- **Novetats de la v0.2.6 · Registre d’activitat MCP endurit** — El registre local que permet distingir una connexió verificada només desa clients coneguts (Claude, Cursor o desconegut) i eines conegudes, sense noms d’agent arbitraris.
+- **Novetats de la v0.02.7 · Registre d’activitat MCP endurit** — El registre local que permet distingir una connexió verificada només desa clients coneguts (Claude, Grok Build o desconegut) i eines conegudes, sense noms d’agent arbitraris.
 
 - **Demo interactiva a /beta/brots/** — El panell de brots, al navegador, sense instal·lar res.
 
 ## Següent 3
 
-- **Validació en ordinadors reals** — Provar la v0.2.6 en Windows i macOS reals, amb dos clients MCP (Claude Desktop i Cursor) en un cas real de memòria compartida i aprovació.
+- **Validació en ordinadors reals** — Provar la v0.02.7 en Windows i macOS reals, amb dos clients MCP (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 
 - **Validació amb 5 persones** — Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 
@@ -85,7 +85,7 @@ Actualitzat el 25/12/2026
 - Que el panell Hub s’entengui — Qui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 
 - Que hi hagi ús recurrent — Abans d’afegir funcions noves o pagar la signatura de codi.
-[Com funciona xen-node v0.2.6 ](https://9xadn.com/ca/com-funciona/)
+[Com funciona xen-node v0.02.7 ](https://9xadn.com/ca/com-funciona/)
 
 ---
 Beta amb compte: t’aviso quan obri https://9xadn.com/ca/estat/#llista · hola@9xadn.com

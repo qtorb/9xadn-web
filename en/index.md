@@ -3,16 +3,16 @@ Updated: 2026-12-25
 
 # Switch AI without starting from scratch.
 
-You save your project decisions, criteria and context on your computer so Claude Desktop, Cursor and other MCP-compatible assistants can consult them, and you review the actions they propose through 9xADN.
+You save your project decisions, criteria and context on your computer so Claude Desktop, Grok Build and other MCP-compatible assistants can consult them, and you review the actions they propose through 9xADN.
 
-**What is 9xADN?** 9xADN is a local program, **xen-node**, for Windows, macOS and Linux. It gives your AI assistants (Claude Desktop, Cursor and other MCP clients) a shared memory on your computer and a panel where you approve or reject the actions they propose through it. Test version v0.2.6.
+**What is 9xADN?** 9xADN is a local program, **xen-node**, for Windows, macOS and Linux. It gives your AI assistants (Claude Desktop, Grok Build and other MCP clients) a shared memory on your computer and a panel where you approve or reject the actions they propose through it. Test version v0.02.7.
 [Download xen-node](https://9xadn.com/xen-node/) · [See how it works](https://9xadn.com/en/#demo-hub)
 
-Automatic setup for Claude Desktop and Cursor · No account required · No telemetry
+Automatic setup for Claude Desktop and Grok Build · No account required · No telemetry
 
-New · xen-node v0.2.6 · test version[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb)
+New · xen-node v0.02.7 · test version[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 In short
 
@@ -46,7 +46,7 @@ It works like air traffic control, not like a prison: 9xADN doesn’t kill proce
 
 - **Connect**
 
-Link your MCP clients (Claude Desktop, Cursor…) to 9xADN’s local MCP server.
+Link your MCP clients (Claude Desktop, Grok Build…) to 9xADN’s local MCP server.
 - **Share**
 
 Assistants read and save the shared memory, and reserve a resource before working on it so two of them don’t collide.
@@ -74,11 +74,11 @@ The digital-organism vision and the open lab continue in the interactive sprout 
 
 New · test version
 
-## Download xen-node v0.2.6
+## Download xen-node v0.02.7
 
-9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb)
+9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 ## Latest signal
 
@@ -112,7 +112,7 @@ FAQ
 
 ### What is 9xADN?
 
-9xADN is the local shared memory and control panel for your AI assistants. It runs on your computer with xen-node, available for Windows, macOS and Linux as test version v0.2.6.
+9xADN is the local shared memory and control panel for your AI assistants. It runs on your computer with xen-node, available for Windows, macOS and Linux as test version v0.02.7.
 
 ### How does cooperative MCP governance work?
 

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>xen-node v0.2.6 · Shared memory and local control for your AI assistants · 9xADN</title>
-<meta name="description" content="Download xen-node v0.2.6 (Windows, macOS and Linux): local shared memory and an MCP control panel for your AI assistants. No mandatory cloud, no telemetry.">
+<title>xen-node v0.02.7 · Shared memory and local control for your AI assistants · 9xADN</title>
+<meta name="description" content="Download xen-node v0.02.7 (Windows, macOS and Linux): local shared memory and an MCP control panel for your AI assistants. No mandatory cloud, no telemetry.">
 <link rel="canonical" href="https://9xadn.com/xen-node/">
 <link rel="alternate" hreflang="ca" href="https://9xadn.com/ca/xen-node/">
 <link rel="alternate" hreflang="es" href="https://9xadn.com/es/xen-node/">
@@ -15,22 +15,22 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#00a39a" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="website"><meta property="og:site_name" content="9xADN"><meta property="og:title" content="xen-node v0.2.6 · Shared memory and local control for your AI assistants · 9xADN"><meta property="og:description" content="Download xen-node v0.2.6 (Windows, macOS and Linux): local shared memory and an MCP control panel for your AI assistants. No mandatory cloud, no telemetry."><meta property="og:url" content="https://9xadn.com/xen-node/"><meta property="og:locale" content="en_GB"><meta property="og:image" content="https://9xadn.com/og/en.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="xen-node v0.2.6 · Shared memory and local control for your AI assistants · 9xADN"><meta name="twitter:description" content="Download xen-node v0.2.6 (Windows, macOS and Linux): local shared memory and an MCP control panel for your AI assistants. No mandatory cloud, no telemetry."><meta name="twitter:image" content="https://9xadn.com/og/en.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="9xADN"><meta property="og:title" content="xen-node v0.02.7 · Shared memory and local control for your AI assistants · 9xADN"><meta property="og:description" content="Download xen-node v0.02.7 (Windows, macOS and Linux): local shared memory and an MCP control panel for your AI assistants. No mandatory cloud, no telemetry."><meta property="og:url" content="https://9xadn.com/xen-node/"><meta property="og:locale" content="en_GB"><meta property="og:image" content="https://9xadn.com/og/en.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="xen-node v0.02.7 · Shared memory and local control for your AI assistants · 9xADN"><meta name="twitter:description" content="Download xen-node v0.02.7 (Windows, macOS and Linux): local shared memory and an MCP control panel for your AI assistants. No mandatory cloud, no telemetry."><meta name="twitter:image" content="https://9xadn.com/og/en.png">
 <link rel="stylesheet" href="/estil.css?v=ux2">
 <link rel="stylesheet" href="/xen-node/xen-node.css?v=6">
-<script src="/xen-node/xen-node.js?v=12" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://9xadn.com/xen-node/#xen-node","name":"9xADN (xen-node)","softwareVersion":"0.2.6","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","inLanguage":"en","description":"xen-node és el programa local de 9xADN: memòria compartida en fitxers .9x i servidor MCP local perquè els assistents d’IA proposin accions que l’usuari aprova o rebutja al panell. Sense núvol obligatori ni telemetria.","url":"https://9xadn.com/xen-node/","downloadUrl":"https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.6","dateModified":"2026-12-24","author":{"@type":"Person","name":"Albert Garcia Pujadas","url":"https://www.qtorb.com/"},"publisher":{"@type":"Organization","name":"9xADN","url":"https://9xadn.com/"}},{"@type":"FAQPage","@id":"https://9xadn.com/xen-node/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is xen-node?","acceptedAnswer":{"@type":"Answer","text":"xen-node is 9xADN’s local program for Windows, macOS and Linux. It gives your AI assistants a shared memory on your computer and a panel where you approve or reject the actions they propose through its local MCP server. The current version is v0.2.6, a test version."}},{"@type":"Question","name":"How does cooperative MCP governance work?","acceptedAnswer":{"@type":"Answer","text":"Assistants connect to 9xADN’s local MCP server. Through it they can read and save the shared memory, reserve a resource so two of them don’t work on it at once, and propose actions. Proposed actions wait for you to approve or reject them in the panel; the assistant never approves them."}},{"@type":"Question","name":"Does 9xADN stop an AI from touching my files?","acceptedAnswer":{"@type":"Answer","text":"Not entirely. 9xADN governs what goes through its MCP server, cooperatively. It isn’t an antivirus or an operating-system lock: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it."}},{"@type":"Question","name":"What does the “Pause coordination” button do?","acceptedAnswer":{"@type":"Answer","text":"It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it through MCP. It doesn’t close your assistants."}},{"@type":"Question","name":"Does my data leave my computer?","acceptedAnswer":{"@type":"Answer","text":"9xADN has no mandatory cloud and no telemetry, and the .9x memory lives on your computer. If you sync across your devices, the .9x sprouts travel end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual."}},{"@type":"Question","name":"Why do Windows or macOS warn me when I open it?","acceptedAnswer":{"@type":"Answer","text":"Because v0.2.6 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS."}}]}]}</script>
+<script src="/xen-node/xen-node.js?v=13" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://9xadn.com/xen-node/#xen-node","name":"9xADN (xen-node)","softwareVersion":"0.02.7","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","inLanguage":"en","description":"xen-node és el programa local de 9xADN: memòria compartida en fitxers .9x i servidor MCP local perquè els assistents d’IA proposin accions que l’usuari aprova o rebutja al panell. Sense núvol obligatori ni telemetria.","url":"https://9xadn.com/xen-node/","downloadUrl":"https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.02.7","dateModified":"2026-12-24","author":{"@type":"Person","name":"Albert Garcia Pujadas","url":"https://www.qtorb.com/"},"publisher":{"@type":"Organization","name":"9xADN","url":"https://9xadn.com/"}},{"@type":"FAQPage","@id":"https://9xadn.com/xen-node/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is xen-node?","acceptedAnswer":{"@type":"Answer","text":"xen-node is 9xADN’s local program for Windows, macOS and Linux. It gives your AI assistants a shared memory on your computer and a panel where you approve or reject the actions they propose through its local MCP server. The current version is v0.02.7, a test version."}},{"@type":"Question","name":"How does cooperative MCP governance work?","acceptedAnswer":{"@type":"Answer","text":"Assistants connect to 9xADN’s local MCP server. Through it they can read and save the shared memory, reserve a resource so two of them don’t work on it at once, and propose actions. Proposed actions wait for you to approve or reject them in the panel; the assistant never approves them."}},{"@type":"Question","name":"Does 9xADN stop an AI from touching my files?","acceptedAnswer":{"@type":"Answer","text":"Not entirely. 9xADN governs what goes through its MCP server, cooperatively. It isn’t an antivirus or an operating-system lock: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it."}},{"@type":"Question","name":"What does the “Pause coordination” button do?","acceptedAnswer":{"@type":"Answer","text":"It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it through MCP. It doesn’t close your assistants."}},{"@type":"Question","name":"Does my data leave my computer?","acceptedAnswer":{"@type":"Answer","text":"9xADN has no mandatory cloud and no telemetry, and the .9x memory lives on your computer. If you sync across your devices, the .9x sprouts travel end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual."}},{"@type":"Question","name":"Why do Windows or macOS warn me when I open it?","acceptedAnswer":{"@type":"Answer","text":"Because v0.02.7 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#descarrega">Skip to the download</a>
 <header class="hero band x-hero"><div class="wrap">
-<div class="top"><a class="brand" href="/en/" aria-label="9xADN"><span class="m" aria-hidden="true">9<i>x</i></span><span>9xADN</span></a><span class="badge">v0.2.6 · test version</span>
+<div class="top"><a class="brand" href="/en/" aria-label="9xADN"><span class="m" aria-hidden="true">9<i>x</i></span><span>9xADN</span></a><span class="badge">v0.02.7 · test version</span>
 <nav class="menu" aria-label="9xADN"><a href="/beta/">Beta</a><a href="/en/#demo-hub">Demo</a><a href="/en/how-it-works/">How it works</a><span class="sp"></span><span class="langs" role="group" aria-label="Language"><a class="lg" href="/xen-node/" hreflang="en" lang="en" title="English" aria-current="page"><span class="vh">English</span><span aria-hidden="true">EN</span></a><span aria-hidden="true">·</span><a class="lg" href="/es/xen-node/" hreflang="es" lang="es" title="Español"><span class="vh">Español</span><span aria-hidden="true">ES</span></a><span aria-hidden="true">·</span><a class="lg" href="/ca/xen-node/" hreflang="ca" lang="ca" title="Català"><span class="vh">Català</span><span aria-hidden="true">CA</span></a></span></nav></div>
 <h1>The shared memory and local control panel for your AI assistants.</h1>
 <p class="lead"><b>xen-node</b> is 9xADN’s local program: it opens with a double click and shows you the panel in your browser. Switch AI without starting from scratch, and decide what they do when they work together.</p>
 <ul class="x-beneficis">
 <li><b>One shared memory across assistants.</b> What you save with one AI, another can read through MCP, with no copy and paste. Each entry records which agent wrote it.</li>
-<li><b>Cooperative control through MCP.</b> Actions that Claude, Cursor or others propose to you through 9xADN’s MCP server wait for your yes in the panel. It isn’t an antivirus: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it. “Pause coordination” blocks the writes, reservations and proposals that go through 9xADN.</li>
+<li><b>Cooperative control through MCP.</b> Actions that Claude, Grok Build or others propose to you through 9xADN’s MCP server wait for your yes in the panel. It isn’t an antivirus: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it. “Pause coordination” blocks the writes, reservations and proposals that go through 9xADN.</li>
 <li><b>Local, with no mandatory cloud and no telemetry.</b> The <code>.9x</code> memory lives on your computer. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.</li>
 </ul>
 <p class="x-avis">Want to see how it works before installing anything? <a href="/en/#demo-hub">Try the interactive demo →</a></p>
@@ -39,7 +39,7 @@
 <section class="band hub-sec" id="hub" aria-labelledby="hub-t"><div class="wrap">
 <p class="kick">At a glance</p>
 <h2 id="hub-t">How your assistants work together with 9xADN</h2>
-<p class="sub">Example: Claude Desktop saves a criterion to the shared memory and Cursor wants to apply it. 9xADN, on your computer, shows you the proposal and waits for your decision.</p>
+<p class="sub">Example: Claude Desktop saves a criterion to the shared memory and Grok Build wants to apply it. 9xADN, on your computer, shows you the proposal and waits for your decision.</p>
 <figure class="hub" aria-labelledby="hub-cap">
 <div class="hub-win" aria-hidden="true">
  <div class="hub-tb"><span class="hub-dots"><i></i><i></i><i></i></span><span class="hub-tt">9xADN · Your computer</span><span class="hub-dots"></span></div>
@@ -53,7 +53,7 @@
   </svg>
   <div class="hub-cl">
    <div class="hub-card"><span class="hub-av cl">C</span><div><b>Claude Desktop</b><span class="hub-st"><i class="d-t"></i>Saved a criterion to the shared memory</span></div></div>
-   <div class="hub-card wait"><span class="hub-av cu">Cu</span><div><b>Cursor</b><span class="hub-st"><i class="d-a"></i>Waiting for your yes to apply it</span></div></div>
+   <div class="hub-card wait"><span class="hub-av cu">GB</span><div><b>Grok Build</b><span class="hub-st"><i class="d-a"></i>Waiting for your yes to apply it</span></div></div>
    <div class="hub-card alt"><span class="hub-av al">+</span><div><b>+ Other MCP clients</b><span class="hub-st">They connect to the same local node</span></div></div>
   </div>
   <div class="hub-lk hub-lk1">
@@ -76,12 +76,12 @@
  <div class="hub-dec">
   <p class="hub-dl"><span class="hub-n">1</span>Waiting for your decision</p>
   <div class="hub-card-dec">
-   <div class="hub-db"><p class="hub-meta"><span class="hub-av cu">Cu</span><b>Cursor</b> · proposes an action</p><p class="hub-q">“Apply the criterion Claude saved to the shared memory”</p></div>
+   <div class="hub-db"><p class="hub-meta"><span class="hub-av cu">GB</span><b>Grok Build</b> · proposes an action</p><p class="hub-q">“Apply the criterion Claude saved to the shared memory”</p></div>
    <div class="hub-btns"><span class="hub-b rej">Reject</span><span class="hub-b ok">✓ Approve</span><span class="hub-b pau"><i></i>Pause</span></div>
   </div>
  </div>
 </div>
-<figcaption id="hub-cap">Example diagram: Claude Desktop saves a criterion to 9xADN’s shared .9x memory, on your computer. Cursor reads that memory and asks for permission to apply the criterion. The proposal appears in the panel, where you decide: Approve, Reject or Pause. Other MCP clients can connect to the same local node.</figcaption>
+<figcaption id="hub-cap">Example diagram: Claude Desktop saves a criterion to 9xADN’s shared .9x memory, on your computer. Grok Build reads that memory and asks for permission to apply the criterion. The proposal appears in the panel, where you decide: Approve, Reject or Pause. Other MCP clients can connect to the same local node.</figcaption>
 </figure>
 </div></section>
 
@@ -99,16 +99,16 @@
 
 <div class="x-pre" id="abans">
 <p class="x-pre-h"><b>Before you download</b></p>
-<p>v0.2.6 does not have a digital code signature yet. That is why Windows and macOS show an unverified publisher warning the first time you open it. We explain this beforehand so you can decide with all the information. <a href="#avisos">What you’ll see and how to open it →</a></p>
+<p>v0.02.7 does not have a digital code signature yet. That is why Windows and macOS show an unverified publisher warning the first time you open it. We explain this beforehand so you can decide with all the information. <a href="#avisos">What you’ll see and how to open it →</a></p>
 <p class="x-pre-w"><a href="/en/#llista">Prefer to wait for the signed version? Let me know</a></p>
 </div>
 
 <div class="x-dl" id="dl">
 <span class="k" id="dl-k">For your computer</span>
 <h3 id="dl-nom">Windows</h3>
-<a class="go x-gran" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe" download>Download for Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · <span id="dl-desc">v0.2.6 · a single file, no installer</span></span>
-<p class="x-linux-alt" id="linux-alt" hidden>Using Fedora, Arch, openSUSE or another distribution? <a id="linux-tar" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz">Download 9xADN-linux-amd64.tar.gz</a></p>
+<a class="go x-gran" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe" download>Download for Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · <span id="dl-desc">v0.02.7 · a single file, no installer</span></span>
+<p class="x-linux-alt" id="linux-alt" hidden>Using Fedora, Arch, openSUSE or another distribution? <a id="linux-tar" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.tar.gz">Download 9xADN-linux-amd64.tar.gz</a></p>
 <details class="x-altres-sys" id="altres-sys"><summary>Other systems</summary>
 <ul class="x-triats">
 <li><button type="button" class="x-tria" data-os="windows">Windows</button></li>
@@ -157,7 +157,7 @@
 <section class="band x-band" id="avisos"><div class="wrap">
 <p class="kick">If your computer warns you</p>
 <h2>If Windows or macOS warns you when you open it</h2>
-<p class="sub">v0.2.6 is a test version and does not have a digital code signature yet. That is why Windows and macOS ask you to confirm before opening a program from a publisher they can’t verify. If you decide to continue, you can do it like this, without typing any command. On Linux there is no warning:</p>
+<p class="sub">v0.02.7 is a test version and does not have a digital code signature yet. That is why Windows and macOS ask you to confirm before opening a program from a publisher they can’t verify. If you decide to continue, you can do it like this, without typing any command. On Linux there is no warning:</p>
 <div class="x-avisos x-avisos3">
 <div class="x-avis-os" data-avis="windows">
 <h3>Windows</h3>
@@ -191,15 +191,15 @@
 <details class="x-altres x-sha" id="sha-detalls"><summary>Check that the file is the original (SHA-256)</summary>
 <p class="x-nota">A SHA-256 checksum verifies the integrity of the file: that it is exactly what was published and hasn’t been altered. It does not verify the identity of the publisher.</p>
 <ul class="x-files">
-<li><span>Windows (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe">xen-node-windows-amd64.exe</a><span class="x-suma">SHA-256 <code>e55170d45d53ff3ce2a86de4b2d990a91932441444262e4aac0daed8e90b67b7</code></span></li>
-<li><span>macOS Apple Silicon · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip">9xADN-macos-apple-silicon.zip</a><span class="x-suma">SHA-256 <code>4daa7e8f62ebb793f67f52f9be167bdf6843d87df5583c6a6272f30e704e8cfb</code></span></li>
-<li><span>macOS Intel · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip">9xADN-macos-intel.zip</a><span class="x-suma">SHA-256 <code>13c9ab34ee518596da2af28931a7ab36ccf90d1709fe7d10fc7f99ee5ee16faf</code></span></li>
-<li><span>Linux · Ubuntu, Debian, Mint (.deb)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb">9xADN-linux-amd64.deb</a><span class="x-suma">SHA-256 <code>56faef87e414f145dc5ad22abe3dba3245c6b6514538a71c897b41cff6306ae2</code></span></li>
-<li><span>Linux · other distributions (.tar.gz)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz">9xADN-linux-amd64.tar.gz</a><span class="x-suma">SHA-256 <code>09ba45f65e5bc180b3f7f987e0dadf36910e0127c20c4962bdbd6e816dfb4485</code></span></li>
-<li><span>macOS Apple Silicon · terminal binary (arm64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-darwin-arm64">xen-node-darwin-arm64</a><span class="x-suma">SHA-256 <code>7d24fb2bdcf8c7d48ea558a576761b17555365adf4b9ca1260ec32bb68bfa0b6</code></span></li>
-<li><span>macOS Intel · terminal binary (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-darwin-amd64">xen-node-darwin-amd64</a><span class="x-suma">SHA-256 <code>44e76c9e00ddf108af3d7974fc192165bde6fe864b9d465008e202ab951aaec8</code></span></li>
-<li><span>Linux · terminal binary (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-linux-amd64">xen-node-linux-amd64</a><span class="x-suma">SHA-256 <code>351dfc899031d1169fed883b67172c9093250bb000a3b1d786acdf0ceac9ee58</code></span></li>
-<li><span>Checksums</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/SHA256SUMS.txt">SHA256SUMS.txt</a></li>
+<li><span>Windows (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe">xen-node-windows-amd64.exe</a><span class="x-suma">SHA-256 <code>34a21760ac1d50718703c5537272a3267d26912682415f90bf3740134141f427</code></span></li>
+<li><span>macOS Apple Silicon · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip">9xADN-macos-apple-silicon.zip</a><span class="x-suma">SHA-256 <code>836a7184ee8100fc5efb5cdf9678923d6691d1b3d079f2341232eaf680bc1bd6</code></span></li>
+<li><span>macOS Intel · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-intel.zip">9xADN-macos-intel.zip</a><span class="x-suma">SHA-256 <code>185bb185f3c324f57ea6dcc28dc3a3c33d71d1992a7e3840cffe5a27d2687e90</code></span></li>
+<li><span>Linux · Ubuntu, Debian, Mint (.deb)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb">9xADN-linux-amd64.deb</a><span class="x-suma">SHA-256 <code>0521af930f74ea178de237c5384daecfa83f8b371498227eace7cc9800738612</code></span></li>
+<li><span>Linux · other distributions (.tar.gz)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.tar.gz">9xADN-linux-amd64.tar.gz</a><span class="x-suma">SHA-256 <code>4fe6bed9b876a8bdd1beb94d5cb195a9276090eefccec74cc3cd2acd379726f2</code></span></li>
+<li><span>macOS Apple Silicon · terminal binary (arm64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-darwin-arm64">xen-node-darwin-arm64</a><span class="x-suma">SHA-256 <code>ee451957231ee0da617859f04f910b89bbad17a5c92d2594bd23d0a93658d69c</code></span></li>
+<li><span>macOS Intel · terminal binary (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-darwin-amd64">xen-node-darwin-amd64</a><span class="x-suma">SHA-256 <code>46a2c6b9b1889c9e5a7571534e0183af1fa7b0ed73bc02f323c88894b17b0b7e</code></span></li>
+<li><span>Linux · terminal binary (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-linux-amd64">xen-node-linux-amd64</a><span class="x-suma">SHA-256 <code>51b62af84872990793b626e878980c01e609af64127d5e794d895831e22bd8b9</code></span></li>
+<li><span>Checksums</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/SHA256SUMS.txt">SHA256SUMS.txt</a></li>
 </ul>
 <p class="x-nota">To verify your download: on Windows, <code>Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256</code>; on macOS, <code>shasum -a 256 9xADN-macos-*.zip</code>; on Linux, <code>sha256sum -c SHA256SUMS.txt</code>. It must match the sum above.</p>
 </details>
@@ -229,19 +229,19 @@ chmod +x xen-node
 ./xen-node aparella --casa ./node --bustia ./shared-mailbox --node &lt;other-node&gt; --x25519 &lt;key&gt; --ed25519 &lt;key&gt; --classe dispositiu
 ./xen-node panell --casa ./node --bustia ./shared-mailbox --addr 127.0.0.1:8790</code></pre></div>
 
-<div class="acts"><a class="go" href="/beta/brots/">Open the .9x sprouts and sync lab <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="x-sec" href="https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.6">Release on GitHub</a></div>
+<div class="acts"><a class="go" href="/beta/brots/">Open the .9x sprouts and sync lab <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="x-sec" href="https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.02.7">Release on GitHub</a></div>
 </details>
 </div></section>
 <section class="band fog x-band" id="preguntes"><div class="wrap">
 <p class="kick">FAQ</p>
 <h2>What 9xADN does, and what it doesn’t</h2>
 <div class="faq x-faq">
-<details><summary>What is xen-node?</summary><p>xen-node is 9xADN’s local program for Windows, macOS and Linux. It gives your AI assistants a shared memory on your computer and a panel where you approve or reject the actions they propose through its local MCP server. The current version is v0.2.6, a test version.</p></details>
+<details><summary>What is xen-node?</summary><p>xen-node is 9xADN’s local program for Windows, macOS and Linux. It gives your AI assistants a shared memory on your computer and a panel where you approve or reject the actions they propose through its local MCP server. The current version is v0.02.7, a test version.</p></details>
 <details><summary>How does cooperative MCP governance work?</summary><p>Assistants connect to 9xADN’s local MCP server. Through it they can read and save the shared memory, reserve a resource so two of them don’t work on it at once, and propose actions. Proposed actions wait for you to approve or reject them in the panel; the assistant never approves them.</p></details>
 <details><summary>Does 9xADN stop an AI from touching my files?</summary><p>Not entirely. 9xADN governs what goes through its MCP server, cooperatively. It isn’t an antivirus or an operating-system lock: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it.</p></details>
 <details><summary>What does the “Pause coordination” button do?</summary><p>It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it through MCP. It doesn’t close your assistants.</p></details>
 <details><summary>Does my data leave my computer?</summary><p>9xADN has no mandatory cloud and no telemetry, and the .9x memory lives on your computer. If you sync across your devices, the .9x sprouts travel end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.</p></details>
-<details><summary>Why do Windows or macOS warn me when I open it?</summary><p>Because v0.2.6 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS.</p></details>
+<details><summary>Why do Windows or macOS warn me when I open it?</summary><p>Because v0.02.7 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS.</p></details>
 </div>
 </div></section>
 

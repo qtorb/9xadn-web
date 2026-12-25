@@ -3,8 +3,8 @@ Updated: 2026-12-25
 
 # Cómo funciona 9xADN por dentro
 
-Hoy, 9xADN es **xen-node v0.2.6**: la memoria local compartida y el panel de control para tus asistentes de IA. Los asistentes (Claude Desktop, Cursor y otros clientes MCP) se conectan a su servidor MCP local, comparten una memoria en brotes `.9x` en tu ordenador y te proponen acciones. En el panel Hub ves quién hace qué, y eres tú quien aprueba, rechaza o pausa.
-[Descargar xen-node v0.2.6 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
+Hoy, 9xADN es **xen-node v0.02.7**: la memoria local compartida y el panel de control para tus asistentes de IA. Los asistentes (Claude Desktop, Grok Build y otros clientes MCP) se conectan a su servidor MCP local, comparten una memoria en brotes `.9x` en tu ordenador y te proponen acciones. En el panel Hub ves quién hace qué, y eres tú quien aprueba, rechaza o pausa.
+[Descargar xen-node v0.02.7 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
 
 Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: recibe peticiones por los puertos y aplica las reglas.
 
@@ -12,13 +12,13 @@ De un vistazo
 
 ## Cómo trabajan juntos tus asistentes con 9xADN
 
-Ejemplo: Claude Desktop guarda un criterio en la memoria compartida y Cursor quiere aplicarlo. 9xADN, en tu ordenador, te muestra la propuesta y espera tu decisión.
+Ejemplo: Claude Desktop guarda un criterio en la memoria compartida y Grok Build quiere aplicarlo. 9xADN, en tu ordenador, te muestra la propuesta y espera tu decisión.
 
 9xADN · Tu ordenador
 9x1 acción espera tu sí
 
 C**Claude Desktop**Ha guardado un criterio en la memoria compartida
-Cu**Cursor**Espera tu sí para aplicarlo
+Cu**Grok Build**Espera tu sí para aplicarlo
 +**+ Otros clientes MCP**Se conectan al mismo nodo local
 
 Comparte memoria
@@ -33,12 +33,12 @@ Pide permiso
 
 1Pendiente de tu decisión
 
-Cu**Cursor** · propone una acción
+Cu**Grok Build** · propone una acción
 
 «Aplicar el criterio que Claude ha guardado en la memoria compartida»
 Rechaza✓ ApruebaPausa
 
-Diagrama de ejemplo: Claude Desktop guarda un criterio en la memoria compartida .9x de 9xADN, en tu ordenador. Cursor lee esa memoria y pide permiso para aplicar el criterio. La propuesta aparece en el panel, donde tú decides: Aprueba, Rechaza o Pausa. Otros clientes MCP pueden conectarse al mismo nodo local.
+Diagrama de ejemplo: Claude Desktop guarda un criterio en la memoria compartida .9x de 9xADN, en tu ordenador. Grok Build lee esa memoria y pide permiso para aplicar el criterio. La propuesta aparece en el panel, donde tú decides: Aprueba, Rechaza o Pausa. Otros clientes MCP pueden conectarse al mismo nodo local.
 
 Paso a paso
 
@@ -55,7 +55,7 @@ La memoria `.9x` vive en tu ordenador. 9xADN no tiene telemetría.
 
 1. **Conecta**
 
-Vincula tus clientes MCP (Claude Desktop, Cursor…) al servidor MCP local de 9xADN. El servidor ofrece 7 herramientas MCP: estado, leer y guardar la memoria, reclamar y liberar reservas, y proponer acciones y consultar su estado.
+Vincula tus clientes MCP (Claude Desktop, Grok Build…) al servidor MCP local de 9xADN. El servidor ofrece 7 herramientas MCP: estado, leer y guardar la memoria, reclamar y liberar reservas, y proponer acciones y consultar su estado.
 
 2. **Comparte**
 
@@ -89,7 +89,7 @@ Al terminar, «Tanca 9xADN» pide confirmación y detiene el programa de forma o
 
 Memoria compartida (.9x), reservas y actividad, carpetas y sincronización, y conectar asistentes (MCP): todo el detalle, sin recargar la vista principal.
 
-El panel de xen-node v0.2.6 está disponible en catalán, español e inglés; los nombres de sus botones se citan en catalán, el idioma inicial.
+El panel de xen-node v0.02.7 está disponible en catalán, español e inglés; los nombres de sus botones se citan en catalán, el idioma inicial.
 
 La arquitectura
 
@@ -126,7 +126,7 @@ Transparencia
 
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
-- **No está firmado.** La v0.2.6 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
+- **No está firmado.** La v0.02.7 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
 
 ---
 Beta con cuenta: te aviso cuando abra https://9xadn.com/es/como-funciona/#llista · hola@9xadn.com
