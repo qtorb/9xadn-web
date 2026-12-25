@@ -1,113 +1,132 @@
 Canonical: https://9xadn.com/es/como-funciona/
-Updated: 2026-12-23
+Updated: 2026-12-25
 
-# Cómo funciona un organismo por dentro
+# Cómo funciona 9xADN por dentro
 
-En el centro hay un núcleo pequeño y previsible que decide. Fuera, todo lo que toca el mundo: las fuentes, la memoria, la copia y, si algún día la hay, la IA. Cada pieza de fuera se puede cambiar o apagar sin que el organismo pierda quién es. Hoy el motor se prueba sobre Wikidata, que es el banco de pruebas. Desde el 21/12, el primer organismo lee proyectos reales de GitHub, solo en lectura.
+Hoy, 9xADN es **xen-node v0.2.4**: la memoria local compartida y el panel de control para tus asistentes de IA. Los asistentes (Claude Desktop, Cursor y otros clientes MCP) se conectan a su servidor MCP local, comparten una memoria en brotes `.9x` en tu ordenador y te proponen acciones. En el panel Hub ves quién hace qué, y eres tú quien aprueba, rechaza o pausa.
+[Descargar xen-node v0.2.4 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/beta/brots/)
 
-Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: solo recibe observaciones y devuelve decisiones.
+Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: recibe peticiones por los puertos y aplica las reglas.
 
-## Un día de un organismo, en siete pasos
+De un vistazo
 
-Una vez al día el organismo se despierta, mira dónde estaba y elige en qué se fija de los repositorios de GitHub que le has dado. Nadie le dice dónde mirar. Lo que encuentre, o lo que no, queda escrito.
+## Cómo trabajan juntos tus asistentes con 9xADN
 
-- 1 — ciclo al día, a hora fija — Si el servidor estaba apagado, el ciclo se hace al volver y queda marcado como recuperado.
+Ejemplo: Claude Desktop guarda un criterio en la memoria compartida y Cursor quiere aplicarlo. 9xADN, en tu ordenador, te muestra la propuesta y espera tu decisión.
 
-- 40 — peticiones como máximo por ciclo — Un presupuesto pequeño y fijo: respeta GitHub y obliga al organismo a elegir dónde mira.
+9xADN · Tu ordenador
+9x1 acción espera tu sí
 
-- 0 — decisiones tomadas por una IA — Dónde mira y qué propone lo decide el núcleo con reglas escritas. Hoy el organismo funciona sin ningún modelo de IA.
+C**Claude Desktop**Ha guardado un criterio en la memoria compartida
+Cu**Cursor**Espera tu sí para aplicarlo
++**+ Otros clientes MCP**Se conectan al mismo nodo local
 
-- Se despierta — Un temporizador del sistema lo pone en marcha. El reloj solo lo lee la capa de fuera; el núcleo recibe el día como un dato. — systemd — puerto Reloj
+Comparte memoria
+Lee la memoria
+Pide permiso
 
-- Recuerda dónde estaba — Lee su registro y lo reproduce desde el principio: qué ha mirado, qué ha propuesto, qué le has respondido y cuánto presupuesto le queda. — puerto Registro — Replay
+9x — En tu ordenador.9x local
 
-- Dice qué necesita ver — El núcleo no sale a buscar nada. Dice qué quiere mirar, y la capa de fuera lo lee de la API de GitHub, solo con lecturas: el repositorio, las ejecuciones de CI, los commits, las PR, los issues y las alertas de dependencias. Del texto de los issues solo extrae los nombres de archivos que aparecen. Nunca guarda ese texto, los comentarios ni el código de los cambios. — Need — GitHub API (GET) — puerto Fuente
+- Memoria compartida
 
-- Elige dónde mira — Tiene una agenda propia: decide qué vuelve a mirar y qué deja estar. Puntúa los candidatos con unas reglas versionadas que pesan distinto según el criterio inicial de cada organismo. Si hay empate, decide una semilla fija, no el azar del momento. — Step — puerta de calidad — reglas versionadas
+- Espera tu sí
 
-- Decide cómo acaba el ciclo — Propuesta — salta uno de los cuatro detectores, con la prueba; como mucho tres por ciclo — Sigue — mira una cosa más, si queda presupuesto — Sin hallazgo — hoy no ha encontrado nada que valga la pena, y lo dice — Fuente fallida — no ha podido consultar la fuente, y lo dice distinto
+1Pendiente de tu decisión
 
-- Lo escribe en el registro — Añade la decisión y las observaciones que ha usado. Nunca sobrescribe: cada escritura comprueba la versión anterior. Si hay una propuesta, añade qué detector la ha hecho y dónde está, con el enlace a GitHub como prueba. — puerto Registro — puerto Páginas
+Cu**Cursor** · propone una acción
 
-- Tú das tu opinión — «Sí», «ahora no» o «ruido». La respuesta también va al registro y pesa en los ciclos siguientes. Al día siguiente el organismo vuelve al paso 1.
+«Aplicar el criterio que Claude ha guardado en la memoria compartida»
+Rechaza✓ ApruebaPausa
 
-## Por qué puedes fiarte
+Diagrama de ejemplo: Claude Desktop guarda un criterio en la memoria compartida .9x de 9xADN, en tu ordenador. Cursor lee esa memoria y pide permiso para aplicar el criterio. La propuesta aparece en el panel, donde tú decides: Aprueba, Rechaza o Pausa. Otros clientes MCP pueden conectarse al mismo nodo local.
 
-La confianza no se pide: se construye con mecanismos que se pueden comprobar. Cada promesa de abajo tiene una pieza de código o una prueba que la vigila.
+Paso a paso
 
-### Se puede reproducir, byte a byte
+## Tres pasos: conecta, comparte y decide
 
-Mismo registro, mismas observaciones y misma semilla dan exactamente el mismo recorrido. El registro guarda lo que el organismo vio, así que reproducirlo no necesita red aunque el repositorio haya cambiado.
+Es como un control de tráfico aéreo, no como una prisión: 9xADN no mata procesos ni bloquea el sistema operativo. Los asistentes que se conectan a su servidor MCP local proponen allí las acciones, y eres tú quien decide.
+7herramientas MCP
 
-Una orden de verificación rehace todo el recorrido desde cero y lo compara con el registro.
+Estado, memoria compartida (leer y guardar), reservas de intención (reclamar y liberar) y acciones (proponer y consultar el estado).1panel para decidir
 
-### Cada propuesta tiene un porqué
+El Hub visual muestra los asistentes conectados a tu nodo local y las propuestas que esperan tu sí: Aprueba, Rechaza o Pausa.0nubes obligatorias
 
-Las propuestas salen de cuatro detectores fijos: la CI de la rama principal en rojo un día o más, una alerta de dependencia alta o crítica abierta dos días o más, una PR sin movimiento siete días o más y un issue que cita un fichero que ha cambiado después. Si no salta ninguno, lo dice. La beta en el navegador no puede leer las alertas: hace falta permiso del propietario.
+La memoria `.9x` vive en tu ordenador. 9xADN no tiene telemetría.
 
-Las reglas y los detectores tienen versión y huella: si cambian, el registro lo sabe.
+1. **Conecta**
 
-### La IA no manda
+Vincula tus clientes MCP (Claude Desktop, Cursor…) al servidor MCP local de 9xADN. El servidor ofrece 7 herramientas MCP: estado, leer y guardar la memoria, reclamar y liberar reservas, y proponer acciones y consultar su estado.
 
-El organismo funciona sin IA. Si algún día la hay, solo redactará el texto de una propuesta a partir de la prueba. Lo que escriba queda marcado como presentación y nunca vuelve al núcleo como hecho.
+2. **Comparte**
 
-El puerto de redacción es sustituible y por defecto es una plantilla sin IA.
+Los asistentes leen y guardan la memoria compartida `.9x`, y reservan un recurso con un lease de intención antes de trabajar en él para que dos no se pisen. Cada entrada registra qué agente la escribió, desde qué dispositivo y cuándo.
 
-### La memoria es tuya
+3. **Decide**
 
-En la beta con cuenta, el organismo vivirá en el servidor de 9xADN y podremos leer su registro. Podrás llevártelo en un archivo cuando quieras: aún lo estamos construyendo, y no abriremos sin eso.
+Cuando un asistente propone una acción, la ves en el panel y la apruebas o la rechazas. El asistente nunca la aprueba. Con «Atura tot» pausas toda la coordinación que pasa por 9xADN.
 
-El alta con cuenta aún no está abierta. Cuando abra: cuentas con verificación en dos pasos (2FA) y recuperación de la contraseña desde el primer día.
+El panel
 
-### Solo lee lo que tú le das
+## El panel Hub: ver, aprobar y pausar
 
-El organismo solo lee los repositorios de GitHub de su lista, y solo con lecturas: no escribe, no comenta y no ejecuta nada. Nunca pasa de 40 peticiones por ciclo, y cada propuesta lleva el enlace a su fuente.
+### El Hub visual
 
-Si una fuente no está en la lista de permitidas, el ciclo no la lee.
+Las tarjetas de los asistentes que usan la puerta MCP rodean el nodo «9xADN · Tu ordenador». Las líneas turquesa indican memoria o actividad; el ámbar discontinuo, que una acción espera tu sí; el gris, que la coordinación está pausada.
 
-### La arquitectura se vigila sola
+### Aprueba o Rechaza
 
-Si alguien hace que el núcleo importe red, disco o reloj, una prueba automática falla. Cada cambio pasa por pruebas con detección de carreras, pruebas con datos aleatorios, un navegador real y revisión de vulnerabilidades de dependencias.
+Bajo el Hub está la franja de aprobaciones. Cada propuesta espera allí tu decisión, de un solo uso. Si no hay nada pendiente, lo dice: «Todo al día · Ninguna acción pendiente».
 
-arch_test.go, go test -race, fuzzing, Playwright y govulncheck en cada cambio.
+### Pausa la coordinación
 
-## El stack, de arriba abajo
+El botón de pausa está siempre arriba. Mientras está activo, 9xADN rechaza las escrituras en la memoria compartida, las reservas y las propuestas que le llegan por MCP. No cierra tus asistentes.
 
-El mismo núcleo en Go corre en tres sitios: en el navegador (compilado a WebAssembly, es lo que usa la beta), en el servidor de pruebas y en el laboratorio de simulación. Pocos componentes, y ninguno que no tenga un uso hoy.
+### Cerrar 9xADN
 
-### Dónde vive el organismo
+Al terminar, «Tanca 9xADN» pide confirmación y detiene el programa de forma ordenada, sin terminal.
 
-Las tres puertas de entrada al mismo núcleo
+### Cuatro pestañas secundarias
 
-App web instalable (PWA)React 19 + TypeScriptService worker, funciona sin conexiónServidor diario (CLI)Lab de simulación
+Memoria compartida (.9x), reservas y actividad, carpetas y sincronización, y conectar asistentes (MCP): todo el detalle, sin recargar la vista principal.
 
-### Núcleo y casos de uso
+El panel de xen-node v0.2.4 está hoy en catalán; los nombres de sus botones se citan tal como aparecen.
 
-Go puro, sin red, disco ni reloj
+La arquitectura
 
-GoGo → WebAssemblyreglas versionadasdesempate con semilla (PCG)reproducción del registro
+## Por debajo, un organismo de brotes .9x
 
-### Memoria y copia
+La memoria de 9xADN vive en brotes `.9x`: piezas pequeñas con identidad propia que se pueden verificar y replicar entre tus propios dispositivos. Por eso tu memoria es local y tuya, y no depende de la nube de un solo proveedor de IA.
 
-En el servidor de 9xADN o, en la beta sin cuenta, en tu navegador
+### Núcleo hexagonal en Go
 
-IndexedDB (navegador)ficheros locales (servidor)WebCrypto AES-256-GCMcopia .9x.9x v2 por bloques
+El núcleo y los casos de uso están en Go, con la biblioteca estándar, y hablan con el resto solo a través de puertos: el servidor MCP, el panel, los archivos y el buzón de sincronización.
 
-### Fuentes
+### Cifrado de extremo a extremo
 
-Los repositorios que tú eliges
+Si sincronizas entre tus dispositivos, los brotes `.9x` se cifran para cada nodo destinatario con X25519 y se firman con Ed25519, y viajan por una carpeta que ya sincronices.
 
-GitHub, solo lecturabanco de Wikidata (laboratorio)grafo sintético de pruebasIA opcional y sustituible
+### Registro encadenado con SHA-256
 
-### Servidor de la prueba
+Cada entrada del registro enlaza con la anterior mediante su hash SHA-256, de modo que se puede comprobar que no se ha alterado ni truncado.
 
-Para el primer organismo real, durante la prueba de diciembre
+### Secretos fuera
 
-VPS en la UE (Estrasburgo)Ubuntu 26.04 LTSsystemd aisladosolo SSH con clavecortafuegos cerrado de entrada
+La memoria compartida rechaza secretos, tokens y claves, y los tokens de las reservas no viajan en la sincronización.
 
-Las piezas con borde discontinuo están en construcción o previstas. Desde el 21/12, el primer organismo lee GitHub desde este servidor, solo en lectura. El servidor también publica la app, en app.9xadn.com.
+La visión de los organismos digitales y el laboratorio abierto continúan en la demo interactiva del panel de brotes y en Signals.
+[Demo interactiva del panel de brotes ](https://9xadn.com/beta/brots/)[El laboratorio, en Signals ](https://9xadn.com/es/signals/)
 
-Basado en el código y los documentos técnicos del repositorio de 9xADN (motor de exploración, arquitectura hexagonal, despliegue en el servidor y diseño de la app), en diciembre de 2026. Las cifras del Lab son de datos sintéticos y muestran capacidad técnica, no valor para las personas.
+Transparencia
+
+## Qué no hace 9xADN
+
+- **No es un antivirus ni un bloqueo del sistema operativo.** El control es cooperativo: solo gobierna lo que pasa por su servidor MCP. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
+
+- **«Atura tot» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan por MCP.
+
+- **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+
+- **No está firmado.** La v0.2.4 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
 
 ---
 Beta con cuenta: te aviso cuando abra https://9xadn.com/es/como-funciona/#llista · hola@9xadn.com

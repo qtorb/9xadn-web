@@ -12,18 +12,18 @@ Background, the open lab: 9xADN builds digital organisms that decide on their ow
 
 Thesis, not a claim yet: most of today's agents depend on a model or a platform for their judgement and decisions, even when some, such as Letta's, keep their memory when the model is swapped; an organism keeps its identity, memory, judgement and agenda outside the model. Two layers: the organism is the product and it is yours; 9xADN is the open lab, and what we learn from all organisms belongs to everyone (published on Signals).
 
-What is real today, 23 Dec 2026 (see the status page, the source of truth, dated): a core that decides with explainable, versioned rules and no AI model, a replayable activity log, the first organism running every day since 21 Dec on our EU server, read-only, and an open beta in the browser since 23 Dec at https://9xadn.com/beta/ (one public GitHub repository, no account; the log stays in the visitor's browser and it does not work on its own every day). The app at app.9xadn.com is only for the founder's account. Dated plan (planned, not done): the beta with an account, in progress and not open yet, no date (50 places, up to 3 public GitHub repositories, the organism lives on our server and we can read it); 30 Dec to 12 Jan, a 14-day blind validation. No date: the result of the model proof on Signals. Postponed, no date: the migration proof. No external security audit yet.
+What is real today, 25 Dec 2026 (see the status pages, the source of truth, dated): xen-node v0.2.4 is published for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with SHA-256 sums, as a test version without code signing. It includes the visual Hub panel (Option B) showing the connected assistants around the local node, 7 MCP tools (9x_estat, 9x_memoria_llegeix, 9x_memoria_desa, 9x_intent_reclama, 9x_intent_allibera, 9x_accio_proposa, 9x_accio_estat), shared .9x memory, intent leases, the approval gate, the “Atura tot” pause and a clean shutdown (“Tanca 9xADN”); the panel interface is in Catalan. The interactive sprout panel demo is at https://9xadn.com/beta/brots/. Next: validation on real Windows and macOS computers with two MCP clients, validation sessions with 5 people, and a visual guide to the SmartScreen and Gatekeeper warnings. Deliberately paused until recurring usage is proven: the remote relay (server-beta) for approving from a phone away from home, and paid code signing.
 
 Every page has a Markdown twin at the same URL plus `index.md`.
 
 ## Start here
 
 - [9xADN home](https://9xadn.com/en/index.md): shared memory and local control for your AI assistants, the three pillars, cooperative MCP governance, limits and FAQ
-- [Download xen-node v0.2.4](https://9xadn.com/xen-node/): Windows, macOS and Linux downloads, SHA-256 sums and install steps
+- [Download xen-node v0.2.4](https://9xadn.com/xen-node/) (Catalan): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/) and [English](https://9xadn.com/en/xen-node/)
 - [Interactive sprout panel demo](https://9xadn.com/beta/brots/): the .9x organism lab, in the browser
-- [How an organism works inside](https://9xadn.com/en/how-it-works/index.md): hexagonal architecture, daily cycle in seven steps, why you can trust it, the stack
+- [How xen-node v0.2.4 works](https://9xadn.com/en/how-it-works/index.md): the visual Hub, three steps (connect, share, decide), the Hub panel with approval and pause, the .9x sprout architecture underneath (hexagonal Go core, X25519/Ed25519, SHA-256 chain) and the limits
 - [Signals](https://9xadn.com/en/signals/index.md): what we see in research and in our own lab about artificial life, and what changes at 9xADN, dated and sourced; data at https://9xadn.com/dades/signals.json (CC BY 4.0)
-- [What is real today](https://9xadn.com/en/status/index.md): done, in progress and planned, dated
+- [What is real today](https://9xadn.com/en/status/index.md): shipped today, next and deliberately paused, dated
 
 ## Other languages
 
