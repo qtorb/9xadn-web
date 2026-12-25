@@ -5,15 +5,15 @@ Updated: 2026-12-25
 
 Cambia de IA, no de criterio.
 
-Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.02.7** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.02.8** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
 
-[Descarga 9xADN v0.02.7](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.02.8](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
 
 Actualizado el 25/12/2026
 
-## Publicado hoy 16
+## Publicado hoy 19
 
-- **9xADN v0.02.7 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
+- **9xADN v0.02.8 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
 - **Panel visual**El panel muestra los asistentes conectados alrededor de 9xADN en tu ordenador; cuando hay una acción pendiente, la tarjeta de decisión aparece por encima del diagrama de tus asistentes.
 - **7 herramientas MCP**Estado, memoria compartida (leer y guardar), reservas (reclamar y liberar) y acciones (proponer y consultar su estado).
 - **Memoria compartida .9x**Lo que guarda un asistente, otro lo puede leer. Cada entrada registra qué asistente la escribió.
@@ -23,16 +23,19 @@ Actualizado el 25/12/2026
 - **Memoria editable + «Solo lectura»**Desde el panel puedes leer, crear, editar y borrar las notas de la memoria compartida .9x, y marcar criterios como «Solo lectura»: los asistentes pueden leerlos, pero no sobrescribirlos.
 - **Conexión MCP en 1 clic**Conecta Claude Desktop o Grok Build desde el panel, sin editar JSON. Antes guarda una copia de seguridad con fecha (.9xadn.bak) de la configuración y conserva los demás servidores.
 - **Panel en CA · ES · EN**El panel de 9xADN se puede usar en catalán, español e inglés con el selector de idioma de la barra superior.
-- **Novedades de la v0.02.7 · Onboarding guiado en 4 pasos**El primer uso guía por la memoria compartida: conectar el primer asistente, reiniciarlo, crear la primera nota compartida y comprobar que se puede leer.
-- **Novedades de la v0.02.7 · Estados de conexión honestos y «Desconectar»**El panel distingue «No configurado», «Configurado · pendiente de comprobación» y «Conexión verificada», según la actividad MCP real. «Desconectar» quita solo la entrada de 9xADN de la configuración del asistente, con copia de seguridad.
-- **Novedades de la v0.02.7 · Cuaderno de memoria con notas protegidas**La memoria se presenta como un cuaderno de notas del día a día, con «Título de la nota». Puedes marcar una nota con «Impide que los asistentes modifiquen esta nota», y queda con la insignia «Protegida contra cambios de las IA».
-- **Novedades de la v0.02.7 · Contraste WCAG 2.2 AA**Botones principales y enlaces con contraste suficiente para AA, y controles de al menos 44 px.
-- **Novedades de la v0.02.7 · Registro de actividad MCP reforzado**El registro local que permite distinguir una conexión verificada solo guarda clientes conocidos (Claude, Grok Build o desconocido) y herramientas conocidas, sin nombres de agente arbitrarios.
+- **Novedades de la v0.02.8 · Onboarding guiado en 4 pasos**El primer uso guía por la memoria compartida: conectar el primer asistente, reiniciarlo, crear la primera nota compartida y comprobar que se puede leer.
+- **Novedades de la v0.02.8 · Estados de conexión honestos y «Desconectar»**El panel distingue «No configurado», «Configurado · pendiente de comprobación» y «Conexión verificada», según la actividad MCP real. «Desconectar» quita solo la entrada de 9xADN de la configuración del asistente, con copia de seguridad.
+- **Novedades de la v0.02.8 · Cuaderno de memoria con notas protegidas**La memoria se presenta como un cuaderno de notas del día a día, con «Título de la nota». Puedes marcar una nota con «Impide que los asistentes modifiquen esta nota», y queda con la insignia «Protegida contra cambios de las IA».
+- **Novedades de la v0.02.8 · Contraste WCAG 2.2 AA**Botones principales y enlaces con contraste suficiente para AA, y controles de al menos 44 px.
+- **Novedades de la v0.02.8 · Registro de actividad MCP reforzado**El registro local que permite distinguir una conexión verificada solo guarda clientes conocidos (Claude, Grok Build o desconocido) y herramientas conocidas, sin nombres de agente arbitrarios.
+- **Novedades de la v0.02.8 · Criterios con excepción**«Nuevo criterio» en la memoria compartida guarda un proyecto, la regla y, si hace falta, una excepción. Queda como una nota normal en un formato legible, y Claude Desktop y Grok Build leen la regla y la excepción juntas. Las notas existentes y «Solo lectura» siguen funcionando.
+- **Novedades de la v0.02.8 · Copiar resumen en Markdown**Un clic copia los criterios y las notas elegidos en Markdown, sin fechas, rutas ni identificadores internos, para pegarlos en ChatGPT web o Gemini web o enviarlos a un colaborador.
+- **Novedades de la v0.02.8 · Contadores de uso estrictamente locales**La tarjeta discreta «Uso local» cuenta días activos, sesiones, lecturas de la memoria en un día posterior, asistentes verificados, notas y criterios guardados y resúmenes copiados. Solo se guardan en tu ordenador, no se envían a ningún sitio y se reinician en un clic.
 - **Demo interactiva en la portada**Tres escenas con datos de ejemplo, en el navegador, sin instalar nada.
 
 ## Siguiente 3
 
-- **Validación en ordenadores reales**Probar la v0.02.7 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
+- **Validación en ordenadores reales**Probar la v0.02.8 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
 - **Validación con 5 personas**Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 - **Guía visual de los avisos**Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
@@ -63,4 +66,4 @@ Actualizado el 25/12/2026
 - Que el panel se entiendaQuién trabaja, quién espera permiso y qué comparten, de un vistazo.
 - Que haya uso recurrenteAntes de añadir funciones nuevas o pagar la firma de código.
 
-[Cómo funciona 9xADN v0.02.7](https://9xadn.com/es/como-funciona/)
+[Cómo funciona 9xADN v0.02.8](https://9xadn.com/es/como-funciona/)

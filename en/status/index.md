@@ -5,15 +5,15 @@ Updated: 2026-12-25
 
 Change your AI, not your mind.
 
-We’d rather say it plainly. Today you can download **9xADN v0.02.7** for Windows, macOS and Linux: the local shared `.9x` memory and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.02.8** for Windows, macOS and Linux: the local shared `.9x` memory and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
-[Download 9xADN v0.02.7](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.02.8](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-25
 
-## Shipped today 16
+## Shipped today 19
 
-- **9xADN v0.02.7 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
+- **9xADN v0.02.8 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
 - **Visual panel**The panel shows the connected assistants around 9xADN on your computer; when an action is pending, the decision card appears above the diagram of your assistants.
 - **7 MCP tools**Status, shared memory (read and save), reservations (claim and release) and actions (propose and check status).
 - **Shared .9x memory**What one assistant saves, another can read. Each entry records which assistant wrote it.
@@ -23,16 +23,19 @@ Updated on 2026-12-25
 - **Editable memory + “Read-only”**From the panel you can read, create, edit and delete the notes in the shared .9x memory, and mark notes as “Read-only”: assistants can read them, but not overwrite them.
 - **1-click MCP setup**Connect Claude Desktop or Grok Build from the panel, without editing JSON. It first saves a dated backup (.9xadn.bak) of the configuration and keeps your other servers.
 - **Panel in CA · ES · EN**The 9xADN panel can be used in Catalan, Spanish and English with the language selector in the top bar.
-- **New in v0.02.7 · 4-step guided onboarding**The first run walks you through shared memory: connect your first assistant, restart it, create your first shared note and check that it can be read.
-- **New in v0.02.7 · Honest connection states and “Disconnect”**The panel tells apart “Not configured”, “Set up · awaiting verification” and “Connection verified”, based on real MCP activity. “Disconnect” removes only the 9xADN entry from the assistant’s configuration, keeping a backup.
-- **New in v0.02.7 · Memory notebook with protected notes**Memory is presented as a day-to-day notebook, with “Note title”. You can mark a note with “Prevent assistants from changing this note”, and it gets the “Protected from AI edits” badge.
-- **New in v0.02.7 · WCAG 2.2 AA contrast**Primary buttons and links with enough contrast for AA, and controls at least 44 px tall.
-- **New in v0.02.7 · Hardened MCP activity log**The local log used to tell when a connection is verified only stores known clients (Claude, Grok Build or unknown) and known tools, with no arbitrary agent names.
+- **New in v0.02.8 · 4-step guided onboarding**The first run walks you through shared memory: connect your first assistant, restart it, create your first shared note and check that it can be read.
+- **New in v0.02.8 · Honest connection states and “Disconnect”**The panel tells apart “Not configured”, “Set up · awaiting verification” and “Connection verified”, based on real MCP activity. “Disconnect” removes only the 9xADN entry from the assistant’s configuration, keeping a backup.
+- **New in v0.02.8 · Memory notebook with protected notes**Memory is presented as a day-to-day notebook, with “Note title”. You can mark a note with “Prevent assistants from changing this note”, and it gets the “Protected from AI edits” badge.
+- **New in v0.02.8 · WCAG 2.2 AA contrast**Primary buttons and links with enough contrast for AA, and controls at least 44 px tall.
+- **New in v0.02.8 · Hardened MCP activity log**The local log used to tell when a connection is verified only stores known clients (Claude, Grok Build or unknown) and known tools, with no arbitrary agent names.
+- **New in v0.02.8 · Structured rules with exceptions**“New rule” in the shared memory saves a project, the rule and, if needed, an exception. It is stored as a normal note in a readable format, so Claude Desktop and Grok Build read the rule and its exception together. Existing notes and “Read-only” keep working.
+- **New in v0.02.8 · Copy Markdown summary**One click copies the selected rules and notes as Markdown, without dates, paths or internal identifiers, to paste into ChatGPT web, Gemini web or send to a collaborator.
+- **New in v0.02.8 · Strictly local usage counters**A discreet “Local usage” card counts active days, sessions, memory reads on a later day, verified assistants, saved notes and rules, and copied summaries. Stored only on your computer, never sent anywhere, and reset in one click.
 - **Interactive demo on the home page**Three scenes with example data, in the browser, without installing anything.
 
 ## Next 3
 
-- **Validation on real computers**Test v0.02.7 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
+- **Validation on real computers**Test v0.02.8 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 - **Validation with 5 people**Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 - **Visual guide to the warnings**Real screenshots of the SmartScreen (Windows) and Gatekeeper (macOS) warnings, to add a mini-guide to the download.
 
@@ -63,4 +66,4 @@ Updated on 2026-12-25
 - That the panel is understoodWho is working, who is waiting for permission and what they share, at a glance.
 - That there is recurring usageBefore adding new features or paying for code signing.
 
-[How 9xADN v0.02.7 works](https://9xadn.com/en/how-it-works/)
+[How 9xADN v0.02.8 works](https://9xadn.com/en/how-it-works/)
