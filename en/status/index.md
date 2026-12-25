@@ -5,15 +5,15 @@ Updated: 2026-12-25
 
 Change your AI, not your mind.
 
-We’d rather say it plainly. Today you can download **9xADN v0.02.8** for Windows, macOS and Linux: the local shared `.9x` memory and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.02.9** for Windows, macOS and Linux: the local shared `.9x` memory and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
-[Download 9xADN v0.02.8](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.02.9](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-25
 
-## Shipped today 19
+## Shipped today 22
 
-- **9xADN v0.02.8 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
+- **9xADN v0.02.9 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
 - **v0.2.4 · Visual panel**The panel shows the connected assistants around 9xADN on your computer; when an action is pending, the decision card appears above the diagram of your assistants.
 - **v0.2.0 · 7 MCP tools**Status, shared memory (read and save), reservations (claim and release) and actions (propose and check status).
 - **v0.2.0 · Shared .9x memory**What one assistant saves, another can read. Each entry records which assistant wrote it.
@@ -31,11 +31,14 @@ Updated on 2026-12-25
 - **v0.02.8 · Structured rules with exceptions**“New rule” in the shared memory saves a project, the rule and, if needed, an exception. It is stored as a normal note in a readable format, so Claude Desktop and Grok Build read the rule and its exception together. Existing notes and “Read-only” keep working.
 - **v0.02.8 · Copy Markdown summary**One click copies the selected rules and notes as Markdown, without dates, paths or internal identifiers, to paste into ChatGPT web, Gemini web or send to a collaborator.
 - **v0.02.8 · Strictly local usage counters**A discreet “Local usage” card counts active days, sessions, memory reads on a later day, verified assistants, saved notes and rules, and copied summaries. Stored only on your computer, never sent anywhere, and reset in one click.
+- **v0.02.9 · Project boundary filter**9x_memoria_llegeix accepts an optional “projecte” filter, so an assistant can read only the notes and rules of one project; without it, it returns every entry as before. The panel adds a project filter bar above the shared memory. The filter is voluntary, not an access control.
+- **v0.02.9 · “Reconsider if…” when rejecting**When you reject a proposal, you can add an optional one-line condition. Rejections are saved locally and listed in “Rejected & reconsider conditions”, and you can delete them.
+- **v0.02.9 · “Why did this happen again?” local diagnostic**A deterministic check that runs only on your computer, with no external model and no network, compares your saved notes and rules with an assistant’s last memory read and gives one of five results with a next step.
 - **Website · Interactive demo on the home page**Three scenes with example data, in the browser, without installing anything.
 
 ## Next 3
 
-- **Validation on real computers**Test v0.02.8 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
+- **Validation on real computers**Test v0.02.9 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 - **Validation with 5 people**Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 - **Visual guide to the warnings**Real screenshots of the SmartScreen (Windows) and Gatekeeper (macOS) warnings, to add a mini-guide to the download.
 
@@ -66,4 +69,4 @@ Updated on 2026-12-25
 - That the panel is understoodWho is working, who is waiting for permission and what they share, at a glance.
 - That there is recurring usageBefore adding new features or paying for code signing.
 
-[How 9xADN v0.02.8 works](https://9xadn.com/en/how-it-works/)
+[How 9xADN v0.02.9 works](https://9xadn.com/en/how-it-works/)

@@ -9,7 +9,7 @@ Si treballes amb més d’una IA, aquest és el cas de cada dia. Acordes amb Cla
 
 Memòria compartida i aprovacions per als teus assistents d’IA, al teu ordinador.
 
-[Descarrega 9xADN v0.02.8](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN v0.02.9](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 D’un cop d’ull
 
@@ -117,7 +117,7 @@ Transparència
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-- **No està signat.** La v0.02.8 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No està signat.** La v0.02.9 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 L’arquitectura
 
