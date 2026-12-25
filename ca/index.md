@@ -5,14 +5,14 @@ Updated: 2026-12-24
 
 Deses al teu ordinador les decisions, els criteris i el context dels teus projectes perquè Claude Desktop, Cursor i altres assistents compatibles amb MCP els puguin consultar. Les accions que et proposen a través de 9xADN, les revises tu.
 
-**Què és 9xADN?** 9xADN és un programa local, **xen-node**, per a Windows, macOS i Linux. Dona als teus assistents d’IA (Claude Desktop, Cursor i altres clients MCP) una memòria compartida al teu ordinador i un panell on aproves o rebutges les accions que et proposen a través seu. Versió de proves v0.2.5.
+**Què és 9xADN?** 9xADN és un programa local, **xen-node**, per a Windows, macOS i Linux. Dona als teus assistents d’IA (Claude Desktop, Cursor i altres clients MCP) una memòria compartida al teu ordinador i un panell on aproves o rebutges les accions que et proposen a través seu. Versió de proves v0.2.6.
 [Descarrega xen-node](https://9xadn.com/xen-node/) · [Prova com funciona aquí](https://9xadn.com/ca/#demo-hub)
 
 Configuració automàtica per a Claude Desktop i Cursor · Sense compte obligatori · Sense telemetria
 
-Nou · xen-node v0.2.5 · versió de proves[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.deb)
+Nou · xen-node v0.2.6 · versió de proves[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb)
 
-Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/xen-node/) i comprovar la suma SHA-256.
+Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/xen-node/) i comprovar la suma SHA-256.
 
 En poques paraules
 
@@ -74,11 +74,11 @@ La visió dels organismes digitals i el laboratori obert continuen a la demo int
 
 Nou · versió de proves
 
-## Descarrega xen-node v0.2.5
+## Descarrega xen-node v0.2.6
 
-El programa local de 9xADN per a Windows, macOS i Linux. Versió de proves, sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada.[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.deb)
+El programa local de 9xADN per a Windows, macOS i Linux. Versió de proves, sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada.[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb)
 
-Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/xen-node/) i comprovar la suma SHA-256.
+Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/xen-node/) i comprovar la suma SHA-256.
 
 ## L’últim senyal
 
@@ -109,7 +109,7 @@ Preguntes freqüents
 
 ### Què és 9xADN?
 
-9xADN és la memòria local compartida i el panell de control per als teus assistents d’IA. Funciona al teu ordinador amb xen-node, disponible per a Windows, macOS i Linux en versió de proves v0.2.5.
+9xADN és la memòria local compartida i el panell de control per als teus assistents d’IA. Funciona al teu ordinador amb xen-node, disponible per a Windows, macOS i Linux en versió de proves v0.2.6.
 
 ### Com funciona el govern cooperatiu MCP?
 

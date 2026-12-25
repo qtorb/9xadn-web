@@ -3,14 +3,14 @@ Updated: 2026-12-25
 
 # Qué es real hoy y qué viene
 
-Preferimos decirlo claro. Hoy puedes descargar **xen-node v0.2.5** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel Hub donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen vía MCP. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
-[Descargar xen-node v0.2.5 ](https://9xadn.com/es/xen-node/)[Cómo funciona](https://9xadn.com/es/como-funciona/)
+Preferimos decirlo claro. Hoy puedes descargar **xen-node v0.2.6** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel Hub donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen vía MCP. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+[Descargar xen-node v0.2.6 ](https://9xadn.com/es/xen-node/)[Cómo funciona](https://9xadn.com/es/como-funciona/)
 
 Actualizado el 25/12/2026
 
 ## Publicado hoy 11
 
-- **xen-node v0.2.5 para Windows, macOS y Linux** — Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
+- **xen-node v0.2.6 para Windows, macOS y Linux** — Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
 
 - **Panel Hub visual** — El panel muestra los asistentes conectados alrededor de tu nodo local, con las propuestas pendientes debajo.
 
@@ -34,7 +34,7 @@ Actualizado el 25/12/2026
 
 ## Siguiente 3
 
-- **Validación en ordenadores reales** — Probar la v0.2.5 en Windows y macOS reales, con dos clientes MCP (Claude Desktop y Cursor) en un caso real de memoria compartida y aprobación.
+- **Validación en ordenadores reales** — Probar la v0.2.6 en Windows y macOS reales, con dos clientes MCP (Claude Desktop y Cursor) en un caso real de memoria compartida y aprobación.
 
 - **Validación con 5 personas** — Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 
@@ -75,7 +75,7 @@ Actualizado el 25/12/2026
 - Que el panel Hub se entienda — Quién trabaja, quién espera permiso y qué comparten, de un vistazo.
 
 - Que haya uso recurrente — Antes de añadir funciones nuevas o pagar la firma de código.
-[Cómo funciona xen-node v0.2.5 ](https://9xadn.com/es/como-funciona/)
+[Cómo funciona xen-node v0.2.6 ](https://9xadn.com/es/como-funciona/)
 
 ---
 Beta con cuenta: te aviso cuando abra https://9xadn.com/es/estado/#llista · hola@9xadn.com
