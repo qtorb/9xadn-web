@@ -110,3 +110,17 @@
 #descarrega{padding-top:clamp(24px,3vw,40px)}
 .x-hero h1{font-size:clamp(32px,3.8vw,48px);max-width:18em}
 .x-hero .tagline{font-size:clamp(22px,2.4vw,30px)}
+
+/* descàrrega a la primera pantalla d'ordinador (1280×800) */
+@media(min-width:761px){
+.x-hero{padding-top:20px;padding-bottom:12px}
+.x-hero .top{margin-bottom:10px}
+.x-hero .tagline{margin-top:8px}
+.x-hero .lead{margin-top:8px}
+.x-hero .descr{margin-top:6px}
+#descarrega{padding-top:14px}
+#descarrega .kick{margin-bottom:6px}
+#descarrega .x-dl{margin-top:12px;padding-top:20px;padding-bottom:20px;gap:8px}
+.x-dl .go{margin-top:8px}
+.x-dl .x-altres-sys{margin-top:2px}
+}
