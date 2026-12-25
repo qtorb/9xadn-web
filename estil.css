@@ -398,3 +398,104 @@ html:has(.nav){scroll-padding-top:80px}
 .hub-aha{position:absolute;width:0;height:0;border:6px solid transparent;z-index:1}
 @media(min-width:860px){.hub-aha{right:-2px;top:53.6%;border-width:6px 0 6px 11px;border-left-color:var(--haline);transform:translateY(-50%)}}
 @media(max-width:859px){.hub-aha{left:calc(320 / 360 * 100%);bottom:-1px;border-width:11px 6px 0 6px;border-top-color:var(--haline);transform:translateX(-50%)}}
+
+/* UX auditoria: contrast WCAG 2.2 AA i demo interactiva del Hub */
+:root{--tqx:light-dark(#067069,#4fd8cf);--btn:#0f766e;--btn-h:#0b5d57}
+.big,.steps li::before{color:var(--tqx)}
+.hcompat{margin-top:18px;font-size:15px;font-weight:600;line-height:1.5;max-width:52em}
+.stl{min-height:44px}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#demo-hub{scroll-margin-top:16px}
+
+/* etiquetes del diagrama: mai per sota de 13px */
+.hub-lbl,.hub-tag,.hub-n{font-size:13px}
+@media(max-width:420px){.hub-lbl{font-size:13px;padding:2px 7px}}
+.hub-b{min-height:44px;cursor:pointer;font-family:inherit}
+.hub-b.ok{background:#0f766e;border-color:#0f766e;color:#fff}
+.hub-b.ok:hover{background:#0b5d57;border-color:#0b5d57}
+.hub-b.rej:hover{background:light-dark(#fef2f2,#2a1414)}
+.hub-b.pau:hover{background:var(--fog)}
+.hub-b:focus-visible,.dh-tab:focus-visible,.dh-next:focus-visible,.dh-again:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+
+/* demo interactiva */
+.dh-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.dh-js .dh-tabs{display:flex}
+.dh-tab{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:8px 18px 8px 10px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15.5px/1.25 "Inter Tight",system-ui,sans-serif;cursor:pointer;text-align:left}
+.dh-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--fog);font-weight:700;font-size:14px;flex:none}
+.dh-tab[aria-selected=true]{background:#0f766e;border-color:#0f766e;color:#fff}
+.dh-tab[aria-selected=true]:hover{background:#0b5d57}
+.dh-tab[aria-selected=true] .dh-num{background:#fff;color:#0f766e}
+.dh-tab:not([aria-selected=true]):hover{background:var(--fog)}
+.dh .hub{margin-top:16px}
+.hub-sim{justify-self:end;font-size:13px;font-weight:600;color:var(--hsoft);text-align:right}
+.hub-tb:has(.hub-sim){grid-template-columns:60px auto 1fr}
+@media(max-width:700px){.hub-tb:has(.hub-sim){grid-template-columns:auto 1fr;height:auto;min-height:36px;padding-block:6px;gap:4px 12px}.hub-tb .hub-tt{display:none}.hub-sim{text-align:right}}
+
+/* sense JS: es mostren les 3 escenes seguides i no hi ha botons que no funcionin */
+.dh-scene,.dh-res,.dh-e{display:block}
+.dh-e{display:inline}
+.dh-scene+.dh-scene{margin-top:22px;padding-top:18px;border-top:1px solid var(--hl)}
+.dh-next,.dh-again{display:none}
+.dh-tabs{display:none}
+.dh-js .dh-tabs{display:flex}
+.dh-js .dh-next,.dh-js .dh-again{display:inline-flex}
+.dh-js .dh-scene,.dh-js .dh-res,.dh-js .dh-e{display:none}
+.dh-js .hub-win[data-escena="1"] .s1,.dh-js .hub-win[data-escena="2"] .s2,.dh-js .hub-win[data-escena="3"] .s3{display:inline}
+.dh-js .hub-win[data-escena="1"] .dh-s1,.dh-js .hub-win[data-escena="2"] .dh-s2,.dh-js .hub-win[data-escena="3"] .dh-s3{display:block}
+.dh-js .hub-win[data-escena="3"][data-decisio] .c-cu .s3,.dh-js .hub-win[data-escena="3"][data-decisio] .hub-pend .s3{display:none}
+.dh-js .hub-win[data-decisio="aprovat"] .d-ok,.dh-js .hub-win[data-decisio="rebutjat"] .d-no,.dh-js .hub-win[data-decisio="pausat"] .d-pau{display:inline}
+.dh-js .hub-win[data-escena="3"][data-decisio] .dh-ask{display:none}
+.dh-js .hub-win[data-decisio="aprovat"] .r-ok,.dh-js .hub-win[data-decisio="rebutjat"] .r-no,.dh-js .hub-win[data-decisio="pausat"] .r-pau{display:block}
+.dh-js .dh-scene+.dh-scene{margin-top:0;padding-top:0;border-top:0}
+
+.dh-st{font-size:14px;font-weight:700;color:var(--tqx);margin-bottom:10px}
+.dh-note{border:1px solid light-dark(#b9ebe7,#1f6f69);background:var(--htealbg);border-radius:14px;padding:12px 16px}
+.dh-nk{font-size:13px;font-weight:700;color:var(--hteal)}
+.dh-nq{margin-top:4px;font-size:16.5px;font-weight:600;line-height:1.35}
+.dh-nb{margin-top:4px;font-size:13.5px;color:var(--hsoft)}
+.dh-sp{margin-top:10px;font-size:15.5px;line-height:1.5;color:var(--hsoft);max-width:60em}
+.dh-next,.dh-again{align-items:center;gap:8px;min-height:44px;margin-top:14px;padding:0 20px;border-radius:999px;border:0;background:#0f766e;color:#fff;font:700 15.5px/1.2 "Inter Tight",system-ui,sans-serif;cursor:pointer}
+.dh-next:hover,.dh-again:hover{background:#0b5d57}
+.dh-again{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.dh-again:hover{background:var(--fog)}
+.dh-res{border-radius:14px;padding:14px 16px;border:1.5px solid var(--hl);margin-top:12px}
+.dh-res:focus{outline:none}
+.dh-res:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.dh-res p{font-size:15.5px;line-height:1.5;margin-top:6px;color:var(--hsoft)}
+.dh-rt{font-size:18px!important;font-weight:700;color:var(--ink)!important;margin-top:0!important}
+.dh-res.r-ok{border-color:#0f766e;background:var(--htealbg)}
+.dh-res.r-no{border-color:light-dark(#fca5a5,#7f1d1d);background:light-dark(#fef2f2,#2a1414)}
+.dh-res.r-pau{border-color:var(--hamberln);background:var(--hamberbg)}
+.dh-honest{margin-top:14px;font-size:13.5px;line-height:1.5;color:var(--hsoft);max-width:64em}
+.dh-noscript{margin-top:16px;font-size:15.5px}
+.dh-noscript ol{margin:8px 0 0;padding-left:1.3em;display:grid;gap:6px}
+
+/* ressaltat de les línies segons l'escena */
+.dh-js .hub-win .hub-lines path.tl,.dh-js .hub-win .hub-lines path.al{transition:opacity .25s,stroke-width .25s}
+.dh-js .hub-win[data-escena="1"] path.p-cu,.dh-js .hub-win[data-escena="1"] path.p-ask,.dh-js .hub-win[data-escena="2"] path.p-ask{opacity:.22}
+.dh-js .hub-win[data-escena="1"] path.p-cl,.dh-js .hub-win[data-escena="2"] path.p-cu{stroke-width:3.6}
+.dh-js .hub-win[data-escena="3"] path.p-ask{stroke-width:3.2}
+.dh-js .hub-win[data-escena="1"] .c-cl,.dh-js .hub-win[data-escena="2"] .c-cu{border-color:#0f766e;box-shadow:0 0 0 3px var(--htealbg),0 8px 18px -10px rgba(17,24,39,.18)}
+.dh-js .hub-win[data-escena="3"]:not([data-decisio]) .c-cu,.dh-js .hub-win[data-decisio="pausat"] .c-cu{border-color:var(--hamberln);box-shadow:0 0 0 3px var(--hamberbg),0 8px 18px -10px rgba(17,24,39,.18)}
+.dh-js .hub-win[data-decisio] path.p-ask{opacity:.35}
+.dh-js .hub-win[data-decisio="pausat"] .hub-stage{filter:grayscale(.7)}
+.dh-js .hub-win .hub-pend{background:var(--htealbg);border-color:light-dark(#b9ebe7,#1f6f69);color:var(--hteal)}
+.dh-js .hub-win .hub-pend i{background:#0f766e}
+.dh-js .hub-win[data-escena="3"]:not([data-decisio]) .hub-pend,.dh-js .hub-win[data-decisio="pausat"] .hub-pend{background:var(--hamberbg);border-color:var(--hamberln);color:var(--hamber)}
+.dh-js .hub-win[data-escena="3"]:not([data-decisio]) .hub-pend i,.dh-js .hub-win[data-decisio="pausat"] .hub-pend i{background:var(--haline)}
+.dh-js .hub-win[data-decisio="rebutjat"] .hub-pend{background:light-dark(#fef2f2,#2a1414);border-color:light-dark(#fca5a5,#7f1d1d);color:light-dark(#b91c1c,#fca5a5)}
+.dh-js .hub-win[data-decisio="rebutjat"] .hub-pend i{background:light-dark(#b91c1c,#fca5a5)}
+
+
+/* mides mínimes de text */
+.hub-av{font-size:13px}
+.hub-meta .hub-av{font-size:13px;width:26px;height:26px}
+.x-suma{font-size:15px}
+.x-suma code{font-size:13.5px}
+.x-codi pre{font-size:14.5px}
+.x-codi pre code{font-size:14px}
+@media(max-width:520px){.x-codi pre,.x-codi pre code{font-size:13.5px}}
+
+/* mòbil: la targeta de proposta no ha de deixar un buit de 320px */
+@media(max-width:859px){.hub-card-dec .hub-db{flex:1 1 auto}}

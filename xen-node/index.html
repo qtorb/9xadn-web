@@ -16,9 +16,9 @@
 <meta name="theme-color" content="#00a39a" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website"><meta property="og:site_name" content="9xADN"><meta property="og:title" content="xen-node v0.2.5 · Memòria compartida i control local per als teus assistents d’IA · 9xADN"><meta property="og:description" content="Descarrega xen-node v0.2.5 (Windows, macOS i Linux): memòria local compartida i panell de control MCP per als teus assistents d’IA. Sense núvol ni telemetria."><meta property="og:url" content="https://9xadn.com/xen-node/"><meta property="og:image" content="https://9xadn.com/og/ca.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="xen-node v0.2.5 · Memòria compartida i control local per als teus assistents d’IA · 9xADN"><meta name="twitter:description" content="Descarrega xen-node v0.2.5 (Windows, macOS i Linux): memòria local compartida i panell de control MCP per als teus assistents d’IA. Sense núvol ni telemetria."><meta name="twitter:image" content="https://9xadn.com/og/ca.png">
-<link rel="stylesheet" href="/estil.css?v=hub1">
-<link rel="stylesheet" href="xen-node.css?v=5">
-<script src="xen-node.js?v=9" defer></script>
+<link rel="stylesheet" href="/estil.css?v=ux2">
+<link rel="stylesheet" href="xen-node.css?v=6">
+<script src="xen-node.js?v=10" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://9xadn.com/xen-node/#xen-node","name":"9xADN (xen-node)","softwareVersion":"0.2.5","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","inLanguage":"ca","description":"xen-node és el programa local de 9xADN: memòria compartida en fitxers .9x i servidor MCP local perquè els assistents d’IA proposin accions que l’usuari aprova o rebutja al panell. Sense núvol obligatori ni telemetria.","url":"https://9xadn.com/xen-node/","downloadUrl":"https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.2.5","dateModified":"2026-12-24","author":{"@type":"Person","name":"Albert Garcia Pujadas","url":"https://www.qtorb.com/"},"publisher":{"@type":"Organization","name":"9xADN","url":"https://9xadn.com/"}},{"@type":"FAQPage","@id":"https://9xadn.com/xen-node/#faq","inLanguage":"ca","mainEntity":[{"@type":"Question","name":"Què és xen-node?","acceptedAnswer":{"@type":"Answer","text":"xen-node és el programa local de 9xADN per a Windows, macOS i Linux. Dona als teus assistents d’IA una memòria compartida al teu ordinador i un panell on aproves o rebutges les accions que et proposen a través del seu servidor MCP local. La versió actual és la v0.2.5, una versió de proves."}},{"@type":"Question","name":"Com funciona el govern cooperatiu MCP?","acceptedAnswer":{"@type":"Answer","text":"Els assistents es connecten al servidor MCP local de 9xADN. Hi poden llegir i desar la memòria compartida, reservar un recurs perquè dos no hi treballin alhora i proposar accions. Les accions proposades esperen que les aprovis o les rebutgis al panell; l’assistent mai no les aprova."}},{"@type":"Question","name":"9xADN impedeix que una IA toqui els meus fitxers?","acceptedAnswer":{"@type":"Answer","text":"No del tot. 9xADN governa el que passa pel seu servidor MCP, de manera cooperativa. No és un antivirus ni un bloqueig del sistema operatiu: si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura."}},{"@type":"Question","name":"Què fa el botó «Atura tot»?","acceptedAnswer":{"@type":"Answer","text":"Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves de recursos i les propostes d’acció que li arriben pel MCP. No tanca els teus assistents."}},{"@type":"Question","name":"Les meves dades surten del meu ordinador?","acceptedAnswer":{"@type":"Answer","text":"9xADN no té cap núvol obligatori ni telemetria, i la memòria .9x viu al teu ordinador. Si sincronitzes entre els teus dispositius, els brots .9x viatgen xifrats d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre."}},{"@type":"Question","name":"Per què Windows o macOS m’avisen quan l’obro?","acceptedAnswer":{"@type":"Answer","text":"Perquè la v0.2.5 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS."}}]}]}</script>
 </head>
 <body>
@@ -97,6 +97,12 @@
 <p class="x-petit"><button type="button" class="x-mostra-dl" id="mostra-dl">Tot i així, vull veure les descàrregues per a ordinador</button></p>
 </div>
 
+<div class="x-pre" id="abans">
+<p class="x-pre-h"><b>Abans de descarregar</b></p>
+<p>La v0.2.5 encara no té signatura digital de codi. Per això, Windows i macOS mostren un avís d’editor no verificat la primera vegada que l’obris. T’ho expliquem abans perquè puguis decidir amb tota la informació. <a href="#avisos">Què veuràs i com obrir-lo →</a></p>
+<p class="x-pre-w"><a href="/ca/#llista">Prefereixes esperar la versió signada? Avisa’m</a></p>
+</div>
+
 <div class="x-dl" id="dl">
 <span class="k" id="dl-k">Per al teu ordinador</span>
 <h3 id="dl-nom">Windows</h3>
@@ -114,7 +120,12 @@
 </details>
 </div>
 
-<p class="x-nota">Versió de proves (v0.2.5), sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris. <a href="#avisos">Com passar l’avís →</a></p>
+<div class="x-seguent" id="seguent" role="status" hidden>
+<p>Quan acabi la descàrrega, obre aquest fitxer (<code id="seguent-fitxer">xen-node-windows-amd64.exe</code>). 9xADN obrirà el panell local al navegador (<code>127.0.0.1</code>) — funciona al teu ordinador.</p>
+</div>
+
+
+
 </div></section>
 
 <section class="band fog x-band" id="passos"><div class="wrap">
@@ -132,10 +143,21 @@
 </ol>
 </div></section>
 
+<section class="band x-band" id="permisos"><div class="wrap">
+<p class="kick">Permisos</p>
+<h2>Què controles amb 9xADN?</h2>
+<p class="sub">Què poden fer els assistents connectats a través de 9xADN, i què queda fora del seu control.</p>
+<div class="x-taula-w"><table class="x-taula">
+<thead><tr><th scope="col">Acció de l’assistent</th><th scope="col">Què passa</th></tr></thead>
+<tbody><tr><th scope="row">Consultar notes compartides</th><td>Els assistents connectats les poden consultar.</td></tr><tr><th scope="row">Desar una nota editable</th><td>Els assistents la poden crear o actualitzar via 9xADN.</td></tr><tr><th scope="row">Modificar una nota protegida</th><td>9xADN rebutja la modificació de l’assistent.</td></tr><tr><th scope="row">Presentar una proposta d’acció</th><td>Espera la teva aprovació.</td></tr><tr><th scope="row">Accedir directament a fitxers del disc</th><td>Queda fora del control de 9xADN.</td></tr></tbody>
+</table></div>
+</div></section>
+
+
 <section class="band x-band" id="avisos"><div class="wrap">
 <p class="kick">Si el teu ordinador t’avisa</p>
-<h2>És normal: encara no està signat</h2>
-<p class="sub">Com que és una versió de proves, Windows i macOS poden demanar-te confirmació; pots continuar així, sense escriure cap ordre. A Linux no cal cap avís:</p>
+<h2>Si Windows o macOS t’avisen en obrir-lo</h2>
+<p class="sub">La v0.2.5 és una versió de proves i encara no té signatura digital de codi. Per això Windows i macOS et demanen confirmació abans d’obrir un programa d’un editor que no poden verificar. Si decideixes continuar, pots fer-ho així, sense escriure cap ordre. A Linux no apareix cap avís:</p>
 <div class="x-avisos x-avisos3">
 <div class="x-avis-os" data-avis="windows">
 <h3>Windows</h3>
@@ -165,10 +187,9 @@
 </div>
 </div></section>
 
-<section class="band fog x-band" id="avancat"><div class="wrap">
-<details class="x-altres x-avancat"><summary>Per a usuaris avançats (terminal, SHA-256 i múltiples dispositius)</summary>
-
-<h3 class="x-h3">Tots els fitxers i sumes de verificació · v0.2.5</h3>
+<section class="band x-band" id="sha256"><div class="wrap">
+<details class="x-altres x-sha" id="sha-detalls"><summary>Comprova que el fitxer és l’original (SHA-256)</summary>
+<p class="x-nota">Una suma SHA-256 comprova la integritat del fitxer: que és exactament el que s’ha publicat i no s’ha alterat. No verifica la identitat de qui el publica.</p>
 <ul class="x-files">
 <li><span>Windows (amd64)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/xen-node-windows-amd64.exe">xen-node-windows-amd64.exe</a><span class="x-suma">SHA-256 <code>b830270fdfcec900325e9ff69f817f76ea793dfe2cce9beaebf6cde3831d0428</code></span></li>
 <li><span>macOS Apple Silicon · 9xADN.app (.zip)</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-apple-silicon.zip">9xADN-macos-apple-silicon.zip</a><span class="x-suma">SHA-256 <code>fa2ed34e57c2a18519d5c9677a0702b8db670d1f383f9fc2987243623ee9dc77</code></span></li>
@@ -181,6 +202,11 @@
 <li><span>Sumes de verificació</span><a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/SHA256SUMS.txt">SHA256SUMS.txt</a></li>
 </ul>
 <p class="x-nota">Per comprovar la descàrrega: a Windows, <code>Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256</code>; a macOS, <code>shasum -a 256 9xADN-macos-*.zip</code>; a Linux, <code>sha256sum -c SHA256SUMS.txt</code>. Ha de coincidir amb la suma de dalt.</p>
+</details>
+</div></section>
+
+<section class="band fog x-band" id="avancat"><div class="wrap">
+<details class="x-altres x-avancat"><summary>Per a usuaris avançats (terminal i múltiples dispositius)</summary>
 
 <h3 class="x-h3">Des de la terminal</h3>
 <p class="x-nota">Sense arguments, <code>xen-node</code> arrenca el mode aplicació: prepara la carpeta privada de l’usuari, obre el panell local a <code>127.0.0.1</code> i obre el navegador. Totes les ordres de la CLI continuen demanant <code>--casa</code> i <code>--bustia</code>.</p>

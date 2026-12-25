@@ -79,3 +79,25 @@
 
 /* proposta de valor: preguntes freqüents */
 .x-faq{background:transparent}
+
+/* UX auditoria: honestedat abans de descarregar, continuïtat i taula de permisos */
+.x-pas h3 .num{color:var(--tqx)}
+.x-pre{margin-top:24px;border-radius:22px;border:1.5px solid light-dark(#d9dce0,#2c3034);background:var(--bg);padding:18px 22px;display:grid;gap:8px;max-width:60em}
+.x-pre p{font-size:16px;line-height:1.5}
+.x-pre-h{font-size:17px!important}
+.x-pre a{font-weight:700;color:var(--tqx)}
+.x-pre-w a{display:inline-flex;align-items:center;min-height:44px}
+.x-pre + .x-dl{margin-top:16px}
+.x-seguent{margin-top:16px;border-radius:22px;background:var(--water);border-left:5px solid #0f766e;padding:18px 22px;max-width:60em}
+.x-seguent p{font-size:17px;line-height:1.5}
+.x-taula-w{margin-top:28px;overflow-x:auto}
+.x-taula{width:100%;border-collapse:collapse;max-width:60em;font-size:17px}
+.x-taula th,.x-taula td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid light-dark(#d9dce0,#2c3034);line-height:1.45}
+.x-taula thead th{font-size:14px;font-weight:700;color:var(--soft);border-bottom:2px solid var(--ink)}
+.x-taula tbody th{font-weight:700;width:42%}
+.x-taula tbody tr:last-child th,.x-taula tbody tr:last-child td{border-bottom:0}
+.x-taula tbody tr:last-child td{font-weight:600}
+@media(max-width:600px){.x-taula,.x-taula thead,.x-taula tbody,.x-taula tr,.x-taula th,.x-taula td{display:block}.x-taula thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.x-taula tr{padding:12px 0;border-bottom:1px solid light-dark(#d9dce0,#2c3034)}.x-taula tbody th,.x-taula td{border:0;padding:2px 0;width:auto}.x-taula td{color:var(--soft)}.x-taula tbody tr:last-child td{color:var(--ink)}}
+.x-sha{margin-top:0}
+.x-sha .x-nota:first-of-type{margin-top:4px}
+.x-copia{min-height:44px}
