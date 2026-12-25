@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # What’s real today and what’s next
 
 We’d rather say it plainly. Today you can download **xen-node v0.2.6** for Windows, macOS and Linux: the local shared `.9x` memory and the Hub panel where you approve, reject or pause what your AI assistants propose through MCP. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
-[Download xen-node v0.2.6 ](https://9xadn.com/en/xen-node/)[How it works](https://9xadn.com/en/how-it-works/)
+[Download xen-node v0.2.6 ](https://9xadn.com/xen-node/)[How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-25
 

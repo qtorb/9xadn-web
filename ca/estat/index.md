@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # Què és real avui i què ve
 
 Preferim dir-ho clar. Avui pots descarregar **xen-node v0.2.6** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell Hub on aproves, rebutges o pauses el que els teus assistents d’IA proposen via MCP. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
-[Descarrega xen-node v0.2.6 ](https://9xadn.com/xen-node/)[Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega xen-node v0.2.6 ](https://9xadn.com/ca/xen-node/)[Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 25/12/2026
 

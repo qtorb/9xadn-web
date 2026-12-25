@@ -19,7 +19,7 @@ Every page has a Markdown twin at the same URL plus `index.md`.
 ## Start here
 
 - [9xADN home](https://9xadn.com/en/index.md): shared memory and local control for your AI assistants, the three pillars, cooperative MCP governance, limits and FAQ
-- [Download xen-node v0.2.6](https://9xadn.com/xen-node/) (Catalan): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/) and [English](https://9xadn.com/en/xen-node/)
+- [Download xen-node v0.2.6](https://9xadn.com/xen-node/) (English, default): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/) and [Catalan](https://9xadn.com/ca/xen-node/)
 - [Interactive sprout panel demo](https://9xadn.com/beta/brots/): the .9x organism lab, in the browser
 - [How xen-node v0.2.6 works](https://9xadn.com/en/how-it-works/index.md): the visual Hub, three steps (connect, share, decide), the Hub panel with approval and pause, the .9x sprout architecture underneath (hexagonal Go core, X25519/Ed25519, SHA-256 chain) and the limits
 - [Signals](https://9xadn.com/en/signals/index.md): what we see in research and in our own lab about artificial life, and what changes at 9xADN, dated and sourced; data at https://9xadn.com/dades/signals.json (CC BY 4.0)

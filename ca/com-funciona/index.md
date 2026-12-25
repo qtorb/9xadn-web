@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # Com funciona 9xADN per dins
 
 Avui, 9xADN és **xen-node v0.2.6**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Cursor i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
-[Descarrega xen-node v0.2.6 ](https://9xadn.com/xen-node/)[Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega xen-node v0.2.6 ](https://9xadn.com/ca/xen-node/)[Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: rep peticions pels ports i aplica les regles.
 

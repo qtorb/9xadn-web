@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # How 9xADN works inside
 
 Today, 9xADN is **xen-node v0.2.6**: the local shared memory and control panel for your AI assistants. Assistants (Claude Desktop, Cursor and other MCP clients) connect to its local MCP server, share a memory stored in `.9x` sprouts on your computer, and propose actions to you. In the Hub panel you see who is doing what, and you are the one who approves, rejects or pauses.
-[Download xen-node v0.2.6 ](https://9xadn.com/en/xen-node/)[See the interactive demo](https://9xadn.com/en/#demo-hub)
+[Download xen-node v0.2.6 ](https://9xadn.com/xen-node/)[See the interactive demo](https://9xadn.com/en/#demo-hub)
 
 Hexagonal architecture (ports and adapters). The core doesn’t know where data comes from or where it’s stored: it receives requests through the ports and applies the rules.
 
