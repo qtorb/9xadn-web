@@ -5,15 +5,15 @@ Updated: 2026-12-25
 
 Canvia d’IA, no de criteri.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.02.9** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.02.10** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
-[Descarrega 9xADN v0.02.9](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.02.10](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 25/12/2026
 
-## Publicat avui 22
+## Publicat avui 24
 
-- **9xADN v0.02.9 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
+- **9xADN v0.02.10 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 - **v0.2.4 · Panell visual**El panell mostra els assistents connectats al voltant de 9xADN al teu ordinador; quan hi ha una acció pendent, la targeta de decisió surt per sobre del diagrama dels teus assistents.
 - **v0.2.0 · 7 eines MCP**Estat, memòria compartida (llegir i desar), reserves (reclamar i alliberar) i accions (proposar i consultar-ne l’estat).
 - **v0.2.0 · Memòria compartida .9x**El que desa un assistent, un altre ho pot llegir. Cada entrada registra quin assistent l’ha escrita.
@@ -34,11 +34,13 @@ Actualitzat el 25/12/2026
 - **v0.02.9 · Filtre per projecte**9x_memoria_llegeix accepta un filtre opcional «projecte» perquè un assistent llegeixi només les notes i els criteris d’un projecte; sense filtre, torna totes les entrades com sempre. El panell afegeix una barra de filtre per projecte damunt la memòria compartida. El filtre és voluntari, no un control d’accés.
 - **v0.02.9 · «Reconsidera si…» en rebutjar**Quan rebutges una proposta, pots afegir una condició opcional d’una línia. Els rebutjos es desen localment i es mostren a «Descartes i reconsideració», i els pots esborrar.
 - **v0.02.9 · «Per què ha tornat a passar?», diagnòstic local**Una comprovació determinista que només s’executa al teu ordinador, sense cap model extern ni xarxa, compara les notes i els criteris desats amb l’última lectura de la memòria d’un assistent i dona un de cinc resultats amb un pas següent.
+- **v0.02.10 · Memòria versionada amb Abans / Ara i restauració**9xADN desa automàticament l’historial local de cada nota o criteri quan s’edita o s’esborra. «Historial (N)» mostra cada versió anterior amb la comparació Abans / Ara, i «Restaura aquesta versió» en recupera una; la restauració també queda desada, així que es pot desfer. Les notes esborrades es poden recuperar amb un clic.
+- **v0.02.10 · Instruccions de consulta MCP automàtiques**Quan un assistent es connecta, el servidor MCP envia el camp estàndard «instructions» perquè llegeixi els criteris i les excepcions desats abans de treballar en un projecte. També ofereix el prompt «consulta_criteris», i el panell té el botó «Copia instrucció per a l’assistent» per als assistents que no llegeixen les instruccions sols.
 - **Web · Demo interactiva a la portada**Tres escenes amb dades d’exemple, al navegador, sense instal·lar res.
 
 ## Següent 3
 
-- **Validació en ordinadors reals**Provar la v0.02.9 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
+- **Validació en ordinadors reals**Provar la v0.02.10 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 - **Validació amb 5 persones**Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 - **Guia visual dels avisos**Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
@@ -69,4 +71,4 @@ Actualitzat el 25/12/2026
 - Que el panell s’entenguiQui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 - Que hi hagi ús recurrentAbans d’afegir funcions noves o pagar la signatura de codi.
 
-[Com funciona 9xADN v0.02.9](https://9xadn.com/ca/com-funciona/)
+[Com funciona 9xADN v0.02.10](https://9xadn.com/ca/com-funciona/)
