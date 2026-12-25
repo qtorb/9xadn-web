@@ -499,3 +499,34 @@ html{scroll-behavior:smooth}
 
 /* mòbil: la targeta de proposta no ha de deixar un buit de 320px */
 @media(max-width:859px){.hub-card-dec .hub-db{flex:1 1 auto}}
+
+/* comunicació v1: portada amb tagline i descàrrega a la primera pantalla */
+.home-hero .top{margin-bottom:clamp(16px,2.5vw,28px)}
+.home-hero .hx{padding-top:clamp(12px,2vw,28px)}
+.home-hero .hx h1{font-size:clamp(40px,5.6vw,72px)}
+.tagline{margin-top:14px;font-size:clamp(24px,3vw,38px);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+.home-hero .hx .lead{margin-top:14px;font-weight:500;font-size:clamp(18px,1.7vw,22px);line-height:1.4;letter-spacing:0;max-width:40em}
+.descr{margin-top:10px;font-size:clamp(16px,1.4vw,18px);font-weight:600;line-height:1.4;max-width:40em}
+.home-hero .acts{margin-top:22px}
+.cta-note{margin-top:12px;font-size:14.5px;font-weight:600;line-height:1.45}
+.home-hero .hcompat{margin-top:8px;font-weight:500}
+.foot .tagline-f{margin-top:10px;font-weight:700}
+.foot .descr-f{margin-top:2px}
+@media(max-width:700px){.home-hero .top{margin-bottom:12px}.home-hero .hx{padding-top:8px}}
+@media(max-width:420px){.menu .pill{display:inline-flex}}
+
+/* demo: el text i el botó «Següent» de cada escena, abans del diagrama */
+.dh .hub-win{display:flex;flex-direction:column}
+.dh .hub-tb{order:1}.dh .hub-hd{order:2}.dh .hub-dec{order:3;border-top:0;border-bottom:1px solid var(--hl)}.dh .hub-stage{order:4}.dh .hub-leg{order:5}
+.dh-end{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.dh-end .dh-again{margin-top:0}
+.dh-js .dh-dl{display:inline-flex}
+.dh-dl{display:none;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:#0f766e;color:#fff;font:700 15.5px/1.2 "Inter Tight",system-ui,sans-serif;text-decoration:none}
+.dh-dl:hover{background:#0b5d57}
+.dh-dl:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hgrid.solo{grid-template-columns:minmax(0,1fr)}
+.hgrid.solo>div{max-width:52em}
+.hgrid .tagline{margin-top:14px}
+.hgrid .lead{font-size:clamp(18px,1.7vw,22px);line-height:1.45}
+#organisme figure{margin-top:28px;max-width:460px}
+#organisme figure svg{width:100%;height:auto}

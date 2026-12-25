@@ -3,108 +3,171 @@ Updated: 2026-12-25
 
 # Switch AI without starting from scratch.
 
-You save your project decisions, criteria and context on your computer so Claude Desktop, Grok Build and other MCP-compatible assistants can consult them, and you review the actions they propose through 9xADN.
+Change your AI, not your mind.
 
-**What is 9xADN?** 9xADN is a local program, **xen-node**, for Windows, macOS and Linux. It gives your AI assistants (Claude Desktop, Grok Build and other MCP clients) a shared memory on your computer and a panel where you approve or reject the actions they propose through it. Test version v0.02.7.
-[Download xen-node](https://9xadn.com/xen-node/) · [See how it works](https://9xadn.com/en/#demo-hub)
+If you work with more than one AI assistant, 9xADN keeps the notes they share on your computer and lets you approve or reject what they propose through it.
 
-Automatic setup for Claude Desktop and Grok Build · No account required · No telemetry
+Shared memory and approvals for your AI assistants, on your computer.
 
-New · xen-node v0.02.7 · test version[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb)
+[Download 9xADN](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+
+v0.02.7 test release · unsigned · Windows, macOS, Linux
+
+Works with Claude Desktop, Grok Build and other desktop assistants that support local MCP · No account required · No telemetry
+
+Direct downloads · 9xADN v0.02.7 · test release
+
+[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb)
 
 Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+
+Interactive demo
+
+## Try it here: one memory, two assistants
+
+Interactive simulation with example data (project Tramuntana). It doesn’t connect to any assistant or save anything: it replays, step by step, what 9xADN does on your computer.
+
+1Save a rule with Claude2Switch to Grok Build3Decide
+
+9xADN · Your computerInteractive simulation · example data · project Tramuntana
+
+9*x*Shared memoryShared memory1 action is waiting for your approvalProposal approvedProposal rejectedCoordination paused
+
+C
+
+**Claude Desktop**Saved a rule for project TramuntanaThe Tramuntana rule is now in the shared memoryThe Tramuntana rule is in the shared memory
+
+GB
+
+**Grok Build**Hasn’t read the memory yetRead the Tramuntana rule, without copy and pasteWaiting for your approval to apply the changeThe proposal got your approvalThe proposal was rejectedPaused: the proposal is still waiting
+
++
+
+**+ Other compatible assistants**They connect to the same 9xADN on your computer
+
+Saves the ruleShares memoryShares memory
+Reads memory
+Asks for permission
+
+9*x*On your computerlocal .9x · 0 noteslocal .9x · 1 shared notelocal .9x · 1 shared note
+
+- Shared memory
+- Waiting for your approval
+
+Scene 1 · Save a rule with Claude
+
+Shared memory · project Tramuntana
+
+“Tone of the Tramuntana proposal: clear, direct and without exaggeration.”
+
+Saved by Claude Desktop · editable
+
+Claude Desktop saves a writing rule for project Tramuntana to the shared memory. The note stays on your computer, and you can read and edit it.
+
+Next: switch to Grok Build →
+
+Scene 2 · Switch to Grok Build
+
+Shared memory · project Tramuntana
+
+“Tone of the Tramuntana proposal: clear, direct and without exaggeration.”
+
+Saved by Claude Desktop · editable
+
+You open Grok Build and ask it to continue the Tramuntana proposal. Grok Build reads the same rule from the shared memory, with no copy and paste.
+
+Next: decide →
+
+Scene 3 · Decide
+
+Grok Build proposes a concrete change. Nothing is applied until you decide.
+
+GB**Grok Build** · proposes an action
+
+“Replace ‘AI training’ with ‘AI adoption programme’ in the Tramuntana proposal”
+
+✓ ApproveRejectPause
+
+✓ You approved this proposal
+
+In this simulation no change is applied. In the real app, 9xADN records your approval for this specific proposal; it doesn’t grant permission for anything else.
+
+Start again[Download 9xADN](https://9xadn.com/xen-node/)
+
+✕ You rejected this proposal
+
+The change isn’t applied through 9xADN. The Tramuntana note stays in the shared memory.
+
+Start again[Download 9xADN](https://9xadn.com/xen-node/)
+
+❚❚ Coordination paused
+
+While coordination is paused, 9xADN rejects the writes, reservations and proposals that reach it from your assistants, and this proposal stays pending. Pausing doesn’t close Grok Build.
+
+Start again[Download 9xADN](https://9xadn.com/xen-node/)
+
+Simulation with example data from project Tramuntana. Scene 1: Claude Desktop saves a rule to the shared .9x memory. Scene 2: Grok Build reads that note without copy and paste. Scene 3: Grok Build proposes replacing “AI training” with “AI adoption programme”, and you choose Approve, Reject or Pause.
 
 In short
 
 ## What is 9xADN?
 
-9xADN is the local shared memory and control panel for your AI assistants. It runs on your computer with **xen-node**, a small program that opens with a double click and shows the panel in your browser. Assistants connect to it through a local MCP server. The memory is stored in `.9x` sprouts, end-to-end encrypted when they travel between your own devices.
+9xADN is for people who work with more than one AI assistant. It is a small local program for Windows, macOS and Linux that opens with a double click and shows its panel in your browser. It keeps the notes your assistants share in `.9x` files on your computer, and in the panel you approve or reject what they propose through 9xADN.
+
+Assistants connect to 9xADN through MCP, the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools.
 
 9xADN has no mandatory cloud and no telemetry. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
 
 Three pillars
 
-## Your own memory, continuity across AIs, and your final say
+## One shared memory, your approval, on your computer
 
-### Memory that is yours and independent
+### What you save with one AI, another can read
 
-Your decisions, criteria and context are stored in `.9x` files on your computer, not locked inside a single AI provider’s cloud.
+Save a note or a rule with Claude Desktop, and Grok Build can read the same context without copy and paste. Each memory entry records which assistant wrote it, from which device and when.
 
-### Multi-LLM continuity
+### What they propose through 9xADN waits for your approval
 
-What you work on with one AI can be picked up by another via MCP, without copy and paste. Each memory entry records which agent wrote it, from which device and when.
+When an assistant proposes an action through 9xADN, it waits in the panel until you approve or reject it. The assistant never approves it. With “Pause coordination” you suspend the writes, reservations and proposals that go through 9xADN.
 
-### Direct human oversight
+### On your computer, with no account required and no telemetry
 
-Actions that assistants propose through 9xADN wait for your yes in a single panel. The “Pause coordination” button blocks the writes, reservations and proposals that go through 9xADN.
+Your notes live in `.9x` files on your computer, not locked inside a single AI provider. Whatever you send to a remote assistant still reaches that provider as usual.
 
-Cooperative governance
+Step by step
 
-## How does cooperative MCP governance work?
+## How your assistants share 9xADN
 
-It works like air traffic control, not like a prison: 9xADN doesn’t kill processes or block the operating system. Assistants that connect to its local MCP server propose actions to it, and you are the one who decides.
+Three steps: connect, share and decide. You stay the one who decides what gets applied through 9xADN.
 
-- **Connect**
+1. **Connect**
 
-Link your MCP clients (Claude Desktop, Grok Build…) to 9xADN’s local MCP server.
-- **Share**
+   Connect Claude Desktop, Grok Build or another compatible desktop assistant to 9xADN. The guided setup does it in one click and keeps a backup of the assistant’s configuration.
+2. **Share**
 
-Assistants read and save the shared memory, and reserve a resource before working on it so two of them don’t collide.
-- **Decide**
+   Assistants read and save notes in the shared memory, and can reserve a resource before working on it so two of them don’t collide.
+3. **Decide**
 
-When an assistant proposes an action, you see it in the panel and approve or reject it. With “Pause coordination” you suspend all coordination that goes through 9xADN.
+   When an assistant proposes an action through 9xADN, you see it in the panel and approve or reject it. With “Pause coordination” you suspend all coordination that goes through 9xADN.
 
 Transparency
 
-## What is 9xADN NOT?
+## What 9xADN doesn’t do
 
-- **Not an antivirus or an operating-system block.** Control is cooperative: it only governs what goes through its MCP server. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
-- **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses the writes, reservations and proposals that reach it through MCP.
-- **Not a folder backup tool.** Folders are just where your data lives; the value is the shared memory and the control of your assistants.
-- **Not a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote AI reaches that provider as usual.
-
-The architecture
-
-## Underneath, an organism of .9x sprouts
-
-9xADN’s memory lives in `.9x` sprouts: small pieces with their own identity that can be verified and replicated across your own devices, through a folder you already sync, end-to-end encrypted. That’s why your memory is local and yours, and doesn’t depend on a single AI provider’s cloud.
-
-The digital-organism vision and the open lab continue in the interactive sprout panel demo and in Signals.
-[Interactive sprout panel demo ](https://9xadn.com/beta/brots/) · [The lab, in Signals ](https://9xadn.com/en/signals/)
+- **It isn’t an antivirus or an operating-system block.** Your approval only covers what assistants propose through 9xADN. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
+- **“Pause coordination” doesn’t close your assistants.** While it is active, 9xADN refuses the writes, reservations and proposals that reach it from your assistants.
+- **It isn’t a folder backup tool.** Folders are just where your data lives; the value is the shared memory and your approval.
+- **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote AI reaches that provider as usual.
 
 New · test version
 
-## Download xen-node v0.02.7
+## Download 9xADN v0.02.7
 
-9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb)
+9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.
+
+[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.deb)
 
 Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.7/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
-
-## Latest signal
-
-The latest thing we learned from research or our own lab about artificial life, and what changes at 9xADN.
-
-- 
-
-2026-12-21
-
-### Swapping the model: ARTEX, Letta and the organism
-
-Weekly comparison · weak · ARTEX: security analyses · Letta: official docs, 2026 · [Akin Gump, 1/12/2026](https://www.akingump.com/en/insights/alerts/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization) · [Sophos](https://www.sophos.com/en-us/cybersecurity-explained/what-is-artex) · [Letta FAQ](https://docs.letta.com/reference/faq)
-
-**What we saw**
-ARTEX, an open-source AI agent framework reused in attacks in 2026, ships no model of its own: according to published analyses, when one model refuses to do something, it uses another. Letta builds agents that keep their memory when the model is swapped. It had created an open file format to move them (.af), but removed it from its products in 2026. Your organism, today, decides with no AI model at all. We ran the test of switching its model off or swapping it on 23 December, in the lab. Until we publish the result, we don’t claim that a swap leaves every permission where it was.
-
-**What we learn**
-Swapping the model is no merit in itself. What counts is what is kept and what cannot move: permissions, sources and budget. We proposed to the CTO adding this to the model test: if a model refuses, the organism stays silent and logs it, and never looks for another to do the same thing.
-
-**What changes at 9xADN**
-
-- **Puts to the test** `D04` Portable identity, optional and replaceable AI. The decision had already been made.
-
-**Corrected on 2026-12-23.** 22 Dec: we said Letta has an open file format to move agents; it removed it from its products in 2026. 23 Dec: we said the model test was on 24 Dec; we ran it on 23 Dec, in the lab, and the result isn’t published yet.
-
-[All signals ](https://9xadn.com/en/signals/)
 
 FAQ
 
@@ -112,33 +175,40 @@ FAQ
 
 ### What is 9xADN?
 
-9xADN is the local shared memory and control panel for your AI assistants. It runs on your computer with xen-node, available for Windows, macOS and Linux as test version v0.02.7.
+9xADN is for people who work with more than one AI assistant. It keeps the notes they share on your computer, in local .9x files, and gives you a panel where you approve or reject what they propose through 9xADN. It is a free test release, v0.02.7, for Windows, macOS and Linux.
 
-### How does cooperative MCP governance work?
+### What is MCP?
 
-Assistants connect to 9xADN’s local MCP server. They can read and save the shared memory, reserve a resource so two of them don’t work on it at once, and propose actions. Proposed actions wait for you to approve or reject them in the panel; the assistant never approves them.
+MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. 9xADN uses it so compatible assistants can read and save the shared memory and propose actions for you to approve.
 
-### Does 9xADN stop an AI from touching my files?
+### Does it work with ChatGPT or Gemini?
 
-Not entirely. 9xADN governs what goes through its MCP server, cooperatively. It is not an antivirus or an operating-system block: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
+9xADN works directly with Claude Desktop, Grok Build and any desktop assistant that supports local MCP servers. ChatGPT on the web and Gemini on the web have no direct local MCP connection today, so there you can copy a summary across manually.
+
+### Is it free? Is it open source?
+
+It is a free test release (v0.02.7). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
+
+### How is it different from each AI’s built-in memory?
+
+Built-in memory stays locked inside one provider. 9xADN keeps your notes in local .9x files on your computer, so several assistants can read the same context.
+
+### Does the assistant read the memory automatically?
+
+It depends on the assistant. Some read it when it is relevant; you can also ask the assistant directly to check your 9xADN memory.
+
+### Is it encrypted on disk?
+
+It is stored locally on your computer and is not sent to any 9xADN server. When you sync between your devices, the data travels end-to-end encrypted. The local files themselves rely on your operating system’s disk encryption (FileVault, BitLocker or LUKS).
+
+### How do I uninstall it?
+
+Quit 9xADN, disconnect your assistants from the panel (or restore the .9xadn.bak configuration backup), and remove the app or program file and the local data folder.
 
 ### What does the “Pause coordination” button do?
 
-It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it through MCP.
+It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it from your assistants.
 
 ### Does my data leave my computer?
 
-9xADN has no mandatory cloud and no telemetry, and the .9x memory lives on your computer. If you sync between your devices, the .9x sprouts travel end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
-
-### Where does the digital-organism idea fit?
-
-It is the underlying architecture: the memory lives in .9x sprouts that can be verified and replicated across your devices. The open lab and the interactive demo are at /beta/brots/.
-
-9x
-
-## Beta with an account: I’ll tell you when it opens
-
-There will be 50 places, and it will only read public GitHub repositories. It opens once it’s ready and tested. Leave your email and I’ll tell you when you can try it.
-
----
-Beta with an account: https://9xadn.com/en/#llista · hola@9xadn.com
+9xADN has no mandatory cloud and no telemetry, and the .9x memory lives on your computer. If you sync between your devices, the data travels end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
