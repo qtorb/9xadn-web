@@ -1,15 +1,51 @@
 "use strict";
 // xen-node: detecta si el visitant és en un mòbil o tauleta, o el sistema de l'ordinador,
 // canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
+// Idioma: el de la pàgina (<html lang="ca|es|en">), amb /xen-node/ en català per defecte.
 (function () {
   const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/";
-  const ENLLAC = "https://9xadn.com/xen-node/";
-  const OS = {
-    "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.2.4 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
-    "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-    "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-    "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.2.4 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
+  const T = {
+    ca: {
+      enllac: "https://9xadn.com/xen-node/",
+      os: {
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.2.4 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.2.4 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
+      },
+      detectat: "Detectat: el teu sistema", perA: "Descàrrega per a",
+      copia: "Copia", copiat: "Copiat",
+      copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/xen-node",
+    },
+    es: {
+      enllac: "https://9xadn.com/es/xen-node/",
+      os: {
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.2.4 · un solo archivo, sin instalador", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.2.4 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
+      },
+      detectat: "Detectado: tu sistema", perA: "Descarga para",
+      copia: "Copiar", copiat: "Copiado",
+      copiaEnllac: "Copiar el enlace", enllacCopiat: "Enlace copiado", copiaMa: "Cópialo a mano: 9xadn.com/es/xen-node",
+    },
+    en: {
+      enllac: "https://9xadn.com/en/xen-node/",
+      os: {
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.2.4 · a single file, no installer", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.2.4 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.2.4 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
+      },
+      detectat: "Detected: your system", perA: "Download for",
+      copia: "Copy", copiat: "Copied",
+      copiaEnllac: "Copy the link", enllacCopiat: "Link copied", copiaMa: "Copy it manually: 9xadn.com/en/xen-node",
+    },
   };
+  const codi = (document.documentElement.getAttribute("lang") || "ca").toLowerCase().slice(0, 2);
+  const L = T[codi] || T.ca;
+  const OS = L.os;
+  const ENLLAC = L.enllac;
 
   function tria(os, detectat) {
     const o = OS[os];
@@ -17,7 +53,7 @@
     for (const b of document.querySelectorAll(".x-tria")) {
       b.setAttribute("aria-pressed", b.dataset.os === os ? "true" : "false");
     }
-    document.getElementById("dl-k").textContent = detectat ? "Detectat: el teu sistema" : "Descàrrega per a";
+    document.getElementById("dl-k").textContent = detectat ? L.detectat : L.perA;
     document.getElementById("dl-nom").textContent = o.nom;
     document.getElementById("dl-fitxer").textContent = o.fitxer;
     document.getElementById("dl-desc").textContent = o.desc;
@@ -76,14 +112,14 @@
   async function copia(btn) {
     const pre = document.getElementById(btn.dataset.copia);
     await escriuPortaretalls(pre ? pre.textContent : "");
-    btn.textContent = "Copiat";
-    setTimeout(() => { btn.textContent = "Copia"; }, 1800);
+    btn.textContent = L.copiat;
+    setTimeout(() => { btn.textContent = L.copia; }, 1800);
   }
 
   async function copiaEnllac(btn) {
     const ok = await escriuPortaretalls(ENLLAC);
-    btn.textContent = ok ? "Enllaç copiat" : "Copia’l a mà: 9xadn.com/xen-node";
-    setTimeout(() => { btn.textContent = "Copia l’enllaç"; }, 2400);
+    btn.textContent = ok ? L.enllacCopiat : L.copiaMa;
+    setTimeout(() => { btn.textContent = L.copiaEnllac; }, 2400);
   }
 
   window.addEventListener("DOMContentLoaded", () => {
@@ -105,7 +141,7 @@
       document.getElementById("mobil").hidden = false;
       document.getElementById("dl").hidden = true;
       tria("windows", false);
-      document.getElementById("dl-k").textContent = "Descàrrega per a";
+      document.getElementById("dl-k").textContent = L.perA;
       for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";
       for (const c of document.querySelectorAll(".x-avis-os")) c.classList.remove("x-destacat");
       return;

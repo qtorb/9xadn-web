@@ -1,83 +1,75 @@
 Canonical: https://9xadn.com/es/estado/
-Updated: 2026-12-23
+Updated: 2026-12-25
 
 # Qué es real hoy y qué viene
 
-Preferimos decirlo claro. Desde el 21 de diciembre, el primer organismo trabaja cada día en nuestro servidor y elige qué mira de dos proyectos reales. Hasta el día 22 no había encontrado nada que proponer. Desde el 23, la beta está abierta: puedes probar uno en el navegador, sin cuenta. Ahora viene la beta con cuenta.
+Preferimos decirlo claro. Hoy puedes descargar **xen-node v0.2.4** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel Hub donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen vía MCP. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+[Descargar xen-node v0.2.4 ](https://9xadn.com/es/xen-node/)[Cómo funciona](https://9xadn.com/es/como-funciona/)
 
-[Prueba la beta en el navegador ](https://9xadn.com/beta/)
+Actualizado el 25/12/2026
 
-Actualizado el 23/12/2026
+## Publicado hoy 8
 
-## Hecho (9)
+- **xen-node v0.2.4 para Windows, macOS y Linux** — Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
 
-- Beta abierta, en el navegador — Desde el 23/12, en 9xadn.com/beta: un repositorio público, sin cuenta. El registro se queda en tu navegador y todavía no trabaja solo cada día
+- **Panel Hub visual** — El panel muestra los asistentes conectados alrededor de tu nodo local, con las propuestas pendientes debajo.
 
-- El primer organismo, cada día — Desde el 21/12, elige qué mira de qtorb/9xadn y qtorb/rosmarops-web, solo en lectura
+- **7 herramientas MCP** — Estado, memoria compartida (leer y guardar), reservas de intención (reclamar y liberar) y acciones (proponer y consultar su estado).
 
-- Núcleo que decide — Puerta de calidad, silencio honesto, fuente fallida y reproducción, con pruebas
+- **Memoria compartida .9x** — Lo que guarda un asistente, otro lo puede leer vía MCP. Cada entrada registra qué agente la escribió.
 
-- Registro persistente — Se puede parar y reanudar y el registro queda idéntico
+- **Reservas de intención (leases)** — Un asistente reserva un recurso antes de trabajar en él para que dos no trabajen en él a la vez.
 
-- Funciona sin modelo — Ninguna decisión la toma una IA
+- **Puerta de aprobación** — Las acciones propuestas esperan tu sí en el panel; el asistente nunca las aprueba.
 
-- Regla de arquitectura — Una prueba que impide que el núcleo toque el mundo
+- **Pausa y cierre ordenado** — «Atura tot» pausa la coordinación que pasa por 9xADN, y «Tanca 9xADN» detiene el programa con confirmación.
 
-- Servidor en la UE — Solo SSH con clave, y cortafuegos
+- **Demo interactiva en /beta/brots/** — El panel de brotes, en el navegador, sin instalar nada.
 
-- Copia cifrada cada día — La hemos abierto y el organismo que sale es idéntico
+## Siguiente 3
 
-- Primera app, en el ordenador de Albert — Enseña qué ha mirado el organismo.
+- **Validación en ordenadores reales** — Probar la v0.2.4 en Windows y macOS reales, con dos clientes MCP (Claude Desktop y Cursor) en un caso real de memoria compartida y aprobación.
 
-## En construcción (4)
+- **Validación con 5 personas** — Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 
-- Beta con cuenta — La estamos terminando: 50 plazas, hasta 3 repositorios públicos y un organismo que trabaja solo cada día. No abrirá si falta alguna pieza de seguridad
+- **Guía visual de los avisos** — Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
-- Cuentas con 2FA y app en el móvil — La app ya está en app.9xadn.com, de momento solo para la cuenta de Albert. Falta el alta abierta
+## En pausa consciente 2
 
-- Prueba del modelo — Hecha el 23/12 con dos modelos reales y tres días de laboratorio. El resultado saldrá en Signals, aún sin fecha
+- **Relay remoto (server-beta)** — La aprobación remota desde el móvil fuera de casa queda congelada hasta validar el uso local.
 
-- Archivo portable — Podrás descargarlo cuando esté la beta con cuenta. La prueba de migración, del servidor a un portátil y vuelta, está aplazada y aún no tiene fecha
+- **Firma de código de pago** — Aplazada hasta que se demuestre un uso recurrente real. Mientras tanto, Windows o macOS pueden avisar la primera vez.
 
-## Previsto (3)
+## Lo que 9xADN no hace
 
-- Validación de 14 días — Del 30/12 al 12/1, a ciegas, sobre los proyectos de Albert
+- No es un antivirus ni un bloqueo del sistema operativo: el control es cooperativo y solo cubre lo que pasa por su servidor MCP.
 
-- Auditoría externa de seguridad — Se hará cuando la beta con cuenta esté abierta. Todavía no se ha hecho ninguna
+- «Atura tot» no cierra tus asistentes: pausa la coordinación que pasa por 9xADN.
 
-- Modelo opcional — Sustituible; solo explica, nunca decide. En la beta no hay ninguno
+- No impide que lo que envías a un asistente remoto, como Claude o ChatGPT, llegue a ese proveedor como siempre.
 
-## Lo que el organismo no hace
+- Todavía no tiene firma de código: es una versión de pruebas.
 
-- No se instala ni se copia solo en otros equipos.
+## Qué ya es real y qué queremos validar
 
-- No ejecuta nada de lo que lee. Solo guarda datos.
+### Ya publicado
 
-- No escribe ni toca nada en tus proyectos: solo lee.
+- Memoria compartida entre asistentes — En archivos .9x en tu ordenador, sin nube obligatoria ni telemetría.
 
-- No usa una IA para decidir.
+- Tú decides en el panel — Aprueba, Rechaza o Pausa, en un solo lugar.
 
-## Qué ya es real y qué estamos probando
+- Sincronización cifrada entre tus dispositivos — Los brotes .9x viajan cifrados de extremo a extremo (X25519) y firmados (Ed25519) por una carpeta que ya sincronices.
 
-### Ya funciona
+### Lo que queremos validar
 
-- Tiene un criterio propio — Nueve rasgos, fijados al inicio, que pesan en cada decisión.
+- Que se instale sin fricción — En Windows y macOS reales, con los avisos del sistema.
 
-- Decide con reglas que se explican — Sin IA. Ahora, también sobre proyectos reales.
+- Que la memoria compartida sea útil — Entre dos IAs, en trabajo real del día a día.
 
-- Cada paso queda escrito — Su registro se puede volver a reproducir y comprobar.
+- Que el panel Hub se entienda — Quién trabaja, quién espera permiso y qué comparten, de un vistazo.
 
-### Lo que queremos descubrir contigo
-
-- Que trabaje solo, día tras día — Lo hace desde el 21/12. Queremos ver si aguanta semanas.
-
-- Que sobreviva al modelo — Lo cambiamos y lo apagamos el 23/12, en una prueba de laboratorio. El resultado saldrá en Signals, aún sin fecha.
-
-- Que te lo lleves — El archivo portable aún no existe.
-
-- Que te diga cosas que hacen falta — Sobre tus proyectos, con fuente y sin ruido. De momento no ha dicho ninguna.
-
-[Cómo funciona un organismo por dentro ](https://9xadn.com/es/como-funciona/)
+- Que haya uso recurrente — Antes de añadir funciones nuevas o pagar la firma de código.
+[Cómo funciona xen-node v0.2.4 ](https://9xadn.com/es/como-funciona/)
 
 ---
 Beta con cuenta: te aviso cuando abra https://9xadn.com/es/estado/#llista · hola@9xadn.com

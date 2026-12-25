@@ -1,113 +1,130 @@
 Canonical: https://9xadn.com/ca/com-funciona/
-Updated: 2026-12-23
+Updated: 2026-12-25
 
-# Com funciona un organisme per dins
+# Com funciona 9xADN per dins
 
-Al centre hi ha un nucli petit i previsible que decideix. A fora, tot el que toca el món: les fonts, la memòria, la còpia i, si algun dia hi és, la IA. Cada peça de fora es pot canviar o apagar sense que l’organisme perdi qui és. Avui el motor es prova sobre Wikidata, que és el banc de proves. Des del 21/12, el primer organisme llegeix projectes reals de GitHub, només en lectura.
+Avui, 9xADN és **xen-node v0.2.4**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Cursor i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
+[Descarrega xen-node v0.2.4 ](https://9xadn.com/xen-node/)[Veure la demo interactiva](https://9xadn.com/beta/brots/)
 
-Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: només rep observacions i torna decisions.
+Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: rep peticions pels ports i aplica les regles.
 
-## Un dia d’un organisme, en set passos
+D’un cop d’ull
 
-Un cop al dia l’organisme es desperta, mira on era i tria en què es fixa dels repositoris de GitHub que tu li has donat. Ningú li diu on mirar. El que trobi, o el que no trobi, queda escrit.
+## Com treballen junts els teus assistents amb 9xADN
 
-- 1 — cicle al dia, a hora fixa — Si el servidor estava apagat, el cicle es fa en tornar i queda marcat com a recuperat.
+Exemple: Claude Desktop desa un criteri a la memòria compartida i Cursor el vol aplicar. 9xADN, al teu ordinador, t’ensenya la proposta i espera la teva decisió.
 
-- 40 — peticions com a màxim per cicle — Un pressupost petit i fix: respecta GitHub i obliga l’organisme a triar on mira.
+9xADN · El teu ordinador
+9x1 acció espera el teu sí
 
-- 0 — decisions preses per una IA — On mira i què proposa ho decideix el nucli amb regles escrites. Avui l’organisme funciona sense cap model d’IA.
+C**Claude Desktop**Ha desat un criteri a la memòria compartida
+Cu**Cursor**Espera el teu sí per aplicar-lo
++**+ Altres clients MCP**Es connecten al mateix node local
 
-- Es desperta — Un temporitzador del sistema el posa en marxa. El rellotge només el llegeix la capa de fora; el nucli rep el dia com una dada. — systemd — port Rellotge
+Comparteix memòria
+Llegeix la memòria
+Demana permís
 
-- Recorda on era — Llegeix el seu registre i el reprodueix des del principi: què ha mirat, què ha proposat, què li has respost i què li queda de pressupost. — port Registre — Replay
+9x — Al teu ordinador.9x local
 
-- Diu què necessita veure — El nucli no surt a buscar res. Diu què vol mirar, i la capa de fora ho llegeix de l’API de GitHub, només amb lectures: el repositori, les execucions de CI, els commits, les PR, els issues i les alertes de dependències. Del text dels issues només en treu els noms de fitxers que hi surten. No desa mai aquest text, els comentaris ni el codi dels canvis. — Need — GitHub API (GET) — port Font
+- Memòria compartida
 
-- Tria on mira — Té una agenda pròpia: decideix què torna a mirar i què deixa estar. Puntua els candidats amb unes regles versionades que pesen diferent segons el criteri inicial de cada organisme. Si hi ha empat, decideix una llavor fixa, no l’atzar del moment. — Step — porta de qualitat — regles versionades
+- Espera el teu sí
 
-- Decideix com acaba el cicle — Proposta — un dels quatre detectors salta, amb la prova; com a molt tres per cicle — Segueix — mira una cosa més, si queda pressupost — Sense troballa — avui no ha trobat res que valgui la pena, i ho diu — Font fallida — no ha pogut consultar la font, i ho diu diferent
+1Pendent de la teva decisió
 
-- Ho escriu al registre — Afegeix la decisió i les observacions que ha fet servir. Mai sobreescriu: cada escriptura comprova la versió anterior. Si hi ha una proposta, hi posa quin detector l’ha feta i on és, amb l’enllaç a GitHub com a prova. — port Registre — port Pàgines
+Cu**Cursor** · proposa una acció
 
-- Tu hi dius la teva — «Sí», «ara no» o «soroll». La resposta també va al registre i pesa en els cicles següents. L’endemà l’organisme torna al pas 1.
+«Aplicar el criteri que Claude ha desat a la memòria compartida»
+Rebutja✓ AprovaPausa
 
-## Per què te’n pots fiar
+Diagrama d’exemple: Claude Desktop desa un criteri a la memòria compartida .9x de 9xADN, al teu ordinador. Cursor llegeix aquesta memòria i demana permís per aplicar el criteri. La proposta apareix al panell, on tu decideixes: Aprova, Rebutja o Pausa. Altres clients MCP es poden connectar al mateix node local.
 
-La confiança no es demana: es construeix amb mecanismes que es poden comprovar. Cada promesa de sota té una peça de codi o una prova que la vigila.
+Pas a pas
 
-### Es pot reproduir, byte a byte
+## Tres passos: connecta, comparteix i decideix
 
-Mateix registre, mateixes observacions i mateixa llavor donen exactament el mateix recorregut. El registre guarda el que l’organisme va veure, així que reproduir-lo no necessita xarxa encara que el repositori hagi canviat.
+És com un control de trànsit aeri, no com una presó: 9xADN no mata processos ni bloqueja el sistema operatiu. Els assistents que es connecten al seu servidor MCP local hi proposen les accions, i ets tu qui decideix.
+7eines MCP
 
-Una ordre de verificació torna a fer tot el recorregut des de zero i el compara amb el registre.
+Estat, memòria compartida (llegir i desar), reserves d’intenció (reclamar i alliberar) i accions (proposar i consultar l’estat).1panell per decidir
 
-### Cada proposta té un perquè
+El Hub visual mostra els assistents connectats al teu node local i les propostes que esperen el teu sí: Aprova, Rebutja o Pausa.0núvols obligatoris
 
-Les propostes surten de quatre detectors fixos: la CI de la branca principal en vermell un dia o més, una alerta de dependència alta o crítica oberta dos dies o més, una PR sense moviment set dies o més i un issue que cita un fitxer que ha canviat després. Si no en salta cap, ho diu. La beta al navegador no pot llegir les alertes: cal permís del propietari.
+La memòria `.9x` viu al teu ordinador. 9xADN no té telemetria.
 
-Les regles i els detectors tenen versió i empremta: si canvien, el registre ho sap.
+1. **Connecta**
 
-### La IA no hi mana
+Vincula els teus clients MCP (Claude Desktop, Cursor…) al servidor MCP local de 9xADN. El servidor ofereix 7 eines MCP: estat, llegir i desar la memòria, reclamar i alliberar reserves, i proposar accions i consultar-ne l’estat.
 
-L’organisme funciona sense IA. Si algun dia n’hi ha, només redactarà el text d’una proposta a partir de la prova. El que escrigui queda marcat com a presentació i mai torna al nucli com a fet.
+2. **Comparteix**
 
-El port de redacció és substituïble i per defecte és una plantilla sense IA.
+Els assistents llegeixen i desen la memòria compartida `.9x`, i reserven un recurs amb un lease d’intenció abans de treballar-hi perquè dos no es trepitgin. Cada entrada registra quin agent l’ha escrita, des de quin dispositiu i quan.
 
-### La memòria és teva
+3. **Decideix**
 
-A la beta amb compte, l’organisme viurà al servidor de 9xADN i en podrem llegir el registre. Te’l podràs endur en un fitxer quan vulguis: encara ho estem construint, i no obrirem sense això.
+Quan un assistent proposa una acció, la veus al panell i l’aproves o la rebutges. L’assistent mai no l’aprova. Amb «Atura tot» pauses tota la coordinació que passa per 9xADN.
 
-L’alta amb compte encara no és oberta. Quan obri: comptes amb verificació en dos passos (2FA) i recuperació de la contrasenya des del primer dia.
+El panell
 
-### Només llegeix el que tu li dones
+## El panell Hub: veure, aprovar i pausar
 
-L’organisme només llegeix els repositoris de GitHub de la seva llista, i només amb lectures: no escriu, no comenta i no executa res. No passa mai de 40 peticions per cicle, i cada proposta porta l’enllaç a la seva font.
+### El Hub visual
 
-Si una font no és a la llista de permeses, el cicle no la llegeix.
+Les targetes dels assistents que fan servir la porta MCP envolten el node «9xADN · El teu ordinador». Les línies turquesa indiquen memòria o activitat; l’ambre discontinu, que una acció espera el teu sí; el gris, que la coordinació està pausada.
 
-### L’arquitectura es vigila sola
+### Aprova o Rebutja
 
-Si algú fa que el nucli importi xarxa, disc o rellotge, una prova automàtica falla. Cada canvi passa per proves amb detecció de curses, proves amb dades aleatòries, un navegador real i revisió de vulnerabilitats de dependències.
+Sota el Hub hi ha la franja d’aprovacions. Cada proposta hi espera la teva decisió, d’un sol ús. Si no hi ha res pendent, ho diu: «Tot al dia · Cap acció pendent».
 
-arch_test.go, go test -race, fuzzing, Playwright i govulncheck a cada canvi.
+### Pausa la coordinació
 
-## L’stack, de dalt a baix
+El botó de pausa és sempre a dalt. Mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves i les propostes que li arriben pel MCP. No tanca els teus assistents.
 
-El mateix nucli en Go corre a tres llocs: al navegador (compilat a WebAssembly, és el que fa servir la beta), al servidor de proves i al laboratori de simulació. Pocs components, i cap que no tingui un ús avui.
+### Tanca 9xADN
 
-### On viu l’organisme
+Al final, «Tanca 9xADN» demana confirmació i atura el programa de manera ordenada, sense terminal.
 
-Les tres portes d’entrada al mateix nucli
+### Quatre pestanyes secundàries
 
-App web instal·lable (PWA)React 19 + TypeScriptService worker, funciona sense connexióServidor diari (CLI)Lab de simulació
+Memòria compartida (.9x), reserves i activitat, carpetes i sincronització, i connectar assistents (MCP): tot el detall, sense embrutar la vista principal.
 
-### Nucli i casos d’ús
+L’arquitectura
 
-Go pur, sense xarxa, disc ni rellotge
+## Per sota, un organisme de brots .9x
 
-GoGo → WebAssemblyregles versionadesdesempat amb llavor (PCG)reproducció del registre
+La memòria de 9xADN viu en brots `.9x`: peces petites amb identitat pròpia que es poden verificar i replicar entre els teus propis dispositius. Per això la teva memòria és local i teva, i no depèn del núvol d’un sol proveïdor d’IA.
 
-### Memòria i còpia
+### Nucli hexagonal en Go
 
-Al servidor de 9xADN o, a la beta sense compte, al teu navegador
+El nucli i els casos d’ús són en Go, amb la biblioteca estàndard, i parlen amb la resta només a través de ports: el servidor MCP, el panell, els fitxers i la bústia de sincronització.
 
-IndexedDB (navegador)fitxers locals (servidor)WebCrypto AES-256-GCMcòpia .9x.9x v2 per blocs
+### Xifrat d’extrem a extrem
 
-### Fonts
+Si sincronitzes entre els teus dispositius, els brots `.9x` es xifren per a cada node destinatari amb X25519 i es signen amb Ed25519, i viatgen per una carpeta que ja sincronitzis.
 
-Els repositoris que tu tries
+### Registre encadenat amb SHA-256
 
-GitHub, només lecturabanc de Wikidata (laboratori)graf sintètic de provesIA opcional i substituïble
+Cada entrada del registre enllaça amb l’anterior mitjançant el seu hash SHA-256, de manera que es pot comprovar que no s’ha alterat ni truncat.
 
-### Servidor de la prova
+### Secrets fora
 
-Per al primer organisme real, durant la prova de desembre
+La memòria compartida refusa secrets, tokens i claus, i els tokens de les reserves no viatgen en la sincronització.
 
-VPS a la UE (Estrasburg)Ubuntu 26.04 LTSsystemd aïllatnomés SSH amb clautallafoc tancat d’entrada
+La visió dels organismes digitals i el laboratori obert continuen a la demo interactiva del panell de brots i a Signals.
+[Demo interactiva del panell de brots ](https://9xadn.com/beta/brots/)[El laboratori, a Signals ](https://9xadn.com/ca/signals/)
 
-Les peces amb vora discontínua són en construcció o previstes. Des del 21/12, el primer organisme llegeix GitHub des d’aquest servidor, només en lectura. El servidor també publica l’app, a app.9xadn.com.
+Transparència
 
-Basat en el codi i els documents tècnics del repositori de 9xADN (motor d’exploració, arquitectura hexagonal, desplegament al servidor i disseny de l’app), a desembre de 2026. Les xifres del Lab són de dades sintètiques i mostren capacitat tècnica, no valor per a les persones.
+## Què no fa 9xADN
+
+- **No és un antivirus ni un bloqueig del sistema operatiu.** El control és cooperatiu: només governa el que passa pel seu servidor MCP. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
+
+- **«Atura tot» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben pel MCP.
+
+- **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
+
+- **No està signat.** La v0.2.4 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 ---
 Beta amb compte: t’aviso quan obri https://9xadn.com/ca/com-funciona/#llista · hola@9xadn.com

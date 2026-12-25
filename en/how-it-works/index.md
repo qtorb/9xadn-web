@@ -1,113 +1,132 @@
 Canonical: https://9xadn.com/en/how-it-works/
-Updated: 2026-12-23
+Updated: 2026-12-25
 
-# How an organism works inside
+# How 9xADN works inside
 
-At the centre is a small, predictable core that makes the decisions. Around it, everything that touches the world: the sources, the memory, the backup and, if it ever arrives, AI. Every outer piece can be swapped or switched off without the organism losing who it is. Today the engine is tested on Wikidata, its test bench. Since 21 Dec, the first organism has been reading real GitHub projects, read-only.
+Today, 9xADN is **xen-node v0.2.4**: the local shared memory and control panel for your AI assistants. Assistants (Claude Desktop, Cursor and other MCP clients) connect to its local MCP server, share a memory stored in `.9x` sprouts on your computer, and propose actions to you. In the Hub panel you see who is doing what, and you are the one who approves, rejects or pauses.
+[Download xen-node v0.2.4 ](https://9xadn.com/en/xen-node/)[See the interactive demo](https://9xadn.com/beta/brots/)
 
-Hexagonal architecture (ports and adapters). The core doesn’t know where data comes from or where it’s stored: it only receives observations and returns decisions.
+Hexagonal architecture (ports and adapters). The core doesn’t know where data comes from or where it’s stored: it receives requests through the ports and applies the rules.
 
-## A day in the life of an organism, in seven steps
+At a glance
 
-Once a day the organism wakes up, checks where it was and chooses what to focus on in the GitHub repositories you gave it. Nobody tells it where to look. Whatever it finds, or doesn’t, is written down.
+## How your assistants work together with 9xADN
 
-- 1 — cycle a day, at a fixed time — If the server was down, the cycle runs when it comes back and is marked as recovered.
+Example: Claude Desktop saves a criterion to the shared memory and Cursor wants to apply it. 9xADN, on your computer, shows you the proposal and waits for your decision.
 
-- 40 — requests per cycle, at most — A small, fixed budget: it respects GitHub and forces the organism to choose where to look.
+9xADN · Your computer
+9x1 action is waiting for your yes
 
-- 0 — decisions made by an AI — Where it looks and what it proposes is decided by the core with written rules. Today the organism runs without any AI model.
+C**Claude Desktop**Saved a criterion to the shared memory
+Cu**Cursor**Waiting for your yes to apply it
++**+ Other MCP clients**They connect to the same local node
 
-- It wakes up — A system timer starts it. Only the outer layer reads the clock; the core receives the day as data. — systemd — Clock port
+Shares memory
+Reads memory
+Asks for permission
 
-- It remembers where it was — It reads its log and replays it from the start: what it has looked at, what it has proposed, how you answered and how much budget is left. — Log port — Replay
+9x — On your computerlocal .9x
 
-- It says what it needs to see — The core doesn’t go looking for anything. It says what it wants to look at, and the outer layer reads it from the GitHub API, with reads only: the repository, CI runs, commits, PRs, issues and dependency alerts. From the text of issues it only extracts the file names mentioned in it. It never stores that text, the comments or the code of changes. — Need — GitHub API (GET) — Source port
+- Shared memory
 
-- It picks where to look — It has an agenda of its own: it decides what to look at again and what to leave alone. It scores the candidates with versioned rules that weigh differently depending on each organism’s starting judgement. Ties are settled by a fixed seed, not by chance. — Step — quality gate — versioned rules
+- Waiting for your yes
 
-- It decides how the cycle ends — Proposal — one of the four detectors fires, with the evidence; three per cycle at most — Go on — it looks at one more thing, if budget remains — No finding — nothing worth it today, and it says so — Source failed — it couldn’t reach the source, and says so differently
+1Waiting for your decision
 
-- It writes it in the log — It appends the decision and the observations it used. It never overwrites: every write checks the previous version. If there’s a proposal, it notes which detector made it and where it is, with the GitHub link as evidence. — Log port — Pages port
+Cu**Cursor** · proposes an action
 
-- You have your say — “Yes”, “not now” or “noise”. Your answer also goes into the log and weighs on the next cycles. The next day the organism goes back to step 1.
+“Apply the criterion Claude saved to the shared memory”
+Reject✓ ApprovePause
 
-## Why you can trust it
+Example diagram: Claude Desktop saves a criterion to 9xADN’s shared .9x memory, on your computer. Cursor reads that memory and asks for permission to apply the criterion. The proposal appears in the panel, where you decide: Approve, Reject or Pause. Other MCP clients can connect to the same local node.
 
-Trust isn’t asked for: it’s built with mechanisms anyone can check. Every promise below has a piece of code or a test watching over it.
+Step by step
 
-### Reproducible, byte for byte
+## Three steps: connect, share and decide
 
-Same log, same observations and same seed give exactly the same journey. The log stores what the organism saw, so replaying it needs no network even if the repository has changed.
+It works like air traffic control, not like a prison: 9xADN doesn’t kill processes or lock down the operating system. Assistants connected to its local MCP server propose actions there, and you decide.
+7MCP tools
 
-A verification command reruns the whole journey from scratch and compares it with the log.
+Status, shared memory (read and save), intent leases (claim and release) and actions (propose and check status).1panel to decide
 
-### Every proposal has a reason
+The visual Hub shows the assistants connected to your local node and the proposals waiting for your yes: Approve, Reject or Pause.0mandatory clouds
 
-Proposals come from four fixed detectors: CI on the main branch red for a day or more, a high or critical dependency alert open for two days or more, a PR with no activity for seven days or more, and an issue that cites a file changed after it. If none fires, it says so. The browser beta can’t read the alerts: that needs the owner’s permission.
+The `.9x` memory lives on your computer. 9xADN has no telemetry.
 
-Rules and detectors carry a version and a fingerprint: if they change, the log knows.
+1. **Connect**
 
-### AI isn’t in charge
+Link your MCP clients (Claude Desktop, Cursor…) to 9xADN’s local MCP server. The server offers 7 MCP tools: status, read and save memory, claim and release reservations, and propose actions and check their status.
 
-The organism works without AI. If it ever has some, AI will only draft the text of a proposal from the evidence. Whatever it writes is marked as presentation and never goes back to the core as fact.
+2. **Share**
 
-The drafting port is swappable and defaults to a template with no AI.
+Assistants read and save the shared `.9x` memory, and reserve a resource with an intent lease before working on it so two of them don’t get in each other’s way. Each entry records which agent wrote it, from which device and when.
 
-### The memory is yours
+3. **Decide**
 
-In the beta with an account, your organism will live on 9xADN’s server and we will be able to read its log. You’ll be able to take it with you as a file whenever you like: we’re still building that, and we won’t open without it.
+When an assistant proposes an action, you see it in the panel and approve or reject it. The assistant never approves it. With “Atura tot” you pause all coordination that goes through 9xADN.
 
-Sign-up with an account isn’t open yet. When it opens: accounts with two-step verification (2FA) and password recovery from day one.
+The panel
 
-### It only reads what you give it
+## The Hub panel: see, approve and pause
 
-The organism only reads the GitHub repositories on its list, and only with reads: it doesn’t write, comment or run anything. It never goes over 40 requests per cycle, and every proposal links to its source.
+### The visual Hub
 
-If a source isn’t on the allowed list, the cycle doesn’t read it.
+Cards for the assistants using the MCP gateway surround the “9xADN · Your computer” node. Teal lines mean memory or activity; dashed amber means an action is waiting for your yes; grey means coordination is paused.
 
-### The architecture polices itself
+### Approve or Reject
 
-If anyone makes the core import network, disk or clock, an automated test fails. Every change goes through race-detection tests, randomised-input tests, a real browser and a dependency vulnerability check.
+Below the Hub is the approvals strip. Each proposal waits there for your decision, which is single-use. If nothing is pending, it says so: “All up to date · No pending actions”.
 
-arch_test.go, go test -race, fuzzing, Playwright and govulncheck on every change.
+### Pause coordination
 
-## The stack, top to bottom
+The pause button is always at the top. While it is active, 9xADN refuses writes to the shared memory, reservations and action proposals that reach it through MCP. It doesn’t close your assistants.
 
-The same Go core runs in three places: in your browser (compiled to WebAssembly, which is what the beta uses), on the test server and in the simulation lab. Few components, and none without a use today.
+### Close 9xADN
 
-### Where the organism lives
+When you’re done, “Tanca 9xADN” asks for confirmation and shuts the program down cleanly, without a terminal.
 
-Three doors into the same core
+### Four secondary tabs
 
-Installable web app (PWA)React 19 + TypeScriptService worker, works offlineDaily server (CLI)Simulation lab
+Shared memory (.9x), reservations and activity, folders and sync, and connect assistants (MCP): all the detail, without cluttering the main view.
 
-### Core and use cases
+The xen-node v0.2.4 panel is currently in Catalan; its button names are quoted as they appear.
 
-Pure Go, no network, disk or clock
+The architecture
 
-GoGo → WebAssemblyversioned rulesseeded tie-break (PCG)log replay
+## Underneath, an organism of .9x sprouts
 
-### Memory and backup
+9xADN’s memory lives in `.9x` sprouts: small pieces with their own identity that can be verified and replicated across your own devices. That’s why your memory is local and yours, and doesn’t depend on any single AI provider’s cloud.
 
-On 9xADN’s server or, in the beta without an account, in your browser
+### Hexagonal core in Go
 
-IndexedDB (browser)local files (server)WebCrypto AES-256-GCM.9x backup.9x v2 in blocks
+The core and use cases are written in Go, using the standard library, and talk to everything else only through ports: the MCP server, the panel, the files and the sync mailbox.
 
-### Sources
+### End-to-end encryption
 
-The repositories you choose
+If you sync across your devices, `.9x` sprouts are encrypted for each recipient node with X25519 and signed with Ed25519, and travel through a folder you already sync.
 
-GitHub, read-onlyWikidata bench (lab)synthetic test graphoptional, swappable AI
+### SHA-256 chained log
 
-### Test server
+Each log entry links to the previous one through its SHA-256 hash, so you can check that it hasn’t been altered or truncated.
 
-For the first real organism, during the December trial
+### Secrets kept out
 
-VPS in the EU (Strasbourg)Ubuntu 26.04 LTSsandboxed systemdkey-only SSHinbound firewall closed
+The shared memory refuses secrets, tokens and keys, and lease tokens don’t travel during sync.
 
-Pieces with a dashed border are in progress or planned. Since 21 Dec, the first organism has been reading GitHub from this server, read-only. The server also hosts the app, at app.9xadn.com.
+The digital-organism vision and the open lab continue in the interactive sprout panel demo and on Signals.
+[Interactive sprout panel demo ](https://9xadn.com/beta/brots/)[The lab, on Signals ](https://9xadn.com/en/signals/)
 
-Based on the code and technical documents in the 9xADN repository (exploration engine, hexagonal architecture, server deployment and app design), as of December 2026. Lab figures come from synthetic data and show technical capability, not value for people.
+Transparency
+
+## What 9xADN doesn’t do
+
+- **It isn’t an antivirus or an operating-system lock.** Control is cooperative: it only governs what goes through its MCP server. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
+
+- **“Atura tot” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses writes, reservations and proposals that reach it through MCP.
+
+- **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
+
+- **It isn’t signed.** v0.2.4 is a test version without code signing: Windows or macOS may show a warning the first time you open it.
 
 ---
 Beta with an account: I’ll tell you when it opens https://9xadn.com/en/how-it-works/#llista · hola@9xadn.com

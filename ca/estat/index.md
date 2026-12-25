@@ -1,83 +1,75 @@
 Canonical: https://9xadn.com/ca/estat/
-Updated: 2026-12-23
+Updated: 2026-12-25
 
 # Què és real avui i què ve
 
-Preferim dir-ho clar. Des del 21 de desembre, el primer organisme treballa cada dia al nostre servidor i tria què mira de dos projectes reals. Fins al dia 22 no hi havia trobat res per proposar. Des del 23, la beta és oberta: en pots provar un al navegador, sense compte. Ara ve la beta amb compte.
+Preferim dir-ho clar. Avui pots descarregar **xen-node v0.2.4** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell Hub on aproves, rebutges o pauses el que els teus assistents d’IA proposen via MCP. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+[Descarrega xen-node v0.2.4 ](https://9xadn.com/xen-node/)[Com funciona](https://9xadn.com/ca/com-funciona/)
 
-[Prova la beta al navegador ](https://9xadn.com/beta/)
+Actualitzat el 25/12/2026
 
-Actualitzat el 23/12/2026
+## Publicat avui 8
 
-## Fet (9)
+- **xen-node v0.2.4 per a Windows, macOS i Linux** — Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 
-- Beta oberta, al navegador — Des del 23/12, a 9xadn.com/beta: un repositori públic, sense compte. El registre es queda al teu navegador i encara no treballa sol cada dia
+- **Panell Hub visual** — El panell mostra els assistents connectats al voltant del teu node local, amb les propostes pendents a sota.
 
-- El primer organisme, cada dia — Des del 21/12, tria què mira de qtorb/9xadn i qtorb/rosmarops-web, només en lectura
+- **7 eines MCP** — Estat, memòria compartida (llegir i desar), reserves d’intenció (reclamar i alliberar) i accions (proposar i consultar-ne l’estat).
 
-- Nucli que decideix — Porta de qualitat, silenci honest, font fallida i reproducció, amb proves
+- **Memòria compartida .9x** — El que desa un assistent, un altre ho pot llegir via MCP. Cada entrada registra quin agent l’ha escrita.
 
-- Registre persistent — Es pot aturar i reprendre i el registre queda idèntic
+- **Reserves d’intenció (leases)** — Un assistent reserva un recurs abans de treballar-hi perquè dos no hi treballin alhora.
 
-- Funciona sense model — Cap decisió la pren una IA
+- **Porta d’aprovació** — Les accions proposades esperen el teu sí al panell; l’assistent mai no les aprova.
 
-- Regla d’arquitectura — Una prova que impedeix que el nucli toqui el món
+- **Pausa i tancament ordenat** — «Atura tot» pausa la coordinació que passa per 9xADN, i «Tanca 9xADN» atura el programa amb confirmació.
 
-- Servidor a la UE — Només SSH amb clau, i tallafoc
+- **Demo interactiva a /beta/brots/** — El panell de brots, al navegador, sense instal·lar res.
 
-- Còpia xifrada cada dia — L’hem oberta i l’organisme que en surt és idèntic
+## Següent 3
 
-- Primera app, a l’ordinador de l’Albert — Ensenya què ha mirat l’organisme.
+- **Validació en ordinadors reals** — Provar la v0.2.4 en Windows i macOS reals, amb dos clients MCP (Claude Desktop i Cursor) en un cas real de memòria compartida i aprovació.
 
-## En construcció (4)
+- **Validació amb 5 persones** — Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 
-- Beta amb compte — L’estem acabant: 50 places, fins a 3 repositoris públics i un organisme que treballa sol cada dia. No obrirà si hi falta cap peça de seguretat
+- **Guia visual dels avisos** — Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
-- Comptes amb 2FA i app al mòbil — L’app ja és a app.9xadn.com, de moment només per al compte de l’Albert. Falta l’alta oberta
+## En pausa conscient 2
 
-- Prova del model — Feta el 23/12 amb dos models reals i tres dies de laboratori. El resultat sortirà a Signals, encara sense data
+- **Relay remot (server-beta)** — L’aprovació remota des del mòbil fora de casa queda congelada fins a validar l’ús local.
 
-- Fitxer portable — El pots baixar quan hi hagi la beta amb compte. La prova de migració, del servidor a un portàtil i tornada, està ajornada i encara no té data
+- **Signatura de codi de pagament** — Ajornada fins que es demostri un ús recurrent real. Mentrestant, Windows o macOS poden avisar la primera vegada.
 
-## Previst (3)
+## El que 9xADN no fa
 
-- Validació de 14 dies — Del 30/12 al 12/1, a cegues, sobre els projectes de l’Albert
+- No és un antivirus ni un bloqueig del sistema operatiu: el control és cooperatiu i només cobreix el que passa pel seu servidor MCP.
 
-- Auditoria externa de seguretat — Es farà quan la beta amb compte sigui oberta. Encara no se n’ha fet cap
+- «Atura tot» no tanca els teus assistents: pausa la coordinació que passa per 9xADN.
 
-- Model opcional — Substituïble; només explica, mai decideix. A la beta no n’hi ha cap
+- No impedeix que el que envies a un assistent remot, com Claude o ChatGPT, arribi a aquell proveïdor com sempre.
 
-## El que l’organisme no fa
+- Encara no té signatura de codi: és una versió de proves.
 
-- No s’instal·la ni es copia sol en altres equips.
+## Què ja és real i què volem validar
 
-- No executa res del que llegeix. Només en guarda dades.
+### Ja publicat
 
-- No escriu ni toca res als teus projectes: només llegeix.
+- Memòria compartida entre assistents — En fitxers .9x al teu ordinador, sense núvol obligatori ni telemetria.
 
-- No fa servir una IA per decidir.
+- Tu decideixes al panell — Aprova, Rebutja o Pausa, en un sol lloc.
 
-## Què ja és real i què estem provant
+- Sincronització xifrada entre els teus dispositius — Els brots .9x viatgen xifrats d’extrem a extrem (X25519) i signats (Ed25519) per una carpeta que ja sincronitzis.
 
-### Ja funciona
+### El que volem validar
 
-- Té un criteri propi — Nou trets, fixats a l’inici, que pesen en cada decisió.
+- Que s’instal·li sense fricció — En Windows i macOS reals, amb els avisos del sistema.
 
-- Decideix amb regles que s’expliquen — Sense IA. Ara, també sobre projectes reals.
+- Que la memòria compartida sigui útil — Entre dues IAs, en feina real del dia a dia.
 
-- Cada pas queda escrit — El seu registre es pot tornar a reproduir i comprovar.
+- Que el panell Hub s’entengui — Qui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 
-### El que volem descobrir amb tu
-
-- Que treballi sol, dia rere dia — Ho fa des del 21/12. Volem veure si aguanta setmanes.
-
-- Que sobrevisqui al model — El vam canviar i apagar el 23/12, en una prova de laboratori. El resultat sortirà a Signals, encara sense data.
-
-- Que te l’emportis — El fitxer portable encara no existeix.
-
-- Que et digui coses que fan falta — Sobre els teus projectes, amb font i sense soroll. De moment no n’ha dit cap.
-
-[Com funciona un organisme per dins ](https://9xadn.com/ca/com-funciona/)
+- Que hi hagi ús recurrent — Abans d’afegir funcions noves o pagar la signatura de codi.
+[Com funciona xen-node v0.2.4 ](https://9xadn.com/ca/com-funciona/)
 
 ---
 Beta amb compte: t’aviso quan obri https://9xadn.com/ca/estat/#llista · hola@9xadn.com
