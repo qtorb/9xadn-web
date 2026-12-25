@@ -9,7 +9,7 @@ If you work with more than one AI assistant, this is the everyday case. You agre
 
 Shared memory and approvals for your AI assistants, on your computer.
 
-[Download 9xADN v0.02.7](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+[Download 9xADN v0.02.8](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
 
 At a glance
 
@@ -110,7 +110,7 @@ When you’re done, “Close 9xADN” asks for confirmation and shuts the progra
 
 Shared memory (.9x), reservations and activity, folders and sync, and connect assistants (MCP): all the detail, without cluttering the main view.
 
-The 9xADN v0.02.7 panel is available in Catalan, Spanish and English.
+The 9xADN v0.02.8 panel is available in Catalan, Spanish and English.
 
 Transparency
 
@@ -119,7 +119,7 @@ Transparency
 - **It isn’t an antivirus or an operating-system lock.** Your approval only covers what assistants propose through 9xADN. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 - **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses writes, reservations and proposals that reach it from your assistants.
 - **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
-- **It isn’t signed.** v0.02.7 is a test version without code signing: Windows or macOS may show a warning the first time you open it.
+- **It isn’t signed.** v0.02.8 is a test version without code signing: Windows or macOS may show a warning the first time you open it.
 
 The architecture
 
