@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # Cómo funciona 9xADN por dentro
 
 Hoy, 9xADN es **xen-node v0.2.6**: la memoria local compartida y el panel de control para tus asistentes de IA. Los asistentes (Claude Desktop, Cursor y otros clientes MCP) se conectan a su servidor MCP local, comparten una memoria en brotes `.9x` en tu ordenador y te proponen acciones. En el panel Hub ves quién hace qué, y eres tú quien aprueba, rechaza o pausa.
-[Descargar xen-node v0.2.6 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/beta/brots/)
+[Descargar xen-node v0.2.6 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
 
 Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: recibe peticiones por los puertos y aplica las reglas.
 
@@ -63,7 +63,7 @@ Los asistentes leen y guardan la memoria compartida `.9x`, y reservan un recurso
 
 3. **Decide**
 
-Cuando un asistente propone una acción, la ves en el panel y la apruebas o la rechazas. El asistente nunca la aprueba. Con «Atura tot» pausas toda la coordinación que pasa por 9xADN.
+Cuando un asistente propone una acción, la ves en el panel y la apruebas o la rechazas. El asistente nunca la aprueba. Con «Pausar la coordinación» suspendes toda la coordinación que pasa por 9xADN.
 
 El panel
 
@@ -122,7 +122,7 @@ Transparencia
 
 - **No es un antivirus ni un bloqueo del sistema operativo.** El control es cooperativo: solo gobierna lo que pasa por su servidor MCP. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 
-- **«Atura tot» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan por MCP.
+- **«Pausar la coordinación» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan por MCP.
 
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 

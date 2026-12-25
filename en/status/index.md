@@ -8,11 +8,11 @@ We’d rather say it plainly. Today you can download **xen-node v0.2.6** for Win
 
 Updated on 2026-12-25
 
-## Shipped today 11
+## Shipped today 16
 
 - **xen-node v0.2.6 for Windows, macOS and Linux** — Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
 
-- **Visual Hub panel** — The panel shows the connected assistants around your local node, with pending proposals below.
+- **Visual Hub panel** — The panel shows the connected assistants around your local node; when an action is pending, the decision card appears above the Hub.
 
 - **7 MCP tools** — Status, shared memory (read and save), intent leases (claim and release) and actions (propose and check status).
 
@@ -22,13 +22,23 @@ Updated on 2026-12-25
 
 - **Approval gate** — Proposed actions wait for your yes in the panel; the assistant never approves them.
 
-- **Pause and clean shutdown** — “Atura tot” pauses coordination that goes through 9xADN, and “Tanca 9xADN” stops the program after confirmation.
+- **Pause and clean shutdown** — “Pause coordination” suspends coordination that goes through 9xADN, and “Tanca 9xADN” stops the program after confirmation.
 
 - **Editable memory + “Read-only”** — From the panel you can read, create, edit and delete the notes in the shared .9x memory, and mark criteria as “Read-only”: assistants can read them through MCP, but not overwrite them.
 
 - **1-click MCP setup** — Connect Claude Desktop or Cursor from the panel, without editing JSON. It first saves a dated backup (.9xadn.bak) of the configuration and keeps your other servers.
 
 - **Panel in CA · ES · EN** — The xen-node panel can be used in Catalan, Spanish and English with the language selector in the top bar.
+
+- **New in v0.2.6 · 4-step guided onboarding** — The first run walks you through shared memory: connect your first assistant, restart it, create your first shared note and check that it can be read.
+
+- **New in v0.2.6 · Honest connection states and “Disconnect”** — The panel tells apart “Not configured”, “Set up · awaiting verification” and “Connection verified”, based on real MCP activity. “Disconnect” removes only the 9xADN entry from the assistant’s configuration, keeping a backup.
+
+- **New in v0.2.6 · Memory notebook with protected notes** — Memory is presented as a day-to-day notebook, with “Note title”. You can mark a note with “Prevent assistants from changing this note”, and it gets the “Protected from AI edits” badge.
+
+- **New in v0.2.6 · WCAG 2.2 AA contrast** — Primary buttons and links with enough contrast for AA, and controls at least 44 px tall.
+
+- **New in v0.2.6 · Hardened MCP activity log** — The local log used to tell when a connection is verified only stores known clients (Claude, Cursor or unknown) and known tools, with no arbitrary agent names.
 
 - **Interactive demo at /beta/brots/** — The sprout panel, in the browser, without installing anything.
 
@@ -50,7 +60,7 @@ Updated on 2026-12-25
 
 - It isn’t an antivirus or an operating-system lock: control is cooperative and only covers what goes through its MCP server.
 
-- “Atura tot” doesn’t close your assistants: it pauses coordination that goes through 9xADN.
+- “Pause coordination” doesn’t close your assistants: it pauses coordination that goes through 9xADN.
 
 - It doesn’t stop whatever you send to a remote assistant, such as Claude or ChatGPT, from reaching that provider as usual.
 

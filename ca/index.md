@@ -36,7 +36,7 @@ El que treballes amb una IA ho pot reprendre una altra via MCP, sense copiar i e
 
 ### Supervisió humana directa
 
-Les accions que els assistents proposen a través de 9xADN esperen el teu sí en un sol panell. El botó «Atura tot» pausa la coordinació: bloqueja les escriptures, les reserves i les propostes que passen per 9xADN.
+Les accions que els assistents proposen a través de 9xADN esperen el teu sí en un sol panell. El botó «Pausa la coordinació» bloqueja les escriptures, les reserves i les propostes que passen per 9xADN.
 
 Govern cooperatiu
 
@@ -52,14 +52,14 @@ Vincula els teus clients MCP (Claude Desktop, Cursor…) al servidor MCP local d
 Els assistents llegeixen i desen la memòria compartida, i reserven un recurs abans de treballar-hi perquè dos no es trepitgin.
 - **Decideix**
 
-Quan un assistent proposa una acció, la veus al panell i l’aproves o la rebutges. Amb «Atura tot» pauses tota la coordinació que passa per 9xADN.
+Quan un assistent proposa una acció, la veus al panell i l’aproves o la rebutges. Amb «Pausa la coordinació» atures temporalment tota la coordinació que passa per 9xADN.
 
 Transparència
 
 ## Què no és 9xADN?
 
 - **No és un antivirus ni un bloqueig del sistema operatiu.** El control és cooperatiu: només governa el que passa pel seu servidor MCP. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
-- **«Atura tot» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben pel MCP.
+- **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben pel MCP.
 - **No és una eina de còpies de seguretat de carpetes.** Les carpetes són només el lloc on viuen les teves dades; el valor és la memòria compartida i el control dels teus assistents.
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a una IA remota arriba a aquell proveïdor com sempre.
 
@@ -119,7 +119,7 @@ Els assistents es connecten al servidor MCP local de 9xADN. Hi poden llegir i de
 
 No del tot. 9xADN governa el que passa pel seu servidor MCP, de manera cooperativa. No és un antivirus ni un bloqueig del sistema operatiu: si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 
-### Què fa el botó «Atura tot»?
+### Què fa el botó «Pausa la coordinació»?
 
 Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves de recursos i les propostes d’acció que li arriben pel MCP.
 

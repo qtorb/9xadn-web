@@ -8,11 +8,11 @@ Preferim dir-ho clar. Avui pots descarregar **xen-node v0.2.6** per a Windows, m
 
 Actualitzat el 25/12/2026
 
-## Publicat avui 11
+## Publicat avui 16
 
 - **xen-node v0.2.6 per a Windows, macOS i Linux** — Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 
-- **Panell Hub visual** — El panell mostra els assistents connectats al voltant del teu node local, amb les propostes pendents a sota.
+- **Panell Hub visual** — El panell mostra els assistents connectats al voltant del teu node local; quan hi ha una acció pendent, la targeta de decisió surt per sobre del Hub.
 
 - **7 eines MCP** — Estat, memòria compartida (llegir i desar), reserves d’intenció (reclamar i alliberar) i accions (proposar i consultar-ne l’estat).
 
@@ -22,13 +22,23 @@ Actualitzat el 25/12/2026
 
 - **Porta d’aprovació** — Les accions proposades esperen el teu sí al panell; l’assistent mai no les aprova.
 
-- **Pausa i tancament ordenat** — «Atura tot» pausa la coordinació que passa per 9xADN, i «Tanca 9xADN» atura el programa amb confirmació.
+- **Pausa i tancament ordenat** — «Pausa la coordinació» suspèn la coordinació que passa per 9xADN, i «Tanca 9xADN» atura el programa amb confirmació.
 
 - **Memòria editable + «Només lectura»** — Des del panell pots llegir, crear, editar i esborrar les notes de la memòria compartida .9x, i marcar criteris com a «Només lectura»: els assistents els poden llegir via MCP, però no sobreescriure.
 
 - **Connexió MCP en 1 clic** — Connecta Claude Desktop o Cursor des del panell, sense editar JSON. Abans desa una còpia de seguretat amb data (.9xadn.bak) de la configuració i conserva els altres servidors.
 
 - **Panell en CA · ES · EN** — El panell de xen-node es pot fer servir en català, castellà i anglès amb el selector d’idioma de la barra superior.
+
+- **Novetats de la v0.2.6 · Onboarding guiat en 4 passos** — El primer ús guia per la memòria compartida: connectar el primer assistent, reiniciar-lo, crear la primera nota compartida i comprovar que es pot llegir.
+
+- **Novetats de la v0.2.6 · Estats de connexió honestos i «Desconnecta»** — El panell distingeix «No configurat», «Configurat · pendent de comprovació» i «Connexió verificada», segons l’activitat MCP real. «Desconnecta» treu només l’entrada de 9xADN de la configuració de l’assistent, amb còpia de seguretat.
+
+- **Novetats de la v0.2.6 · Quadern de memòria amb notes protegides** — La memòria es presenta com un quadern de notes del dia a dia, amb «Títol de la nota». Pots marcar una nota amb «Impedeix que els assistents modifiquin aquesta nota», i queda amb la insígnia «Protegida contra canvis de les IA».
+
+- **Novetats de la v0.2.6 · Contrast WCAG 2.2 AA** — Botons primaris i enllaços amb contrast suficient per a AA, i controls d’almenys 44 px.
+
+- **Novetats de la v0.2.6 · Registre d’activitat MCP endurit** — El registre local que permet distingir una connexió verificada només desa clients coneguts (Claude, Cursor o desconegut) i eines conegudes, sense noms d’agent arbitraris.
 
 - **Demo interactiva a /beta/brots/** — El panell de brots, al navegador, sense instal·lar res.
 
@@ -50,7 +60,7 @@ Actualitzat el 25/12/2026
 
 - No és un antivirus ni un bloqueig del sistema operatiu: el control és cooperatiu i només cobreix el que passa pel seu servidor MCP.
 
-- «Atura tot» no tanca els teus assistents: pausa la coordinació que passa per 9xADN.
+- «Pausa la coordinació» no tanca els teus assistents: pausa la coordinació que passa per 9xADN.
 
 - No impedeix que el que envies a un assistent remot, com Claude o ChatGPT, arribi a aquell proveïdor com sempre.
 

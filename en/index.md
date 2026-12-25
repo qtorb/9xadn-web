@@ -36,7 +36,7 @@ What you work on with one AI can be picked up by another via MCP, without copy a
 
 ### Direct human oversight
 
-Actions that assistants propose through 9xADN wait for your yes in a single panel. The “Atura tot” button pauses coordination: it blocks the writes, reservations and proposals that go through 9xADN.
+Actions that assistants propose through 9xADN wait for your yes in a single panel. The “Pause coordination” button blocks the writes, reservations and proposals that go through 9xADN.
 
 Cooperative governance
 
@@ -52,14 +52,14 @@ Link your MCP clients (Claude Desktop, Cursor…) to 9xADN’s local MCP server.
 Assistants read and save the shared memory, and reserve a resource before working on it so two of them don’t collide.
 - **Decide**
 
-When an assistant proposes an action, you see it in the panel and approve or reject it. With “Atura tot” you pause all coordination that goes through 9xADN.
+When an assistant proposes an action, you see it in the panel and approve or reject it. With “Pause coordination” you suspend all coordination that goes through 9xADN.
 
 Transparency
 
 ## What is 9xADN NOT?
 
 - **Not an antivirus or an operating-system block.** Control is cooperative: it only governs what goes through its MCP server. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
-- **“Atura tot” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses the writes, reservations and proposals that reach it through MCP.
+- **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses the writes, reservations and proposals that reach it through MCP.
 - **Not a folder backup tool.** Folders are just where your data lives; the value is the shared memory and the control of your assistants.
 - **Not a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote AI reaches that provider as usual.
 
@@ -122,7 +122,7 @@ Assistants connect to 9xADN’s local MCP server. They can read and save the sha
 
 Not entirely. 9xADN governs what goes through its MCP server, cooperatively. It is not an antivirus or an operating-system block: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 
-### What does the “Atura tot” button do?
+### What does the “Pause coordination” button do?
 
 It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it through MCP.
 
