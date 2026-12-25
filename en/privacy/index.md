@@ -26,4 +26,4 @@ You can also contact me at that address to request access, correction, erasure, 
 2026-12-23
 
 ---
-Beta with an account: I’ll tell you when it opens https://9xadn.com/en/#llista · hola@9xadn.com
+Beta with an account: I’ll tell you when it opens https://9xadn.com/en/signals/#llista · hola@9xadn.com

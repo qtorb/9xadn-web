@@ -38,9 +38,9 @@
 
   // ---- Idioma ----
   const PAGINES = {
-    ca: { inici: "/ca/", com: "/ca/com-funciona/", estat: "/ca/estat/", priv: "/ca/privacitat/", llista: "/ca/#llista" },
-    es: { inici: "/es/", com: "/es/como-funciona/", estat: "/es/estado/", priv: "/es/privacidad/", llista: "/es/#llista" },
-    en: { inici: "/en/", com: "/en/how-it-works/", estat: "/en/status/", priv: "/en/privacy/", llista: "/en/#llista" },
+    ca: { inici: "/ca/", com: "/ca/com-funciona/", estat: "/ca/estat/", priv: "/ca/privacitat/", llista: "/ca/signals/#llista" },
+    es: { inici: "/es/", com: "/es/como-funciona/", estat: "/es/estado/", priv: "/es/privacidad/", llista: "/es/signals/#llista" },
+    en: { inici: "/en/", com: "/en/how-it-works/", estat: "/en/status/", priv: "/en/privacy/", llista: "/en/signals/#llista" },
   };
   let lang = "en", T = TEXTOS.en;
   // desats: el registre de cada projecte. vista és el resultat obert; exemple,
