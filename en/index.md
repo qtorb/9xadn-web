@@ -6,13 +6,13 @@ Updated: 2026-12-25
 You save your project decisions, criteria and context on your computer so Claude Desktop, Cursor and other MCP-compatible assistants can consult them, and you review the actions they propose through 9xADN.
 
 **What is 9xADN?** 9xADN is a local program, **xen-node**, for Windows, macOS and Linux. It gives your AI assistants (Claude Desktop, Cursor and other MCP clients) a shared memory on your computer and a panel where you approve or reject the actions they propose through it. Test version v0.2.6.
-[Download xen-node](https://9xadn.com/en/xen-node/) · [See how it works](https://9xadn.com/en/#demo-hub)
+[Download xen-node](https://9xadn.com/xen-node/) · [See how it works](https://9xadn.com/en/#demo-hub)
 
 Automatic setup for Claude Desktop and Cursor · No account required · No telemetry
 
 New · xen-node v0.2.6 · test version[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/en/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 In short
 
@@ -36,7 +36,7 @@ What you work on with one AI can be picked up by another via MCP, without copy a
 
 ### Direct human oversight
 
-Actions that assistants propose through 9xADN wait for your yes in a single panel. The “Atura tot” button pauses coordination: it blocks the writes, reservations and proposals that go through 9xADN.
+Actions that assistants propose through 9xADN wait for your yes in a single panel. The “Pause coordination” button blocks the writes, reservations and proposals that go through 9xADN.
 
 Cooperative governance
 
@@ -52,14 +52,14 @@ Link your MCP clients (Claude Desktop, Cursor…) to 9xADN’s local MCP server.
 Assistants read and save the shared memory, and reserve a resource before working on it so two of them don’t collide.
 - **Decide**
 
-When an assistant proposes an action, you see it in the panel and approve or reject it. With “Atura tot” you pause all coordination that goes through 9xADN.
+When an assistant proposes an action, you see it in the panel and approve or reject it. With “Pause coordination” you suspend all coordination that goes through 9xADN.
 
 Transparency
 
 ## What is 9xADN NOT?
 
 - **Not an antivirus or an operating-system block.** Control is cooperative: it only governs what goes through its MCP server. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
-- **“Atura tot” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses the writes, reservations and proposals that reach it through MCP.
+- **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses the writes, reservations and proposals that reach it through MCP.
 - **Not a folder backup tool.** Folders are just where your data lives; the value is the shared memory and the control of your assistants.
 - **Not a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote AI reaches that provider as usual.
 
@@ -78,7 +78,7 @@ New · test version
 
 9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/en/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 ## Latest signal
 
@@ -122,7 +122,7 @@ Assistants connect to 9xADN’s local MCP server. They can read and save the sha
 
 Not entirely. 9xADN governs what goes through its MCP server, cooperatively. It is not an antivirus or an operating-system block: if an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 
-### What does the “Atura tot” button do?
+### What does the “Pause coordination” button do?
 
 It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it through MCP.
 

@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # Com funciona 9xADN per dins
 
 Avui, 9xADN és **xen-node v0.2.6**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Cursor i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
-[Descarrega xen-node v0.2.6 ](https://9xadn.com/xen-node/)[Veure la demo interactiva](https://9xadn.com/beta/brots/)
+[Descarrega xen-node v0.2.6 ](https://9xadn.com/ca/xen-node/)[Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: rep peticions pels ports i aplica les regles.
 
@@ -63,7 +63,7 @@ Els assistents llegeixen i desen la memòria compartida `.9x`, i reserven un rec
 
 3. **Decideix**
 
-Quan un assistent proposa una acció, la veus al panell i l’aproves o la rebutges. L’assistent mai no l’aprova. Amb «Atura tot» pauses tota la coordinació que passa per 9xADN.
+Quan un assistent proposa una acció, la veus al panell i l’aproves o la rebutges. L’assistent mai no l’aprova. Amb «Pausa la coordinació» atures temporalment tota la coordinació que passa per 9xADN.
 
 El panell
 
@@ -120,7 +120,7 @@ Transparència
 
 - **No és un antivirus ni un bloqueig del sistema operatiu.** El control és cooperatiu: només governa el que passa pel seu servidor MCP. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 
-- **«Atura tot» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben pel MCP.
+- **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben pel MCP.
 
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 

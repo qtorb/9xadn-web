@@ -36,7 +36,7 @@ Lo que trabajas con una IA lo puede retomar otra vía MCP, sin copiar y pegar. C
 
 ### Supervisión humana directa
 
-Las acciones que los asistentes proponen a través de 9xADN esperan tu sí en un solo panel. El botón «Atura tot» pausa la coordinación: bloquea las escrituras, las reservas y las propuestas que pasan por 9xADN.
+Las acciones que los asistentes proponen a través de 9xADN esperan tu sí en un solo panel. El botón «Pausar la coordinación» bloquea las escrituras, las reservas y las propuestas que pasan por 9xADN.
 
 Gobierno cooperativo
 
@@ -52,14 +52,14 @@ Vincula tus clientes MCP (Claude Desktop, Cursor…) al servidor MCP local de 9x
 Los asistentes leen y guardan la memoria compartida, y reservan un recurso antes de trabajar en él para que dos no se pisen.
 - **Decide**
 
-Cuando un asistente propone una acción, la ves en el panel y la apruebas o la rechazas. Con «Atura tot» pausas toda la coordinación que pasa por 9xADN.
+Cuando un asistente propone una acción, la ves en el panel y la apruebas o la rechazas. Con «Pausar la coordinación» suspendes toda la coordinación que pasa por 9xADN.
 
 Transparencia
 
 ## ¿Qué no es 9xADN?
 
 - **No es un antivirus ni un bloqueo del sistema operativo.** El control es cooperativo: solo gobierna lo que pasa por su servidor MCP. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
-- **«Atura tot» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan por el MCP.
+- **«Pausar la coordinación» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan por el MCP.
 - **No es una herramienta de copias de seguridad de carpetas.** Las carpetas son solo el lugar donde viven tus datos; el valor es la memoria compartida y el control de tus asistentes.
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a una IA remota llega a ese proveedor como siempre.
 
@@ -119,7 +119,7 @@ Los asistentes se conectan al servidor MCP local de 9xADN. Pueden leer y guardar
 
 No del todo. 9xADN gobierna lo que pasa por su servidor MCP, de forma cooperativa. No es un antivirus ni un bloqueo del sistema operativo: si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 
-### ¿Qué hace el botón «Atura tot»?
+### ¿Qué hace el botón «Pausar la coordinación»?
 
 Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras en la memoria compartida, las reservas de recursos y las propuestas de acción que le llegan por el MCP.
 

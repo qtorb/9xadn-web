@@ -1,12 +1,12 @@
 "use strict";
 // xen-node: detecta si el visitant és en un mòbil o tauleta, o el sistema de l'ordinador,
 // canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
-// Idioma: el de la pàgina (<html lang="ca|es|en">), amb /xen-node/ en català per defecte.
+// Idioma: el de la pàgina (<html lang="ca|es|en">), amb /xen-node/ en anglès per defecte.
 (function () {
   const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.6/";
   const T = {
     ca: {
-      enllac: "https://9xadn.com/xen-node/",
+      enllac: "https://9xadn.com/ca/xen-node/",
       os: {
         "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.2.6 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
         "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.2.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
@@ -15,7 +15,7 @@
       },
       detectat: "Detectat: el teu sistema", perA: "Descàrrega per a",
       copia: "Copia", copiat: "Copiat",
-      copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/xen-node",
+      copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/ca/xen-node",
     },
     es: {
       enllac: "https://9xadn.com/es/xen-node/",
@@ -30,7 +30,7 @@
       copiaEnllac: "Copiar el enlace", enllacCopiat: "Enlace copiado", copiaMa: "Cópialo a mano: 9xadn.com/es/xen-node",
     },
     en: {
-      enllac: "https://9xadn.com/en/xen-node/",
+      enllac: "https://9xadn.com/xen-node/",
       os: {
         "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.2.6 · a single file, no installer", avis: "windows", pas: "windows" },
         "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.2.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
@@ -39,11 +39,11 @@
       },
       detectat: "Detected: your system", perA: "Download for",
       copia: "Copy", copiat: "Copied",
-      copiaEnllac: "Copy the link", enllacCopiat: "Link copied", copiaMa: "Copy it manually: 9xadn.com/en/xen-node",
+      copiaEnllac: "Copy the link", enllacCopiat: "Link copied", copiaMa: "Copy it manually: 9xadn.com/xen-node",
     },
   };
-  const codi = (document.documentElement.getAttribute("lang") || "ca").toLowerCase().slice(0, 2);
-  const L = T[codi] || T.ca;
+  const codi = (document.documentElement.getAttribute("lang") || "en").toLowerCase().slice(0, 2);
+  const L = T[codi] || T.en;
   const OS = L.os;
   const ENLLAC = L.enllac;
 

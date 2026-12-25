@@ -4,7 +4,7 @@ Updated: 2026-12-25
 # How 9xADN works inside
 
 Today, 9xADN is **xen-node v0.2.6**: the local shared memory and control panel for your AI assistants. Assistants (Claude Desktop, Cursor and other MCP clients) connect to its local MCP server, share a memory stored in `.9x` sprouts on your computer, and propose actions to you. In the Hub panel you see who is doing what, and you are the one who approves, rejects or pauses.
-[Download xen-node v0.2.6 ](https://9xadn.com/en/xen-node/)[See the interactive demo](https://9xadn.com/beta/brots/)
+[Download xen-node v0.2.6 ](https://9xadn.com/xen-node/)[See the interactive demo](https://9xadn.com/en/#demo-hub)
 
 Hexagonal architecture (ports and adapters). The core doesn’t know where data comes from or where it’s stored: it receives requests through the ports and applies the rules.
 
@@ -63,7 +63,7 @@ Assistants read and save the shared `.9x` memory, and reserve a resource with an
 
 3. **Decide**
 
-When an assistant proposes an action, you see it in the panel and approve or reject it. The assistant never approves it. With “Atura tot” you pause all coordination that goes through 9xADN.
+When an assistant proposes an action, you see it in the panel and approve or reject it. The assistant never approves it. With “Pause coordination” you suspend all coordination that goes through 9xADN.
 
 The panel
 
@@ -122,7 +122,7 @@ Transparency
 
 - **It isn’t an antivirus or an operating-system lock.** Control is cooperative: it only governs what goes through its MCP server. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 
-- **“Atura tot” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses writes, reservations and proposals that reach it through MCP.
+- **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses writes, reservations and proposals that reach it through MCP.
 
 - **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
 
