@@ -3,14 +3,14 @@ Updated: 2026-12-25
 
 # What’s real today and what’s next
 
-We’d rather say it plainly. Today you can download **xen-node v0.2.6** for Windows, macOS and Linux: the local shared `.9x` memory and the Hub panel where you approve, reject or pause what your AI assistants propose through MCP. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
-[Download xen-node v0.2.6 ](https://9xadn.com/xen-node/)[How it works](https://9xadn.com/en/how-it-works/)
+We’d rather say it plainly. Today you can download **xen-node v0.02.7** for Windows, macOS and Linux: the local shared `.9x` memory and the Hub panel where you approve, reject or pause what your AI assistants propose through MCP. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+[Download xen-node v0.02.7 ](https://9xadn.com/xen-node/)[How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-25
 
 ## Shipped today 16
 
-- **xen-node v0.2.6 for Windows, macOS and Linux** — Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
+- **xen-node v0.02.7 for Windows, macOS and Linux** — Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
 
 - **Visual Hub panel** — The panel shows the connected assistants around your local node; when an action is pending, the decision card appears above the Hub.
 
@@ -26,25 +26,25 @@ Updated on 2026-12-25
 
 - **Editable memory + “Read-only”** — From the panel you can read, create, edit and delete the notes in the shared .9x memory, and mark criteria as “Read-only”: assistants can read them through MCP, but not overwrite them.
 
-- **1-click MCP setup** — Connect Claude Desktop or Cursor from the panel, without editing JSON. It first saves a dated backup (.9xadn.bak) of the configuration and keeps your other servers.
+- **1-click MCP setup** — Connect Claude Desktop or Grok Build from the panel, without editing JSON. It first saves a dated backup (.9xadn.bak) of the configuration and keeps your other servers.
 
 - **Panel in CA · ES · EN** — The xen-node panel can be used in Catalan, Spanish and English with the language selector in the top bar.
 
-- **New in v0.2.6 · 4-step guided onboarding** — The first run walks you through shared memory: connect your first assistant, restart it, create your first shared note and check that it can be read.
+- **New in v0.02.7 · 4-step guided onboarding** — The first run walks you through shared memory: connect your first assistant, restart it, create your first shared note and check that it can be read.
 
-- **New in v0.2.6 · Honest connection states and “Disconnect”** — The panel tells apart “Not configured”, “Set up · awaiting verification” and “Connection verified”, based on real MCP activity. “Disconnect” removes only the 9xADN entry from the assistant’s configuration, keeping a backup.
+- **New in v0.02.7 · Honest connection states and “Disconnect”** — The panel tells apart “Not configured”, “Set up · awaiting verification” and “Connection verified”, based on real MCP activity. “Disconnect” removes only the 9xADN entry from the assistant’s configuration, keeping a backup.
 
-- **New in v0.2.6 · Memory notebook with protected notes** — Memory is presented as a day-to-day notebook, with “Note title”. You can mark a note with “Prevent assistants from changing this note”, and it gets the “Protected from AI edits” badge.
+- **New in v0.02.7 · Memory notebook with protected notes** — Memory is presented as a day-to-day notebook, with “Note title”. You can mark a note with “Prevent assistants from changing this note”, and it gets the “Protected from AI edits” badge.
 
-- **New in v0.2.6 · WCAG 2.2 AA contrast** — Primary buttons and links with enough contrast for AA, and controls at least 44 px tall.
+- **New in v0.02.7 · WCAG 2.2 AA contrast** — Primary buttons and links with enough contrast for AA, and controls at least 44 px tall.
 
-- **New in v0.2.6 · Hardened MCP activity log** — The local log used to tell when a connection is verified only stores known clients (Claude, Cursor or unknown) and known tools, with no arbitrary agent names.
+- **New in v0.02.7 · Hardened MCP activity log** — The local log used to tell when a connection is verified only stores known clients (Claude, Grok Build or unknown) and known tools, with no arbitrary agent names.
 
 - **Interactive demo at /beta/brots/** — The sprout panel, in the browser, without installing anything.
 
 ## Next 3
 
-- **Validation on real computers** — Test v0.2.6 on real Windows and macOS machines, with two MCP clients (Claude Desktop and Cursor) in a real shared-memory and approval case.
+- **Validation on real computers** — Test v0.02.7 on real Windows and macOS machines, with two MCP clients (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 
 - **Validation with 5 people** — Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 
@@ -85,7 +85,7 @@ Updated on 2026-12-25
 - That the Hub panel is understood — Who is working, who is waiting for permission and what they share, at a glance.
 
 - That there is recurring usage — Before adding new features or paying for code signing.
-[How xen-node v0.2.6 works ](https://9xadn.com/en/how-it-works/)
+[How xen-node v0.02.7 works ](https://9xadn.com/en/how-it-works/)
 
 ---
 Beta with an account: I’ll tell you when it opens https://9xadn.com/en/status/#llista · hola@9xadn.com

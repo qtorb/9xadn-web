@@ -3,8 +3,8 @@ Updated: 2026-12-25
 
 # Com funciona 9xADN per dins
 
-Avui, 9xADN és **xen-node v0.2.6**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Cursor i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
-[Descarrega xen-node v0.2.6 ](https://9xadn.com/ca/xen-node/)[Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+Avui, 9xADN és **xen-node v0.02.7**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Grok Build i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
+[Descarrega xen-node v0.02.7 ](https://9xadn.com/ca/xen-node/)[Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: rep peticions pels ports i aplica les regles.
 
@@ -12,13 +12,13 @@ D’un cop d’ull
 
 ## Com treballen junts els teus assistents amb 9xADN
 
-Exemple: Claude Desktop desa un criteri a la memòria compartida i Cursor el vol aplicar. 9xADN, al teu ordinador, t’ensenya la proposta i espera la teva decisió.
+Exemple: Claude Desktop desa un criteri a la memòria compartida i Grok Build el vol aplicar. 9xADN, al teu ordinador, t’ensenya la proposta i espera la teva decisió.
 
 9xADN · El teu ordinador
 9x1 acció espera el teu sí
 
 C**Claude Desktop**Ha desat un criteri a la memòria compartida
-Cu**Cursor**Espera el teu sí per aplicar-lo
+Cu**Grok Build**Espera el teu sí per aplicar-lo
 +**+ Altres clients MCP**Es connecten al mateix node local
 
 Comparteix memòria
@@ -33,12 +33,12 @@ Demana permís
 
 1Pendent de la teva decisió
 
-Cu**Cursor** · proposa una acció
+Cu**Grok Build** · proposa una acció
 
 «Aplicar el criteri que Claude ha desat a la memòria compartida»
 Rebutja✓ AprovaPausa
 
-Diagrama d’exemple: Claude Desktop desa un criteri a la memòria compartida .9x de 9xADN, al teu ordinador. Cursor llegeix aquesta memòria i demana permís per aplicar el criteri. La proposta apareix al panell, on tu decideixes: Aprova, Rebutja o Pausa. Altres clients MCP es poden connectar al mateix node local.
+Diagrama d’exemple: Claude Desktop desa un criteri a la memòria compartida .9x de 9xADN, al teu ordinador. Grok Build llegeix aquesta memòria i demana permís per aplicar el criteri. La proposta apareix al panell, on tu decideixes: Aprova, Rebutja o Pausa. Altres clients MCP es poden connectar al mateix node local.
 
 Pas a pas
 
@@ -55,7 +55,7 @@ La memòria `.9x` viu al teu ordinador. 9xADN no té telemetria.
 
 1. **Connecta**
 
-Vincula els teus clients MCP (Claude Desktop, Cursor…) al servidor MCP local de 9xADN. El servidor ofereix 7 eines MCP: estat, llegir i desar la memòria, reclamar i alliberar reserves, i proposar accions i consultar-ne l’estat.
+Vincula els teus clients MCP (Claude Desktop, Grok Build…) al servidor MCP local de 9xADN. El servidor ofereix 7 eines MCP: estat, llegir i desar la memòria, reclamar i alliberar reserves, i proposar accions i consultar-ne l’estat.
 
 2. **Comparteix**
 
@@ -124,7 +124,7 @@ Transparència
 
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
-- **No està signat.** La v0.2.6 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No està signat.** La v0.02.7 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 ---
 Beta amb compte: t’aviso quan obri https://9xadn.com/ca/com-funciona/#llista · hola@9xadn.com
