@@ -56,6 +56,8 @@
     document.getElementById("dl-k").textContent = detectat ? L.detectat : L.perA;
     document.getElementById("dl-nom").textContent = o.nom;
     document.getElementById("dl-fitxer").textContent = o.fitxer;
+    const seg = document.getElementById("seguent-fitxer");
+    if (seg) seg.textContent = o.fitxer;
     document.getElementById("dl-desc").textContent = o.desc;
     const a = document.getElementById("dl-enllac");
     a.href = BASE + o.fitxer;
@@ -131,6 +133,19 @@
       });
     }
     for (const b of document.querySelectorAll(".x-copia")) b.addEventListener("click", () => copia(b));
+    // Continuïtat després del clic: mostra el pas següent sense afirmar que la descàrrega ja ha acabat.
+    const seguent = document.getElementById("seguent");
+    if (seguent) {
+      const mostraSeguent = (fitxer) => {
+        const seg = document.getElementById("seguent-fitxer");
+        if (seg && fitxer) seg.textContent = fitxer;
+        seguent.hidden = false;
+      };
+      const principal = document.getElementById("dl-enllac");
+      principal.addEventListener("click", () => mostraSeguent(document.getElementById("dl-fitxer").textContent));
+      const tar = document.getElementById("linux-tar");
+      if (tar) tar.addEventListener("click", () => mostraSeguent("9xADN-linux-amd64.tar.gz"));
+    }
     document.getElementById("copia-enllac").addEventListener("click", (e) => copiaEnllac(e.currentTarget));
     document.getElementById("mostra-dl").addEventListener("click", () => {
       document.getElementById("dl").hidden = false;
