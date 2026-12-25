@@ -3,8 +3,8 @@ Updated: 2026-12-25
 
 # How 9xADN works inside
 
-Today, 9xADN is **xen-node v0.2.4**: the local shared memory and control panel for your AI assistants. Assistants (Claude Desktop, Cursor and other MCP clients) connect to its local MCP server, share a memory stored in `.9x` sprouts on your computer, and propose actions to you. In the Hub panel you see who is doing what, and you are the one who approves, rejects or pauses.
-[Download xen-node v0.2.4 ](https://9xadn.com/en/xen-node/)[See the interactive demo](https://9xadn.com/beta/brots/)
+Today, 9xADN is **xen-node v0.2.5**: the local shared memory and control panel for your AI assistants. Assistants (Claude Desktop, Cursor and other MCP clients) connect to its local MCP server, share a memory stored in `.9x` sprouts on your computer, and propose actions to you. In the Hub panel you see who is doing what, and you are the one who approves, rejects or pauses.
+[Download xen-node v0.2.5 ](https://9xadn.com/en/xen-node/)[See the interactive demo](https://9xadn.com/beta/brots/)
 
 Hexagonal architecture (ports and adapters). The core doesn’t know where data comes from or where it’s stored: it receives requests through the ports and applies the rules.
 
@@ -89,7 +89,7 @@ When you’re done, “Tanca 9xADN” asks for confirmation and shuts the progra
 
 Shared memory (.9x), reservations and activity, folders and sync, and connect assistants (MCP): all the detail, without cluttering the main view.
 
-The xen-node v0.2.4 panel is currently in Catalan; its button names are quoted as they appear.
+The xen-node v0.2.5 panel is available in Catalan, Spanish and English; its button names are quoted in Catalan, the default language.
 
 The architecture
 
@@ -126,7 +126,7 @@ Transparency
 
 - **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
 
-- **It isn’t signed.** v0.2.4 is a test version without code signing: Windows or macOS may show a warning the first time you open it.
+- **It isn’t signed.** v0.2.5 is a test version without code signing: Windows or macOS may show a warning the first time you open it.
 
 ---
 Beta with an account: I’ll tell you when it opens https://9xadn.com/en/how-it-works/#llista · hola@9xadn.com

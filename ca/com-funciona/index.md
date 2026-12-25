@@ -3,8 +3,8 @@ Updated: 2026-12-25
 
 # Com funciona 9xADN per dins
 
-Avui, 9xADN és **xen-node v0.2.4**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Cursor i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
-[Descarrega xen-node v0.2.4 ](https://9xadn.com/xen-node/)[Veure la demo interactiva](https://9xadn.com/beta/brots/)
+Avui, 9xADN és **xen-node v0.2.5**: la memòria local compartida i el panell de control per als teus assistents d’IA. Els assistents (Claude Desktop, Cursor i altres clients MCP) es connecten al seu servidor MCP local, comparteixen una memòria en brots `.9x` al teu ordinador i et proposen accions. Al panell Hub veus qui fa què, i ets tu qui aprova, rebutja o pausa.
+[Descarrega xen-node v0.2.5 ](https://9xadn.com/xen-node/)[Veure la demo interactiva](https://9xadn.com/beta/brots/)
 
 Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: rep peticions pels ports i aplica les regles.
 
@@ -124,7 +124,7 @@ Transparència
 
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
-- **No està signat.** La v0.2.4 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No està signat.** La v0.2.5 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 ---
 Beta amb compte: t’aviso quan obri https://9xadn.com/ca/com-funciona/#llista · hola@9xadn.com

@@ -5,12 +5,12 @@ Updated: 2026-12-25
 
 Switch AI without starting from scratch, and decide what they do when they work together.
 
-**What is 9xADN?** 9xADN is a local program, **xen-node**, for Windows, macOS and Linux. It gives your AI assistants (Claude Desktop, Cursor and other MCP clients) a shared memory on your computer and a panel where you approve or reject the actions they propose through it. Test version v0.2.4.
+**What is 9xADN?** 9xADN is a local program, **xen-node**, for Windows, macOS and Linux. It gives your AI assistants (Claude Desktop, Cursor and other MCP clients) a shared memory on your computer and a panel where you approve or reject the actions they propose through it. Test version v0.2.5.
 [See the interactive demo ](https://9xadn.com/beta/brots/) · [How to install it step by step](https://9xadn.com/en/xen-node/)
 
-New · xen-node v0.2.4 · test version[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-linux-amd64.deb)
+New · xen-node v0.2.5 · test version[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/en/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/en/xen-node/) and check the SHA-256 sum.
 
 In short
 
@@ -72,11 +72,11 @@ The digital-organism vision and the open lab continue in the interactive sprout 
 
 New · test version
 
-## Download xen-node v0.2.4
+## Download xen-node v0.2.5
 
-9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-linux-amd64.deb)
+9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.4/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/en/xen-node/) and check the SHA-256 sum.[Try the sprout panel demo ](https://9xadn.com/beta/brots/)
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.2.5/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/en/xen-node/) and check the SHA-256 sum.[Try the sprout panel demo ](https://9xadn.com/beta/brots/)
 
 ## Latest signal
 
@@ -110,7 +110,7 @@ FAQ
 
 ### What is 9xADN?
 
-9xADN is the local shared memory and control panel for your AI assistants. It runs on your computer with xen-node, available for Windows, macOS and Linux as test version v0.2.4.
+9xADN is the local shared memory and control panel for your AI assistants. It runs on your computer with xen-node, available for Windows, macOS and Linux as test version v0.2.5.
 
 ### How does cooperative MCP governance work?
 
