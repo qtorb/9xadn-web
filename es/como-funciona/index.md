@@ -3,8 +3,8 @@ Updated: 2026-12-25
 
 # Cómo funciona 9xADN por dentro
 
-Hoy, 9xADN es **xen-node v0.2.5**: la memoria local compartida y el panel de control para tus asistentes de IA. Los asistentes (Claude Desktop, Cursor y otros clientes MCP) se conectan a su servidor MCP local, comparten una memoria en brotes `.9x` en tu ordenador y te proponen acciones. En el panel Hub ves quién hace qué, y eres tú quien aprueba, rechaza o pausa.
-[Descargar xen-node v0.2.5 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/beta/brots/)
+Hoy, 9xADN es **xen-node v0.2.6**: la memoria local compartida y el panel de control para tus asistentes de IA. Los asistentes (Claude Desktop, Cursor y otros clientes MCP) se conectan a su servidor MCP local, comparten una memoria en brotes `.9x` en tu ordenador y te proponen acciones. En el panel Hub ves quién hace qué, y eres tú quien aprueba, rechaza o pausa.
+[Descargar xen-node v0.2.6 ](https://9xadn.com/es/xen-node/)[Ver la demo interactiva](https://9xadn.com/beta/brots/)
 
 Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: recibe peticiones por los puertos y aplica las reglas.
 
@@ -89,7 +89,7 @@ Al terminar, «Tanca 9xADN» pide confirmación y detiene el programa de forma o
 
 Memoria compartida (.9x), reservas y actividad, carpetas y sincronización, y conectar asistentes (MCP): todo el detalle, sin recargar la vista principal.
 
-El panel de xen-node v0.2.5 está disponible en catalán, español e inglés; los nombres de sus botones se citan en catalán, el idioma inicial.
+El panel de xen-node v0.2.6 está disponible en catalán, español e inglés; los nombres de sus botones se citan en catalán, el idioma inicial.
 
 La arquitectura
 
@@ -126,7 +126,7 @@ Transparencia
 
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
-- **No está firmado.** La v0.2.5 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
+- **No está firmado.** La v0.2.6 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
 
 ---
 Beta con cuenta: te aviso cuando abra https://9xadn.com/es/como-funciona/#llista · hola@9xadn.com
