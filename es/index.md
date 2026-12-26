@@ -35,7 +35,7 @@ Tus organismos son portables: se replican como datos `.9x` cifrados entre tus pr
 
 ### Gobernar
 
-Tú sigues al mando. Las reglas humanas de solo lectura, inspiradas en Letta AI, solo las puedes editar tú en el panel, y cada acción que los asistentes proponen a través de 9xADN espera tu aprobación en el panel, con el espíritu de ARTEX: «el modelo propone, el arnés hace cumplir».
+Tú sigues al mando. Las reglas humanas de solo lectura, inspiradas en [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), solo las puedes editar tú en el panel, y cada acción que los asistentes proponen a través de 9xADN espera tu aprobación en el panel.
 
 
 Ejemplos · plantillas .9x iniciales gratuitas y exportables
@@ -54,7 +54,7 @@ Criterios compartidos, reglas humanas de solo lectura y aprobaciones MCP entre C
 
 Plantilla inicial incluida en la v0.03.0
 
-Un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada. La automatización completa de evidencias y cobertura al estilo ARTEX llegará después.
+Un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada. La automatización completa de evidencias y cobertura llegará después.
 
 ### Plantilla #3 · Personal Sentinel
 
@@ -68,17 +68,17 @@ Por qué organismos digitales
 
 ## Por qué organismos digitales, y no otro orquestador estático
 
-Un orquestador encadena pasos dentro de una app o de una nube. Si cambias de app, de modelo o de proveedor, el flujo se queda atrás. Un organismo digital `.9x` es otra cosa: una entidad personal portable y cifrada que vive en tus dispositivos, conserva tu memoria, tu misión y tus reglas humanas, y evoluciona con tus correcciones.
+Un orquestador encadena pasos dentro de una app o de una nube. Si cambias de app, de modelo o de proveedor, el flujo se queda atrás. Un organismo digital `.9x` es otra cosa: es una entidad personal portable que vive en tus dispositivos; sus datos viajan cifrados cuando se mueven entre ellos. Conserva tu memoria, tu misión y tus reglas humanas, y evoluciona con tus correcciones.
 
 Los modelos de IA que usas pasan a ser intercambiables. Tu organismo sigue siendo tuyo, y solo actúa a través de 9xADN con tu aprobación.
 
-### Memoria persistente y reglas humanas de solo lectura, con inspiración de Letta AI
+### Memoria persistente y reglas humanas de solo lectura, con inspiración de [Letta AI](https://docs.letta.com/guides/agents/memory-blocks)
 
-Letta AI demostró que los agentes pueden mantener una memoria persistente compartida entre modelos y sesiones, con bloques de memoria que el agente puede leer pero no editar. 9xADN lleva esa idea a tu ordenador: memoria `.9x` compartida, historial versionado y reglas humanas de solo lectura que solo tú puedes editar en el panel.
+[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) demostró que los agentes pueden mantener una memoria persistente compartida entre modelos y sesiones, con bloques de memoria que el agente puede leer pero no editar. 9xADN lleva esa idea a tu ordenador: memoria `.9x` compartida, historial versionado y reglas humanas de solo lectura que solo tú puedes editar en el panel.
 
-### El modelo propone, el arnés hace cumplir, con inspiración de ARTEX
+### Los asistentes proponen, tú decides
 
-ARTEX separa lo que un modelo sabe de lo que pretende, y deja que el arnés haga cumplir las reglas. 9xADN sigue esa línea: los asistentes proponen, las reservas (leases) evitan que dos choquen, los secretos se quedan fuera de la memoria y cada propuesta que llega a 9xADN espera tu decisión en el panel.
+En 9xADN, los asistentes proponen, las reservas (leases) evitan que dos choquen, los secretos se quedan fuera de la memoria y cada propuesta que llega a 9xADN espera tu decisión en el panel.
 
 [Lee Signals: el cuaderno de marca y arquitectura de 9xADN](https://9xadn.com/es/signals/)
 
@@ -156,9 +156,9 @@ Los asistentes se conectan al organismo activo a través de MCP, el protocolo ab
 
 Paso a paso
 
-## Cómo comparten 9xADN tus asistentes
+## Cómo funciona la Plantilla #1 (Multi-LLM Context) dentro de 9xADN
 
-Tres pasos: conecta, comparte y decide. Tú sigues decidiendo qué se aplica a través de 9xADN.
+Así es como la Plantilla inicial #1, el organismo Multi-LLM Context, conecta tus asistentes dentro de 9xADN. Tres pasos: conecta, comparte y decide. Tú sigues decidiendo qué se aplica a través de 9xADN.
 
 1. **Conecta**
 
@@ -176,7 +176,7 @@ Transparencia
 
 - **No es un antivirus ni un bloqueo del sistema operativo.** Tu aprobación solo cubre lo que los asistentes proponen a través de 9xADN. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 - **«Pausar la coordinación» no cierra tus asistentes.** Mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
-- **No es una herramienta de copias de seguridad de carpetas.** Las carpetas son solo el lugar donde viven tus datos; el valor es la memoria compartida y tu aprobación.
+- **No es una herramienta de copias de seguridad de carpetas.** Las carpetas son solo el lugar donde viven tus datos; el valor son tus organismos: su memoria, sus reglas y tu aprobación.
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a una IA remota llega a ese proveedor como siempre.
 - **La sincronización todavía no cubre todos los organismos.** En la v0.03.0, la sincronización entre tus dispositivos solo cubre el organismo inicial, Multi-LLM Context. Los demás organismos se quedan en el ordenador donde los creaste.
 
@@ -200,7 +200,7 @@ Preguntas frecuentes
 
 ### ¿Qué es un organismo digital en 9xADN?
 
-Un organismo digital personal .9x es una entidad local con un nombre, una misión, reglas humanas de solo lectura y su propia memoria. Lo creas desde cero o desde una plantilla inicial, y desde el panel puedes cambiarlo, pausarlo, hibernarlo, exportarlo o eliminarlo. Vive en tu ordenador y solo actúa con tu aprobación.
+Un organismo digital personal .9x es una entidad local con un nombre, una misión, reglas humanas de solo lectura y su propia memoria. Lo creas desde cero o desde una plantilla inicial, y desde el panel puedes cambiarlo, pausarlo, hibernarlo, exportarlo o eliminarlo. Vive en tu ordenador y solo actúa con tu aprobación. No es un organismo digital en el sentido de la vida artificial (programas que se autorreplican, como Avida o Tierra): un organismo `.9x` son datos y reglas, nunca código que se copia a sí mismo.
 
 ### ¿Cuáles son las plantillas iniciales?
 
@@ -233,6 +233,14 @@ MCP es el protocolo abierto que permite que aplicaciones de IA de escritorio com
 ### ¿Es gratis? ¿Es código abierto?
 
 Es una versión de pruebas gratuita (v0.03.0). El código fuente es público en github.com/qtorb/9xadn; por ahora todos los derechos están reservados y todavía no se ha elegido licencia.
+
+### ¿En qué se diferencia 9xADN de un orquestador de agentes?
+
+Un orquestador de agentes encadena pasos, prompts y herramientas dentro de una app o de una nube, y ese flujo se queda atrás cuando cambias de app, de modelo o de proveedor. 9xADN es el creador y gestor local de tus organismos digitales personales (.9x): cada organismo conserva su nombre, su misión, su memoria y sus reglas humanas de solo lectura en tus propios dispositivos, los modelos de IA que trabajan con él son intercambiables y cada acción que los asistentes proponen a través de 9xADN espera tu aprobación.
+
+### ¿9xADN es lo mismo que Multi-LLM Context?
+
+No. Multi-LLM Context («Cambia de IA, no de criterio.») es la Plantilla inicial #1, un ejemplo de lo que puedes crear dentro de 9xADN: un organismo que comparte criterios, reglas humanas de solo lectura y aprobaciones MCP entre Claude Desktop, Grok Build y otros asistentes MCP locales. 9xADN es el lugar local donde creas, replicas y gobiernas organismos digitales, e incluye tres plantillas iniciales.
 
 ### ¿En qué se diferencia de la memoria integrada de cada IA?
 

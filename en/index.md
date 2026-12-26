@@ -35,7 +35,7 @@ Your organisms are portable: they replicate as encrypted `.9x` data across your 
 
 ### Govern
 
-You stay in charge. Read-only human rules, inspired by Letta AI, can only be edited by you in the panel, and every action assistants propose through 9xADN waits for your approval in the panel, in the ARTEX spirit of “the model proposes, the harness enforces”.
+You stay in charge. Read-only human rules, inspired by [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), can only be edited by you in the panel, and every action assistants propose through 9xADN waits for your approval in the panel.
 
 
 Examples · free exportable .9x starter templates
@@ -54,7 +54,7 @@ Shared criteria, read-only human rules and MCP approvals across Claude Desktop, 
 
 Starter template included in v0.03.0
 
-A dedicated organism for one project or client, with human rules to check pricing, scope and decisions before anything ships. Full ARTEX-style evidence and coverage automation comes next.
+A dedicated organism for one project or client, with human rules to check pricing, scope and decisions before anything ships. Full evidence and coverage automation comes next.
 
 ### Template #3 · Personal Sentinel
 
@@ -68,17 +68,17 @@ Why digital organisms
 
 ## Why digital organisms, not another static orchestrator
 
-An orchestrator chains steps inside one app or one cloud. Change apps, models or providers, and the pipeline stays behind. A `.9x` digital organism is different: it is a portable, encrypted personal entity that lives on your own devices, keeps your memory, your mission and your human rules, and evolves from your corrections.
+An orchestrator chains steps inside one app or one cloud. Change apps, models or providers, and the pipeline stays behind. A `.9x` digital organism is different: it is a portable personal entity that lives on your own devices; its data travels encrypted when it moves between them. It keeps your memory, your mission and your human rules, and evolves from your corrections.
 
 The AI models you use become interchangeable. Your organism stays yours, and it only acts through 9xADN with your approval.
 
-### Persistent memory and read-only human rules, inspired by Letta AI
+### Persistent memory and read-only human rules, inspired by [Letta AI](https://docs.letta.com/guides/agents/memory-blocks)
 
-Letta AI showed that agents can keep a persistent memory shared across models and sessions, with memory blocks the agent can read but not edit. 9xADN brings that idea to your computer: shared `.9x` memory, versioned history, and read-only human rules that only you can edit in the panel.
+[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) showed that agents can keep a persistent memory shared across models and sessions, with memory blocks the agent can read but not edit. 9xADN brings that idea to your computer: shared `.9x` memory, versioned history, and read-only human rules that only you can edit in the panel.
 
-### The model proposes, the harness enforces, inspired by ARTEX
+### Assistants propose, you decide
 
-ARTEX separates what a model knows from what it intends, and lets the harness enforce the rules. 9xADN follows that line: assistants propose, reservations (leases) keep two of them from colliding, secrets stay out of the memory, and every proposal that reaches 9xADN waits for your decision in the panel.
+In 9xADN, assistants propose, reservations (leases) keep two of them from colliding, secrets stay out of the memory, and every proposal that reaches 9xADN waits for your decision in the panel.
 
 [Read Signals: the 9xADN brand and architecture journal](https://9xadn.com/en/signals/)
 
@@ -156,9 +156,9 @@ Assistants connect to the active organism through MCP, the open protocol that le
 
 Step by step
 
-## How your assistants share 9xADN
+## How Template #1 (Multi-LLM Context) works inside 9xADN
 
-Three steps: connect, share and decide. You stay the one who decides what gets applied through 9xADN.
+This is how starter Template #1, the Multi-LLM Context organism, connects your assistants inside 9xADN. Three steps: connect, share and decide. You stay the one who decides what gets applied through 9xADN.
 
 1. **Connect**
 
@@ -176,7 +176,7 @@ Transparency
 
 - **It isn’t an antivirus or an operating-system block.** Your approval only covers what assistants propose through 9xADN. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 - **“Pause coordination” doesn’t close your assistants.** While it is active, 9xADN refuses the writes, reservations and proposals that reach it from your assistants.
-- **It isn’t a folder backup tool.** Folders are just where your data lives; the value is the shared memory and your approval.
+- **It isn’t a folder backup tool.** Folders are just where your data lives; the value is your organisms: their memory, their rules and your approval.
 - **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote AI reaches that provider as usual.
 - **Sync doesn’t cover every organism yet.** In v0.03.0, sync between your own devices covers only the starter organism, Multi-LLM Context. Other organisms stay on the computer where you created them.
 
@@ -200,7 +200,7 @@ FAQ
 
 ### What is a digital organism in 9xADN?
 
-A personal .9x digital organism is a local entity with a name, a mission, read-only human rules and its own memory. You create it from scratch or from a starter template, and you can switch, pause, hibernate, export or delete it from the panel. It lives on your computer and acts only with your approval.
+A personal .9x digital organism is a local entity with a name, a mission, read-only human rules and its own memory. You create it from scratch or from a starter template, and you can switch, pause, hibernate, export or delete it from the panel. It lives on your computer and acts only with your approval. Not a digital organism in the artificial-life sense (self-replicating programs such as Avida or Tierra): a `.9x` organism is data and rules, never code that copies itself.
 
 ### What are the starter templates?
 
@@ -233,6 +233,14 @@ MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok 
 ### Is it free? Is it open source?
 
 It is a free test release (v0.03.0). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
+
+### How is 9xADN different from an agent orchestrator?
+
+An agent orchestrator chains steps, prompts and tools inside one app or one cloud, and that pipeline stays behind when you change apps, models or providers. 9xADN is the local creator and manager of your personal digital organisms (.9x): each organism keeps its own name, mission, memory and read-only human rules on your own devices, the AI models that work with it are interchangeable, and every action assistants propose through 9xADN waits for your approval.
+
+### Is 9xADN the same as Multi-LLM Context?
+
+No. Multi-LLM Context (“Change your AI, not your mind.”) is starter Template #1, one example of what you can create inside 9xADN: an organism that shares criteria, read-only human rules and MCP approvals across Claude Desktop, Grok Build and other local MCP assistants. 9xADN is the local place where you create, replicate and govern digital organisms, and it includes three starter templates.
 
 ### How is it different from each AI’s built-in memory?
 

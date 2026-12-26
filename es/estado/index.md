@@ -11,7 +11,9 @@ Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.03.0** para Windows, m
 
 Actualizado el 26/12/2026
 
-## Publicado hoy 26
+## Publicado hoy
+
+26
 
 - **9xADN v0.03.0 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
 - **v0.2.4 · Panel visual**El panel muestra los asistentes conectados alrededor de 9xADN en tu ordenador; cuando hay una acción pendiente, la tarjeta de decisión aparece por encima del diagrama de tus asistentes.
@@ -40,13 +42,17 @@ Actualizado el 26/12/2026
 - **v0.03.0 · Creador y gestor de organismos digitales**Desde el panel puedes crear, cambiar, pausar, reanudar, hibernar y borrar organismos digitales personales (.9x). Hay tres plantillas de partida: Multi-LLM Context, Project / Client Guardian y Personal Sentinel. Puedes exportar un organismo como plantilla .9x gratuita (solo nombre, misión y reglas humanas) e importar una plantilla con un clic. Las reglas humanas solo se pueden editar en el panel; los asistentes las reciben por MCP como solo lectura. Si el organismo activo está pausado o hibernado, el MCP rechaza las escrituras de memoria, las reservas y las propuestas de acción. La memoria compartida existente se mantiene en Multi-LLM Context. La sincronización entre tus dispositivos todavía solo cubre ese organismo inicial.
 - **Web · Demo interactiva en la portada**Tres escenas con datos de ejemplo, en el navegador, sin instalar nada.
 
-## Siguiente 3
+## Siguiente
+
+3
 
 - **Validación en ordenadores reales**Probar la v0.03.0 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
 - **Validación con 5 personas**Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 - **Guía visual de los avisos**Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
-## En pausa consciente 2
+## En pausa consciente
+
+2
 
 - **Relay remoto (server-beta)**La aprobación remota desde el móvil fuera de casa queda congelada hasta validar el uso local.
 - **Firma de código de pago**Aplazada hasta que se demuestre un uso recurrente real. Mientras tanto, Windows o macOS pueden avisar la primera vez.

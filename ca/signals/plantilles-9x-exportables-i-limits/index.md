@@ -1,0 +1,28 @@
+Canonical: https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/
+Updated: 2026-12-26
+
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · Nota 3 · 26/12/2026
+
+# Plantilles .9x gratuïtes exportables i límits honestos
+
+Crea, replica i governa els teus organismes digitals.
+
+Un organisme digital s’entén millor quan pots començar a partir d’un. La v0.03.0 inclou tres plantilles inicials:
+
+- **Multi-LLM Context** · «Canvia d’IA, no de criteri.» Criteris compartits, regles humanes de només lectura i aprovacions MCP entre Claude Desktop, Grok Build i altres assistents MCP locals. Disponible avui.
+- **Project / Client Guardian** · un organisme dedicat a un sol projecte o client, amb regles humanes per revisar preus, abast i decisions abans de lliurar res.
+- **Personal Sentinel** · un organisme d’higiene local amb regles humanes per vigilar carpetes clau, mantenir els secrets fora de notes i fitxers compartits i demanar permís abans de canviar fitxers.
+
+Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació només conté el nom, la missió i les regles humanes: mai notes privades, mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets.
+
+Replicar, a 9xADN, vol dir que dades `.9x` xifrades es mouen entre els teus propis dispositius autoritzats. Mai vol dir executables, i mai vol dir estendre’s a dispositius que no són teus. Avui, la sincronització entre els teus dispositius cobreix l’organisme inicial, Multi-LLM Context; la sincronització dels organismes addicionals vindrà després.
+
+I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.03.0 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.
+
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/)
+
+## Prova-ho amb l’organisme inicial
+
+Descarrega 9xADN v0.03.0 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
+
+[Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)

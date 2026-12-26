@@ -35,7 +35,7 @@ Els teus organismes són portables: es repliquen com a dades `.9x` xifrades entr
 
 ### Governar
 
-Tu continues manant. Les regles humanes de només lectura, inspirades en Letta AI, només les pots editar tu al panell, i cada acció que els assistents proposen a través de 9xADN espera la teva aprovació al panell, amb l’esperit d’ARTEX: «el model proposa, l’arnès fa complir».
+Tu continues manant. Les regles humanes de només lectura, inspirades en [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), només les pots editar tu al panell, i cada acció que els assistents proposen a través de 9xADN espera la teva aprovació al panell.
 
 
 Exemples · plantilles .9x inicials gratuïtes i exportables
@@ -54,7 +54,7 @@ Criteris compartits, regles humanes de només lectura i aprovacions MCP entre Cl
 
 Plantilla inicial inclosa a la v0.03.0
 
-Un organisme dedicat a un sol projecte o client, amb regles humanes per revisar preus, abast i decisions abans de lliurar res. L’automatització completa d’evidències i cobertura a l’estil ARTEX vindrà després.
+Un organisme dedicat a un sol projecte o client, amb regles humanes per revisar preus, abast i decisions abans de lliurar res. L’automatització completa d’evidències i cobertura vindrà després.
 
 ### Plantilla #3 · Personal Sentinel
 
@@ -68,17 +68,17 @@ Per què organismes digitals
 
 ## Per què organismes digitals, i no un altre orquestrador estàtic
 
-Un orquestrador encadena passos dins d’una app o d’un núvol. Si canvies d’app, de model o de proveïdor, el flux es queda enrere. Un organisme digital `.9x` és una altra cosa: una entitat personal portable i xifrada que viu als teus dispositius, conserva la teva memòria, la teva missió i les teves regles humanes, i evoluciona amb les teves correccions.
+Un orquestrador encadena passos dins d’una app o d’un núvol. Si canvies d’app, de model o de proveïdor, el flux es queda enrere. Un organisme digital `.9x` és una altra cosa: és una entitat personal portable que viu als teus dispositius; les seves dades viatgen xifrades quan es mouen entre ells. Conserva la teva memòria, la teva missió i les teves regles humanes, i evoluciona amb les teves correccions.
 
 Els models d’IA que fas servir passen a ser intercanviables. El teu organisme continua sent teu, i només actua a través de 9xADN amb la teva aprovació.
 
-### Memòria persistent i regles humanes de només lectura, amb inspiració de Letta AI
+### Memòria persistent i regles humanes de només lectura, amb inspiració de [Letta AI](https://docs.letta.com/guides/agents/memory-blocks)
 
-Letta AI va demostrar que els agents poden mantenir una memòria persistent compartida entre models i sessions, amb blocs de memòria que l’agent pot llegir però no editar. 9xADN porta aquesta idea al teu ordinador: memòria `.9x` compartida, historial versionat i regles humanes de només lectura que només tu pots editar al panell.
+[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) va demostrar que els agents poden mantenir una memòria persistent compartida entre models i sessions, amb blocs de memòria que l’agent pot llegir però no editar. 9xADN porta aquesta idea al teu ordinador: memòria `.9x` compartida, historial versionat i regles humanes de només lectura que només tu pots editar al panell.
 
-### El model proposa, l’arnès fa complir, amb inspiració d’ARTEX
+### Els assistents proposen, tu decideixes
 
-ARTEX separa el que un model sap del que pretén, i deixa que l’arnès faci complir les regles. 9xADN segueix aquesta línia: els assistents proposen, les reserves (leases) eviten que dos xoquin, els secrets es queden fora de la memòria i cada proposta que arriba a 9xADN espera la teva decisió al panell.
+A 9xADN, els assistents proposen, les reserves (leases) eviten que dos xoquin, els secrets es queden fora de la memòria i cada proposta que arriba a 9xADN espera la teva decisió al panell.
 
 [Llegeix Signals: el quadern de marca i arquitectura de 9xADN](https://9xadn.com/ca/signals/)
 
@@ -156,9 +156,9 @@ Els assistents es connecten a l’organisme actiu a través d’MCP, el protocol
 
 Pas a pas
 
-## Com comparteixen 9xADN els teus assistents
+## Com funciona la Plantilla #1 (Multi-LLM Context) dins de 9xADN
 
-Tres passos: connecta, comparteix i decideix. Tu continues decidint què s’aplica a través de 9xADN.
+Així és com la Plantilla inicial #1, l’organisme Multi-LLM Context, connecta els teus assistents dins de 9xADN. Tres passos: connecta, comparteix i decideix. Tu continues decidint què s’aplica a través de 9xADN.
 
 1. **Connecta**
 
@@ -176,7 +176,7 @@ Transparència
 
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
-- **No és una eina de còpies de seguretat de carpetes.** Les carpetes són només el lloc on viuen les teves dades; el valor és la memòria compartida i la teva aprovació.
+- **No és una eina de còpies de seguretat de carpetes.** Les carpetes són només el lloc on viuen les teves dades; el valor són els teus organismes: la seva memòria, les seves regles i la teva aprovació.
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a una IA remota arriba a aquell proveïdor com sempre.
 - **La sincronització encara no cobreix tots els organismes.** A la v0.03.0, la sincronització entre els teus dispositius només cobreix l’organisme inicial, Multi-LLM Context. Els altres organismes es queden a l’ordinador on els has creat.
 
@@ -200,7 +200,7 @@ Preguntes freqüents
 
 ### Què és un organisme digital a 9xADN?
 
-Un organisme digital personal .9x és una entitat local amb un nom, una missió, regles humanes de només lectura i la seva pròpia memòria. El crees des de zero o des d’una plantilla inicial, i des del panell el pots canviar, pausar, hibernar, exportar o eliminar. Viu al teu ordinador i només actua amb la teva aprovació.
+Un organisme digital personal .9x és una entitat local amb un nom, una missió, regles humanes de només lectura i la seva pròpia memòria. El crees des de zero o des d’una plantilla inicial, i des del panell el pots canviar, pausar, hibernar, exportar o eliminar. Viu al teu ordinador i només actua amb la teva aprovació. No és un organisme digital en el sentit de la vida artificial (programes que es repliquen sols, com Avida o Tierra): un organisme `.9x` són dades i regles, mai codi que es copia a si mateix.
 
 ### Quines són les plantilles inicials?
 
@@ -233,6 +233,14 @@ MCP és el protocol obert que permet que aplicacions d’IA d’escriptori com C
 ### És gratuït? És codi obert?
 
 És una versió de proves gratuïta (v0.03.0). El codi font és públic a github.com/qtorb/9xadn; de moment tots els drets són reservats i encara no s’ha triat llicència.
+
+### En què es diferencia 9xADN d’un orquestrador d’agents?
+
+Un orquestrador d’agents encadena passos, prompts i eines dins d’una app o d’un núvol, i aquest flux es queda enrere quan canvies d’app, de model o de proveïdor. 9xADN és el creador i gestor local dels teus organismes digitals personals (.9x): cada organisme conserva el seu nom, la seva missió, la seva memòria i les seves regles humanes de només lectura als teus propis dispositius, els models d’IA que hi treballen són intercanviables i cada acció que els assistents proposen a través de 9xADN espera la teva aprovació.
+
+### 9xADN és el mateix que Multi-LLM Context?
+
+No. Multi-LLM Context («Canvia d’IA, no de criteri.») és la Plantilla inicial #1, un exemple del que pots crear dins de 9xADN: un organisme que comparteix criteris, regles humanes de només lectura i aprovacions MCP entre Claude Desktop, Grok Build i altres assistents MCP locals. 9xADN és el lloc local on crees, repliques i governes organismes digitals, i inclou tres plantilles inicials.
 
 ### En què es diferencia de la memòria integrada de cada IA?
 
