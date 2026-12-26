@@ -124,3 +124,6 @@
 .x-dl .go{margin-top:8px}
 .x-dl .x-altres-sys{margin-top:2px}
 }
+/* v0.03.0: botó de descàrrega a la primera pantalla del mòbil */
+.x-hero-dl{display:none}
+@media(max-width:760px){.x-hero-dl{display:flex;margin-top:18px}}

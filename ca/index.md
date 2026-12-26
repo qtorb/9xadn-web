@@ -1,13 +1,13 @@
 Canonical: https://9xadn.com/ca/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
-# Canvia d’IA sense començar de zero.
+# Crea, replica i governa els teus organismes digitals.
 
-Canvia d’IA, no de criteri.
+Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-Si treballes amb més d’una IA, 9xADN guarda al teu ordinador les notes que comparteixen els teus assistents i et deixa aprovar o rebutjar el que et proposen a través seu.
+9xADN v0.03.0 és una app local per a Windows, macOS i Linux per crear, canviar, pausar, hibernar, exportar i governar els teus organismes digitals `.9x`, amb regles humanes de només lectura i aprovacions MCP.
 
-Memòria compartida i aprovacions per als teus assistents d’IA, al teu ordinador.
+Només als teus dispositius autoritzats: replica dades `.9x` xifrades, mai executables. Sense compte obligatori ni telemetria.
 
 [Descarrega 9xADN](https://9xadn.com/ca/xen-node/) [Prova la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
@@ -20,6 +20,50 @@ Descàrregues directes · 9xADN v0.03.0 · versió de proves
 [Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.deb)
 
 Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/ca/xen-node/) i comprovar la suma SHA-256.
+
+Plantilles .9x inicials gratuïtes i exportables
+
+## Tres plantilles inicials per crear els teus primers organismes digitals
+
+Cada plantilla és un genoma de partida: un nom, una missió i regles humanes de només lectura. Crea’n un organisme amb un clic, adapta’l i exporta’l com a fitxer `.9x-template.json` per compartir-lo.
+
+### Plantilla #1 · Multi-LLM Context
+
+Disponible avui a la v0.03.0 · “Canvia d’IA, no de criteri.”
+
+Criteris compartits, regles humanes de només lectura i aprovacions MCP entre Claude Desktop, Grok Build i altres assistents MCP locals. És l’organisme inicial que conserva la teva memòria compartida existent, i la plantilla `.9x` gratuïta hi és inclosa i es pot exportar.
+
+### Plantilla #2 · Project / Client Guardian
+
+Plantilla inicial inclosa a la v0.03.0
+
+Un organisme dedicat a un sol projecte o client, amb regles humanes per revisar preus, abast i decisions abans de lliurar res. L’automatització completa d’evidències i cobertura a l’estil ARTEX vindrà després.
+
+### Plantilla #3 · Personal Sentinel
+
+Plantilla inicial inclosa a la v0.03.0
+
+Un organisme d’higiene local amb regles humanes per vigilar carpetes clau, mantenir els secrets fora de notes i fitxers compartits i demanar-te aprovació abans de canviar fitxers. La sincronització entre dispositius per als organismes addicionals vindrà després.
+
+Les plantilles #2 i #3 hi són incloses com a plantilles inicials: creen un organisme amb la seva missió i les seves regles humanes. Encara no vigilen carpetes ni revisen documents pel seu compte.
+
+Per què organismes digitals
+
+## Per què organismes digitals, i no un altre orquestrador estàtic
+
+Un orquestrador encadena passos dins d’una app o d’un núvol. Si canvies d’app, de model o de proveïdor, el flux es queda enrere. Un organisme digital `.9x` és una altra cosa: una entitat personal portable i xifrada que viu als teus dispositius, conserva la teva memòria, la teva missió i les teves regles humanes, i evoluciona amb les teves correccions.
+
+Els models d’IA que fas servir passen a ser intercanviables. El teu organisme continua sent teu, i només actua a través de 9xADN amb la teva aprovació.
+
+### Memòria persistent i regles humanes de només lectura, amb inspiració de Letta AI
+
+Letta AI va demostrar que els agents poden mantenir una memòria persistent compartida entre models i sessions, amb blocs de memòria que l’agent pot llegir però no editar. 9xADN porta aquesta idea al teu ordinador: memòria `.9x` compartida, historial versionat i regles humanes de només lectura que només tu pots editar al panell.
+
+### El model proposa, l’arnès fa complir, amb inspiració d’ARTEX
+
+ARTEX separa el que un model sap del que pretén, i deixa que l’arnès faci complir les regles. 9xADN segueix aquesta línia: els assistents proposen, les reserves (leases) eviten que dos xoquin, els secrets es queden fora de la memòria i cada proposta que arriba a 9xADN espera la teva decisió al panell.
+
+[Llegeix Signals: el quadern de marca i arquitectura de 9xADN](https://9xadn.com/ca/signals/)
 
 Demo interactiva
 
@@ -85,11 +129,11 @@ Simulació amb dades d’exemple del projecte Tramuntana. Escena 1: Claude Deskt
 
 En poques paraules
 
-## Què és 9xADN?
+## Què és 9xADN? El creador i gestor dels teus organismes digitals personals (.9x)
 
-9xADN és per a qui treballa amb més d’una IA. És un programa local petit per a Windows, macOS i Linux que s’obre amb un doble clic i mostra el panell al navegador. Guarda les notes que comparteixen els teus assistents en fitxers `.9x` al teu ordinador, i al panell aproves o rebutges el que et proposen a través de 9xADN.
+9xADN és un programa local petit per a Windows, macOS i Linux que s’obre amb un doble clic i mostra el panell al navegador. A la v0.03.0 crees organismes digitals des de zero o des d’una plantilla inicial, canvies d’un a l’altre i els pauses, hibernes, exportes o elimines. Cada organisme té el seu nom, la seva missió, les seves regles humanes de només lectura i la seva memòria en fitxers `.9x` locals.
 
-Els assistents es connecten a 9xADN mitjançant MCP, el protocol obert que permet que aplicacions d’IA d’escriptori com Claude Desktop i Grok Build es connectin a eines locals.
+Els assistents es connecten a l’organisme actiu a través d’MCP, el protocol obert que permet que aplicacions d’IA d’escriptori com Claude Desktop i Grok Build es connectin a eines locals. Al panell aproves o rebutges el que et proposen a través de 9xADN.
 
 9xADN no té cap núvol obligatori ni telemetria. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
@@ -133,6 +177,7 @@ Transparència
 - **«Pausa la coordinació» no tanca els teus assistents.** Mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
 - **No és una eina de còpies de seguretat de carpetes.** Les carpetes són només el lloc on viuen les teves dades; el valor és la memòria compartida i la teva aprovació.
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a una IA remota arriba a aquell proveïdor com sempre.
+- **La sincronització encara no cobreix tots els organismes.** A la v0.03.0, la sincronització entre els teus dispositius només cobreix l’organisme inicial, Multi-LLM Context. Els altres organismes es queden a l’ordinador on els has creat.
 
 Nou · versió de proves
 
@@ -150,7 +195,31 @@ Preguntes freqüents
 
 ### Què és 9xADN?
 
-9xADN és per a qui treballa amb més d’una IA. Guarda al teu ordinador, en fitxers .9x locals, les notes que comparteixen els teus assistents, i et dona un panell on aproves o rebutges el que et proposen a través de 9xADN. És una versió de proves gratuïta, la v0.03.0, per a Windows, macOS i Linux.
+9xADN és el creador i gestor dels teus organismes digitals personals (.9x): una app local per a Windows, macOS i Linux. A la v0.03.0 pots crear, canviar, pausar, hibernar, exportar i governar organismes, amb regles humanes de només lectura i un panell on aproves o rebutges el que els assistents et proposen a través de 9xADN. És una versió de proves gratuïta.
+
+### Què és un organisme digital a 9xADN?
+
+Un organisme digital personal .9x és una entitat local amb un nom, una missió, regles humanes de només lectura i la seva pròpia memòria. El crees des de zero o des d’una plantilla inicial, i des del panell el pots canviar, pausar, hibernar, exportar o eliminar. Viu al teu ordinador i només actua amb la teva aprovació.
+
+### Quines són les plantilles inicials?
+
+La v0.03.0 inclou tres plantilles inicials: Multi-LLM Context («Canvia d’IA, no de criteri.»), Project / Client Guardian i Personal Sentinel. Pots crear un organisme a partir de qualsevol d’elles amb un clic.
+
+### Què inclou una plantilla .9x exportada?
+
+L’exportació genera un fitxer .9x-template.json només amb el nom, la missió i les regles humanes de l’organisme. Mai no inclou notes privades ni secrets. Pots importar una plantilla .9x amb un clic: 9xADN en comprova el format i la mida (64 KiB com a màxim) i rebutja els secrets.
+
+### Què són les regles humanes de només lectura?
+
+Són regles que només tu pots crear, editar o esborrar al panell. Els assistents les reben a través d’MCP marcades com a només lectura i no les poden canviar.
+
+### Què passa si un organisme està pausat o hibernat?
+
+Si l’organisme actiu està pausat o hibernat, 9xADN rebutja les escriptures a la memòria, les reserves i les propostes d’acció que li arriben a través d’MCP.
+
+### La sincronització entre dispositius cobreix tots els organismes?
+
+Encara no. A la v0.03.0, la sincronització entre els teus dispositius només cobreix l’organisme inicial, Multi-LLM Context. Els altres organismes es queden a l’ordinador on els has creat.
 
 ### Què és MCP?
 
@@ -166,7 +235,7 @@ MCP és el protocol obert que permet que aplicacions d’IA d’escriptori com C
 
 ### En què es diferencia de la memòria integrada de cada IA?
 
-Exportar una memòria un cop no és el mateix que treballar amb una mateixa memòria compartida i viva, actualitzada entre assistents al teu ordinador. 9xADN guarda les teves notes en fitxers .9x locals, perquè diversos assistents puguin llegir i actualitzar el mateix context.
+Cada IA guarda la seva memòria dins del seu propi servei. Un organisme digital de 9xADN guarda la teva memòria, la missió i les regles humanes en fitxers .9x locals al teu ordinador, perquè diversos assistents puguin llegir i actualitzar el mateix context i el teu criteri continuï sent teu quan canviïs d’IA.
 
 ### L’assistent la llegeix automàticament?
 

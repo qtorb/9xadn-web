@@ -1,19 +1,19 @@
 Canonical: https://9xadn.com/es/como-funciona/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 # Cómo funciona 9xADN, con un ejemplo real
 
-Cambia de IA, no de criterio.
+Crea, replica y gobierna tus organismos digitales.
 
-Si trabajas con más de una IA, este es el caso de cada día. Acuerdas con Claude Desktop un criterio para la propuesta Tramuntana, y 9xADN lo guarda en la memoria compartida de tu ordenador. Más tarde abres Grok Build para continuar la propuesta: puede leer el mismo criterio, sin copiar y pegar. Si Grok Build propone un cambio a través de 9xADN, la propuesta espera en el panel hasta que la apruebas o la rechazas.
+9xADN es el creador y gestor de tus organismos digitales personales (.9x). El ejemplo de abajo muestra la Plantilla #1, el organismo Multi-LLM Context («Cambia de IA, no de criterio.»). Si trabajas con más de una IA, este es el caso de cada día. Acuerdas con Claude Desktop un criterio para la propuesta Tramuntana, y 9xADN lo guarda en la memoria compartida de tu ordenador. Más tarde abres Grok Build para continuar la propuesta: puede leer el mismo criterio, sin copiar y pegar. Si Grok Build propone un cambio a través de 9xADN, la propuesta espera en el panel hasta que la apruebas o la rechazas.
 
-Memoria compartida y aprobaciones para tus asistentes de IA, en tu ordenador.
+Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
 [Descarga 9xADN v0.03.0](https://9xadn.com/es/xen-node/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
 
 De un vistazo
 
-## Cómo trabajan juntos tus asistentes con 9xADN
+## Plantilla #1 · Multi-LLM Context: comparte contexto entre Claude Desktop y Grok Build
 
 Ejemplo: Claude Desktop guarda un criterio en la memoria compartida y Grok Build quiere aplicarlo. 9xADN, en tu ordenador, te muestra la propuesta y espera tu decisión.
 
@@ -125,7 +125,7 @@ La arquitectura
 
 ## Detalles técnicos: cómo está hecha la memoria
 
-La memoria de 9xADN vive en archivos `.9x`: piezas pequeñas con identidad propia que se pueden verificar y replicar entre tus propios dispositivos. Por eso tu memoria es local y tuya, y no depende de la nube de un solo proveedor de IA.
+Cada organismo digital de 9xADN guarda su memoria en archivos `.9x`: piezas pequeñas con identidad propia que se pueden verificar y replicar entre tus propios dispositivos. Por eso tu memoria es local y tuya, y no depende de la nube de un solo proveedor de IA.
 
 Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vienen los datos ni dónde se guardan: recibe peticiones por los puertos y aplica las reglas.
 

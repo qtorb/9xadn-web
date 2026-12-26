@@ -1,15 +1,15 @@
 Canonical: https://9xadn.com/en/status/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 # What’s real today and what’s next
 
-Change your AI, not your mind.
+Create, replicate, and govern your own digital organisms.
 
-We’d rather say it plainly. Today you can download **9xADN v0.03.0** for Windows, macOS and Linux: the local shared `.9x` memory and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.03.0** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
 [Download 9xADN v0.03.0](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
 
-Updated on 2026-12-25
+Updated on 2026-12-26
 
 ## Shipped today 26
 

@@ -1,15 +1,15 @@
 Canonical: https://9xadn.com/ca/estat/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 # Què és real avui i què ve
 
-Canvia d’IA, no de criteri.
+Crea, replica i governa els teus organismes digitals.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.03.0** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.03.0** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
 [Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
-Actualitzat el 25/12/2026
+Actualitzat el 26/12/2026
 
 ## Publicat avui 26
 
