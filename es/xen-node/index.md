@@ -202,7 +202,7 @@ La v0.04.1 incluye tres plantillas iniciales: Multi-LLM Context («Cambia de IA,
 
 ### ¿Qué incluye una plantilla .9x exportada?
 
-La exportación genera un archivo .9x-template.json solo con el nombre, la misión y las reglas humanas del organismo. Nunca incluye notas privadas ni secretos. Puedes importar una plantilla .9x con un clic: 9xADN comprueba el formato y el tamaño (64 KiB como máximo) y rechaza los secretos.
+La exportación genera un archivo .9x-template.json con el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato del organismo. Nunca incluye notas privadas, memoria, historial ni secretos. Puedes importar una plantilla .9x con un clic: 9xADN comprueba el formato y el tamaño (64 KiB como máximo) y rechaza los secretos.
 
 ### ¿Qué son las reglas humanas de solo lectura?
 

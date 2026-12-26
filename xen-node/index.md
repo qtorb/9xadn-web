@@ -202,7 +202,7 @@ v0.04.1 includes three starter templates: Multi-LLM Context (“Change your AI, 
 
 ### What does an exported .9x template include?
 
-Exporting writes a .9x-template.json file with the organism’s name, mission and human rules only. It never includes private notes or secrets. You can import a .9x template in one click: 9xADN checks the format and the size (64 KiB at most) and refuses secrets.
+Exporting writes a .9x-template.json file with the organism’s name, mission, source template, human rules, optional governance rules and format metadata. It never includes private notes, memory, history or secrets. You can import a .9x template in one click: 9xADN checks the format and the size (64 KiB at most) and refuses secrets.
 
 ### What are read-only human rules?
 
