@@ -23,7 +23,7 @@ Nota 3 · 26/12/2026
 
 ## [Plantillas .9x gratuitas exportables y límites honestos](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/)
 
-Tres plantillas iniciales, exportación e importación gratuita de plantillas .9x y los límites honestos de la replicación, las aprobaciones y la sincronización en la v0.04.0.
+Tres plantillas iniciales, exportación e importación gratuita de plantillas .9x y los límites honestos de la replicación, las aprobaciones y la sincronización en la v0.04.1.
 
 Nota 4 · 26/12/2026
 
@@ -39,6 +39,6 @@ Las ideas de memoria que comparten 9xADN y Letta AI, en qué se diferencian una 
 
 ## Pruébalo con el organismo inicial
 
-Descarga 9xADN v0.04.0 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
+Descarga 9xADN v0.04.1 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.04.0](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.1](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

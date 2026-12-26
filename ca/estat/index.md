@@ -5,20 +5,25 @@ Updated: 2026-12-26
 
 Crea, replica i governa els teus organismes digitals.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.04.0** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.04.1** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
-[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.1](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 26/12/2026
 
 ## D’un cop d’ull
 
-1. **Què pots provar avui (v0.04.0)**: Panell local, 3 plantilles inicials, exportació/importació .9x, regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
+1. **Què pots provar avui (v0.04.1)**: Panell local, 3 plantilles inicials, exportació/importació .9x, regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
 2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura/notarització del codi.
 3. **Fora d’abast**: Comptes al núvol, propagació no autoritzada i execució en segon pla sense la teva aprovació.
 
 
 ## Publicat avui
+
+### v0.04.1
+
+- **9xADN v0.04.1 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
+- **v0.04.1 · Mètriques d’ús anònimes opcionals (opt-out)**A partir de la v0.04.1, l’app d’escriptori pot enviar mètriques d’ús anònimes opcionals a Umami Cloud (app.9xadn.com): 5 esdeveniments bàsics (app_start, app_organism_created, app_assistant_connected, app_sync_paired i app_template_exported) només amb la versió de l’app, el sistema operatiu, l’arquitectura i etiquetes d’una llista tancada, i sense cap dada personal (mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria). Estan actives per defecte i es poden desactivar amb l’interruptor d’1 clic al peu del panell (EN / CA / ES) o definint DO_NOT_TRACK=1 o XEN_TELEMETRIA=0.
 
 ### v0.04.0
 
@@ -63,7 +68,7 @@ Actualitzat el 26/12/2026
 
 3
 
-- **Validació en ordinadors reals**Provar la v0.04.0 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
+- **Validació en ordinadors reals**Provar la v0.04.1 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 - **Validació amb 5 persones**Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 - **Guia visual dels avisos**Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
@@ -85,7 +90,7 @@ Actualitzat el 26/12/2026
 
 ### Ja publicat
 
-- Memòria compartida entre assistentsEn fitxers .9x al teu ordinador, sense núvol obligatori ni telemetria.
+- Memòria compartida entre assistentsEn fitxers .9x al teu ordinador, sense núvol obligatori i, des de la v0.04.1, amb mètriques d’ús anònimes opcionals que pots desactivar.
 - Tu decideixes al panellAprova, Rebutja o Pausa, en un sol lloc.
 - Sincronització xifrada entre els teus dispositiusEls fitxers .9x viatgen xifrats d’extrem a extrem (X25519) i signats (Ed25519) per una carpeta que ja sincronitzis.
 
@@ -96,4 +101,4 @@ Actualitzat el 26/12/2026
 - Que el panell s’entenguiQui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 - Que hi hagi ús recurrentAbans d’afegir funcions noves o pagar la signatura de codi.
 
-[Com funciona 9xADN v0.04.0](https://9xadn.com/ca/com-funciona/)
+[Com funciona 9xADN v0.04.1](https://9xadn.com/ca/com-funciona/)

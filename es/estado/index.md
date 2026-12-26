@@ -5,20 +5,25 @@ Updated: 2026-12-26
 
 Crea, replica y gobierna tus organismos digitales.
 
-Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.0** para Windows, macOS y Linux: el creador y gestor de tus organismos digitales personales (`.9x`), con tres plantillas iniciales, reglas humanas de solo lectura y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.1** para Windows, macOS y Linux: el creador y gestor de tus organismos digitales personales (`.9x`), con tres plantillas iniciales, reglas humanas de solo lectura y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
 
-[Descarga 9xADN v0.04.0](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.1](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
 
 Actualizado el 26/12/2026
 
 ## De un vistazo
 
-1. **Qué puedes probar hoy (v0.04.0)**: Panel local, 3 plantillas iniciales, exportación/importación .9x, reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
+1. **Qué puedes probar hoy (v0.04.1)**: Panel local, 3 plantillas iniciales, exportación/importación .9x, reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
 2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma/notarización del código.
 3. **Fuera de alcance**: Cuentas en la nube, propagación no autorizada y ejecución en segundo plano sin tu aprobación.
 
 
 ## Publicado hoy
+
+### v0.04.1
+
+- **9xADN v0.04.1 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
+- **v0.04.1 · Métricas de uso anónimas opcionales (opt-out)**A partir de la v0.04.1, la app de escritorio puede enviar métricas de uso anónimas opcionales a Umami Cloud (app.9xadn.com): 5 eventos básicos (app_start, app_organism_created, app_assistant_connected, app_sync_paired y app_template_exported) solo con la versión de la app, el sistema operativo, la arquitectura y etiquetas de una lista cerrada, y sin ningún dato personal (nunca nombres de organismos, rutas de archivos, reglas ni contenido de la memoria). Están activas por defecto y se pueden desactivar con el interruptor de 1 clic en el pie del panel (EN / CA / ES) o definiendo DO_NOT_TRACK=1 o XEN_TELEMETRIA=0.
 
 ### v0.04.0
 
@@ -63,7 +68,7 @@ Actualizado el 26/12/2026
 
 3
 
-- **Validación en ordenadores reales**Probar la v0.04.0 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
+- **Validación en ordenadores reales**Probar la v0.04.1 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
 - **Validación con 5 personas**Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 - **Guía visual de los avisos**Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
@@ -85,7 +90,7 @@ Actualizado el 26/12/2026
 
 ### Ya publicado
 
-- Memoria compartida entre asistentesEn archivos .9x en tu ordenador, sin nube obligatoria ni telemetría.
+- Memoria compartida entre asistentesEn archivos .9x en tu ordenador, sin nube obligatoria y, desde la v0.04.1, con métricas de uso anónimas opcionales que puedes desactivar.
 - Tú decides en el panelAprueba, Rechaza o Pausa, en un solo lugar.
 - Sincronización cifrada entre tus dispositivosLos archivos .9x viajan cifrados de extremo a extremo (X25519) y firmados (Ed25519) por una carpeta que ya sincronices.
 
@@ -96,4 +101,4 @@ Actualizado el 26/12/2026
 - Que el panel se entiendaQuién trabaja, quién espera permiso y qué comparten, de un vistazo.
 - Que haya uso recurrenteAntes de añadir funciones nuevas o pagar la firma de código.
 
-[Cómo funciona 9xADN v0.04.0](https://9xadn.com/es/como-funciona/)
+[Cómo funciona 9xADN v0.04.1](https://9xadn.com/es/como-funciona/)
