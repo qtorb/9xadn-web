@@ -5,25 +5,25 @@ Updated: 2026-12-26
 
 Create, replicate, and govern your own digital organisms.
 
-Download 9xADN v0.04.1 for your computer. It opens with a double click and shows its panel in your browser, where you create, switch, pause, hibernate and export `.9x` digital organisms and approve or reject what your assistants propose through 9xADN.
+Download 9xADN v0.04.2 for your computer. It opens with a double click and shows its panel in your browser, where you create, switch, pause, hibernate and export `.9x` digital organisms and approve or reject what your assistants propose through 9xADN.
 
 Creator and manager of your personal digital organisms (.9x), on your own devices. Only on your own authorized devices: it replicates encrypted .9x data, never executables. No account required.
 
-[Download 9xADN v0.04.1](https://9xadn.com/xen-node/#descarrega)
+[Download 9xADN v0.04.2](https://9xadn.com/xen-node/#descarrega)
 
 Download
 
 ## Downloads
 
-- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/xen-node-windows-amd64.exe)
-- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-macos-apple-silicon.zip)
-- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-macos-intel.zip)
-- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-linux-amd64.deb)
-- Linux · other distributions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-linux-amd64.tar.gz)
+- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/xen-node-windows-amd64.exe)
+- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-macos-apple-silicon.zip)
+- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-macos-intel.zip)
+- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-linux-amd64.deb)
+- Linux · other distributions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-linux-amd64.tar.gz)
 
 Before you download
 
-Unsigned test release v0.04.1: Windows SmartScreen or macOS Gatekeeper may show a warning, and real Windows/macOS validation is still in progress. What you’ll see and how to open it →
+Unsigned test release v0.04.2: Windows SmartScreen or macOS Gatekeeper may show a warning, and real Windows/macOS validation is still in progress. What you’ll see and how to open it →
 
 **What happens next**
 
@@ -44,9 +44,9 @@ Open this link on your PC or Mac and download it there:
  For your computer
 
 ### Windows
- [Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/xen-node-windows-amd64.exe) `xen-node-windows-amd64.exe` · v0.04.1 · a single file, no installer
+ [Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/xen-node-windows-amd64.exe) `xen-node-windows-amd64.exe` · v0.04.2 · a single file, no installer
 
-Using Fedora, Arch, openSUSE or another distribution? [Download 9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-linux-amd64.tar.gz)
+Using Fedora, Arch, openSUSE or another distribution? [Download 9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-linux-amd64.tar.gz)
 
 ### Other systems
 Have a Mac? If it’s from 2020 or later, it’s usually Apple Silicon. If you’re not sure, check the Apple menu → About This Mac: if it says “Chip”, it’s Apple Silicon; if it says “Processor”, it’s Intel.
@@ -107,7 +107,7 @@ If your computer warns you
 
 ## If Windows or macOS warns you when you open it
 
-v0.04.1 is a test version and does not have a digital code signature yet. That is why Windows and macOS ask you to confirm before opening a program from a publisher they can’t verify. If you decide to continue, you can do it like this, without typing any command. On Linux there is no warning:
+v0.04.2 is a test version and does not have a digital code signature yet. That is why Windows and macOS ask you to confirm before opening a program from a publisher they can’t verify. If you decide to continue, you can do it like this, without typing any command. On Linux there is no warning:
 
 ### Windows
 
@@ -135,15 +135,15 @@ On macOS Sequoia, if Apple still blocks it, go to System Settings → Privacy & 
 
 A SHA-256 checksum verifies the integrity of the file: that it is exactly what was published and hasn’t been altered. It does not verify the identity of the publisher.
 
-- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/xen-node-windows-amd64.exe) · SHA-256 `f1b5bc17bc53dc9c980714f3353c7f55a9ba4c2df7d4684bcdd3e88772ebe397`
-- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-macos-apple-silicon.zip) · SHA-256 `63bf58c1841aeca97a48af0e50e4d4003e691df406b02452cb1c4881d77d95cf`
-- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-macos-intel.zip) · SHA-256 `60359f4d54437645259ccf7c2da634a9903614e1dd9e1eedcf5b28be83174ff5`
-- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-linux-amd64.deb) · SHA-256 `c1c6a27c0f65165197315018cbdacc2e773238a52ef20ba2f95ba4b393b6e05b`
-- Linux · other distributions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/9xADN-linux-amd64.tar.gz) · SHA-256 `6460eaa5a063188f0c34a062e3337880a2c0745c2668d9e7a8995b40892aebf2`
-- macOS Apple Silicon · terminal binary (arm64): [xen-node-darwin-arm64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/xen-node-darwin-arm64) · SHA-256 `234de0087112afa018567d92e6aa96006b68aab52ebd7566c5de17f26d8fe1ec`
-- macOS Intel · terminal binary (amd64): [xen-node-darwin-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/xen-node-darwin-amd64) · SHA-256 `5dac97a826e91da3da7f7b2e0929294f2d025e371e7ad0b9375200bf518efc34`
-- Linux · terminal binary (amd64): [xen-node-linux-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/xen-node-linux-amd64) · SHA-256 `192fa35d29d45ad7c0d580994e1ace68b86ae1470b11fd36dfeaf2926798d012`
-- Checksums: [SHA256SUMS.txt](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/SHA256SUMS.txt)
+- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/xen-node-windows-amd64.exe) · SHA-256 `381c09ac29e02b4633d08ffb6912618544439fa31ce6a6ff6b13fdc770a37832`
+- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-macos-apple-silicon.zip) · SHA-256 `09beb24087bd6e0b9c30a26b4f43a043a5daf09b0c7e1bfa01dc771a10d3b7f7`
+- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-macos-intel.zip) · SHA-256 `484656e1604ecbcb1dd5c92aed1647429fc04f462e9590739e7417bf3b59968f`
+- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-linux-amd64.deb) · SHA-256 `c03dfac51723b9cf760795d163624c4429bfd208fc32302db9b08aaa786426bd`
+- Linux · other distributions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/9xADN-linux-amd64.tar.gz) · SHA-256 `25c45d321d61c9854aaad2b8605fab44c61349390c0324d3203d0afc371de969`
+- macOS Apple Silicon · terminal binary (arm64): [xen-node-darwin-arm64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/xen-node-darwin-arm64) · SHA-256 `c8a8af63cc76825c677da97a2fb6f3a2df78d406bc294d66d03a5cab2cced575`
+- macOS Intel · terminal binary (amd64): [xen-node-darwin-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/xen-node-darwin-amd64) · SHA-256 `92931b15b038112f43356d8cdd545d9c3ac2d150b48d0fa57ffbdcd9e551053b`
+- Linux · terminal binary (amd64): [xen-node-linux-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/xen-node-linux-amd64) · SHA-256 `932fa17787d73989ff112acd32f4f3b777cabbe5fabf85f4e10c3cfd414b8e01`
+- Checksums: [SHA256SUMS.txt](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.2/SHA256SUMS.txt)
 
 To verify your download: on Windows, `Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256`; on macOS, `shasum -a 256 9xADN-macos-*.zip`; on Linux, `sha256sum -c SHA256SUMS.txt`. It must match the sum above.
 
@@ -182,7 +182,7 @@ To connect two of your devices, create a node on each with `inicialitza`, pair t
 ./xen-node panell --casa ./node --bustia ./shared-mailbox --addr 127.0.0.1:8790
 ```
 
-[Release on GitHub](https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.1)
+[Release on GitHub](https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.2)
 
 FAQ
 
@@ -190,7 +190,7 @@ FAQ
 
 ### What is 9xADN?
 
-9xADN is the creator and manager of your personal digital organisms (.9x): a local app for Windows, macOS and Linux (the download file is named xen-node). In v0.04.1 you can create, switch, pause, hibernate, export and govern organisms, with read-only human rules and a panel where you approve or reject what assistants propose through 9xADN. It is a free test release.
+9xADN is the creator and manager of your personal digital organisms (.9x): a local app for Windows, macOS and Linux (the download file is named xen-node). In v0.04.2 you can create, switch, pause, hibernate, export and govern organisms, with read-only human rules and a panel where you approve or reject what assistants propose through 9xADN. It is a free test release.
 
 ### What is a digital organism in 9xADN?
 
@@ -198,7 +198,7 @@ A personal .9x digital organism is a local entity with a name, a mission, read-o
 
 ### What are the starter templates?
 
-v0.04.1 includes three starter templates: Multi-LLM Context (“Change your AI, not your mind.”), Project / Client Guardian and Personal Sentinel. You can create an organism from any of them in one click.
+v0.04.2 includes three starter templates: Multi-LLM Context (“Change your AI, not your mind.”), Project / Client Guardian and Personal Sentinel. You can create an organism from any of them in one click.
 
 ### What does an exported .9x template include?
 
@@ -214,7 +214,7 @@ If the active organism is paused or hibernated, 9xADN refuses memory writes, res
 
 ### Does sync between devices cover every organism?
 
-Yes. In v0.04.1, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions, and it respects paused or hibernated organisms. One limit: custom declarative governance does not yet travel in that sync, so on the other device the source template’s default governance applies.
+Yes. In v0.04.2, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions, and it respects paused or hibernated organisms. One limit: custom declarative governance does not yet travel in that sync, so on the other device the source template’s default governance applies.
 
 ### What is MCP?
 
@@ -226,7 +226,7 @@ MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok 
 
 ### Is it free? Is it open source?
 
-It is a free test release (v0.04.1). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
+It is a free test release (v0.04.2). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
 
 ### How is it different from each AI’s built-in memory?
 
@@ -254,4 +254,4 @@ Your organisms, their memory and their rules stay on your computer, and 9xADN ha
 
 ### Why do Windows or macOS warn me when I open it?
 
-Because v0.04.1 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS.
+Because v0.04.2 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS.

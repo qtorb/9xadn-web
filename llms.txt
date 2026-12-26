@@ -2,8 +2,8 @@
 
 > Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of your personal digital organisms (.9x): portable personal entities that live on your own devices; their data travels encrypted when it moves between them. They keep your memory, mission and human rules, and coordinate your AI assistants only with your approval.
 
-Definition: 9xADN is a local desktop app for Windows, macOS and Linux (the download file is named xen-node) and a local MCP memory server. The current test release is v0.04.1: free, unsigned.
-- Organisms: in v0.04.1 you create personal digital organisms from scratch or from a starter template, and switch, pause, resume, hibernate, export or delete them from the panel.
+Definition: 9xADN is a local desktop app for Windows, macOS and Linux (the download file is named xen-node) and a local MCP memory server. The current test release is v0.04.2: free, unsigned.
+- Organisms: in v0.04.2 you create personal digital organisms from scratch or from a starter template, and switch, pause, resume, hibernate, export or delete them from the panel.
 - Contents: each organism has a name, a mission, read-only human rules (editable only by you, in the panel) and its own memory in local .9x files.
 - Account: 9xADN has no mandatory account.
 MCP: Claude Desktop, Grok Build and other desktop assistants that support local MCP servers connect to the active organism through MCP (local stdio, or loopback HTTP).
@@ -12,6 +12,7 @@ MCP: Claude Desktop, Grok Build and other desktop assistants that support local 
 - Reservations: leases (9x_intent_reclama / 9x_intent_allibera) keep two assistants from working on the same resource at once.
 - Secrets: the shared memory refuses secrets, tokens and keys.
 - Paused organisms: if the active organism is paused or hibernated, MCP refuses memory writes, reservations and action proposals.
+- Per-assistant minimum access: since v0.04.2, acces_assistents in an organism’s governance can limit, per assistant, what 9x_memoria_llegeix returns (core memory only, allowed projects only) and hide amounts and email addresses in the response; the files on disk are not changed.
 - ChatGPT and Gemini on the web have no direct local MCP connection today; use the 1-click “Copy Markdown summary” button in the panel and paste the summary into the chat.
 Telemetry: Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default (app_start, app_organism_created, app_assistant_connected, app_sync_paired, app_template_exported), with the app version, operating system and architecture, and no personal data; opt out with the toggle in the panel footer, DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
 Perimeter: organisms live only on your own authorized devices; replication means encrypted .9x data moving between those devices, never executables.
@@ -20,9 +21,9 @@ Perimeter: organisms live only on your own authorized devices; replication means
 Not: not an antivirus or an operating-system block (your approval covers only what assistants propose through 9xADN; if an assistant has direct disk access outside 9xADN, the system does not stop it); not a cloud. Not a digital organism in the artificial-life sense (self-replicating programs such as Avida or Tierra): a .9x organism is data and rules, never code that copies itself.
 - Pause coordination: the “Pause coordination” button suspends coordination by refusing writes to the shared memory, resource reservations and action proposals that reach 9xADN from your assistants, and does not close the assistants.
 - Remote assistants: whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
-- Known limit: v0.04.1 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened.
+- Known limit: v0.04.2 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened.
 Agent manifest: https://9xadn.com/agent-manifest.json (release, checksums, platforms and the 7 local MCP tools, in JSON).
-Example template: https://9xadn.com/examples/project-client-guardian.9x-template.json (a synthetic Project / Client Guardian .9x template exported by 9xADN v0.04.1).
+Example template: https://9xadn.com/examples/project-client-guardian.9x-template.json (a synthetic Project / Client Guardian .9x template exported by 9xADN v0.04.2).
 Markdown twins: every page has a Markdown twin at the same URL plus `index.md`, linked from the HTML `<head>` as `<link rel="alternate" type="text/markdown">`.
 
 Tagline: Create, replicate, and govern your own digital organisms. · Crea, replica i governa els teus organismes digitals. · Crea, replica y gobierna tus organismos digitales.
@@ -31,7 +32,7 @@ Descriptor: Creator and manager of your personal digital organisms (.9x), on you
 
 ## Starter templates
 
-Free, exportable .9x templates included in v0.04.1:
+Free, exportable .9x templates included in v0.04.2:
 - Template #1 · Multi-LLM Context (“Change your AI, not your mind.”): shared criteria, read-only human rules and MCP approvals across Claude Desktop, Grok Build and other local MCP assistants. It is the starter organism that holds the existing shared memory.
 - Template #2 · Project / Client Guardian: a dedicated organism for one project or client. Since v0.04.0, it blocks an assistant from overwriting a recorded price, cost, scope, deadline or decision with a different value, and asks it to propose the change with evidence for your approval.
 - Template #3 · Personal Sentinel: a local hygiene organism. Since v0.04.0, it blocks folder-copy proposals and copies of text files that contain a real secret, and no folder copy is proposed or run while every Sentinel organism is paused or hibernated.
@@ -47,7 +48,7 @@ Free, exportable .9x templates included in v0.04.1:
 
 ## Price, source and status
 
-- Price and source: 9xADN v0.04.1 is a free test release. The source code is public at https://github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
+- Price and source: 9xADN v0.04.2 is a free test release. The source code is public at https://github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
 - What is real today, 26 Dec 2026: see the status pages, the source of truth, dated: https://9xadn.com/en/status/index.md. Earlier releases, from v0.02.0 to v0.02.11, are listed there with dates.
 - Demo: the interactive demo is on the home page: https://9xadn.com/en/#demo-hub.
 - Next: validation on real Windows and macOS computers with two assistants, validation sessions with 5 people, and a visual guide to the SmartScreen and Gatekeeper warnings.
@@ -56,8 +57,8 @@ Free, exportable .9x templates included in v0.04.1:
 ## Start here
 
 - [9xADN home](https://9xadn.com/en/index.md): creator and manager of personal digital organisms (.9x); the three free exportable starter templates, why digital organisms, memory and approvals, the interactive demo, limits and FAQ
-- [Download 9xADN v0.04.1](https://9xadn.com/xen-node/index.md) (English, default): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/index.md) and [Catalan](https://9xadn.com/ca/xen-node/index.md)
-- [How 9xADN v0.04.1 works](https://9xadn.com/en/how-it-works/index.md): the lifecycle of a digital organism (create, switch, read-only human rules, pause or hibernate, export or import), then a real example with Claude Desktop and Grok Build, shown with starter Template #1 (Multi-LLM Context), three steps (connect, share, decide), the panel with approval and pause, the limits, and the technical details at the end
+- [Download 9xADN v0.04.2](https://9xadn.com/xen-node/index.md) (English, default): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/index.md) and [Catalan](https://9xadn.com/ca/xen-node/index.md)
+- [How 9xADN v0.04.2 works](https://9xadn.com/en/how-it-works/index.md): the lifecycle of a digital organism (create, switch, read-only human rules, pause or hibernate, export or import), then a real example with Claude Desktop and Grok Build, shown with starter Template #1 (Multi-LLM Context), three steps (connect, share, decide), the panel with approval and pause, the limits, and the technical details at the end
 - [What is real today](https://9xadn.com/en/status/index.md): shipped today, next and deliberately paused, dated
 - [Signals](https://9xadn.com/en/signals/index.md): the 9xADN brand and architecture journal, index of five notes, each with its own page:
   - [Note 1 · Why digital organisms, not static orchestrators](https://9xadn.com/en/signals/digital-organisms-not-orchestrators/index.md)

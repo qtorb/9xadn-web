@@ -9,13 +9,13 @@ Crea, replica i governa els teus organismes digitals.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-[Descarrega 9xADN v0.04.1](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN v0.04.2](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 El cicle de vida d’un organisme digital
 
 ## El cicle de vida d’un organisme digital de 9xADN
 
-9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.04.1, cada organisme segueix el mateix cicle de vida:
+9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.04.2, cada organisme segueix el mateix cicle de vida:
 
 1. **Crear**
 
@@ -142,7 +142,7 @@ Transparència
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
 - **No és un núvol.** No hi ha cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud; els pots desactivar amb un clic. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-- **No està signat.** La v0.04.1 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No està signat.** La v0.04.2 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 L’arquitectura
 
