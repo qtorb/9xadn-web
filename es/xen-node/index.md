@@ -188,70 +188,16 @@ Preguntas frecuentes
 
 ## Qué hace 9xADN, y qué no hace
 
-### ¿Qué es 9xADN?
+¿Buscas preguntas de producto, como qué es un organismo digital o qué es MCP? Consulta las [preguntas frecuentes completas del producto en la portada de 9xADN](https://9xadn.com/es/#faq).
 
-9xADN es el creador y gestor de tus organismos digitales personales (.9x): una app local para Windows, macOS y Linux (el archivo de descarga se llama xen-node). En la v0.04.2 puedes crear, cambiar, pausar, hibernar, exportar y gobernar organismos, con reglas humanas de solo lectura y un panel donde apruebas o rechazas lo que los asistentes te proponen a través de 9xADN. Es una versión de pruebas gratuita.
+### ¿Por qué Windows o macOS me avisan cuando lo abro?
 
-### ¿Qué es un organismo digital en 9xADN?
-
-Un organismo digital personal .9x es una entidad local con un nombre, una misión, reglas humanas de solo lectura y su propia memoria. Lo creas desde cero o desde una plantilla inicial, y desde el panel puedes cambiarlo, pausarlo, hibernarlo, exportarlo o eliminarlo. Vive en tu ordenador y solo actúa con tu aprobación.
-
-### ¿Cuáles son las plantillas iniciales?
-
-La v0.04.2 incluye tres plantillas iniciales: Multi-LLM Context («Cambia de IA, no de criterio.»), Project / Client Guardian y Personal Sentinel. Puedes crear un organismo a partir de cualquiera de ellas con un clic.
-
-### ¿Qué incluye una plantilla .9x exportada?
-
-La exportación genera un archivo .9x-template.json con el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato del organismo. Nunca incluye notas privadas, memoria, historial ni secretos. Puedes importar una plantilla .9x con un clic: 9xADN comprueba el formato y el tamaño (64 KiB como máximo) y rechaza los secretos.
-
-### ¿Qué son las reglas humanas de solo lectura?
-
-Son reglas que solo tú puedes crear, editar o borrar en el panel. Los asistentes las reciben a través de MCP marcadas como solo lectura y no pueden cambiarlas.
-
-### ¿Qué pasa si un organismo está pausado o hibernado?
-
-Si el organismo activo está pausado o hibernado, 9xADN rechaza las escrituras en la memoria, las reservas y las propuestas de acción que le llegan a través de MCP.
-
-### ¿La sincronización entre dispositivos cubre todos los organismos?
-
-Sí. En la v0.04.2, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados, y respeta los organismos pausados o hibernados. Un límite: la gobernanza declarativa personalizada todavía no viaja con esa sincronización, así que en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
-
-### ¿Qué es MCP?
-
-MCP es el protocolo abierto que permite que aplicaciones de IA de escritorio como Claude Desktop y Grok Build se conecten a herramientas locales. 9xADN lo usa para que los asistentes compatibles puedan leer y guardar la memoria compartida y proponerte acciones para que las apruebes.
-
-### ¿Funciona con ChatGPT o Gemini?
-
-9xADN funciona directamente con Claude Desktop, Grok Build y cualquier asistente de escritorio compatible con servidores MCP locales. ChatGPT web y Gemini web hoy no tienen conexión MCP local directa. Allí, usa el botón de un clic «Copiar resumen en Markdown» del panel y pega el resumen en el chat.
-
-### ¿Es gratis? ¿Es código abierto?
-
-Es una versión de pruebas gratuita (v0.04.2). El código fuente es público en github.com/qtorb/9xadn; por ahora todos los derechos están reservados y todavía no se ha elegido licencia.
-
-### ¿En qué se diferencia de la memoria integrada de cada IA?
-
-Cada IA guarda su memoria dentro de su propio servicio. Un organismo digital de 9xADN guarda tu memoria, la misión y las reglas humanas en archivos .9x locales en tu ordenador, para que varios asistentes puedan leer y actualizar el mismo contexto y tu criterio siga siendo tuyo cuando cambies de IA.
-
-### ¿El asistente la lee automáticamente?
-
-Depende del asistente. Algunos la leen cuando es relevante; también puedes pedirle directamente que consulte tu memoria de 9xADN.
-
-### ¿Está cifrada en el disco?
-
-Se guarda localmente en tu ordenador y no se envía a ningún servidor de 9xADN. Cuando sincronizas entre tus dispositivos, los datos viajan cifrados de extremo a extremo. Los archivos locales dependen del cifrado de disco de tu sistema operativo (FileVault, BitLocker o LUKS).
-
-### ¿Cómo lo desinstalo?
-
-Cierra 9xADN, desconecta los asistentes desde el panel (o restaura la copia de seguridad de configuración .9xadn.bak) y elimina la app o el programa y la carpeta de datos locales.
-
-### ¿Qué hace el botón «Pausar la coordinación»?
-
-Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras en la memoria compartida, las reservas de recursos y las propuestas de acción que le llegan de los asistentes. No cierra tus asistentes.
+Porque la v0.04.2 es una versión de pruebas sin firma de código. Puedes continuar con «Más información» y «Ejecutar de todas formas» en Windows, o con clic derecho → «Abrir» → «Abrir» en macOS.
 
 ### ¿Mis datos salen de mi ordenador?
 
 Tus organismos, su memoria y sus reglas se quedan en tu ordenador, y 9xADN no tiene ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud (inicio de la app, organismo creado, asistente conectado, sincronización emparejada, plantilla exportada), nunca nombres de organismos, rutas de archivos, reglas ni contenido de la memoria. Puedes desactivarlos con un clic en el pie del panel, o con DO_NOT_TRACK=1. Si sincronizas entre tus dispositivos, los datos viajan cifrados de extremo a extremo por una carpeta que ya sincronizas. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
-### ¿Por qué Windows o macOS me avisan cuando lo abro?
+### ¿Cómo lo desinstalo?
 
-Porque la v0.04.2 es una versión de pruebas sin firma de código. Puedes continuar con «Más información» y «Ejecutar de todas formas» en Windows, o con clic derecho → «Abrir» → «Abrir» en macOS.
+Cierra 9xADN, desconecta los asistentes desde el panel (o restaura la copia de seguridad de configuración .9xadn.bak) y elimina la app o el programa y la carpeta de datos locales.

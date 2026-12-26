@@ -19,7 +19,16 @@ La solució és separar el que els assistents poden canviar del que només pots 
 - **Visibles per als assistents, marcades com a només lectura.** Quan un assistent crida `9x_memoria_llegeix`, rep les regles humanes de l’organisme actiu (o de l’organisme que demana), cadascuna marcada `read_only: true`.
 - **Cap eina MCP no les pot escriure.** Cap eina del Model Context Protocol no pot crear, canviar ni esborrar una regla humana. Els assistents poden llegir les regles i se’ls demana que les respectin, però no les poden editar.
 - **Només les edites tu.** Només tu pots crear, editar o esborrar regles humanes, al panell local.
-- **Historial de versions.** Cada edició o esborrat que fas queda desat a `regles-historial.json`, amb el text d’abans i de després, perquè puguis revisar com ha canviat una regla.
+- **Historial de versions.** Cada edició o esborrat que fas queda desat a `regles-historial.json`, amb el text d’abans i de després, perquè puguis revisar com ha canviat una regla. Aquest historial té un límit, no és il·limitat: `regles-historial.json` conserva com a màxim els 200 canvis més recents de tots els teus organismes i no passa de 128 KiB, i quan s’arriba a qualsevol dels dos límits s’eliminen els canvis més antics. El panell mostra els 20 canvis més recents de cada organisme.
+
+## Qui pot fer què amb les regles humanes
+
+| Actor | Què pot fer |
+| --- | --- |
+| **Persona (panell local)** | Llegir, crear, editar i esborrar regles humanes; pausar o hibernar organismes; aprovar o rebutjar els canvis que els assistents proposen a través d’MCP. |
+| **Assistent d’IA connectat (per MCP local)** | Llegir les regles humanes, marcades `read_only: true`, i la vista de la memòria que té autoritzada, subjecta a l’accés mínim per assistent; proposar canvis amb `9x_accio_proposa`, que esperen la teva decisió; mai crear, editar ni esborrar regles humanes directament, perquè cap eina MCP no les pot escriure. |
+
+Un límit que cal tenir present: aquesta protecció cobreix el que els assistents fan a través de 9xADN. Si un assistent escriu directament als fitxers del disc, fora de 9xADN, 9xADN no ho atura.
 
 ## De rebutjos repetits a una regla, amb la teva aprovació
 

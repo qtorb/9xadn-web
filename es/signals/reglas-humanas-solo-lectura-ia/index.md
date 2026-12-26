@@ -19,7 +19,16 @@ La solución es separar lo que los asistentes pueden cambiar de lo que solo pued
 - **Visibles para los asistentes, marcadas como solo lectura.** Cuando un asistente llama a `9x_memoria_llegeix`, recibe las reglas humanas del organismo activo (o del organismo que pide), cada una marcada `read_only: true`.
 - **Ninguna herramienta MCP puede escribirlas.** Ninguna herramienta del Model Context Protocol puede crear, cambiar ni borrar una regla humana. Los asistentes pueden leer las reglas y se les pide que las respeten, pero no pueden editarlas.
 - **Solo las editas tú.** Solo tú puedes crear, editar o borrar reglas humanas, en el panel local.
-- **Historial de versiones.** Cada edición o borrado que haces queda guardado en `regles-historial.json`, con el texto de antes y de después, para que puedas revisar cómo ha cambiado una regla.
+- **Historial de versiones.** Cada edición o borrado que haces queda guardado en `regles-historial.json`, con el texto de antes y de después, para que puedas revisar cómo ha cambiado una regla. Este historial tiene un límite, no es ilimitado: `regles-historial.json` conserva como máximo los 200 cambios más recientes de todos tus organismos y no supera los 128 KiB, y cuando se alcanza cualquiera de los dos límites se eliminan los cambios más antiguos. El panel muestra los 20 cambios más recientes de cada organismo.
+
+## Quién puede hacer qué con las reglas humanas
+
+| Actor | Qué puede hacer |
+| --- | --- |
+| **Persona (panel local)** | Leer, crear, editar y borrar reglas humanas; pausar o hibernar organismos; aprobar o rechazar los cambios que los asistentes proponen a través de MCP. |
+| **Asistente de IA conectado (por MCP local)** | Leer las reglas humanas, marcadas `read_only: true`, y la vista de la memoria que tiene autorizada, sujeta al acceso mínimo por asistente; proponer cambios con `9x_accio_proposa`, que esperan tu decisión; nunca crear, editar ni borrar reglas humanas directamente, porque ninguna herramienta MCP puede escribirlas. |
+
+Un límite que conviene tener presente: esta protección cubre lo que los asistentes hacen a través de 9xADN. Si un asistente escribe directamente en los archivos del disco, fuera de 9xADN, 9xADN no lo detiene.
 
 ## De rechazos repetidos a una regla, con tu aprobación
 

@@ -188,70 +188,16 @@ FAQ
 
 ## What 9xADN does, and what it doesn’t
 
-### What is 9xADN?
+Looking for product questions such as what a digital organism is or what MCP means? See the [full product FAQ on the 9xADN homepage](https://9xadn.com/en/#faq).
 
-9xADN is the creator and manager of your personal digital organisms (.9x): a local app for Windows, macOS and Linux (the download file is named xen-node). In v0.04.2 you can create, switch, pause, hibernate, export and govern organisms, with read-only human rules and a panel where you approve or reject what assistants propose through 9xADN. It is a free test release.
+### Why do Windows or macOS warn me when I open it?
 
-### What is a digital organism in 9xADN?
-
-A personal .9x digital organism is a local entity with a name, a mission, read-only human rules and its own memory. You create it from scratch or from a starter template, and you can switch, pause, hibernate, export or delete it from the panel. It lives on your computer and acts only with your approval.
-
-### What are the starter templates?
-
-v0.04.2 includes three starter templates: Multi-LLM Context (“Change your AI, not your mind.”), Project / Client Guardian and Personal Sentinel. You can create an organism from any of them in one click.
-
-### What does an exported .9x template include?
-
-Exporting writes a .9x-template.json file with the organism’s name, mission, source template, human rules, optional governance rules and format metadata. It never includes private notes, memory, history or secrets. You can import a .9x template in one click: 9xADN checks the format and the size (64 KiB at most) and refuses secrets.
-
-### What are read-only human rules?
-
-They are rules that only you can create, edit or delete in the panel. Assistants receive them through MCP marked as read-only and cannot change them.
-
-### What happens if an organism is paused or hibernated?
-
-If the active organism is paused or hibernated, 9xADN refuses memory writes, reservations and action proposals that reach it through MCP.
-
-### Does sync between devices cover every organism?
-
-Yes. In v0.04.2, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions, and it respects paused or hibernated organisms. One limit: custom declarative governance does not yet travel in that sync, so on the other device the source template’s default governance applies.
-
-### What is MCP?
-
-MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. 9xADN uses it so compatible assistants can read and save the shared memory and propose actions for you to approve.
-
-### Does it work with ChatGPT or Gemini?
-
-9xADN works directly with Claude Desktop, Grok Build and any desktop assistant that supports local MCP servers. ChatGPT on the web and Gemini on the web have no direct local MCP connection today. There, use the 1-click “Copy Markdown summary” button in the panel and paste the summary into the chat.
-
-### Is it free? Is it open source?
-
-It is a free test release (v0.04.2). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
-
-### How is it different from each AI’s built-in memory?
-
-Each AI keeps its memory inside its own service. A 9xADN digital organism keeps your memory, mission and human rules in local .9x files on your computer, so several assistants can read and update the same context, and your criteria stay yours when you change AI.
-
-### Does the assistant read the memory automatically?
-
-It depends on the assistant. Some read it when it is relevant; you can also ask the assistant directly to check your 9xADN memory.
-
-### Is it encrypted on disk?
-
-It is stored locally on your computer and is not sent to any 9xADN server. When you sync between your devices, the data travels end-to-end encrypted. The local files themselves rely on your operating system’s disk encryption (FileVault, BitLocker or LUKS).
-
-### How do I uninstall it?
-
-Quit 9xADN, disconnect your assistants from the panel (or restore the .9xadn.bak configuration backup), and remove the app or program file and the local data folder.
-
-### What does the “Pause coordination” button do?
-
-It pauses coordination: while it is active, 9xADN refuses writes to the shared memory, resource reservations and action proposals that reach it from your assistants. It doesn’t close your assistants.
+Because v0.04.2 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS.
 
 ### Does my data leave my computer?
 
 Your organisms, their memory and their rules stay on your computer, and 9xADN has no mandatory cloud. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default (app start, organism created, assistant connected, sync paired, template exported), never organism names, file paths, rules or memory content. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1. If you sync between your devices, the data travels end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
 
-### Why do Windows or macOS warn me when I open it?
+### How do I uninstall it?
 
-Because v0.04.2 is a test version without code signing. You can continue with “More info” and “Run anyway” on Windows, or right-click → “Open” → “Open” on macOS.
+Quit 9xADN, disconnect your assistants from the panel (or restore the .9xadn.bak configuration backup), and remove the app or program file and the local data folder.

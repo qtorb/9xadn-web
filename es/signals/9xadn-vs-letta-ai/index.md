@@ -20,9 +20,24 @@ Crea, replica y gobierna tus organismos digitales.
 
 ## En qué se diferencian
 
-**Letta AI** es una plataforma para desarrolladores, con una API y un SDK y un servidor que guarda el estado de los agentes, para desarrolladores y equipos que construyen desde cero agentes con estado a medida: sus prompts, herramientas, bloques de memoria y configuraciones multiagente.
+**Letta AI** es una plataforma para construir, ejecutar y gestionar agentes con estado, pensada para desarrolladores y equipos que diseñan agentes a medida: sus prompts, herramientas, memoria y configuraciones multiagente. Para ser justos, Letta ya se ejecuta en local: su CLI puede ejecutar agentes dentro del mismo proceso, con todo el estado del agente en el dispositivo y sin ninguna cuenta de Letta obligatoria, además de su App Server autoalojado y de Letta Cloud. Su memoria a largo plazo es [MemFS](https://docs.letta.com/concepts/memfs/), un sistema de archivos de memoria basado en Git, formado por archivos Markdown con historial de versiones completo.
 
 **9xADN** (v0.04.2) es una aplicación de escritorio local en un solo binario para Windows, macOS y Linux, sin Docker, sin base de datos y sin cuenta en la nube. Es para personas que ya usan Claude Desktop, Grok Build y otros asistentes MCP locales y quieren organismos digitales personales `.9x` portables, con memoria bitemporal (las entradas pueden tener fechas de vigencia y consultarse tal como eran en una fecha), consolidación determinista que apruebas tú, un Coverage Ledger local de las decisiones de gobernanza del harness y plantillas `.9x` gratuitas exportables.
+
+|  | 9xADN | Letta AI |
+| --- | --- | --- |
+| **Ejecución local** | Sí (un solo binario local + servidor MCP) | Sí (CLI / servidor local) |
+| **Objeto gestionado** | Organismo digital personal `.9x` | Agente Letta con estado |
+| **Uso principal** | Compartir memoria y reglas humanas entre asistentes de escritorio existentes (Claude Desktop, Grok Build, etc.) | Construir, ejecutar y gestionar agentes con estado |
+| **Gobernanza** | Reglas humanas de solo lectura, acceso mínimo por asistente y aprobaciones MCP en un panel local | Depende del modo del agente y de la configuración del desarrollador |
+
+## ¿Buscas una alternativa local a Letta AI?
+
+Si lo que quieres son agentes con estado que se ejecuten en tu ordenador, Letta ya lo ofrece: su CLI local mantiene el estado del agente en el dispositivo, no necesita ninguna cuenta de Letta y guarda la memoria en un MemFS basado en Git. En ese sentido, no hace falta una alternativa a Letta para ejecutar agentes en local.
+
+9xADN responde a una necesidad distinta. No construye ni ejecuta agentes propios. Es una app local y un servidor MCP que permite que los asistentes de escritorio que ya usas, como Claude Desktop y Grok Build, compartan una misma memoria y un mismo conjunto de reglas humanas de solo lectura, y los cambios propuestos a través de 9xADN esperan tu aprobación en un panel local.
+
+Ambos son complementarios cuando construyes agentes con estado con Letta y también quieres que los asistentes de tu ordenador respeten la misma memoria y las mismas reglas. Elige Letta cuando tu trabajo es construir, ejecutar y gestionar agentes con estado. Elige 9xADN cuando tu trabajo es gobernar localmente asistentes de escritorio existentes, con reglas humanas que solo tú puedes editar.
 
 ## Veredicto: complementarios, no excluyentes
 
@@ -34,6 +49,8 @@ Elige Letta AI cuando construyes backends de agentes a medida y quieres una plat
 - [Documentación de Letta AI: introducción a los agentes con estado](https://docs.letta.com/guides/agents/memory)
 - [Documentación de Letta AI: memoria de archivo](https://docs.letta.com/guides/agents/archival-memory/)
 - [Blog de Letta: Sleep-time Compute](https://www.letta.com/blog/sleep-time-compute)
+- [Documentación de Letta: autoalojamiento y ejecución local](https://docs.letta.com/self-hosting/)
+- [Documentación de Letta: MemFS](https://docs.letta.com/concepts/memfs/)
 
 [← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.2](https://9xadn.com/es/xen-node/)
 
