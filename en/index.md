@@ -28,7 +28,7 @@ Your organisms are portable: they replicate as encrypted `.9x` data across your 
 
 ### Govern
 
-You stay in charge. Read-only human rules, inspired by [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), can only be edited by you in the panel, and every action assistants propose through 9xADN waits for your approval in the panel.
+You stay in charge. Read-only human rules, inspired by [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), can only be edited by you in the panel, and every action assistants propose through 9xADN waits for your approval in the panel. See [Note 4 · Read-only human rules for AI assistants](https://9xadn.com/en/signals/read-only-human-rules-for-ai/).
 
 
 Examples · free exportable .9x starter templates
@@ -61,7 +61,7 @@ A local hygiene organism with human rules to guard key folders, keep secrets out
 
 **Example:** when 9xADN detects a secret in a text file inside a watched folder, Sentinel blocks copying it through 9xADN.
 
-All three templates ship in v0.04.1. Checks apply only to activity going through 9xADN.
+All three templates ship in v0.04.1. Checks apply only to activity going through 9xADN. More on template export and its boundaries: [Note 3 · Free exportable .9x templates and honest boundaries](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/).
 
 Why digital organisms
 
@@ -69,11 +69,11 @@ Why digital organisms
 
 An orchestrator chains steps inside one app or one cloud. Change apps, models or providers, and the pipeline stays behind. A `.9x` digital organism is different: it is a portable personal entity that lives on your own devices; its data travels encrypted when it moves between them. It keeps your memory, your mission and your human rules, and evolves from your corrections.
 
-The AI models you use become interchangeable. Your organism stays yours, and it only acts through 9xADN with your approval.
+The AI models you use become interchangeable. Your organism stays yours, and it only acts through 9xADN with your approval. [Note 1 · Why digital organisms, not static orchestrators](https://9xadn.com/en/signals/digital-organisms-not-orchestrators/) explains this in Signals.
 
 ### Persistent memory and read-only human rules, inspired by [Letta AI](https://docs.letta.com/guides/agents/memory-blocks)
 
-[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) showed that agents can keep a persistent memory shared across models and sessions, with memory blocks the agent can read but not edit. 9xADN brings that idea to your computer: shared `.9x` memory, versioned history, and read-only human rules that only you can edit in the panel.
+[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) showed that agents can keep a persistent memory shared across models and sessions, with memory blocks the agent can read but not edit. 9xADN brings that idea to your computer: shared `.9x` memory, versioned history, and read-only human rules that only you can edit in the panel. For a side-by-side comparison, read [Note 5 · 9xADN vs. Letta AI](https://9xadn.com/en/signals/9xadn-vs-letta-ai/).
 
 ### Assistants propose, you decide
 
@@ -207,7 +207,7 @@ v0.04.1 includes three starter templates: Multi-LLM Context (“Change your AI, 
 
 ### What does an exported .9x template include?
 
-Exporting writes a .9x-template.json file with the organism’s name, mission and human rules only. It never includes private notes or secrets. You can import a .9x template in one click: 9xADN checks the format and the size (64 KiB at most) and refuses secrets.
+Exporting writes a .9x-template.json file with the organism’s name, mission, source template, human rules, optional governance rules and format metadata. It never includes private notes, memory, history or secrets. You can import a .9x template in one click: 9xADN checks the format and the size (64 KiB at most) and refuses secrets.
 
 ### What are read-only human rules?
 
@@ -224,6 +224,10 @@ Yes. In v0.04.1, end-to-end sync between your own devices covers every organism,
 ### What is MCP?
 
 MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. 9xADN uses it so compatible assistants can read and save the shared memory and propose actions for you to approve.
+
+### Is 9xADN an MCP memory server?
+
+Yes, and more. 9xADN runs a local MCP (Model Context Protocol) server on your computer, with 7 tools for status, shared memory, reservations and approvals. Claude Desktop, Grok Build and other assistants with local MCP read and save the same .9x memory. On top of that memory, 9xADN adds read-only human rules that assistants cannot edit and a panel where you approve or reject what they propose.
 
 ### Does it work with ChatGPT or Gemini?
 

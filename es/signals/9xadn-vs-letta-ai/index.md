@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← Todas las notas de Signals](https://9xadn.com/es/signals/) · Nota 5 · 26/12/2026
 
+Por [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # 9xADN vs. Letta AI: qué comparten y en qué se diferencian
 
 Crea, replica y gobierna tus organismos digitales.
@@ -12,7 +14,7 @@ Crea, replica y gobierna tus organismos digitales.
 ## Qué comparten
 
 - **Memoria con estado compartida entre agentes.** En Letta, un bloque de memoria se puede adjuntar a varios agentes a la vez, de modo que una actualización es visible en todas partes. En 9xADN, Claude Desktop, Grok Build y otros asistentes MCP locales leen la misma memoria compartida de un organismo digital y proponen cambios en ella.
-- **Memoria de solo lectura.** Letta permite marcar un [bloque de memoria como solo lectura](https://docs.letta.com/guides/agents/memory-blocks/), de modo que el agente puede leerlo pero no puede actualizarlo. 9xADN aplica el mismo principio a las reglas humanas: los asistentes las reciben marcadas `read_only: true`, y solo tú puedes cambiarlas.
+- **Memoria de solo lectura.** Letta permite marcar un [bloque de memoria como solo lectura](https://docs.letta.com/guides/agents/memory-blocks/), de modo que el agente puede leerlo pero no puede actualizarlo. 9xADN aplica el mismo principio a las reglas humanas: los asistentes las reciben marcadas `read_only: true`, y solo tú puedes cambiarlas. Consulta la [Nota 4 · Reglas humanas de solo lectura para asistentes de IA](https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/).
 - **Núcleo y archivo.** Letta mantiene los [bloques de memoria](https://docs.letta.com/guides/agents/memory-blocks/) siempre visibles en el contexto, mientras que la [memoria de archivo](https://docs.letta.com/guides/agents/archival-memory/) se consulta bajo demanda. 9xADN v0.04.1 organiza la memoria en niveles `core` y `archive`: los asistentes leen por defecto la memoria core, más el número de entradas archivadas, y solo llegan a las entradas del archivo con una búsqueda o si lo piden.
 - **Consolidación de la memoria.** Letta ha explorado la consolidación de la memoria con [sleep-time compute](https://www.letta.com/blog/sleep-time-compute), en la que los agentes aprovechan el tiempo de inactividad para repensar y reescribir su memoria. 9xADN v0.04.1 también consolida, pero de forma determinista y sin ningún modelo: propone limpiar entradas caducadas, duplicadas o sustituidas y promover rechazos repetidos a reglas humanas, y nada cambia hasta que lo apruebas.
 

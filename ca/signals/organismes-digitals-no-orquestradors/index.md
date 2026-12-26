@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← Totes les notes de Signals](https://9xadn.com/ca/signals/) · Nota 1 · 26/12/2026
 
+Per [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Per què organismes digitals, i no orquestradors estàtics
 
 Crea, replica i governa els teus organismes digitals.

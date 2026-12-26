@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← All Signals notes](https://9xadn.com/en/signals/) · Note 2 · 26 Dec 2026
 
+By [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Lessons from ARTEX and Letta AI
 
 Create, replicate, and govern your own digital organisms.

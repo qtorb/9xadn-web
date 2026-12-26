@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← All Signals notes](https://9xadn.com/en/signals/) · Note 1 · 26 Dec 2026
 
+By [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Why digital organisms, not static orchestrators
 
 Create, replicate, and govern your own digital organisms.
