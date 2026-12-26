@@ -7,7 +7,7 @@ Soy Albert Garcia Pujadas, responsable del tratamiento de tus datos. Puedes escr
 
 **La app 9xADN.** 9xADN v0.04.0 es una app local para Windows, macOS y Linux. No necesita ninguna cuenta y no tiene telemetría: tus organismos digitales (.9x), su memoria y sus reglas se quedan en tu ordenador, y la app no me envía datos de uso ni los envía a ningún servidor de 9xADN. Si sincronizas entre tus dispositivos, los datos .9x viajan cifrados de extremo a extremo por una carpeta que ya sincronizas; yo no los recibo.
 
-**¿Qué pasa cuando visitas 9xadn.com?** GitHub Pages aloja esta web y registra la dirección IP de los visitantes por motivos de seguridad, conforme a la [declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Esta web no guarda cookies ni usa herramientas de analítica ni scripts de seguimiento.
+**¿Qué pasa cuando visitas 9xadn.com?** GitHub Pages aloja esta web y registra la dirección IP de los visitantes por motivos de seguridad, conforme a la [declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Esta web no guarda cookies. Usa Umami Cloud, un servicio de analítica sin cookies, para contar de forma agregada las páginas vistas, los sitios de origen de las visitas y los clics en los botones de descarga. Umami no guarda cookies, no recoge datos personales y no te sigue por otras webs. La app de escritorio 9xADN es aparte y no envía telemetría.
 
 **Descargas.** Los botones de descarga enlazan a archivos publicados en GitHub. Cuando descargas uno, GitHub recibe tu petición y ve tu dirección IP.
 
