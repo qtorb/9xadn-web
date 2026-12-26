@@ -5,15 +5,15 @@ Updated: 2026-12-25
 
 Cambia de IA, no de criterio.
 
-Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.02.11** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.03.0** para Windows, macOS y Linux: la memoria local compartida `.9x` y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
 
-[Descarga 9xADN v0.02.11](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.03.0](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
 
 Actualizado el 25/12/2026
 
-## Publicado hoy 25
+## Publicado hoy 26
 
-- **9xADN v0.02.11 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
+- **9xADN v0.03.0 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas.
 - **v0.2.4 · Panel visual**El panel muestra los asistentes conectados alrededor de 9xADN en tu ordenador; cuando hay una acción pendiente, la tarjeta de decisión aparece por encima del diagrama de tus asistentes.
 - **v0.2.0 · 7 herramientas MCP**Estado, memoria compartida (leer y guardar), reservas (reclamar y liberar) y acciones (proponer y consultar su estado).
 - **v0.2.0 · Memoria compartida .9x**Lo que guarda un asistente, otro lo puede leer. Cada entrada registra qué asistente la escribió.
@@ -37,11 +37,12 @@ Actualizado el 25/12/2026
 - **v0.02.10 · Memoria versionada con Antes / Ahora y restauración**9xADN guarda automáticamente el historial local de cada nota o criterio cuando se edita o se borra. «Historial (N)» muestra cada versión anterior con la comparación Antes / Ahora, y «Restaura esta versión» recupera una; la restauración también queda guardada, así que se puede deshacer. Las notas borradas se pueden recuperar con un clic.
 - **v0.02.10 · Instrucciones de consulta MCP automáticas**Cuando un asistente se conecta, el servidor MCP envía el campo estándar «instructions» para que lea los criterios y las excepciones guardados antes de trabajar en un proyecto. También ofrece el prompt «consulta_criteris», y el panel tiene el botón «Copiar instrucción para el asistente» para los asistentes que no leen las instrucciones solos.
 - **v0.02.11 · Retoques de UX y accesibilidad**El panel está traducido por completo en inglés, catalán y español, el foco de teclado se ve en Aprobar y Rechazar, Rechazar funciona con un solo clic (la condición opcional «Reconsiderar si…» queda en «Rechazar con condición…»), las etiquetas de los criterios cumplen el contraste WCAG AA y los controles miden al menos 44 px. La cabecera de Memoria mantiene «+ Nuevo criterio» y «Copiar resumen en Markdown», con el resto de acciones en un menú «⋯», y «Uso local» y «Descartes y reconsideración» pasan a Actividad.
+- **v0.03.0 · Creador y gestor de organismos digitales**Desde el panel puedes crear, cambiar, pausar, reanudar, hibernar y borrar organismos digitales personales (.9x). Hay tres plantillas de partida: Multi-LLM Context, Project / Client Guardian y Personal Sentinel. Puedes exportar un organismo como plantilla .9x gratuita (solo nombre, misión y reglas humanas) e importar una plantilla con un clic. Las reglas humanas solo se pueden editar en el panel; los asistentes las reciben por MCP como solo lectura. Si el organismo activo está pausado o hibernado, el MCP rechaza las escrituras de memoria, las reservas y las propuestas de acción. La memoria compartida existente se mantiene en Multi-LLM Context. La sincronización entre tus dispositivos todavía solo cubre ese organismo inicial.
 - **Web · Demo interactiva en la portada**Tres escenas con datos de ejemplo, en el navegador, sin instalar nada.
 
 ## Siguiente 3
 
-- **Validación en ordenadores reales**Probar la v0.02.11 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
+- **Validación en ordenadores reales**Probar la v0.03.0 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
 - **Validación con 5 personas**Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 - **Guía visual de los avisos**Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
@@ -72,4 +73,4 @@ Actualizado el 25/12/2026
 - Que el panel se entiendaQuién trabaja, quién espera permiso y qué comparten, de un vistazo.
 - Que haya uso recurrenteAntes de añadir funciones nuevas o pagar la firma de código.
 
-[Cómo funciona 9xADN v0.02.11](https://9xadn.com/es/como-funciona/)
+[Cómo funciona 9xADN v0.03.0](https://9xadn.com/es/como-funciona/)

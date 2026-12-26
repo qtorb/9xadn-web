@@ -11,15 +11,15 @@ Shared memory and approvals for your AI assistants, on your computer.
 
 [Download 9xADN](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
 
-v0.02.11 test release · unsigned · Windows, macOS, Linux
+v0.03.0 test release · unsigned · Windows, macOS, Linux
 
 Works with Claude Desktop, Grok Build and other desktop assistants that support local MCP · No account required · No telemetry
 
-Direct downloads · 9xADN v0.02.11 · test release
+Direct downloads · 9xADN v0.03.0 · test release
 
-[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-linux-amd64.deb)
+[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 Interactive demo
 
@@ -136,13 +136,13 @@ Transparency
 
 New · test version
 
-## Download 9xADN v0.02.11
+## Download 9xADN v0.03.0
 
 9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.
 
-[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-linux-amd64.deb)
+[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.02.11/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 FAQ
 
@@ -150,7 +150,7 @@ FAQ
 
 ### What is 9xADN?
 
-9xADN is for people who work with more than one AI assistant. It keeps the notes they share on your computer, in local .9x files, and gives you a panel where you approve or reject what they propose through 9xADN. It is a free test release, v0.02.11, for Windows, macOS and Linux.
+9xADN is for people who work with more than one AI assistant. It keeps the notes they share on your computer, in local .9x files, and gives you a panel where you approve or reject what they propose through 9xADN. It is a free test release, v0.03.0, for Windows, macOS and Linux.
 
 ### What is MCP?
 
@@ -162,7 +162,7 @@ MCP is the open protocol that lets desktop AI apps like Claude Desktop and Grok 
 
 ### Is it free? Is it open source?
 
-It is a free test release (v0.02.11). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
+It is a free test release (v0.03.0). The source code is public at github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
 
 ### How is it different from each AI’s built-in memory?
 

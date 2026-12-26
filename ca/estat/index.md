@@ -5,15 +5,15 @@ Updated: 2026-12-25
 
 Canvia d’IA, no de criteri.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.02.11** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.03.0** per a Windows, macOS i Linux: la memòria local compartida `.9x` i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
-[Descarrega 9xADN v0.02.11](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 25/12/2026
 
-## Publicat avui 25
+## Publicat avui 26
 
-- **9xADN v0.02.11 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
+- **9xADN v0.03.0 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 - **v0.2.4 · Panell visual**El panell mostra els assistents connectats al voltant de 9xADN al teu ordinador; quan hi ha una acció pendent, la targeta de decisió surt per sobre del diagrama dels teus assistents.
 - **v0.2.0 · 7 eines MCP**Estat, memòria compartida (llegir i desar), reserves (reclamar i alliberar) i accions (proposar i consultar-ne l’estat).
 - **v0.2.0 · Memòria compartida .9x**El que desa un assistent, un altre ho pot llegir. Cada entrada registra quin assistent l’ha escrita.
@@ -37,11 +37,12 @@ Actualitzat el 25/12/2026
 - **v0.02.10 · Memòria versionada amb Abans / Ara i restauració**9xADN desa automàticament l’historial local de cada nota o criteri quan s’edita o s’esborra. «Historial (N)» mostra cada versió anterior amb la comparació Abans / Ara, i «Restaura aquesta versió» en recupera una; la restauració també queda desada, així que es pot desfer. Les notes esborrades es poden recuperar amb un clic.
 - **v0.02.10 · Instruccions de consulta MCP automàtiques**Quan un assistent es connecta, el servidor MCP envia el camp estàndard «instructions» perquè llegeixi els criteris i les excepcions desats abans de treballar en un projecte. També ofereix el prompt «consulta_criteris», i el panell té el botó «Copia instrucció per a l’assistent» per als assistents que no llegeixen les instruccions sols.
 - **v0.02.11 · Retocs d’UX i accessibilitat**El panell està traduït del tot en anglès, català i castellà, el focus de teclat es veu a Aprova i Rebutja, Rebutja funciona amb un sol clic (la condició opcional «Reconsidera si…» queda a «Rebutja amb condició…»), les etiquetes dels criteris compleixen el contrast WCAG AA i els controls fan com a mínim 44 px. La capçalera de Memòria manté «+ Nou criteri» i «Copia resum en Markdown», amb la resta d’accions en un menú «⋯», i «Ús local» i «Descartes i reconsideració» passen a Activitat.
+- **v0.03.0 · Creador i gestor d’organismes digitals**Des del panell pots crear, canviar, pausar, reprendre, hibernar i esborrar organismes digitals personals (.9x). Hi ha tres plantilles de partida: Multi-LLM Context, Project / Client Guardian i Personal Sentinel. Pots exportar un organisme com a plantilla .9x gratuïta (només nom, missió i regles humanes) i importar una plantilla amb un clic. Les regles humanes només es poden editar al panell; els assistents les reben per MCP com a només lectura. Si l’organisme actiu està pausat o hibernat, l’MCP rebutja les escriptures de memòria, les reserves i les propostes d’acció. La memòria compartida existent es manté a Multi-LLM Context. La sincronització entre els teus dispositius encara només cobreix aquest organisme inicial.
 - **Web · Demo interactiva a la portada**Tres escenes amb dades d’exemple, al navegador, sense instal·lar res.
 
 ## Següent 3
 
-- **Validació en ordinadors reals**Provar la v0.02.11 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
+- **Validació en ordinadors reals**Provar la v0.03.0 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 - **Validació amb 5 persones**Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 - **Guia visual dels avisos**Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
@@ -72,4 +73,4 @@ Actualitzat el 25/12/2026
 - Que el panell s’entenguiQui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 - Que hi hagi ús recurrentAbans d’afegir funcions noves o pagar la signatura de codi.
 
-[Com funciona 9xADN v0.02.11](https://9xadn.com/ca/com-funciona/)
+[Com funciona 9xADN v0.03.0](https://9xadn.com/ca/com-funciona/)
