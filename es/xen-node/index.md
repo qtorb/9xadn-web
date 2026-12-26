@@ -54,7 +54,7 @@ Abre este enlace desde tu PC o Mac y descárgalo allí:
 
 - Organismos digitales con memoria propia. Lo que guardas con una IA, otra lo puede leer, sin copiar y pegar. Cada entrada registra qué asistente la ha escrito.
 - Apruebas lo que te proponen a través de 9xADN. Las acciones que Claude Desktop, Grok Build u otros asistentes te proponen a través de 9xADN esperan tu aprobación en el panel. Los asistentes se conectan mediante MCP, el protocolo abierto que permite que las aplicaciones de IA de escritorio se conecten a herramientas locales.
-- Local, sin nube obligatoria y, desde la v0.04.1, con métricas de uso anónimas opcionales que puedes desactivar. La memoria `.9x` vive en tu ordenador. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+- Local, sin nube obligatoria. La memoria `.9x` vive en tu ordenador. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud; puedes desactivarlos con un clic. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
 ¿Prefieres ver cómo funciona antes de instalar nada? [Prueba la demo interactiva →](https://9xadn.com/es/#demo-hub)
 
@@ -250,7 +250,7 @@ Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras en l
 
 ### ¿Mis datos salen de mi ordenador?
 
-9xADN no tiene ninguna nube obligatoria, y la memoria .9x vive en tu ordenador. Si sincronizas entre tus dispositivos, los datos viajan cifrados de extremo a extremo por una carpeta que ya sincronizas. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+Tus organismos, su memoria y sus reglas se quedan en tu ordenador, y 9xADN no tiene ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud (inicio de la app, organismo creado, asistente conectado, sincronización emparejada, plantilla exportada), nunca nombres de organismos, rutas de archivos, reglas ni contenido de la memoria. Puedes desactivarlos con un clic en el pie del panel, o con DO_NOT_TRACK=1. Si sincronizas entre tus dispositivos, los datos viajan cifrados de extremo a extremo por una carpeta que ya sincronizas. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
 ### ¿Por qué Windows o macOS me avisan cuando lo abro?
 

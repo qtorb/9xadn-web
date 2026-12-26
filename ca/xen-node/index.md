@@ -54,7 +54,7 @@ Tens un Mac? Si és del 2020 o posterior, normalment és Apple Silicon. Si no ho
 
 - Organismes digitals amb memòria pròpia. El que deses amb una IA, una altra ho pot llegir, sense copiar i enganxar. Cada entrada registra quin assistent l’ha escrita.
 - Aproves el que et proposen a través de 9xADN. Les accions que Claude Desktop, Grok Build o altres assistents et proposen a través de 9xADN esperen la teva aprovació al panell. Els assistents s’hi connecten mitjançant MCP, el protocol obert que permet que les aplicacions d’IA d’escriptori es connectin a eines locals.
-- Local, sense núvol obligatori i, des de la v0.04.1, amb mètriques d’ús anònimes opcionals que pots desactivar. La memòria `.9x` viu al teu ordinador. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
+- Local, sense núvol obligatori. La memòria `.9x` viu al teu ordinador. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud; els pots desactivar amb un clic. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
 Prefereixes veure com funciona abans d’instal·lar res? [Prova la demo interactiva →](https://9xadn.com/ca/#demo-hub)
 
@@ -250,7 +250,7 @@ Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la mem�
 
 ### Les meves dades surten del meu ordinador?
 
-9xADN no té cap núvol obligatori, i la memòria .9x viu al teu ordinador. Si sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
+Els teus organismes, la seva memòria i les seves regles es queden al teu ordinador, i 9xADN no té cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud (inici de l’app, organisme creat, assistent connectat, sincronització aparellada, plantilla exportada), mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria. Els pots desactivar amb un clic al peu del panell, o amb DO_NOT_TRACK=1. Si sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
 ### Per què Windows o macOS m’avisen quan l’obro?
 
