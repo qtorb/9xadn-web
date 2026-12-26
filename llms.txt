@@ -38,15 +38,17 @@ Every page has a Markdown twin at the same URL plus `index.md`.
 - [Download 9xADN v0.04.0](https://9xadn.com/xen-node/index.md) (English, default): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/index.md) and [Catalan](https://9xadn.com/ca/xen-node/index.md)
 - [How 9xADN v0.04.0 works](https://9xadn.com/en/how-it-works/index.md): the lifecycle of a digital organism (create, switch, read-only human rules, pause or hibernate, export or import), then a real example with Claude Desktop and Grok Build, shown with starter Template #1 (Multi-LLM Context), three steps (connect, share, decide), the panel with approval and pause, the limits, and the technical details at the end
 - [What is real today](https://9xadn.com/en/status/index.md): shipped today, next and deliberately paused, dated
-- [Signals](https://9xadn.com/en/signals/index.md): the 9xADN brand and architecture journal, index of three notes, each with its own page:
+- [Signals](https://9xadn.com/en/signals/index.md): the 9xADN brand and architecture journal, index of five notes, each with its own page:
   - [Note 1 · Why digital organisms, not static orchestrators](https://9xadn.com/en/signals/digital-organisms-not-orchestrators/index.md)
   - [Note 2 · Lessons from ARTEX and Letta AI](https://9xadn.com/en/signals/lessons-from-artex-and-letta/index.md)
   - [Note 3 · Free exportable .9x templates and honest boundaries](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/index.md)
+  - [Note 4 · Read-only human rules for AI assistants](https://9xadn.com/en/signals/read-only-human-rules-for-ai/index.md)
+  - [Note 5 · 9xADN vs. Letta AI: what they share and where they differ](https://9xadn.com/en/signals/9xadn-vs-letta-ai/index.md)
 
 ## Other languages
 
-- [Català](https://9xadn.com/ca/index.md) · [Com funciona](https://9xadn.com/ca/com-funciona/index.md) · [Estat](https://9xadn.com/ca/estat/index.md) · [Signals](https://9xadn.com/ca/signals/index.md) · [Nota 1](https://9xadn.com/ca/signals/organismes-digitals-no-orquestradors/index.md) · [Nota 2](https://9xadn.com/ca/signals/llicons-artex-i-letta/index.md) · [Nota 3](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/index.md)
-- [Español](https://9xadn.com/es/index.md) · [Cómo funciona](https://9xadn.com/es/como-funciona/index.md) · [Estado](https://9xadn.com/es/estado/index.md) · [Signals](https://9xadn.com/es/signals/index.md) · [Nota 1](https://9xadn.com/es/signals/organismos-digitales-no-orquestadores/index.md) · [Nota 2](https://9xadn.com/es/signals/lecciones-artex-y-letta/index.md) · [Nota 3](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/index.md)
+- [Català](https://9xadn.com/ca/index.md) · [Com funciona](https://9xadn.com/ca/com-funciona/index.md) · [Estat](https://9xadn.com/ca/estat/index.md) · [Signals](https://9xadn.com/ca/signals/index.md) · [Nota 1](https://9xadn.com/ca/signals/organismes-digitals-no-orquestradors/index.md) · [Nota 2](https://9xadn.com/ca/signals/llicons-artex-i-letta/index.md) · [Nota 3](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/index.md) · [Nota 4](https://9xadn.com/ca/signals/regles-humanes-nomes-lectura-ia/index.md) · [Nota 5](https://9xadn.com/ca/signals/9xadn-vs-letta-ai/index.md)
+- [Español](https://9xadn.com/es/index.md) · [Cómo funciona](https://9xadn.com/es/como-funciona/index.md) · [Estado](https://9xadn.com/es/estado/index.md) · [Signals](https://9xadn.com/es/signals/index.md) · [Nota 1](https://9xadn.com/es/signals/organismos-digitales-no-orquestadores/index.md) · [Nota 2](https://9xadn.com/es/signals/lecciones-artex-y-letta/index.md) · [Nota 3](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/index.md) · [Nota 4](https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/index.md) · [Nota 5](https://9xadn.com/es/signals/9xadn-vs-letta-ai/index.md)
 
 ## Optional
 

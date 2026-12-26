@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Reglas humanas de solo lectura para asistentes de IA · 9xADN</title>
+<meta name="description" content="Por qué la memoria que los asistentes de IA pueden editar deriva con el tiempo, y cómo 9xADN v0.04.0 mantiene tus reglas humanas de solo lectura.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/">
+<link rel="alternate" hreflang="ca" href="https://9xadn.com/ca/signals/regles-humanes-nomes-lectura-ia/"><link rel="alternate" hreflang="es" href="https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/"><link rel="alternate" hreflang="en" href="https://9xadn.com/en/signals/read-only-human-rules-for-ai/"><link rel="alternate" hreflang="x-default" href="https://9xadn.com/en/signals/read-only-human-rules-for-ai/">
+<link rel="alternate" type="text/markdown" href="https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/index.md">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#00a39a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#073a36" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="9xADN">
+<meta property="og:title" content="Reglas humanas de solo lectura para asistentes de IA · 9xADN"><meta property="og:description" content="Por qué la memoria que los asistentes de IA pueden editar deriva con el tiempo, y cómo 9xADN v0.04.0 mantiene tus reglas humanas de solo lectura.">
+<meta property="og:url" content="https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/"><meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://9xadn.com/og/es-v3.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="9xADN: Crea, replica y gobierna tus organismos digitales. Organismos .9x locales y plantillas gratuitas exportables para Windows, macOS y Linux.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Reglas humanas de solo lectura para asistentes de IA · 9xADN"><meta name="twitter:description" content="Por qué la memoria que los asistentes de IA pueden editar deriva con el tiempo, y cómo 9xADN v0.04.0 mantiene tus reglas humanas de solo lectura."><meta name="twitter:image" content="https://9xadn.com/og/es-v3.png">
+<link rel="stylesheet" href="/estil.css?v=do3">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://9xadn.com/#albert","name":"Albert Garcia Pujadas","url":"https://www.qtorb.com/","sameAs":["https://www.qtorb.com/","https://x.com/qtorb","https://www.linkedin.com/in/albertgpujadas/"]},{"@type":"Organization","@id":"https://9xadn.com/#org","sameAs":["https://github.com/qtorb/9xadn"],"name":"9xADN","url":"https://9xadn.com/","logo":"https://9xadn.com/icon-512.png","email":"hola@9xadn.com","founder":{"@id":"https://9xadn.com/#albert"}},{"@type":"WebSite","@id":"https://9xadn.com/#site","url":"https://9xadn.com/","name":"9xADN","publisher":{"@id":"https://9xadn.com/#org"},"inLanguage":["ca","es","en"]},{"@type":"Article","@id":"https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/#article","url":"https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/","headline":"Reglas humanas de solo lectura para asistentes de IA","description":"Por qué la memoria que los asistentes de IA pueden editar deriva con el tiempo, y cómo 9xADN v0.04.0 mantiene tus reglas humanas de solo lectura.","inLanguage":"es","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@id":"https://9xadn.com/#albert"},"publisher":{"@id":"https://9xadn.com/#org"},"image":"https://9xadn.com/og/es-v3.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/"},"isPartOf":{"@type":"CollectionPage","@id":"https://9xadn.com/es/signals/","url":"https://9xadn.com/es/signals/","name":"Signals"},"about":{"@id":"https://9xadn.com/#xen-node"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Signals","item":"https://9xadn.com/es/signals/"},{"@type":"ListItem","position":2,"name":"Reglas humanas de solo lectura para asistentes de IA","item":"https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/"}]}]}</script>
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+</head>
+<body>
+<a class="skip" href="#c">Ir al contenido</a>
+<header class="hero band">
+<div class="wrap">
+<div class="top">
+<a class="brand" href="/es/" aria-label="9xADN"><span class="m" aria-hidden="true">9<i>x</i></span><span>9xADN</span></a>
+<span class="badge">Signals · Nota 4</span>
+<nav class="menu" aria-label="9xADN"><a href="/es/como-funciona/">Cómo funciona</a><a href="/es/estado/">Qué es real</a><a href="/es/signals/" aria-current="page">Signals</a><span class="sp"></span><a class="lg" href="/ca/signals/regles-humanes-nomes-lectura-ia/" hreflang="ca" lang="ca" title="Català"><span class="vh">Català</span><span aria-hidden="true">CA</span></a><a class="lg" href="/en/signals/read-only-human-rules-for-ai/" hreflang="en" lang="en" title="English"><span class="vh">English</span><span aria-hidden="true">EN</span></a><a class="pill" href="/es/xen-node/">Descarga</a></nav>
+</div>
+<div id="c">
+<p class="tpl-n"><a href="/es/signals/">← Todas las notas de Signals</a> · Nota 4 · <time datetime="2026-12-26">26/12/2026</time></p>
+<h1>Reglas humanas de solo lectura para asistentes de IA</h1>
+<p class="tagline">Crea, replica y gobierna tus organismos digitales.</p>
+</div>
+</div>
+</header>
+<main>
+<section class="band">
+<div class="wrap">
+<article class="prose note-article">
+<p>Si trabajas con más de un asistente de IA, por ejemplo Claude Desktop y Grok Build, a menudo acaban compartiendo las mismas notas y reglas. El problema empieza cuando cada asistente también puede editar esas reglas. Un asistente reformula una regla para que encaje con la tarea que tiene delante, otro la «mejora» más tarde y un tercero lee el resultado como si lo hubieras escrito tú. Nada se rompe de forma visible. Las reglas simplemente derivan, sesión tras sesión, lejos de lo que decidiste.</p>
+<p>La solución es separar lo que los asistentes pueden cambiar de lo que solo puedes cambiar tú. Los <a href="https://docs.letta.com/guides/agents/memory-blocks">bloques de memoria de Letta AI</a> lo hacen con una marca <code>read_only</code>: los bloques se pueden leer y escribir por defecto, pero cuando un bloque es de solo lectura, el agente no puede actualizarlo. Letta lo propone para políticas compartidas que todos los agentes deben leer pero ninguno debe reescribir. Esa idea inspiró las reglas humanas de solo lectura de 9xADN.</p>
+<h2>Cómo funcionan las reglas humanas de solo lectura en 9xADN v0.04.0</h2>
+<ul><li><b>Guardadas con el organismo.</b> Cada organismo digital guarda sus reglas humanas en <code>organismes.json</code>, un archivo local en tu ordenador.</li><li><b>Visibles para los asistentes, marcadas como solo lectura.</b> Cuando un asistente llama a <code>9x_memoria_llegeix</code>, recibe las reglas humanas del organismo activo (o del organismo que pide), cada una marcada <code>read_only: true</code>.</li><li><b>Ninguna herramienta MCP puede escribirlas.</b> Ninguna herramienta del Model Context Protocol puede crear, cambiar ni borrar una regla humana. Los asistentes pueden leer las reglas y se les pide que las respeten, pero no pueden editarlas.</li><li><b>Solo las editas tú.</b> Solo tú puedes crear, editar o borrar reglas humanas, en el panel local.</li><li><b>Historial de versiones.</b> Cada edición o borrado que haces queda guardado en <code>regles-historial.json</code>, con el texto de antes y de después, para que puedas revisar cómo ha cambiado una regla.</li></ul>
+<h2>De rechazos repetidos a una regla, con tu aprobación</h2>
+<p>Las reglas a menudo empiezan como correcciones. Si rechazas dos veces el mismo tipo de propuesta, probablemente ese rechazo es una regla que todavía no has escrito. La v0.04.0 añade una consolidación local determinista, sin ningún modelo: 9xADN revisa la memoria y los descartes de un organismo y propone cambios. Detecta entradas caducadas, duplicadas o sustituidas, y rechazos repetidos (dos o más descartes con el mismo resumen o la misma condición «reconsidera si»), que propone promover a regla humana <code>read_only</code>.</p>
+<p>La propuesta aparece en el panel, y nada cambia hasta que pulsas Aplica o Descarta. Ningún modelo de lenguaje en segundo plano reescribe tu memoria ni tus reglas sin preguntarte. La regla solo queda fijada cuando tú decides que debe estarlo.</p>
+<h2>Fuentes</h2>
+<ul><li><a href="https://docs.letta.com/guides/agents/memory-blocks">Documentación de Letta AI: bloques de memoria y bloques de solo lectura</a></li></ul>
+<p class="note-back"><a href="/es/signals/">← Todas las notas de Signals</a> · <a href="/es/xen-node/">Descarga 9xADN v0.04.0</a></p>
+</article>
+</div>
+</section>
+<section class="band" id="prova">
+<div class="wrap">
+<h2>Pruébalo con el organismo inicial</h2>
+<p class="lead sub">Descarga 9xADN v0.04.0 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.</p>
+<div class="acts"><a class="go" href="/es/xen-node/">Descarga 9xADN v0.04.0 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="stl" href="/es/como-funciona/">Cómo funciona</a></div>
+</div>
+</section>
+</main>
+<footer class="foot band"><div class="wrap">
+<div><span class="m" aria-hidden="true">9<i>x</i></span><p class="tagline-f">Crea, replica y gobierna tus organismos digitales.</p><p class="descr-f">Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.</p><p>9xADN es un proyecto en fase de pruebas. La imagen y las funciones pueden cambiar.</p><p>Un proyecto de <a href="https://www.qtorb.com/" rel="author">Albert Garcia Pujadas</a>.</p></div>
+<ul><li><a href="/es/como-funciona/">Cómo funciona</a></li><li><a href="/es/signals/">Signals</a></li><li><a href="/es/estado/">Qué es real</a></li><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="https://github.com/qtorb/9xadn">Código fuente en GitHub</a></li><li><a href="mailto:hola@9xadn.com">hola@9xadn.com</a></li><li><a href="/es/signals/reglas-humanas-solo-lectura-ia/index.md" type="text/markdown">Markdown (.md)</a></li></ul>
+<ul><li><a href="/ca/" hreflang="ca" lang="ca">Català</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li></ul>
+</div></footer>
+</body>
+</html>

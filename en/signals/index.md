@@ -25,6 +25,18 @@ Note 3 · 26 Dec 2026
 
 Three starter templates, free .9x template export and import, and the honest limits of replication, approvals and sync in v0.04.0.
 
+Note 4 · 26 Dec 2026
+
+## [Read-only human rules for AI assistants](https://9xadn.com/en/signals/read-only-human-rules-for-ai/)
+
+Why rules drift when several AI assistants can edit shared memory, and how read-only human rules, a versioned history and suggested consolidation keep them yours.
+
+Note 5 · 26 Dec 2026
+
+## [9xADN vs. Letta AI: what they share and where they differ](https://9xadn.com/en/signals/9xadn-vs-letta-ai/)
+
+The memory ideas 9xADN and Letta AI share, where a developer platform and a local desktop app differ, and when to choose each.
+
 ## Try it with the starter organism
 
 Download 9xADN v0.04.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
