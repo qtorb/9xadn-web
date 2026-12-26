@@ -3,7 +3,7 @@ Updated: 2026-12-26
 
 # Crea, replica y gobierna tus organismos digitales.
 
-Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
+El lugar local donde crear, replicar y gestionar tus organismos digitales.
 
 9xADN v0.03.0 es una app local para Windows, macOS y Linux para crear, cambiar, pausar, hibernar, exportar y gobernar tus organismos digitales `.9x`, con reglas humanas de solo lectura y aprobaciones MCP.
 
@@ -21,13 +21,30 @@ Descargas directas · 9xADN v0.03.0 · versión de pruebas
 
 Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/es/xen-node/) y comprobar la suma SHA-256.
 
-Plantillas .9x iniciales gratuitas y exportables
+La plataforma
 
-## Tres plantillas iniciales para crear tus primeros organismos digitales
+## Crear, replicar y gobernar: los tres pilares de 9xADN
+
+### Crear
+
+Crea organismos digitales personales (`.9x`) desde cero o desde una plantilla inicial gratuita. Cada organismo tiene su nombre, su misión, su memoria y sus reglas humanas, y desde el panel puedes cambiar de organismo, pausarlo, hibernarlo, exportarlo o eliminarlo.
+
+### Replicar
+
+Tus organismos son portables: se replican como datos `.9x` cifrados entre tus propios dispositivos autorizados, nunca como ejecutables. En la v0.03.0, la sincronización entre tus dispositivos cubre el organismo inicial, Multi-LLM Context.
+
+### Gobernar
+
+Tú sigues al mando. Las reglas humanas de solo lectura, inspiradas en Letta AI, solo las puedes editar tú en el panel, y cada acción que los asistentes proponen a través de 9xADN espera tu aprobación en el panel, con el espíritu de ARTEX: «el modelo propone, el arnés hace cumplir».
+
+
+Ejemplos · plantillas .9x iniciales gratuitas y exportables
+
+## Tres plantillas iniciales: ejemplos de lo que puedes construir dentro de 9xADN
 
 Cada plantilla es un genoma de partida: un nombre, una misión y reglas humanas de solo lectura. Crea un organismo a partir de una con un clic, adáptalo y expórtalo como archivo `.9x-template.json` para compartirlo.
 
-### Plantilla #1 · Multi-LLM Context
+### Ejemplo · Plantilla inicial #1 · Multi-LLM Context
 
 Disponible hoy en la v0.03.0 · “Cambia de IA, no de criterio.”
 
@@ -65,11 +82,11 @@ ARTEX separa lo que un modelo sabe de lo que pretende, y deja que el arnés haga
 
 [Lee Signals: el cuaderno de marca y arquitectura de 9xADN](https://9xadn.com/es/signals/)
 
-Demo interactiva
+Demo interactiva · Ejemplo: Plantilla inicial #1 · Multi-LLM Context
 
-## Pruébalo aquí: una memoria, dos asistentes
+## Mira la Plantilla #1 en acción: una memoria, dos asistentes
 
-Simulación interactiva con datos de ejemplo (proyecto Tramuntana). No se conecta a ningún asistente ni guarda nada: reproduce, paso a paso, lo que hace 9xADN en tu ordenador.
+Esta demo muestra solo un ejemplo de lo que puedes construir dentro de 9xADN: la Plantilla inicial #1, el organismo Multi-LLM Context («Cambia de IA, no de criterio.»), con datos de ejemplo (proyecto Tramuntana). No se conecta a ningún asistente ni guarda nada: reproduce, paso a paso, lo que hace este organismo en tu ordenador.
 
 Simulación con datos de ejemplo del proyecto Tramuntana. Escena 1: Claude Desktop guarda un criterio en la memoria compartida .9x. Escena 2: Grok Build lee esa nota sin copiar y pegar. Escena 3: Grok Build propone sustituir «formación en IA» por «programa de adopción de la IA» y tú eliges Aprueba, Rechaza o Pausa.
 
@@ -136,22 +153,6 @@ En pocas palabras
 Los asistentes se conectan al organismo activo a través de MCP, el protocolo abierto que permite que aplicaciones de IA de escritorio como Claude Desktop y Grok Build se conecten a herramientas locales. En el panel apruebas o rechazas lo que te proponen a través de 9xADN.
 
 9xADN no tiene ninguna nube obligatoria ni telemetría. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
-
-Tres pilares
-
-## Una memoria compartida, tu aprobación, en tu ordenador
-
-### Lo que guardas con una IA, otra lo puede leer
-
-Guarda una nota o un criterio con Claude Desktop, y Grok Build puede leer el mismo contexto sin copiar y pegar. Cada entrada de la memoria registra qué asistente la ha escrito, desde qué dispositivo y cuándo.
-
-### Lo que te proponen a través de 9xADN espera tu aprobación
-
-Cuando un asistente propone una acción a través de 9xADN, espera en el panel hasta que la apruebas o la rechazas. El asistente nunca la aprueba. Con «Pausar la coordinación» suspendes las escrituras, las reservas y las propuestas que pasan por 9xADN.
-
-### En tu ordenador, sin cuenta obligatoria ni telemetría
-
-Tus notas viven en archivos `.9x` en tu ordenador, no encerradas dentro de un solo proveedor de IA. Lo que envías a un asistente remoto sigue llegando a ese proveedor como siempre.
 
 Paso a paso
 
