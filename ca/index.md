@@ -3,23 +3,16 @@ Updated: 2026-12-26
 
 # Crea, replica i governa els teus organismes digitals.
 
-El lloc local on crear, replicar i gestionar els teus organismes digitals.
+Una memòria local i unes regles humanes per als assistents d’IA del teu ordinador.
 
-9xADN v0.04.0 és una app local per a Windows, macOS i Linux per crear, canviar, pausar, hibernar, exportar i governar els teus organismes digitals `.9x`, amb regles humanes de només lectura i aprovacions MCP.
+Un organisme digital (`.9x`) és un conjunt local de fitxers amb un nom, una missió, una memòria i regles de només lectura que només tu pots editar. Claude Desktop, Grok Build i altres assistents MCP locals treballen sobre el mateix organisme, i res del que proposen a través de 9xADN no s’aplica fins que tu ho aproves.
 
-Només als teus dispositius autoritzats: replica dades `.9x` xifrades, mai executables. Sense compte obligatori ni telemetria.
+Només dades, als teus propis dispositius. La sincronització opcional entre ordinadors que aparelles tu mateix va xifrada d’extrem a extrem: mai executables.
 
-[Descarrega 9xADN](https://9xadn.com/ca/xen-node/) [Prova la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN](https://9xadn.com/ca/xen-node/#descarrega) [Prova la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
-v0.04.0 versió de proves · sense signatura · Windows, macOS, Linux
+Versió de proves gratuïta v0.04.0, sense signatura · Windows, macOS, Linux · necessita Claude Desktop, Grok Build o un altre assistent MCP local.
 
-Funciona amb Claude Desktop, Grok Build i altres assistents d’escriptori compatibles amb MCP · Sense compte obligatori · Sense telemetria
-
-Descàrregues directes · 9xADN v0.04.0 · versió de proves
-
-[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
-
-Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/ca/xen-node/) i comprovar la suma SHA-256.
 
 La plataforma
 
@@ -44,11 +37,13 @@ Exemples · plantilles .9x inicials gratuïtes i exportables
 
 Cada plantilla és un genoma de partida: un nom, una missió i regles humanes de només lectura. Crea’n un organisme amb un clic, adapta’l i exporta’l com a fitxer `.9x-template.json` per compartir-lo.
 
-### Exemple · Plantilla inicial #1 · Multi-LLM Context
+### Comença aquí · Plantilla inicial #1 · Multi-LLM Context
 
 Disponible avui a la v0.04.0 · “Canvia d’IA, no de criteri.”
 
 Criteris compartits, regles humanes de només lectura i aprovacions MCP entre Claude Desktop, Grok Build i altres assistents MCP locals. És l’organisme inicial que conserva la teva memòria compartida existent, i la plantilla `.9x` gratuïta hi és inclosa i es pot exportar.
+
+**Exemple:** desa una nota del projecte amb Claude Desktop i després demana a Grok Build que la llegeixi, sense enganxar-la en un xat nou.
 
 ### Plantilla #2 · Project / Client Guardian
 
@@ -56,13 +51,17 @@ Plantilla inicial inclosa a la v0.04.0
 
 Un organisme dedicat a un sol projecte o client, amb regles humanes per revisar preus, abast i decisions abans de lliurar res. Des de la v0.04.0, impedeix que un assistent sobreescrigui amb un valor diferent un preu, cost, abast, termini o decisió registrats, i li demana que proposi el canvi amb evidències perquè l’aprovis.
 
+**Exemple:** el preu acordat és de 1.200 €. Si un assistent intenta sobreescriure’l amb 900 € a través de 9xADN, Guardian bloqueja la sobreescriptura i manté els 1.200 € registrats.
+
 ### Plantilla #3 · Personal Sentinel
 
 Plantilla inicial inclosa a la v0.04.0
 
 Un organisme d’higiene local amb regles humanes per vigilar carpetes clau, mantenir els secrets fora de notes i fitxers compartits i demanar-te aprovació abans de canviar fitxers. Des de la v0.04.0, bloqueja les propostes i les còpies de carpetes de fitxers de text que contenen un secret real, i no es proposa ni s’executa cap còpia de carpetes mentre tots els organismes Sentinel estan pausats o hibernats.
 
-Les plantilles #2 i #3 hi són incloses com a plantilles inicials: creen un organisme amb la seva missió i les seves regles humanes. Des de la v0.04.0 tenen comprovacions reals: Project / Client Guardian bloqueja les contradiccions amb preus, costos, abast, terminis o decisions registrats, i Personal Sentinel bloqueja els fitxers de text que contenen un secret real. Només actuen sobre el que arriba a 9xADN, i 9xADN no és un antivirus.
+**Exemple:** quan 9xADN detecta un secret en un fitxer de text dins d’una carpeta vigilada, Sentinel impedeix copiar-lo a través de 9xADN.
+
+Les tres plantilles venen incloses a la v0.04.0. Les comprovacions només s’apliquen a l’activitat que passa per 9xADN.
 
 Per què organismes digitals
 
@@ -128,19 +127,19 @@ GB**Grok Build** · proposa una acció
 
 En aquesta simulació no s’aplica cap canvi. A l’app real, 9xADN registra el teu sí per a aquesta proposta concreta; no dona permís per a res més.
 
-Torna a començar[Descarrega 9xADN](https://9xadn.com/ca/xen-node/)
+Torna a començar[Descarrega 9xADN](https://9xadn.com/ca/xen-node/#descarrega)
 
 ✕ Has rebutjat aquesta proposta
 
 El canvi no s’aplica a través de 9xADN. La nota de Tramuntana continua a la memòria compartida.
 
-Torna a començar[Descarrega 9xADN](https://9xadn.com/ca/xen-node/)
+Torna a començar[Descarrega 9xADN](https://9xadn.com/ca/xen-node/#descarrega)
 
 ❚❚ Coordinació pausada
 
 Mentre la coordinació està pausada, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben a través de 9xADN, i aquesta proposta continua pendent. La pausa no tanca Grok Build.
 
-Torna a començar[Descarrega 9xADN](https://9xadn.com/ca/xen-node/)
+Torna a començar[Descarrega 9xADN](https://9xadn.com/ca/xen-node/#descarrega)
 
 Simulació amb dades d’exemple del projecte Tramuntana. Escena 1: Claude Desktop desa un criteri a la memòria compartida .9x. Escena 2: Grok Build llegeix aquesta nota sense copiar i enganxar. Escena 3: Grok Build proposa substituir «formació en IA» per «programa d’adopció de la IA» i tu tries Aprova, Rebutja o Pausa.
 
@@ -186,9 +185,9 @@ Nou · versió de proves
 
 El programa local de 9xADN per a Windows, macOS i Linux. Versió de proves, sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada.
 
-[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Descarrega per a Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-apple-silicon.zip)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
+[Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Tria la descàrrega per al teu Mac](https://9xadn.com/ca/xen-node/#descarrega)[Descarrega per a Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 
-Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/ca/xen-node/) i comprovar la suma SHA-256.
+Mac amb processador Intel: [versió Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Altres Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [Com instal·lar-lo pas a pas](https://9xadn.com/ca/xen-node/#descarrega) i comprovar la suma SHA-256.
 
 Preguntes freqüents
 

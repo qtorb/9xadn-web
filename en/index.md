@@ -3,23 +3,16 @@ Updated: 2026-12-26
 
 # Create, replicate, and govern your own digital organisms.
 
-Your local place to create, replicate, and govern digital organisms.
+One local memory and one set of human rules for the AI assistants on your computer.
 
-9xADN v0.04.0 is a local app for Windows, macOS and Linux to create, switch, pause, hibernate, export and govern your `.9x` digital organisms, with read-only human rules and MCP approvals.
+A digital organism (`.9x`) is a local set of files with a name, a mission, a memory, and read-only rules that only you can edit. Claude Desktop, Grok Build, and other local MCP assistants work against the same organism, and nothing they propose through 9xADN applies until you approve it.
 
-Only on your own authorized devices: it replicates encrypted `.9x` data, never executables. No account required, no telemetry.
+Data only, on your own devices. Optional sync between computers you pair yourself is end-to-end encrypted — never executables.
 
-[Download 9xADN](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+[Download 9xADN](https://9xadn.com/xen-node/#descarrega) [See the interactive demo](https://9xadn.com/en/#demo-hub)
 
-v0.04.0 test release · unsigned · Windows, macOS, Linux
+Free unsigned test release v0.04.0 · Windows, macOS, Linux · needs Claude Desktop, Grok Build, or another local MCP assistant.
 
-Works with Claude Desktop, Grok Build and other desktop assistants that support local MCP · No account required · No telemetry
-
-Direct downloads · 9xADN v0.04.0 · test release
-
-[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
-
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
 The platform
 
@@ -44,11 +37,13 @@ Examples · free exportable .9x starter templates
 
 Each template is a starting genome: a name, a mission and read-only human rules. Create an organism from one in one click, adapt it, and export it as a `.9x-template.json` file to share.
 
-### Example · Starter Template #1 · Multi-LLM Context
+### Start here · Starter Template #1 · Multi-LLM Context
 
 Ready today in v0.04.0 · “Change your AI, not your mind.”
 
 Shared criteria, read-only human rules and MCP approvals across Claude Desktop, Grok Build and other local MCP assistants. This is the starter organism that holds your existing shared memory, and the free `.9x` template is included and exportable.
+
+**Example:** save a project note with Claude Desktop, then ask Grok Build to read it without pasting it into a new chat.
 
 ### Template #2 · Project / Client Guardian
 
@@ -56,13 +51,17 @@ Starter template included in v0.04.0
 
 A dedicated organism for one project or client, with human rules to check pricing, scope and decisions before anything ships. Since v0.04.0, it blocks an assistant from overwriting a recorded price, cost, scope, deadline or decision with a different value, and asks it to propose the change with evidence for your approval.
 
+**Example:** the agreed price is €1,200. If an assistant tries to overwrite it with €900 through 9xADN, Guardian blocks the overwrite and keeps €1,200 on record.
+
 ### Template #3 · Personal Sentinel
 
 Starter template included in v0.04.0
 
 A local hygiene organism with human rules to guard key folders, keep secrets out of notes and shared files, and ask for your approval before file changes. Since v0.04.0, it blocks folder-copy proposals and copies of text files that contain a real secret, and no folder copy is proposed or run while every Sentinel organism is paused or hibernated.
 
-Templates #2 and #3 are included as starter templates: they create an organism with its mission and human rules. Since v0.04.0 they have real checks: Project / Client Guardian blocks contradictions with recorded prices, costs, scope, deadlines or decisions, and Personal Sentinel blocks text files that contain a real secret. They act only on what reaches 9xADN, and 9xADN is not an antivirus.
+**Example:** when 9xADN detects a secret in a text file inside a watched folder, Sentinel blocks copying it through 9xADN.
+
+All three templates ship in v0.04.0. Checks apply only to activity going through 9xADN.
 
 Why digital organisms
 
@@ -128,19 +127,19 @@ GB**Grok Build** · proposes an action
 
 In this simulation no change is applied. In the real app, 9xADN records your approval for this specific proposal; it doesn’t grant permission for anything else.
 
-Start again[Download 9xADN](https://9xadn.com/xen-node/)
+Start again[Download 9xADN](https://9xadn.com/xen-node/#descarrega)
 
 ✕ You rejected this proposal
 
 The change isn’t applied through 9xADN. The Tramuntana note stays in the shared memory.
 
-Start again[Download 9xADN](https://9xadn.com/xen-node/)
+Start again[Download 9xADN](https://9xadn.com/xen-node/#descarrega)
 
 ❚❚ Coordination paused
 
 While coordination is paused, 9xADN rejects the writes, reservations and proposals that reach it from your assistants, and this proposal stays pending. Pausing doesn’t close Grok Build.
 
-Start again[Download 9xADN](https://9xadn.com/xen-node/)
+Start again[Download 9xADN](https://9xadn.com/xen-node/#descarrega)
 
 Simulation with example data from project Tramuntana. Scene 1: Claude Desktop saves a rule to the shared .9x memory. Scene 2: Grok Build reads that note without copy and paste. Scene 3: Grok Build proposes replacing “AI training” with “AI adoption programme”, and you choose Approve, Reject or Pause.
 
@@ -186,9 +185,9 @@ New · test version
 
 9xADN’s local program for Windows, macOS and Linux. Test version, not code-signed: Windows or macOS may show you a warning the first time.
 
-[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
+[Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Choose your Mac download](https://9xadn.com/xen-node/#descarrega)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 
-Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/#descarrega) and check the SHA-256 sum.
 
 FAQ
 

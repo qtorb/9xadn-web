@@ -9,7 +9,7 @@ Descarrega 9xADN v0.04.0 al teu ordinador. S’obre amb un doble clic i mostra e
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius. Només als teus dispositius autoritzats: replica dades .9x xifrades, mai executables. Sense compte obligatori ni telemetria.
 
-[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/#dl)
+[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/#descarrega)
 
 Descàrrega
 
@@ -20,6 +20,18 @@ Descàrrega
 - macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip)
 - Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 - Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz)
+
+Abans de descarregar
+
+Versió de proves v0.04.0, sense signatura: SmartScreen de Windows o Gatekeeper de macOS poden mostrar-te un avís, i la validació en Windows i macOS reals encara està en curs. Què veuràs i com obrir-lo →
+
+**Què passa després**
+
+1. El panell local s’obre al navegador, a `127.0.0.1`.
+2. Connecta Claude Desktop o Grok Build des del panell (primer desa una còpia de seguretat de la configuració de l’assistent).
+3. Reinicia l’assistent i comprova que pot llegir 1 nota d’exemple.
+
+Quan acabi la descàrrega, obre aquest fitxer (`xen-node-windows-amd64.exe`). 9xADN obrirà el panell local al navegador (`127.0.0.1`) — funciona al teu ordinador.
 
 ## Descarrega 9xADN
 
@@ -39,11 +51,6 @@ Fas servir Fedora, Arch, openSUSE o una altra distribució? [Descarrega 9xADN-li
 ### Altres sistemes
 Tens un Mac? Si és del 2020 o posterior, normalment és Apple Silicon. Si no ho saps, mira el menú de la poma → Quant a aquest Mac: si hi diu «Xip», és Apple Silicon; si hi diu «Processador», és Intel.
 
-Abans de descarregar
-
-Versió de proves v0.04.0, sense signatura (SmartScreen / Gatekeeper poden avisar-te la primera vegada que l’obris). La validació en ordinadors Windows i macOS reals encara està pendent. [Què veuràs i com obrir-lo →]
-
-Quan acabi la descàrrega, obre aquest fitxer (`xen-node-windows-amd64.exe`). 9xADN obrirà el panell local al navegador (`127.0.0.1`) — funciona al teu ordinador.
 
 - Organismes digitals amb memòria pròpia. El que deses amb una IA, una altra ho pot llegir, sense copiar i enganxar. Cada entrada registra quin assistent l’ha escrita.
 - Aproves el que et proposen a través de 9xADN. Les accions que Claude Desktop, Grok Build o altres assistents et proposen a través de 9xADN esperen la teva aprovació al panell. Els assistents s’hi connecten mitjançant MCP, el protocol obert que permet que les aplicacions d’IA d’escriptori es connectin a eines locals.
@@ -87,7 +94,7 @@ Permisos
 
 Què poden fer els assistents connectats a través de 9xADN, i què queda fora del seu control.
 
-No. 9xADN no és un antivirus ni bloqueja el sistema operatiu. L’aprovació és cooperativa: només cobreix les accions i les escriptures de fitxers que els assistents proposen a través de 9xADN, que esperen al panell fins que les aproves o les rebutges. Si un assistent escriu directament al disc, fora de 9xADN, 9xADN no l’atura.
+9xADN no és un antivirus ni bloqueja el sistema operatiu. L’aprovació és cooperativa: només cobreix les accions i les escriptures de fitxers que els assistents proposen a través de 9xADN, que esperen al panell fins que les aproves o les rebutges. Si un assistent escriu directament al disc, fora de 9xADN, 9xADN no l’atura.
 
  | Acció de l’assistent | Què passa
  | Consultar notes compartides | Els assistents connectats les poden consultar.

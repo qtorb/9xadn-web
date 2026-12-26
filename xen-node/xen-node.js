@@ -13,7 +13,7 @@
         "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.04.0 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
         "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.04.0 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
       },
-      detectat: "Detectat: el teu sistema", perA: "Descàrrega per a",
+      detectat: "Detectat: el teu sistema", detectatMac: "Detectat: macOS", quinMac: "Quin Mac tens?", perA: "Descàrrega per a",
       copia: "Copia", copiat: "Copiat",
       copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/ca/xen-node",
     },
@@ -25,7 +25,7 @@
         "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.04.0 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
         "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.04.0 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
       },
-      detectat: "Detectado: tu sistema", perA: "Descarga para",
+      detectat: "Detectado: tu sistema", detectatMac: "Detectado: macOS", quinMac: "¿Qué Mac tienes?", perA: "Descarga para",
       copia: "Copiar", copiat: "Copiado",
       copiaEnllac: "Copiar el enlace", enllacCopiat: "Enlace copiado", copiaMa: "Cópialo a mano: 9xadn.com/es/xen-node",
     },
@@ -37,7 +37,7 @@
         "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.04.0 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
         "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.04.0 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
       },
-      detectat: "Detected: your system", perA: "Download for",
+      detectat: "Detected: your system", detectatMac: "Detected: macOS", quinMac: "Which Mac do you have?", perA: "Download for",
       copia: "Copy", copiat: "Copied",
       copiaEnllac: "Copy the link", enllacCopiat: "Link copied", copiaMa: "Copy it manually: 9xadn.com/xen-node",
     },
@@ -47,9 +47,33 @@
   const OS = L.os;
   const ENLLAC = L.enllac;
 
+  const macTria = document.getElementById("mac-tria");
+  const fitxerLinia = document.querySelector("#dl .fitxer");
+
+  // macOS: el navegador no diu si el Mac és Apple Silicon o Intel.
+  // No triem Apple Silicon en silenci: mostrem les dues opcions al mateix nivell.
+  function mostraMac() {
+    for (const b of document.querySelectorAll(".x-tria")) b.setAttribute("aria-pressed", "false");
+    document.getElementById("dl-k").textContent = L.detectatMac;
+    document.getElementById("dl-nom").textContent = L.quinMac;
+    document.getElementById("dl-enllac").hidden = true;
+    if (fitxerLinia) fitxerLinia.hidden = true;
+    document.getElementById("linux-alt").hidden = true;
+    if (macTria) macTria.hidden = false;
+    for (const c of document.querySelectorAll(".x-avis-os")) {
+      c.classList.toggle("x-destacat", c.dataset.avis === "mac");
+    }
+    for (const p of document.querySelectorAll("[data-pas]")) {
+      p.hidden = p.dataset.pas !== "mac";
+    }
+  }
+
   function tria(os, detectat) {
     const o = OS[os];
     if (!o) return;
+    if (macTria) macTria.hidden = true;
+    document.getElementById("dl-enllac").hidden = false;
+    if (fitxerLinia) fitxerLinia.hidden = false;
     for (const b of document.querySelectorAll(".x-tria")) {
       b.setAttribute("aria-pressed", b.dataset.os === os ? "true" : "false");
     }
@@ -87,7 +111,7 @@
     const p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
     const s = (p + " " + ua).toLowerCase();
     if (/win/.test(s)) return "windows";
-    if (/mac/.test(s)) return "mac-arm";
+    if (/mac/.test(s)) return "mac";
     if (/linux|x11|cros/.test(s)) return "linux";
     return null;
   }
@@ -145,6 +169,10 @@
       principal.addEventListener("click", () => mostraSeguent(document.getElementById("dl-fitxer").textContent));
       const tar = document.getElementById("linux-tar");
       if (tar) tar.addEventListener("click", () => mostraSeguent("9xADN-linux-amd64.tar.gz"));
+      const macArm = document.getElementById("mac-arm");
+      if (macArm) macArm.addEventListener("click", () => mostraSeguent("9xADN-macos-apple-silicon.zip"));
+      const macIntel = document.getElementById("mac-intel");
+      if (macIntel) macIntel.addEventListener("click", () => mostraSeguent("9xADN-macos-intel.zip"));
     }
     document.getElementById("copia-enllac").addEventListener("click", (e) => copiaEnllac(e.currentTarget));
     document.getElementById("mostra-dl").addEventListener("click", () => {
@@ -155,6 +183,7 @@
     if (esMobil()) {
       document.getElementById("mobil").hidden = false;
       document.getElementById("dl").hidden = true;
+      if (macTria) macTria.hidden = true;
       tria("windows", false);
       document.getElementById("dl-k").textContent = L.perA;
       for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";
@@ -162,7 +191,8 @@
       return;
     }
     const d = detecta();
-    if (d) tria(d, true);
+    if (d === "mac") mostraMac();
+    else if (d) tria(d, true);
     else {
       tria("windows", false);
       for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";

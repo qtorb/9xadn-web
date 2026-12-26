@@ -9,7 +9,7 @@ Download 9xADN v0.04.0 for your computer. It opens with a double click and shows
 
 Creator and manager of your personal digital organisms (.9x), on your own devices. Only on your own authorized devices: it replicates encrypted .9x data, never executables. No account required, no telemetry.
 
-[Download 9xADN v0.04.0](https://9xadn.com/xen-node/#dl)
+[Download 9xADN v0.04.0](https://9xadn.com/xen-node/#descarrega)
 
 Download
 
@@ -20,6 +20,18 @@ Download
 - macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip)
 - Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 - Linux · other distributions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz)
+
+Before you download
+
+Unsigned test release v0.04.0: Windows SmartScreen or macOS Gatekeeper may show a warning, and real Windows/macOS validation is still in progress. What you’ll see and how to open it →
+
+**What happens next**
+
+1. The local panel opens in your browser at `127.0.0.1`.
+2. Connect Claude Desktop or Grok Build from the panel (it backs up the assistant’s configuration first).
+3. Restart the assistant and check that it can read 1 sample note.
+
+When the download finishes, open this file (`xen-node-windows-amd64.exe`). 9xADN will open the local panel in your browser (`127.0.0.1`) — it runs on your computer.
 
 ## Download 9xADN
 
@@ -39,11 +51,6 @@ Using Fedora, Arch, openSUSE or another distribution? [Download 9xADN-linux-amd6
 ### Other systems
 Have a Mac? If it’s from 2020 or later, it’s usually Apple Silicon. If you’re not sure, check the Apple menu → About This Mac: if it says “Chip”, it’s Apple Silicon; if it says “Processor”, it’s Intel.
 
-Before you download
-
-Test release v0.04.0, unsigned (SmartScreen / Gatekeeper may warn on first launch). Real-hardware validation on Windows and macOS is still pending. [What you’ll see and how to open it →]
-
-When the download finishes, open this file (`xen-node-windows-amd64.exe`). 9xADN will open the local panel in your browser (`127.0.0.1`) — it runs on your computer.
 
 - Digital organisms with their own memory. What you save with one AI, another can read, with no copy and paste. Each entry records which assistant wrote it.
 - You approve what they propose through 9xADN. Actions that Claude Desktop, Grok Build or other assistants propose to you through 9xADN wait for your approval in the panel. Assistants connect through MCP, the open protocol that lets desktop AI apps connect to local tools.
@@ -87,7 +94,7 @@ Permissions
 
 What connected assistants can do through 9xADN, and what stays outside its control.
 
-No. 9xADN is not an antivirus and does not block your operating system. Approval is cooperative: it covers only the actions and file writes that assistants propose through 9xADN, which wait in the panel until you approve or reject them. If an assistant writes to disk directly, outside 9xADN, 9xADN does not stop it.
+9xADN is not an antivirus and does not block your operating system. Approval is cooperative: it covers only the actions and file writes that assistants propose through 9xADN, which wait in the panel until you approve or reject them. If an assistant writes to disk directly, outside 9xADN, 9xADN does not stop it.
 
  | Assistant action | What happens
  | Read shared notes | Connected assistants can consult them.
