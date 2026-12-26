@@ -9,13 +9,13 @@ Crea, replica i governa els teus organismes digitals.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-[Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 El cicle de vida d’un organisme digital
 
 ## El cicle de vida d’un organisme digital de 9xADN
 
-9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.03.0, cada organisme segueix el mateix cicle de vida:
+9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.04.0, cada organisme segueix el mateix cicle de vida:
 
 1. **Crear**
 
@@ -31,7 +31,7 @@ El cicle de vida d’un organisme digital
    Pausa o hiberna un organisme. Mentre l’organisme actiu està pausat o hibernat, 9xADN rebutja les escriptures a la memòria, les reserves i les propostes d’acció que li arriben a través d’MCP.
 5. **Exportar i importar**
 
-   Exporta qualsevol organisme com a fitxer `.9x-template.json` només amb el nom, la missió i les regles humanes, mai notes privades ni secrets, i importa una plantilla `.9x` amb un clic.
+   Exporta qualsevol organisme com a plantilla `.9x-template.json` neta, només amb el nom, la missió i les regles humanes, mai notes privades ni secrets, o com a paquet `.9x` complet (`<slug>.9x.json`) amb la seva identitat, els trets, les regles humanes, la memòria i l’estat del cicle de vida, i importa una plantilla o un paquet amb un clic.
 
 Els assistents es connecten a l’organisme actiu, i tu governes des del panell el que proposen a través de 9xADN. L’exemple de sota mostra com la Plantilla inicial #1, l’organisme Multi-LLM Context, connecta Claude Desktop i Grok Build.
 
@@ -142,7 +142,7 @@ Transparència
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
 - **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-- **No està signat.** La v0.03.0 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No està signat.** La v0.04.0 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 L’arquitectura
 

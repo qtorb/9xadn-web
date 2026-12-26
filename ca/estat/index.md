@@ -5,17 +5,17 @@ Updated: 2026-12-26
 
 Crea, replica i governa els teus organismes digitals.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.03.0** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.04.0** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
-[Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 26/12/2026
 
 ## Publicat avui
 
-26
+29
 
-- **9xADN v0.03.0 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
+- **9xADN v0.04.0 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 - **v0.2.4 · Panell visual**El panell mostra els assistents connectats al voltant de 9xADN al teu ordinador; quan hi ha una acció pendent, la targeta de decisió surt per sobre del diagrama dels teus assistents.
 - **v0.2.0 · 7 eines MCP**Estat, memòria compartida (llegir i desar), reserves (reclamar i alliberar) i accions (proposar i consultar-ne l’estat).
 - **v0.2.0 · Memòria compartida .9x**El que desa un assistent, un altre ho pot llegir. Cada entrada registra quin assistent l’ha escrita.
@@ -40,13 +40,16 @@ Actualitzat el 26/12/2026
 - **v0.02.10 · Instruccions de consulta MCP automàtiques**Quan un assistent es connecta, el servidor MCP envia el camp estàndard «instructions» perquè llegeixi els criteris i les excepcions desats abans de treballar en un projecte. També ofereix el prompt «consulta_criteris», i el panell té el botó «Copia instrucció per a l’assistent» per als assistents que no llegeixen les instruccions sols.
 - **v0.02.11 · Retocs d’UX i accessibilitat**El panell està traduït del tot en anglès, català i castellà, el focus de teclat es veu a Aprova i Rebutja, Rebutja funciona amb un sol clic (la condició opcional «Reconsidera si…» queda a «Rebutja amb condició…»), les etiquetes dels criteris compleixen el contrast WCAG AA i els controls fan com a mínim 44 px. La capçalera de Memòria manté «+ Nou criteri» i «Copia resum en Markdown», amb la resta d’accions en un menú «⋯», i «Ús local» i «Descartes i reconsideració» passen a Activitat.
 - **v0.03.0 · Creador i gestor d’organismes digitals**Des del panell pots crear, canviar, pausar, reprendre, hibernar i esborrar organismes digitals personals (.9x). Hi ha tres plantilles de partida: Multi-LLM Context, Project / Client Guardian i Personal Sentinel. Pots exportar un organisme com a plantilla .9x gratuïta (només nom, missió i regles humanes) i importar una plantilla amb un clic. Les regles humanes només es poden editar al panell; els assistents les reben per MCP com a només lectura. Si l’organisme actiu està pausat o hibernat, l’MCP rebutja les escriptures de memòria, les reserves i les propostes d’acció. La memòria compartida existent es manté a Multi-LLM Context. La sincronització entre els teus dispositius encara només cobreix aquest organisme inicial.
+- **v0.03.1 · Correccions dels organismes**Les regles humanes arriben intactes als assistents per MCP, encara que esmentin paraules com «password» o «token». L’organisme inicial Multi-LLM Context arrenca amb les seves dues regles de sèrie, esborrar-lo també n’elimina la memòria tal com diu el diàleg, les respostes MCP mostren l’organisme actiu i el seu estat, el panell refresca els organismes, i un organisme pausat bloqueja l’alliberament d’intents i la sincronització.
+- **v0.03.2 · Encaminament per organisme, memòria bi-temporal, paquets .9x i sincronització**Totes les eines MCP accepten un paràmetre d’organisme, i les reserves i els descartes es desen per organisme. Els assistents reben per MCP la teva condició «Reconsidera si…». Pots editar el nom, la missió i els trets opcionals d’un organisme. La memòria és bi-temporal (valid_from, valid_until, superseded_by, as_of). Un organisme es pot exportar i importar com a paquet .9x complet, a més de les plantilles gratuïtes netes, i la sincronització xifrada d’extrem a extrem entre els teus dispositius cobreix tots els organismes, incloent-hi les marques de només lectura, el projecte, les regles humanes, els camps temporals i els esborrats.
+- **v0.04.0 · Memòria core i archive, consolidació, Coverage Ledger i plantilles vives**La memòria es divideix en notes core, que es retornen per defecte, i notes archive, que es retornen en cercar. La consolidació local determinista proposa passar a l’arxiu les entrades caducades, duplicades o substituïdes i elevar a regla humana els rebutjos repetits; no canvia res fins que ho apliques o ho descartes al panell. El Coverage Ledger registra cada decisió del harness amb la regla que l’ha permès o bloquejat, i l’historial de regles humanes té versions. Els organismes poden tenir governança declarativa (eines permeses, evidència requerida). Project / Client Guardian bloqueja les contradiccions amb preus, costos, abast, terminis o decisions registrats, i Personal Sentinel bloqueja els fitxers de text que contenen un secret real i atura les còpies de carpetes mentre està pausat o hibernat. Límit: la governança declarativa personalitzada encara no viatja amb la sincronització d’extrem a extrem.
 - **Web · Demo interactiva a la portada**Tres escenes amb dades d’exemple, al navegador, sense instal·lar res.
 
 ## Següent
 
 3
 
-- **Validació en ordinadors reals**Provar la v0.03.0 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
+- **Validació en ordinadors reals**Provar la v0.04.0 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 - **Validació amb 5 persones**Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 - **Guia visual dels avisos**Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
@@ -79,4 +82,4 @@ Actualitzat el 26/12/2026
 - Que el panell s’entenguiQui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 - Que hi hagi ús recurrentAbans d’afegir funcions noves o pagar la signatura de codi.
 
-[Com funciona 9xADN v0.03.0](https://9xadn.com/ca/com-funciona/)
+[Com funciona 9xADN v0.04.0](https://9xadn.com/ca/com-funciona/)

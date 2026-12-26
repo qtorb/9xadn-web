@@ -4,4 +4,4 @@ Updated: 2026-12-23
 
 
 ---
-Descarrega 9xADN v0.03.0: https://9xadn.com/ca/xen-node/ · hola@9xadn.com
+Descarrega 9xADN v0.04.0: https://9xadn.com/ca/xen-node/ · hola@9xadn.com

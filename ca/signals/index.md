@@ -23,10 +23,10 @@ Nota 3 · 26/12/2026
 
 ## [Plantilles .9x gratuïtes exportables i límits honestos](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/)
 
-Tres plantilles inicials, exportació i importació gratuïta de plantilles .9x i els límits honestos de la replicació, les aprovacions i la sincronització a la v0.03.0.
+Tres plantilles inicials, exportació i importació gratuïta de plantilles .9x i els límits honestos de la replicació, les aprovacions i la sincronització a la v0.04.0.
 
 ## Prova-ho amb l’organisme inicial
 
-Descarrega 9xADN v0.03.0 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
+Descarrega 9xADN v0.04.0 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
