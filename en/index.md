@@ -3,7 +3,7 @@ Updated: 2026-12-26
 
 # Create, replicate, and govern your own digital organisms.
 
-Creator and manager of your personal digital organisms (.9x), on your own devices.
+Your local place to create, replicate, and govern digital organisms.
 
 9xADN v0.03.0 is a local app for Windows, macOS and Linux to create, switch, pause, hibernate, export and govern your `.9x` digital organisms, with read-only human rules and MCP approvals.
 
@@ -21,13 +21,30 @@ Direct downloads · 9xADN v0.03.0 · test release
 
 Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
 
-Free exportable .9x starter templates
+The platform
 
-## Three starter templates to create your first digital organisms
+## Create, replicate and govern: three pillars of 9xADN
+
+### Create
+
+Create personal digital organisms (`.9x`) from scratch or from a free starter template. Each organism has its own name, mission, memory and human rules, and you can switch between organisms, pause, hibernate, export or delete them from the panel.
+
+### Replicate
+
+Your organisms are portable: they replicate as encrypted `.9x` data across your own authorized devices, never as executables. In v0.03.0, sync between your devices covers the starter organism, Multi-LLM Context.
+
+### Govern
+
+You stay in charge. Read-only human rules, inspired by Letta AI, can only be edited by you in the panel, and every action assistants propose through 9xADN waits for your approval in the panel, in the ARTEX spirit of “the model proposes, the harness enforces”.
+
+
+Examples · free exportable .9x starter templates
+
+## Three starter templates: examples of what you can build inside 9xADN
 
 Each template is a starting genome: a name, a mission and read-only human rules. Create an organism from one in one click, adapt it, and export it as a `.9x-template.json` file to share.
 
-### Template #1 · Multi-LLM Context
+### Example · Starter Template #1 · Multi-LLM Context
 
 Ready today in v0.03.0 · “Change your AI, not your mind.”
 
@@ -65,11 +82,11 @@ ARTEX separates what a model knows from what it intends, and lets the harness en
 
 [Read Signals: the 9xADN brand and architecture journal](https://9xadn.com/en/signals/)
 
-Interactive demo
+Interactive demo · Example: Starter Template #1 · Multi-LLM Context
 
-## Try it here: one memory, two assistants
+## See Template #1 in action: one memory, two assistants
 
-Interactive simulation with example data (project Tramuntana). It doesn’t connect to any assistant or save anything: it replays, step by step, what 9xADN does on your computer.
+This demo shows just one example of what you can build inside 9xADN: Starter Template #1, the Multi-LLM Context organism (“Change your AI, not your mind.”), with example data (project Tramuntana). It doesn’t connect to any assistant or save anything: it replays, step by step, what this organism does on your computer.
 
 Simulation with example data from project Tramuntana. Scene 1: Claude Desktop saves a rule to the shared .9x memory. Scene 2: Grok Build reads that note without copy and paste. Scene 3: Grok Build proposes replacing “AI training” with “AI adoption programme”, and you choose Approve, Reject or Pause.
 
@@ -136,22 +153,6 @@ In short
 Assistants connect to the active organism through MCP, the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. In the panel you approve or reject what they propose through 9xADN.
 
 9xADN has no mandatory cloud and no telemetry. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
-
-Three pillars
-
-## One shared memory, your approval, on your computer
-
-### What you save with one AI, another can read
-
-Save a note or a rule with Claude Desktop, and Grok Build can read the same context without copy and paste. Each memory entry records which assistant wrote it, from which device and when.
-
-### What they propose through 9xADN waits for your approval
-
-When an assistant proposes an action through 9xADN, it waits in the panel until you approve or reject it. The assistant never approves it. With “Pause coordination” you suspend the writes, reservations and proposals that go through 9xADN.
-
-### On your computer, with no account required and no telemetry
-
-Your notes live in `.9x` files on your computer, not locked inside a single AI provider. Whatever you send to a remote assistant still reaches that provider as usual.
 
 Step by step
 
