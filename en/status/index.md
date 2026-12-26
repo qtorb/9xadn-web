@@ -11,11 +11,28 @@ We’d rather say it plainly. Today you can download **9xADN v0.04.0** for Windo
 
 Updated on 2026-12-26
 
+## At a glance
+
+1. **What you can try today (v0.04.0)**: Local panel, 3 starter templates, .9x export/import, read-only human rules, local MCP server and end-to-end encrypted sync.
+2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
+3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
+
+
 ## Shipped today
 
-29
+### v0.04.0
 
 - **9xADN v0.04.0 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
+- **v0.04.0 · Core and archive memory, consolidation, Coverage Ledger and live templates**Memory is split into core notes, returned by default, and archive notes, returned on search. Deterministic local consolidation proposes moving expired, duplicate or superseded entries to the archive and raising repeated rejections to a human rule; nothing changes until you apply or discard it in the panel. The Coverage Ledger records each harness decision with the rule that allowed or blocked it, and human-rule history is versioned. Organisms can carry declarative governance (allowed tools, evidence required). Project / Client Guardian blocks contradictions with recorded prices, costs, scope, deadlines or decisions, and Personal Sentinel blocks text files that contain a real secret and stops folder copies while it is paused or hibernated. Limit: custom declarative governance does not yet travel in end-to-end sync.
+
+### v0.03.x
+
+- **v0.03.0 · Digital organism creator and manager**From the panel you can create, switch, pause, resume, hibernate and delete personal digital organisms (.9x). Three starter templates are included: Multi-LLM Context, Project / Client Guardian and Personal Sentinel. You can export an organism as a free .9x template (name, mission and human rules only) and import a template in one click. Human rules can be edited only in the panel; assistants receive them through MCP as read-only. If the active organism is paused or hibernated, MCP refuses memory writes, reservations and action proposals. The existing shared memory stays in Multi-LLM Context. Sync across your own devices still covers only that initial organism.
+- **v0.03.1 · Organism fixes**Human rules now reach assistants through MCP intact, even when they mention words such as “password” or “token”. The initial Multi-LLM Context organism starts with its two default rules, deleting it also removes its memory as the dialog says, MCP responses show the active organism and its state, the panel refreshes organisms, and a paused organism blocks intent release and sync.
+- **v0.03.2 · Per-organism routing, bi-temporal memory, .9x packages and sync**Every MCP tool accepts an organism parameter, and reservations and rejections are kept per organism. Assistants receive your “Reconsider if…” condition back through MCP. You can edit an organism’s name, mission and optional traits. Memory is bi-temporal (valid_from, valid_until, superseded_by, as_of). An organism can be exported and imported as a full .9x package, alongside the clean free templates, and end-to-end sync across your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions.
+
+### Earlier
+
 - **v0.2.4 · Visual panel**The panel shows the connected assistants around 9xADN on your computer; when an action is pending, the decision card appears above the diagram of your assistants.
 - **v0.2.0 · 7 MCP tools**Status, shared memory (read and save), reservations (claim and release) and actions (propose and check status).
 - **v0.2.0 · Shared .9x memory**What one assistant saves, another can read. Each entry records which assistant wrote it.
@@ -39,11 +56,8 @@ Updated on 2026-12-26
 - **v0.02.10 · Versioned memory with Before / Now and restore**9xADN automatically keeps a local history of each note or rule when it is edited or deleted. “History (N)” shows each earlier version with a Before / Now comparison, and “Restore this version” brings one back; the restore is saved too, so it can be undone. Deleted notes can be recovered in one click.
 - **v0.02.10 · Automatic MCP lookup instructions**When an assistant connects, the MCP server sends the standard “instructions” field asking it to read your saved rules and exceptions before working on a project. It also offers the “consulta_criteris” prompt, and the panel has a “Copy assistant instruction” button for assistants that do not read instructions on their own.
 - **v0.02.11 · UX and accessibility polish**The panel is fully translated in English, Catalan and Spanish, keyboard focus is visible on Approve and Reject, Reject works in one click (the optional “Reconsider if…” condition is under “Reject with condition…”), rule labels meet WCAG AA contrast and controls are at least 44 px tall. The Memory header keeps “+ New rule” and “Copy Markdown summary”, with the other actions in a “⋯” menu, and “Local usage” and “Rejected & reconsider conditions” move to Activity.
-- **v0.03.0 · Digital organism creator and manager**From the panel you can create, switch, pause, resume, hibernate and delete personal digital organisms (.9x). Three starter templates are included: Multi-LLM Context, Project / Client Guardian and Personal Sentinel. You can export an organism as a free .9x template (name, mission and human rules only) and import a template in one click. Human rules can be edited only in the panel; assistants receive them through MCP as read-only. If the active organism is paused or hibernated, MCP refuses memory writes, reservations and action proposals. The existing shared memory stays in Multi-LLM Context. Sync across your own devices still covers only that initial organism.
-- **v0.03.1 · Organism fixes**Human rules now reach assistants through MCP intact, even when they mention words such as “password” or “token”. The initial Multi-LLM Context organism starts with its two default rules, deleting it also removes its memory as the dialog says, MCP responses show the active organism and its state, the panel refreshes organisms, and a paused organism blocks intent release and sync.
-- **v0.03.2 · Per-organism routing, bi-temporal memory, .9x packages and sync**Every MCP tool accepts an organism parameter, and reservations and rejections are kept per organism. Assistants receive your “Reconsider if…” condition back through MCP. You can edit an organism’s name, mission and optional traits. Memory is bi-temporal (valid_from, valid_until, superseded_by, as_of). An organism can be exported and imported as a full .9x package, alongside the clean free templates, and end-to-end sync across your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions.
-- **v0.04.0 · Core and archive memory, consolidation, Coverage Ledger and live templates**Memory is split into core notes, returned by default, and archive notes, returned on search. Deterministic local consolidation proposes moving expired, duplicate or superseded entries to the archive and raising repeated rejections to a human rule; nothing changes until you apply or discard it in the panel. The Coverage Ledger records each harness decision with the rule that allowed or blocked it, and human-rule history is versioned. Organisms can carry declarative governance (allowed tools, evidence required). Project / Client Guardian blocks contradictions with recorded prices, costs, scope, deadlines or decisions, and Personal Sentinel blocks text files that contain a real secret and stops folder copies while it is paused or hibernated. Limit: custom declarative governance does not yet travel in end-to-end sync.
 - **Website · Interactive demo on the home page**Three scenes with example data, in the browser, without installing anything.
+
 
 ## Next
 

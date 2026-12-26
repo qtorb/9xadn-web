@@ -9,7 +9,7 @@ Descarga 9xADN v0.04.0 en tu ordenador. Se abre con un doble clic y muestra el p
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos. Solo en tus dispositivos autorizados: replica datos .9x cifrados, nunca ejecutables. Sin cuenta obligatoria ni telemetría.
 
-[Descarga 9xADN v0.04.0](https://9xadn.com/es/xen-node/#dl)
+[Descarga 9xADN v0.04.0](https://9xadn.com/es/xen-node/#descarrega)
 
 Descarga
 
@@ -20,6 +20,18 @@ Descarga
 - macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip)
 - Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 - Linux · otras distribuciones (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz)
+
+Antes de descargar
+
+Versión de pruebas v0.04.0, sin firma: SmartScreen de Windows o Gatekeeper de macOS pueden mostrarte un aviso, y la validación en Windows y macOS reales aún está en curso. Qué verás y cómo abrirlo →
+
+**Qué pasa después**
+
+1. El panel local se abre en el navegador, en `127.0.0.1`.
+2. Conecta Claude Desktop o Grok Build desde el panel (primero guarda una copia de seguridad de la configuración del asistente).
+3. Reinicia el asistente y comprueba que puede leer 1 nota de ejemplo.
+
+Cuando termine la descarga, abre este archivo (`xen-node-windows-amd64.exe`). 9xADN abrirá el panel local en el navegador (`127.0.0.1`) — funciona en tu ordenador.
 
 ## Descarga 9xADN
 
@@ -39,11 +51,6 @@ Abre este enlace desde tu PC o Mac y descárgalo allí:
 ### Otros sistemas
 ¿Tienes un Mac? Si es de 2020 o posterior, normalmente es Apple Silicon. Si no lo sabes, mira el menú de la manzana → Acerca de este Mac: si pone «Chip», es Apple Silicon; si pone «Procesador», es Intel.
 
-Antes de descargar
-
-Versión de pruebas v0.04.0, sin firma (SmartScreen / Gatekeeper pueden avisarte la primera vez que lo abras). La validación en ordenadores Windows y macOS reales aún está pendiente. [Qué verás y cómo abrirlo →]
-
-Cuando termine la descarga, abre este archivo (`xen-node-windows-amd64.exe`). 9xADN abrirá el panel local en el navegador (`127.0.0.1`) — funciona en tu ordenador.
 
 - Organismos digitales con memoria propia. Lo que guardas con una IA, otra lo puede leer, sin copiar y pegar. Cada entrada registra qué asistente la ha escrito.
 - Apruebas lo que te proponen a través de 9xADN. Las acciones que Claude Desktop, Grok Build u otros asistentes te proponen a través de 9xADN esperan tu aprobación en el panel. Los asistentes se conectan mediante MCP, el protocolo abierto que permite que las aplicaciones de IA de escritorio se conecten a herramientas locales.
@@ -87,7 +94,7 @@ Permisos
 
 Qué pueden hacer los asistentes conectados a través de 9xADN, y qué queda fuera de su control.
 
-No. 9xADN no es un antivirus ni bloquea el sistema operativo. La aprobación es cooperativa: solo cubre las acciones y las escrituras de archivos que los asistentes proponen a través de 9xADN, que esperan en el panel hasta que las apruebas o las rechazas. Si un asistente escribe directamente en el disco, fuera de 9xADN, 9xADN no lo detiene.
+9xADN no es un antivirus ni bloquea el sistema operativo. La aprobación es cooperativa: solo cubre las acciones y las escrituras de archivos que los asistentes proponen a través de 9xADN, que esperan en el panel hasta que las apruebas o las rechazas. Si un asistente escribe directamente en el disco, fuera de 9xADN, 9xADN no lo detiene.
 
  | Acción del asistente | Qué pasa
  | Consultar notas compartidas | Los asistentes conectados pueden consultarlas.

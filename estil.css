@@ -558,3 +558,34 @@ html{scroll-behavior:smooth}
 .note-article{max-width:46em}.note-article p,.note-article li{line-height:1.6}.note-article h2{margin-top:36px;font-size:clamp(22px,2.4vw,28px)}
 .note-article ul{margin:10px 0 0 1.2em}.note-article li{margin-top:6px}
 .note-back{margin-top:32px;font-weight:600}
+
+/* auditoria UX batch A: contrast AA (UXMachine), capçalera mòbil i portada més curta */
+#hub-cap{opacity:1;color:light-dark(#4a4e55,#b4b8bf)}
+#panell .fn{color:#a5a9b0;opacity:1}
+.hero .gnote,.hero .gnote>time{opacity:1;color:var(--heroink)}
+.menu .langs{display:inline-flex;align-items:center;flex-wrap:nowrap;gap:0;margin:0;white-space:nowrap}
+.tpl .tpl-ex{margin-top:4px;padding:10px 14px;border-radius:14px;background:var(--fog);color:var(--ink);font-size:15.5px;line-height:1.5}
+.tpl .tpl-ex b{font-weight:700}
+.resum-sec{padding-block:clamp(28px,4vw,56px)}
+.resum-sec h2{font-size:clamp(26px,3vw,34px)}
+.resum{list-style:none;counter-reset:resum;margin:20px 0 0;padding:0;display:grid;gap:12px;max-width:60em}
+.resum li{counter-increment:resum;display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px;padding:16px 18px;border-radius:18px;background:var(--fog)}
+.resum li::before{content:counter(resum);grid-row:1/3;width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#0b0b0b;color:#fff;font-weight:700}
+.resum li b{font-size:18px}
+.resum li span{color:var(--soft);line-height:1.5}
+.vgrp{margin-top:22px;font-size:17px;letter-spacing:.02em}
+.col.f .vgrp{border-top:1.5px solid rgba(11,11,11,.35);padding-top:14px}
+.col.f .vgrp+ul{margin-top:10px}
+@media(max-width:700px){
+.home-hero .hx h1{font-size:clamp(34px,9.2vw,42px)}
+.home-hero .tagline{font-size:20px;margin-top:10px}
+.home-hero .hx .lead{font-size:16.5px;margin-top:10px}
+.home-hero .descr{font-size:15px;margin-top:8px}
+.home-hero .acts{margin-top:16px}
+.home-hero .acts .stl{margin-top:8px}
+}
+@media(max-width:700px){
+.home-hero .acts{flex-wrap:wrap;gap:10px 18px}
+.home-hero .acts .stl{margin-top:0}
+.home-hero .cta-note{margin-top:10px}
+}

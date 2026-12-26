@@ -127,3 +127,14 @@
 /* v0.03.0: botó de descàrrega a la primera pantalla del mòbil */
 .x-hero-dl{display:none}
 @media(max-width:760px){.x-hero-dl{display:flex;margin-top:18px}}
+
+/* auditoria UX batch A: tria de Mac honesta i resum abans de descarregar */
+.x-mac[hidden],.x-dl .go[hidden],.x-dl .fitxer[hidden]{display:none}
+.x-mac{display:grid;gap:6px;justify-items:start}
+.x-mac-opts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.x-dl .x-mac-opts .go{margin-top:0;background:transparent;color:var(--ink);border:2px solid var(--ink);justify-content:center;min-width:11em}
+.x-dl .x-mac-opts .go:hover{background:var(--ink);color:var(--bg)}
+.x-mac .x-nota{margin-top:8px}
+.x-pre-next{margin-top:6px}
+.x-pre-steps{margin:0;padding-left:1.3em;display:grid;gap:4px;font-size:16px;line-height:1.5}
+@media(max-width:600px){.x-mac-opts{flex-direction:column;align-items:stretch;width:100%}.x-dl .x-mac-opts .go{width:100%}}
