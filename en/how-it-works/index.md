@@ -5,11 +5,36 @@ Updated: 2026-12-26
 
 Create, replicate, and govern your own digital organisms.
 
-9xADN is the creator and manager of your personal digital organisms (.9x). The example below shows starter Template #1, the Multi-LLM Context organism (“Change your AI, not your mind.”). If you work with more than one AI assistant, this is the everyday case. You agree a rule for the Tramuntana proposal with Claude Desktop, and 9xADN saves it to the shared memory on your computer. Later you open Grok Build to continue the proposal: it can read the same rule, with no copy and paste. If Grok Build proposes a change through 9xADN, the proposal waits in the panel until you approve or reject it.
+9xADN is the creator and manager of your personal digital organisms (.9x). This page starts with the lifecycle of a digital organism: create, switch, read-only human rules, pause or hibernate, and export or import. The example below shows starter Template #1, the Multi-LLM Context organism (“Change your AI, not your mind.”). If you work with more than one AI assistant, this is the everyday case. You agree a rule for the Tramuntana proposal with Claude Desktop, and 9xADN saves it to the shared memory on your computer. Later you open Grok Build to continue the proposal: it can read the same rule, with no copy and paste. If Grok Build proposes a change through 9xADN, the proposal waits in the panel until you approve or reject it.
 
 Creator and manager of your personal digital organisms (.9x), on your own devices.
 
 [Download 9xADN v0.03.0](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+
+The digital organism lifecycle
+
+## The lifecycle of a 9xADN digital organism
+
+9xADN is the local creator and manager of your personal digital organisms (.9x). In v0.03.0, every organism follows the same lifecycle:
+
+1. **Create**
+
+   Create an organism from scratch or from one of the three starter templates: Multi-LLM Context, Project / Client Guardian or Personal Sentinel.
+2. **Switch**
+
+   Switch between your organisms from the selector at the top of the panel. Each organism keeps its own name, mission, memory and human rules.
+3. **Read-only human rules**
+
+   Write the human rules of each organism. Only you can create, edit or delete them in the panel; assistants receive them through MCP marked as read-only and cannot change them.
+4. **Pause or hibernate**
+
+   Pause or hibernate an organism. While the active organism is paused or hibernated, 9xADN refuses memory writes, reservations and action proposals that reach it through MCP.
+5. **Export and import**
+
+   Export any organism as a `.9x-template.json` file with its name, mission and human rules only, never private notes or secrets, and import a `.9x` template in one click.
+
+Assistants connect to the active organism, and you govern what they propose through 9xADN from the panel. The example below shows how starter Template #1, the Multi-LLM Context organism, connects Claude Desktop and Grok Build.
+
 
 At a glance
 
@@ -124,6 +149,8 @@ Transparency
 The architecture
 
 ## Technical details: how the memory is built
+
+Technically, 9xADN runs a local MCP (Model Context Protocol) server on your computer, with 7 tools for status, shared memory, reservations and approvals.
 
 Each 9xADN digital organism keeps its memory in `.9x` files: small pieces with their own identity that can be verified and replicated across your own devices. That’s why your memory is local and yours, and doesn’t depend on any single AI provider’s cloud.
 

@@ -11,7 +11,9 @@ Preferim dir-ho clar. Avui pots descarregar **9xADN v0.03.0** per a Windows, mac
 
 Actualitzat el 26/12/2026
 
-## Publicat avui 26
+## Publicat avui
+
+26
 
 - **9xADN v0.03.0 per a Windows, macOS i Linux**Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades.
 - **v0.2.4 · Panell visual**El panell mostra els assistents connectats al voltant de 9xADN al teu ordinador; quan hi ha una acció pendent, la targeta de decisió surt per sobre del diagrama dels teus assistents.
@@ -40,13 +42,17 @@ Actualitzat el 26/12/2026
 - **v0.03.0 · Creador i gestor d’organismes digitals**Des del panell pots crear, canviar, pausar, reprendre, hibernar i esborrar organismes digitals personals (.9x). Hi ha tres plantilles de partida: Multi-LLM Context, Project / Client Guardian i Personal Sentinel. Pots exportar un organisme com a plantilla .9x gratuïta (només nom, missió i regles humanes) i importar una plantilla amb un clic. Les regles humanes només es poden editar al panell; els assistents les reben per MCP com a només lectura. Si l’organisme actiu està pausat o hibernat, l’MCP rebutja les escriptures de memòria, les reserves i les propostes d’acció. La memòria compartida existent es manté a Multi-LLM Context. La sincronització entre els teus dispositius encara només cobreix aquest organisme inicial.
 - **Web · Demo interactiva a la portada**Tres escenes amb dades d’exemple, al navegador, sense instal·lar res.
 
-## Següent 3
+## Següent
+
+3
 
 - **Validació en ordinadors reals**Provar la v0.03.0 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 - **Validació amb 5 persones**Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 - **Guia visual dels avisos**Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
-## En pausa conscient 2
+## En pausa conscient
+
+2
 
 - **Relay remot (server-beta)**L’aprovació remota des del mòbil fora de casa queda congelada fins a validar l’ús local.
 - **Signatura de codi de pagament**Ajornada fins que es demostri un ús recurrent real. Mentrestant, Windows o macOS poden avisar la primera vegada.

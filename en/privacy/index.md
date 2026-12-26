@@ -1,29 +1,21 @@
 Canonical: https://9xadn.com/en/privacy/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
-# Privacy notice — 9xADN waiting list
+# Privacy notice · 9xADN
 
 I’m Albert Garcia Pujadas, the data controller. You can reach me at [hola@9xadn.com](mailto:hola@9xadn.com).
 
-What happens when you visit the site? GitHub Pages hosts this site and logs your IP address for security purposes. I haven’t installed any analytics tools on the site. The site sets no cookies and uses no tracking tools.
+**The 9xADN app.** 9xADN v0.03.0 is a local app for Windows, macOS and Linux. It needs no account and has no telemetry: your digital organisms (.9x), their memory and their rules stay on your computer, and the app sends no usage data to me or to any 9xADN server. If you sync between your own devices, the .9x data travels end-to-end encrypted through a folder you already sync; I don’t receive it.
 
-What about the beta (9xadn.com/beta)? Your browser requests the data directly from GitHub, which sees your IP address and the repo you look at. The organism’s log stays in this browser and never reaches me. You can delete it whenever you like with the button on the page.
+**What happens when you visit 9xadn.com?** GitHub Pages hosts this site and logs visitors’ IP addresses for security purposes, under [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This site sets no cookies and uses no analytics or tracking scripts.
 
-What will you receive? I need your email address to send you a confirmation link. Once you confirm, you’ll receive a welcome email, and I’ll let you know when you can try an organism. If you’ve asked for updates, you’ll also hear from me at most once a month until launch.
+**Downloads.** The download buttons link to files published on GitHub. When you download one, GitHub receives your request and sees your IP address.
 
-What data do I use? With your consent, I use your email address, the language of the form and your preferences to send the messages you requested. The sign-up and confirmation dates and the IP address used to confirm are recorded as evidence of your request.
+**If you write to me.** If you email hola@9xadn.com, I use your address and your message only to read it and reply to you. OVH hosts the mailbox where I receive it. I keep the message only as long as needed to answer you and follow up on what you asked, and I don’t use it for newsletters or marketing.
 
-Who handles your data? When you submit the form, your browser sends the data directly to MailerLite Limited (Ireland), which manages the list and sends emails on my behalf. If you reply, OVH hosts the mailbox where I receive your message. Under its [data processing agreement](https://www.mailerlite.com/legal/data-processing-agreement), MailerLite may use sub-processors outside the European Economic Area under the European Commission’s standard contractual clauses. The agreement and the list of sub-processors are public at that link.
+You can contact me at that address to request access, correction, erasure, restriction or portability of your data, or to object to processing where applicable. You may lodge a complaint with the [Spanish Data Protection Agency](https://www.aepd.es/).
 
-How long do I keep your data? If you don’t confirm within 7 days, I’ll start deleting your request. Your subscription ends when you unsubscribe, when I send the launch notice, if I cancel the project or 12 months after you confirm, whichever comes first. When your subscription ends, I ask MailerLite to delete your data, which takes up to 30 days. If you unsubscribe, I only keep your address marked as unsubscribed and the date, so I never write to you again and can show that you withdrew consent.
-
-How can you change your mind? You can withdraw consent at any time using the unsubscribe link in my emails or by contacting me. To keep the launch notice, select “Stop updates” in my emails. Withdrawing consent does not affect the lawfulness of earlier processing.
-
-You can also contact me at that address to request access, correction, erasure, restriction or portability of your data, or to object to processing where applicable. You may lodge a complaint with the [Spanish Data Protection Agency](https://www.aepd.es/).
-
-[Privacy in the beta with an account](https://9xadn.com/en/privacy/beta/)
-
-2026-12-23
+2026-12-26
 
 ---
 Download 9xADN v0.03.0: https://9xadn.com/xen-node/ · hola@9xadn.com

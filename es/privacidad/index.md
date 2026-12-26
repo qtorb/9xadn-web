@@ -1,29 +1,21 @@
 Canonical: https://9xadn.com/es/privacidad/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
-# Privacidad de la lista de espera de 9xADN
+# Aviso de privacidad · 9xADN
 
 Soy Albert Garcia Pujadas, responsable del tratamiento de tus datos. Puedes escribirme a [hola@9xadn.com](mailto:hola@9xadn.com).
 
-¿Qué ocurre cuando visitas la web? GitHub Pages aloja esta web y registra tu dirección IP por motivos de seguridad. No he instalado herramientas de analítica. La web no guarda cookies ni usa herramientas de seguimiento.
+**La app 9xADN.** 9xADN v0.03.0 es una app local para Windows, macOS y Linux. No necesita ninguna cuenta y no tiene telemetría: tus organismos digitales (.9x), su memoria y sus reglas se quedan en tu ordenador, y la app no me envía datos de uso ni los envía a ningún servidor de 9xADN. Si sincronizas entre tus dispositivos, los datos .9x viajan cifrados de extremo a extremo por una carpeta que ya sincronizas; yo no los recibo.
 
-¿Y en la beta (9xadn.com/beta)? Tu navegador pide los datos directamente a GitHub, que ve tu dirección IP y el repo que miras. El registro del organismo se queda en este navegador y no me llega. Puedes borrarlo cuando quieras con el botón de la página.
+**¿Qué pasa cuando visitas 9xadn.com?** GitHub Pages aloja esta web y registra la dirección IP de los visitantes por motivos de seguridad, conforme a la [declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Esta web no guarda cookies ni usa herramientas de analítica ni scripts de seguimiento.
 
-¿Qué recibirás si te apuntas? Necesito tu correo para enviarte un enlace de confirmación. Si confirmas el alta, recibirás una bienvenida y te avisaré cuando puedas probar un organismo. Si lo has pedido, también recibirás novedades de 9xADN hasta el lanzamiento, como máximo una vez al mes.
+**Descargas.** Los botones de descarga enlazan a archivos publicados en GitHub. Cuando descargas uno, GitHub recibe tu petición y ve tu dirección IP.
 
-¿Qué datos utilizo? Con tu consentimiento, uso el correo, el idioma del formulario y tu elección para enviarte los mensajes que has solicitado. Para acreditar el alta, se registran las fechas de solicitud y confirmación y la dirección IP de confirmación.
-
-¿Quién interviene? Al enviar el formulario, tu navegador transmite los datos directamente a MailerLite Limited (Irlanda), que gestiona la lista y envía los correos por mi cuenta. Si me respondes, OVH aloja el buzón donde recibo el mensaje. Según su [acuerdo de encargo](https://www.mailerlite.com/legal/data-processing-agreement), MailerLite puede usar subencargados de fuera del Espacio Económico Europeo con cláusulas contractuales tipo de la Comisión Europea. Ese acuerdo y la lista de subencargados son públicos en ese enlace.
-
-¿Hasta cuándo? Si no confirmas el alta en 7 días, iniciaré el borrado de la solicitud. La suscripción termina cuando te das de baja, cuando envío el aviso de lanzamiento, si cancelo el proyecto o al cumplirse 12 meses desde la confirmación, lo que ocurra primero. Cuando termina la suscripción, pido a MailerLite que borre tus datos, lo que tarda como máximo 30 días. Si te das de baja, solo conservo la dirección marcada como baja y la fecha, para no volver a escribirte y poder demostrar que retiraste el consentimiento.
-
-¿Cómo puedes cambiar de opinión? Puedes retirar tu consentimiento en cualquier momento mediante el enlace de baja de los envíos o escribiéndome. Para conservar el aviso y dejar de recibir novedades, elige «Desactivar novedades» en los correos. La retirada no afecta a la licitud del tratamiento anterior.
+**Si me escribes.** Si me envías un correo a hola@9xadn.com, uso tu dirección y tu mensaje solo para leerlo y responderte. OVH aloja el buzón donde lo recibo. Conservo el mensaje solo el tiempo necesario para responderte y hacer el seguimiento de lo que me has pedido, y no lo uso para boletines ni marketing.
 
 En esa misma dirección puedes solicitar acceso, rectificación, supresión, limitación y portabilidad de tus datos u oponerte al tratamiento cuando corresponda. También puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es/).
 
-[Privacidad de la beta con cuenta](https://9xadn.com/es/privacidad/beta/)
-
-2026-12-23
+2026-12-26
 
 ---
 Descarga 9xADN v0.03.0: https://9xadn.com/es/xen-node/ · hola@9xadn.com

@@ -11,7 +11,9 @@ We’d rather say it plainly. Today you can download **9xADN v0.03.0** for Windo
 
 Updated on 2026-12-26
 
-## Shipped today 26
+## Shipped today
+
+26
 
 - **9xADN v0.03.0 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
 - **v0.2.4 · Visual panel**The panel shows the connected assistants around 9xADN on your computer; when an action is pending, the decision card appears above the diagram of your assistants.
@@ -40,13 +42,17 @@ Updated on 2026-12-26
 - **v0.03.0 · Digital organism creator and manager**From the panel you can create, switch, pause, resume, hibernate and delete personal digital organisms (.9x). Three starter templates are included: Multi-LLM Context, Project / Client Guardian and Personal Sentinel. You can export an organism as a free .9x template (name, mission and human rules only) and import a template in one click. Human rules can be edited only in the panel; assistants receive them through MCP as read-only. If the active organism is paused or hibernated, MCP refuses memory writes, reservations and action proposals. The existing shared memory stays in Multi-LLM Context. Sync across your own devices still covers only that initial organism.
 - **Website · Interactive demo on the home page**Three scenes with example data, in the browser, without installing anything.
 
-## Next 3
+## Next
+
+3
 
 - **Validation on real computers**Test v0.03.0 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 - **Validation with 5 people**Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 - **Visual guide to the warnings**Real screenshots of the SmartScreen (Windows) and Gatekeeper (macOS) warnings, to add a mini-guide to the download.
 
-## Deliberately paused 2
+## Deliberately paused
+
+2
 
 - **Remote relay (server-beta)**Remote approval from your phone away from home is frozen until local use is validated.
 - **Paid code signing**Postponed until real recurring usage is proven. Meanwhile, Windows or macOS may warn you the first time.

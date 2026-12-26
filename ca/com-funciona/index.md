@@ -5,11 +5,36 @@ Updated: 2026-12-26
 
 Crea, replica i governa els teus organismes digitals.
 
-9xADN és el creador i gestor dels teus organismes digitals personals (.9x). L’exemple de sota mostra la Plantilla #1, l’organisme Multi-LLM Context («Canvia d’IA, no de criteri.»). Si treballes amb més d’una IA, aquest és el cas de cada dia. Acordes amb Claude Desktop un criteri per a la proposta Tramuntana, i 9xADN el desa a la memòria compartida del teu ordinador. Més tard obres Grok Build per continuar la proposta: pot llegir el mateix criteri, sense copiar i enganxar. Si Grok Build proposa un canvi a través de 9xADN, la proposta espera al panell fins que l’aproves o la rebutges.
+9xADN és el creador i gestor dels teus organismes digitals personals (.9x). Aquesta pàgina comença pel cicle de vida d’un organisme digital: crear, canviar, regles humanes de només lectura, pausar o hibernar, i exportar o importar. L’exemple de sota mostra la Plantilla #1, l’organisme Multi-LLM Context («Canvia d’IA, no de criteri.»). Si treballes amb més d’una IA, aquest és el cas de cada dia. Acordes amb Claude Desktop un criteri per a la proposta Tramuntana, i 9xADN el desa a la memòria compartida del teu ordinador. Més tard obres Grok Build per continuar la proposta: pot llegir el mateix criteri, sense copiar i enganxar. Si Grok Build proposa un canvi a través de 9xADN, la proposta espera al panell fins que l’aproves o la rebutges.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
 [Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+
+El cicle de vida d’un organisme digital
+
+## El cicle de vida d’un organisme digital de 9xADN
+
+9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.03.0, cada organisme segueix el mateix cicle de vida:
+
+1. **Crear**
+
+   Crea un organisme des de zero o des d’una de les tres plantilles inicials: Multi-LLM Context, Project / Client Guardian o Personal Sentinel.
+2. **Canviar**
+
+   Canvia d’un organisme a un altre amb el selector de dalt del panell. Cada organisme conserva el seu nom, la seva missió, la seva memòria i les seves regles humanes.
+3. **Regles humanes de només lectura**
+
+   Escriu les regles humanes de cada organisme. Només tu les pots crear, editar o esborrar al panell; els assistents les reben a través d’MCP marcades com a només lectura i no les poden canviar.
+4. **Pausar o hibernar**
+
+   Pausa o hiberna un organisme. Mentre l’organisme actiu està pausat o hibernat, 9xADN rebutja les escriptures a la memòria, les reserves i les propostes d’acció que li arriben a través d’MCP.
+5. **Exportar i importar**
+
+   Exporta qualsevol organisme com a fitxer `.9x-template.json` només amb el nom, la missió i les regles humanes, mai notes privades ni secrets, i importa una plantilla `.9x` amb un clic.
+
+Els assistents es connecten a l’organisme actiu, i tu governes des del panell el que proposen a través de 9xADN. L’exemple de sota mostra com la Plantilla inicial #1, l’organisme Multi-LLM Context, connecta Claude Desktop i Grok Build.
+
 
 D’un cop d’ull
 
@@ -122,6 +147,8 @@ Transparència
 L’arquitectura
 
 ## Detalls tècnics: com està feta la memòria
+
+Tècnicament, 9xADN executa un servidor MCP (Model Context Protocol) local al teu ordinador, amb 7 eines per a l’estat, la memòria compartida, les reserves i les aprovacions.
 
 Cada organisme digital de 9xADN guarda la seva memòria en fitxers `.9x`: peces petites amb identitat pròpia que es poden verificar i replicar entre els teus propis dispositius. Per això la teva memòria és local i teva, i no depèn del núvol d’un sol proveïdor d’IA.
 

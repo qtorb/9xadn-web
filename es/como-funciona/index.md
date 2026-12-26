@@ -5,11 +5,36 @@ Updated: 2026-12-26
 
 Crea, replica y gobierna tus organismos digitales.
 
-9xADN es el creador y gestor de tus organismos digitales personales (.9x). El ejemplo de abajo muestra la Plantilla #1, el organismo Multi-LLM Context («Cambia de IA, no de criterio.»). Si trabajas con más de una IA, este es el caso de cada día. Acuerdas con Claude Desktop un criterio para la propuesta Tramuntana, y 9xADN lo guarda en la memoria compartida de tu ordenador. Más tarde abres Grok Build para continuar la propuesta: puede leer el mismo criterio, sin copiar y pegar. Si Grok Build propone un cambio a través de 9xADN, la propuesta espera en el panel hasta que la apruebas o la rechazas.
+9xADN es el creador y gestor de tus organismos digitales personales (.9x). Esta página empieza por el ciclo de vida de un organismo digital: crear, cambiar, reglas humanas de solo lectura, pausar o hibernar, y exportar o importar. El ejemplo de abajo muestra la Plantilla #1, el organismo Multi-LLM Context («Cambia de IA, no de criterio.»). Si trabajas con más de una IA, este es el caso de cada día. Acuerdas con Claude Desktop un criterio para la propuesta Tramuntana, y 9xADN lo guarda en la memoria compartida de tu ordenador. Más tarde abres Grok Build para continuar la propuesta: puede leer el mismo criterio, sin copiar y pegar. Si Grok Build propone un cambio a través de 9xADN, la propuesta espera en el panel hasta que la apruebas o la rechazas.
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
 [Descarga 9xADN v0.03.0](https://9xadn.com/es/xen-node/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
+
+El ciclo de vida de un organismo digital
+
+## El ciclo de vida de un organismo digital de 9xADN
+
+9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.03.0, cada organismo sigue el mismo ciclo de vida:
+
+1. **Crear**
+
+   Crea un organismo desde cero o desde una de las tres plantillas iniciales: Multi-LLM Context, Project / Client Guardian o Personal Sentinel.
+2. **Cambiar**
+
+   Cambia de un organismo a otro con el selector de arriba del panel. Cada organismo conserva su nombre, su misión, su memoria y sus reglas humanas.
+3. **Reglas humanas de solo lectura**
+
+   Escribe las reglas humanas de cada organismo. Solo tú puedes crearlas, editarlas o borrarlas en el panel; los asistentes las reciben a través de MCP marcadas como solo lectura y no pueden cambiarlas.
+4. **Pausar o hibernar**
+
+   Pausa o hiberna un organismo. Mientras el organismo activo está pausado o hibernado, 9xADN rechaza las escrituras en la memoria, las reservas y las propuestas de acción que le llegan a través de MCP.
+5. **Exportar e importar**
+
+   Exporta cualquier organismo como archivo `.9x-template.json` solo con el nombre, la misión y las reglas humanas, nunca notas privadas ni secretos, e importa una plantilla `.9x` con un clic.
+
+Los asistentes se conectan al organismo activo, y tú gobiernas desde el panel lo que proponen a través de 9xADN. El ejemplo de abajo muestra cómo la Plantilla inicial #1, el organismo Multi-LLM Context, conecta Claude Desktop y Grok Build.
+
 
 De un vistazo
 
@@ -124,6 +149,8 @@ Transparencia
 La arquitectura
 
 ## Detalles técnicos: cómo está hecha la memoria
+
+Técnicamente, 9xADN ejecuta un servidor MCP (Model Context Protocol) local en tu ordenador, con 7 herramientas para el estado, la memoria compartida, las reservas y las aprobaciones.
 
 Cada organismo digital de 9xADN guarda su memoria en archivos `.9x`: piezas pequeñas con identidad propia que se pueden verificar y replicar entre tus propios dispositivos. Por eso tu memoria es local y tuya, y no depende de la nube de un solo proveedor de IA.
 
