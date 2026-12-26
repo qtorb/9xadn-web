@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 By [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verified against code: v0.04.2 · 26 Dec 2026
+
 # Read-only human rules for AI assistants
 
 Create, replicate, and govern your own digital organisms.
@@ -29,6 +31,8 @@ The fix is to separate what assistants may change from what only you may change.
 | **Connected AI assistant (via local MCP)** | Read the human rules, marked `read_only: true`, and the memory view it is authorized to see, subject to per-assistant minimum access; propose changes with `9x_accio_proposa`, which wait for your decision; never create, edit or delete human rules directly, because no MCP tool can write them. |
 
 One boundary to keep in mind: this protection covers what assistants do through 9xADN. If an assistant writes to files on disk directly, outside 9xADN, 9xADN does not stop it.
+
+Why must the rules be strictly read-only for assistants? In real-world agentic incidents, when an agent can write its own standing rules, a single instruction can turn into a permanent rule that bypasses future approval prompts. Keeping human rules editable only by you, in the local panel, prevents that failure mode by design.
 
 ## From repeated rejections to a rule, with your approval
 

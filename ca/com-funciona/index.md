@@ -11,6 +11,13 @@ Creador i gestor dels teus organismes digitals personals (.9x), als teus propis 
 
 [Descarrega 9xADN v0.04.2](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
+## 9xADN en resum
+
+1. **Organismes `.9x` locals:** La teva memòria, la missió i les regles humanes de només lectura viuen com a fitxers locals al teu ordinador, sense compte obligatori ni núvol.
+2. **Accés MCP local acotat:** Assistents com Claude Desktop i Grok Build llegeixen el mateix organisme per MCP local, sota les teves regles de només lectura i l’accés mínim per assistent.
+3. **Aprovació humana abans d’aplicar:** Les propostes esperen al teu panell local amb evidència i registre d’auditoria abans que res canviï a través de 9xADN.
+
+
 El cicle de vida d’un organisme digital
 
 ## El cicle de vida d’un organisme digital de 9xADN

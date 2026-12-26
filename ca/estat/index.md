@@ -11,11 +11,20 @@ Preferim dir-ho clar. Avui pots descarregar **9xADN v0.04.2** per a Windows, mac
 
 Actualitzat el 26/12/2026
 
+> Versió vigent: v0.04.2 · Codi i CI verificats: 26 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
+
 ## D’un cop d’ull
 
 1. **Què pots provar avui (v0.04.2)**: Panell local, 3 plantilles inicials, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
 2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura/notarització del codi.
 3. **Fora d’abast**: Comptes al núvol, propagació no autoritzada i execució en segon pla sense la teva aprovació.
+
+
+## Què ha canviat últimament
+
+1. **26 des 2026 · v0.04.2 — Accés mínim per assistent (`acces_assistents`)** — S’han afegit filtres de lectura per assistent (nivell `core`, llista de projectes permesos, redacció d’imports i correus) a `9x_memoria_llegeix`, amb recomptes al Coverage Ledger. **Per què:** No tots els assistents d’IA necessiten veure tots els correus de clients ni tots els preus acordats.
+2. **26 des 2026 · v0.04.1 — Cinc esdeveniments d’ús anònims activats per defecte** — S’han afegit 5 comptadors d’Umami Cloud d’enumeració tancada (desactivables amb 1 clic o `DO_NOT_TRACK=1`) i s’han actualitzat les FAQ i l’avís de privacitat perquè diguin «per defecte». **Per què:** Publicar sense saber si les instal·lacions connecten realment un assistent deixa la feina de producte a cegues, i l’honestedat exigeix explicar el comportament activat per defecte abans de la descàrrega.
+3. **26 des 2026 · v0.04.0 — Comprovacions vives de Guardian i Sentinel** — S’ha activat el bloqueig real de contradiccions (Project / Client Guardian) i el bloqueig de secrets en fitxers (Personal Sentinel), amb governança declarativa i registre al Coverage Ledger. **Per què:** Les plantilles inicials són més útils quan les seves regles apliquen comprovacions reals dins de 9xADN, en lloc de ser notes passives.
 
 
 ## Publicat avui

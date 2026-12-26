@@ -11,11 +11,20 @@ Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.2** para Windows, m
 
 Actualizado el 26/12/2026
 
+> Versión vigente: v0.04.2 · Código y CI verificados: 26 dic 2026 · Prueba en hardware real Windows/macOS: prevista 27 dic 2026
+
 ## De un vistazo
 
 1. **Qué puedes probar hoy (v0.04.2)**: Panel local, 3 plantillas iniciales, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
 2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma/notarización del código.
 3. **Fuera de alcance**: Cuentas en la nube, propagación no autorizada y ejecución en segundo plano sin tu aprobación.
+
+
+## Qué ha cambiado últimamente
+
+1. **26 dic 2026 · v0.04.2 — Acceso mínimo por asistente (`acces_assistents`)** — Se han añadido filtros de lectura por asistente (nivel `core`, lista de proyectos permitidos, redacción de importes y correos) a `9x_memoria_llegeix`, con recuentos en el Coverage Ledger. **Por qué:** No todos los asistentes de IA necesitan ver todos los correos de clientes ni todos los precios acordados.
+2. **26 dic 2026 · v0.04.1 — Cinco eventos de uso anónimos activados por defecto** — Se han añadido 5 contadores de Umami Cloud de enumeración cerrada (desactivables con 1 clic o `DO_NOT_TRACK=1`) y se han actualizado las FAQ y el aviso de privacidad para que digan «por defecto». **Por qué:** Publicar sin saber si las instalaciones conectan realmente un asistente deja el trabajo de producto a ciegas, y la honestidad exige explicar el comportamiento activado por defecto antes de la descarga.
+3. **26 dic 2026 · v0.04.0 — Comprobaciones en vivo de Guardian y Sentinel** — Se ha activado el bloqueo real de contradicciones (Project / Client Guardian) y el bloqueo de secretos en archivos (Personal Sentinel), con gobernanza declarativa y registro en el Coverage Ledger. **Por qué:** Las plantillas iniciales son más útiles cuando sus reglas aplican comprobaciones reales dentro de 9xADN, en lugar de ser notas pasivas.
 
 
 ## Publicado hoy

@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 Por [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verificado contra el código: v0.04.2 · 26 dic 2026
+
 # Reglas humanas de solo lectura para asistentes de IA
 
 Crea, replica y gobierna tus organismos digitales.
@@ -29,6 +31,8 @@ La solución es separar lo que los asistentes pueden cambiar de lo que solo pued
 | **Asistente de IA conectado (por MCP local)** | Leer las reglas humanas, marcadas `read_only: true`, y la vista de la memoria que tiene autorizada, sujeta al acceso mínimo por asistente; proponer cambios con `9x_accio_proposa`, que esperan tu decisión; nunca crear, editar ni borrar reglas humanas directamente, porque ninguna herramienta MCP puede escribirlas. |
 
 Un límite que conviene tener presente: esta protección cubre lo que los asistentes hacen a través de 9xADN. Si un asistente escribe directamente en los archivos del disco, fuera de 9xADN, 9xADN no lo detiene.
+
+¿Por qué deben ser las reglas estrictamente de solo lectura para los asistentes? En incidentes reales con agentes, cuando un agente puede escribir sus propias reglas permanentes, una sola instrucción puede convertirse en una regla permanente que se salta las solicitudes de aprobación futuras. Mantener las reglas humanas editables solo por ti, en el panel local, evita ese modo de fallo por diseño.
 
 ## De rechazos repetidos a una regla, con tu aprobación
 

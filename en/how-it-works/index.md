@@ -11,6 +11,13 @@ Creator and manager of your personal digital organisms (.9x), on your own device
 
 [Download 9xADN v0.04.2](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
 
+## 9xADN in brief
+
+1. **Local `.9x` organisms:** Your memory, mission, and read-only human rules live as local files on your computer—no mandatory account or cloud.
+2. **Scoped local MCP access:** Assistants like Claude Desktop and Grok Build read the same organism over local MCP, under your read-only rules and per-assistant minimum access.
+3. **Human approval before applying:** Proposals wait in your local panel with evidence and audit logging before anything changes through 9xADN.
+
+
 The digital organism lifecycle
 
 ## The lifecycle of a 9xADN digital organism

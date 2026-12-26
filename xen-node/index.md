@@ -9,6 +9,8 @@ Download 9xADN v0.04.2 for your computer. It opens with a double click and shows
 
 Creator and manager of your personal digital organisms (.9x), on your own devices. Only on your own authorized devices: it replicates encrypted .9x data, never executables. No account required.
 
+> Current release: v0.04.2 · Code & CI verified: 26 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
+
 [Download 9xADN v0.04.2](https://9xadn.com/xen-node/#descarrega)
 
 Download

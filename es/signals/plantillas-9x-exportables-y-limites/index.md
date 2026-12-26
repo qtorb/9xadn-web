@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 Por [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verificado contra el código: v0.04.2 · 26 dic 2026
+
 # Plantillas .9x gratuitas exportables y límites honestos
 
 Crea, replica y gobierna tus organismos digitales.
