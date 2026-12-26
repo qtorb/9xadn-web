@@ -13,7 +13,7 @@ Si trabajas con más de un asistente de IA, por ejemplo Claude Desktop y Grok Bu
 
 La solución es separar lo que los asistentes pueden cambiar de lo que solo puedes cambiar tú. Los [bloques de memoria de Letta AI](https://docs.letta.com/guides/agents/memory-blocks) lo hacen con una marca `read_only`: los bloques se pueden leer y escribir por defecto, pero cuando un bloque es de solo lectura, el agente no puede actualizarlo. Letta lo propone para políticas compartidas que todos los agentes deben leer pero ninguno debe reescribir. Esa idea inspiró las reglas humanas de solo lectura de 9xADN.
 
-## Cómo funcionan las reglas humanas de solo lectura en 9xADN v0.04.1
+## Cómo funcionan las reglas humanas de solo lectura en 9xADN v0.04.2
 
 - **Guardadas con el organismo.** Cada organismo digital guarda sus reglas humanas en `organismes.json`, un archivo local en tu ordenador.
 - **Visibles para los asistentes, marcadas como solo lectura.** Cuando un asistente llama a `9x_memoria_llegeix`, recibe las reglas humanas del organismo activo (o del organismo que pide), cada una marcada `read_only: true`.
@@ -31,10 +31,10 @@ La propuesta aparece en el panel, y nada cambia hasta que pulsas Aplica o Descar
 
 - [Documentación de Letta AI: bloques de memoria y bloques de solo lectura](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.1](https://9xadn.com/es/xen-node/)
+[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.2](https://9xadn.com/es/xen-node/)
 
 ## Pruébalo con el organismo inicial
 
-Descarga 9xADN v0.04.1 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
+Descarga 9xADN v0.04.2 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.04.1](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.2](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

@@ -5,20 +5,25 @@ Updated: 2026-12-26
 
 Create, replicate, and govern your own digital organisms.
 
-We’d rather say it plainly. Today you can download **9xADN v0.04.1** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.04.2** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
-[Download 9xADN v0.04.1](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.2](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-26
 
 ## At a glance
 
-1. **What you can try today (v0.04.1)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.04.2)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 
 
 ## Shipped today
+
+### v0.04.2
+
+- **9xADN v0.04.2 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
+- **v0.04.2 · Per-assistant minimum access (scoped reads and redaction)**With acces_assistents in an organism’s governance, you can limit, for each assistant (Claude Desktop, Grok Build, other, or all), what 9x_memoria_llegeix returns: core memory only, and only the projects you allow. Amounts and email addresses can be hidden in the response. The files on disk are never changed, and each filtered read is recorded in the Coverage Ledger with counts only. Without acces_assistents, reads behave exactly as before.
 
 ### v0.04.1
 
@@ -68,7 +73,7 @@ Updated on 2026-12-26
 
 3
 
-- **Validation on real computers**Test v0.04.1 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
+- **Validation on real computers**Test v0.04.2 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 - **Validation with 5 people**Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 - **Visual guide to the warnings**Real screenshots of the SmartScreen (Windows) and Gatekeeper (macOS) warnings, to add a mini-guide to the download.
 
@@ -101,4 +106,4 @@ Updated on 2026-12-26
 - That the panel is understoodWho is working, who is waiting for permission and what they share, at a glance.
 - That there is recurring usageBefore adding new features or paying for code signing.
 
-[How 9xADN v0.04.1 works](https://9xadn.com/en/how-it-works/)
+[How 9xADN v0.04.2 works](https://9xadn.com/en/how-it-works/)
