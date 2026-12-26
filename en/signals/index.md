@@ -23,10 +23,10 @@ Note 3 · 26 Dec 2026
 
 ## [Free exportable .9x templates and honest boundaries](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/)
 
-Three starter templates, free .9x template export and import, and the honest limits of replication, approvals and sync in v0.03.0.
+Three starter templates, free .9x template export and import, and the honest limits of replication, approvals and sync in v0.04.0.
 
 ## Try it with the starter organism
 
-Download 9xADN v0.03.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
+Download 9xADN v0.04.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.03.0](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.0](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)

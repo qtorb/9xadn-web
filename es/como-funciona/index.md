@@ -9,13 +9,13 @@ Crea, replica y gobierna tus organismos digitales.
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
-[Descarga 9xADN v0.03.0](https://9xadn.com/es/xen-node/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
+[Descarga 9xADN v0.04.0](https://9xadn.com/es/xen-node/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
 
 El ciclo de vida de un organismo digital
 
 ## El ciclo de vida de un organismo digital de 9xADN
 
-9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.03.0, cada organismo sigue el mismo ciclo de vida:
+9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.04.0, cada organismo sigue el mismo ciclo de vida:
 
 1. **Crear**
 
@@ -31,7 +31,7 @@ El ciclo de vida de un organismo digital
    Pausa o hiberna un organismo. Mientras el organismo activo está pausado o hibernado, 9xADN rechaza las escrituras en la memoria, las reservas y las propuestas de acción que le llegan a través de MCP.
 5. **Exportar e importar**
 
-   Exporta cualquier organismo como archivo `.9x-template.json` solo con el nombre, la misión y las reglas humanas, nunca notas privadas ni secretos, e importa una plantilla `.9x` con un clic.
+   Exporta cualquier organismo como plantilla `.9x-template.json` limpia, solo con el nombre, la misión y las reglas humanas, nunca notas privadas ni secretos, o como paquete `.9x` completo (`<slug>.9x.json`) con su identidad, los rasgos, las reglas humanas, la memoria y el estado del ciclo de vida, e importa una plantilla o un paquete con un clic.
 
 Los asistentes se conectan al organismo activo, y tú gobiernas desde el panel lo que proponen a través de 9xADN. El ejemplo de abajo muestra cómo la Plantilla inicial #1, el organismo Multi-LLM Context, conecta Claude Desktop y Grok Build.
 
@@ -135,7 +135,7 @@ Al terminar, «Cerrar 9xADN» pide confirmación y detiene el programa de forma 
 
 Inicio muestra tus asistentes y las aprobaciones que te esperan. Al lado, cuatro pestañas: Memoria (el cuaderno compartido .9x, con criterios, proyectos e historial), Asistentes (estado de conexión y configuración), Actividad (reservas temporales, historial de propuestas, uso local y propuestas rechazadas) y Configuración (carpetas y copias, auditoría Git y configuración manual MCP).
 
-El panel de 9xADN v0.03.0 está disponible en catalán, español e inglés.
+El panel de 9xADN v0.04.0 está disponible en catalán, español e inglés.
 
 Transparencia
 
@@ -144,7 +144,7 @@ Transparencia
 - **No es un antivirus ni un bloqueo del sistema operativo.** Tu aprobación solo cubre lo que los asistentes proponen a través de 9xADN. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 - **«Pausar la coordinación» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
-- **No está firmado.** La v0.03.0 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
+- **No está firmado.** La v0.04.0 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
 
 La arquitectura
 

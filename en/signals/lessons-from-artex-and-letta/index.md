@@ -21,10 +21,10 @@ Together they describe what a digital organism needs: a memory that stays yours 
 - [Cloud Security Alliance, 1 Dec 2026: Hacking the Hacker’s Agent, target-side code execution against ARTEX](https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-target-side-compromise-20261201-csa/)
 - [Letta AI documentation: memory blocks](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.03.0](https://9xadn.com/xen-node/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.0](https://9xadn.com/xen-node/)
 
 ## Try it with the starter organism
 
-Download 9xADN v0.03.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
+Download 9xADN v0.04.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.03.0](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.0](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)

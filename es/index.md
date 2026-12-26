@@ -5,21 +5,21 @@ Updated: 2026-12-26
 
 El lugar local donde crear, replicar y gestionar tus organismos digitales.
 
-9xADN v0.03.0 es una app local para Windows, macOS y Linux para crear, cambiar, pausar, hibernar, exportar y gobernar tus organismos digitales `.9x`, con reglas humanas de solo lectura y aprobaciones MCP.
+9xADN v0.04.0 es una app local para Windows, macOS y Linux para crear, cambiar, pausar, hibernar, exportar y gobernar tus organismos digitales `.9x`, con reglas humanas de solo lectura y aprobaciones MCP.
 
 Solo en tus dispositivos autorizados: replica datos `.9x` cifrados, nunca ejecutables. Sin cuenta obligatoria ni telemetría.
 
 [Descarga 9xADN](https://9xadn.com/es/xen-node/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
 
-v0.03.0 versión de pruebas · sin firma · Windows, macOS, Linux
+v0.04.0 versión de pruebas · sin firma · Windows, macOS, Linux
 
 Funciona con Claude Desktop, Grok Build y otros asistentes de escritorio compatibles con MCP · Sin cuenta obligatoria · Sin telemetría
 
-Descargas directas · 9xADN v0.03.0 · versión de pruebas
+Descargas directas · 9xADN v0.04.0 · versión de pruebas
 
-[Descargar para Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/xen-node-windows-amd64.exe)[Descargar para Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-apple-silicon.zip)[Descargar para Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.deb)
+[Descargar para Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Descargar para Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-apple-silicon.zip)[Descargar para Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 
-Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/es/xen-node/) y comprobar la suma SHA-256.
+Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/es/xen-node/) y comprobar la suma SHA-256.
 
 La plataforma
 
@@ -31,7 +31,7 @@ Crea organismos digitales personales (`.9x`) desde cero o desde una plantilla in
 
 ### Replicar
 
-Tus organismos son portables: se replican como datos `.9x` cifrados entre tus propios dispositivos autorizados, nunca como ejecutables. En la v0.03.0, la sincronización entre tus dispositivos cubre el organismo inicial, Multi-LLM Context.
+Tus organismos son portables: se replican como datos `.9x` cifrados entre tus propios dispositivos autorizados, nunca como ejecutables. En la v0.04.0, la sincronización entre tus dispositivos cubre el organismo inicial, Multi-LLM Context.
 
 ### Gobernar
 
@@ -46,23 +46,23 @@ Cada plantilla es un genoma de partida: un nombre, una misión y reglas humanas 
 
 ### Ejemplo · Plantilla inicial #1 · Multi-LLM Context
 
-Disponible hoy en la v0.03.0 · “Cambia de IA, no de criterio.”
+Disponible hoy en la v0.04.0 · “Cambia de IA, no de criterio.”
 
 Criterios compartidos, reglas humanas de solo lectura y aprobaciones MCP entre Claude Desktop, Grok Build y otros asistentes MCP locales. Es el organismo inicial que conserva tu memoria compartida existente, y la plantilla `.9x` gratuita está incluida y se puede exportar.
 
 ### Plantilla #2 · Project / Client Guardian
 
-Plantilla inicial incluida en la v0.03.0
+Plantilla inicial incluida en la v0.04.0
 
-Un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada. La automatización completa de evidencias y cobertura llegará después.
+Un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada. Desde la v0.04.0, impide que un asistente sobrescriba con un valor distinto un precio, coste, alcance, plazo o decisión registrados, y le pide que proponga el cambio con evidencias para que lo apruebes.
 
 ### Plantilla #3 · Personal Sentinel
 
-Plantilla inicial incluida en la v0.03.0
+Plantilla inicial incluida en la v0.04.0
 
-Un organismo de higiene local con reglas humanas para vigilar carpetas clave, mantener los secretos fuera de notas y archivos compartidos y pedirte aprobación antes de cambiar archivos. La sincronización entre dispositivos para los organismos adicionales llegará después.
+Un organismo de higiene local con reglas humanas para vigilar carpetas clave, mantener los secretos fuera de notas y archivos compartidos y pedirte aprobación antes de cambiar archivos. Desde la v0.04.0, bloquea las propuestas y las copias de carpetas de archivos de texto que contienen un secreto real, y no se propone ni se ejecuta ninguna copia de carpetas mientras todos los organismos Sentinel están pausados o hibernados.
 
-Las plantillas #2 y #3 están incluidas como plantillas iniciales: crean un organismo con su misión y sus reglas humanas. Todavía no vigilan carpetas ni revisan documentos por su cuenta.
+Las plantillas #2 y #3 están incluidas como plantillas iniciales: crean un organismo con su misión y sus reglas humanas. Desde la v0.04.0 tienen comprobaciones reales: Project / Client Guardian bloquea las contradicciones con precios, costes, alcance, plazos o decisiones registrados, y Personal Sentinel bloquea los archivos de texto que contienen un secreto real. Solo actúan sobre lo que llega a 9xADN, y 9xADN no es un antivirus.
 
 Por qué organismos digitales
 
@@ -148,7 +148,7 @@ En pocas palabras
 
 ## ¿Qué es 9xADN? El creador y gestor de tus organismos digitales personales (.9x)
 
-9xADN es un pequeño programa local para Windows, macOS y Linux que se abre con un doble clic y muestra el panel en el navegador. En la v0.03.0 creas organismos digitales desde cero o desde una plantilla inicial, cambias de uno a otro y los pausas, hibernas, exportas o eliminas. Cada organismo tiene su nombre, su misión, sus reglas humanas de solo lectura y su memoria en archivos `.9x` locales.
+9xADN es un pequeño programa local para Windows, macOS y Linux que se abre con un doble clic y muestra el panel en el navegador. En la v0.04.0 creas organismos digitales desde cero o desde una plantilla inicial, cambias de uno a otro y los pausas, hibernas, exportas o eliminas. Cada organismo tiene su nombre, su misión, sus reglas humanas de solo lectura y su memoria en archivos `.9x` locales.
 
 Los asistentes se conectan al organismo activo a través de MCP, el protocolo abierto que permite que aplicaciones de IA de escritorio como Claude Desktop y Grok Build se conecten a herramientas locales. En el panel apruebas o rechazas lo que te proponen a través de 9xADN.
 
@@ -178,17 +178,17 @@ Transparencia
 - **«Pausar la coordinación» no cierra tus asistentes.** Mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
 - **No es una herramienta de copias de seguridad de carpetas.** Las carpetas son solo el lugar donde viven tus datos; el valor son tus organismos: su memoria, sus reglas y tu aprobación.
 - **No es una nube.** No hay ninguna nube obligatoria ni telemetría, pero lo que envías a una IA remota llega a ese proveedor como siempre.
-- **La sincronización todavía no cubre todos los organismos.** En la v0.03.0, la sincronización entre tus dispositivos solo cubre el organismo inicial, Multi-LLM Context. Los demás organismos se quedan en el ordenador donde los creaste.
+- **La gobernanza personalizada todavía no viaja con la sincronización.** En la v0.04.0, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
 
 Nuevo · versión de pruebas
 
-## Descarga 9xADN v0.03.0
+## Descarga 9xADN v0.04.0
 
 El programa local de 9xADN para Windows, macOS y Linux. Versión de pruebas, sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez.
 
-[Descargar para Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/xen-node-windows-amd64.exe)[Descargar para Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-apple-silicon.zip)[Descargar para Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.deb)
+[Descargar para Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/xen-node-windows-amd64.exe)[Descargar para Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-apple-silicon.zip)[Descargar para Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.deb)
 
-Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/es/xen-node/) y comprobar la suma SHA-256.
+Mac con procesador Intel: [versión Intel](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-macos-intel.zip). Otras distribuciones de Linux (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.0/9xADN-linux-amd64.tar.gz). [Cómo instalarlo paso a paso](https://9xadn.com/es/xen-node/) y comprobar la suma SHA-256.
 
 Preguntas frecuentes
 
@@ -196,7 +196,7 @@ Preguntas frecuentes
 
 ### ¿Qué es 9xADN?
 
-9xADN es el creador y gestor de tus organismos digitales personales (.9x): una app local para Windows, macOS y Linux. En la v0.03.0 puedes crear, cambiar, pausar, hibernar, exportar y gobernar organismos, con reglas humanas de solo lectura y un panel donde apruebas o rechazas lo que los asistentes te proponen a través de 9xADN. Es una versión de pruebas gratuita.
+9xADN es el creador y gestor de tus organismos digitales personales (.9x): una app local para Windows, macOS y Linux. En la v0.04.0 puedes crear, cambiar, pausar, hibernar, exportar y gobernar organismos, con reglas humanas de solo lectura y un panel donde apruebas o rechazas lo que los asistentes te proponen a través de 9xADN. Es una versión de pruebas gratuita.
 
 ### ¿Qué es un organismo digital en 9xADN?
 
@@ -204,7 +204,7 @@ Un organismo digital personal .9x es una entidad local con un nombre, una misió
 
 ### ¿Cuáles son las plantillas iniciales?
 
-La v0.03.0 incluye tres plantillas iniciales: Multi-LLM Context («Cambia de IA, no de criterio.»), Project / Client Guardian y Personal Sentinel. Puedes crear un organismo a partir de cualquiera de ellas con un clic.
+La v0.04.0 incluye tres plantillas iniciales: Multi-LLM Context («Cambia de IA, no de criterio.»), Project / Client Guardian y Personal Sentinel. Puedes crear un organismo a partir de cualquiera de ellas con un clic.
 
 ### ¿Qué incluye una plantilla .9x exportada?
 
@@ -220,7 +220,7 @@ Si el organismo activo está pausado o hibernado, 9xADN rechaza las escrituras e
 
 ### ¿La sincronización entre dispositivos cubre todos los organismos?
 
-Todavía no. En la v0.03.0, la sincronización entre tus dispositivos solo cubre el organismo inicial, Multi-LLM Context. Los demás organismos se quedan en el ordenador donde los creaste.
+Sí. En la v0.04.0, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados, y respeta los organismos pausados o hibernados. Un límite: la gobernanza declarativa personalizada todavía no viaja con esa sincronización, así que en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
 
 ### ¿Qué es MCP?
 
@@ -232,7 +232,7 @@ MCP es el protocolo abierto que permite que aplicaciones de IA de escritorio com
 
 ### ¿Es gratis? ¿Es código abierto?
 
-Es una versión de pruebas gratuita (v0.03.0). El código fuente es público en github.com/qtorb/9xadn; por ahora todos los derechos están reservados y todavía no se ha elegido licencia.
+Es una versión de pruebas gratuita (v0.04.0). El código fuente es público en github.com/qtorb/9xadn; por ahora todos los derechos están reservados y todavía no se ha elegido licencia.
 
 ### ¿En qué se diferencia 9xADN de un orquestador de agentes?
 

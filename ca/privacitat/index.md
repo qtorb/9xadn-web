@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 Soc l’Albert Garcia Pujadas, responsable del tractament de les teves dades. Em pots escriure a [hola@9xadn.com](mailto:hola@9xadn.com).
 
-**L’app 9xADN.** 9xADN v0.03.0 és una app local per a Windows, macOS i Linux. No necessita cap compte i no té telemetria: els teus organismes digitals (.9x), la seva memòria i les seves regles es queden al teu ordinador, i l’app no m’envia dades d’ús ni les envia a cap servidor de 9xADN. Si sincronitzes entre els teus dispositius, les dades .9x viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzes; jo no les rebo.
+**L’app 9xADN.** 9xADN v0.04.0 és una app local per a Windows, macOS i Linux. No necessita cap compte i no té telemetria: els teus organismes digitals (.9x), la seva memòria i les seves regles es queden al teu ordinador, i l’app no m’envia dades d’ús ni les envia a cap servidor de 9xADN. Si sincronitzes entre els teus dispositius, les dades .9x viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzes; jo no les rebo.
 
 **Què passa quan visites 9xadn.com?** GitHub Pages allotja aquest web i registra l’adreça IP dels visitants per motius de seguretat, d’acord amb la [declaració de privacitat de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Aquest web no desa galetes ni fa servir eines d’analítica ni scripts de seguiment.
 
@@ -18,4 +18,4 @@ A la mateixa adreça pots demanar accés, rectificació, supressió, limitació 
 2026-12-26
 
 ---
-Descarrega 9xADN v0.03.0: https://9xadn.com/ca/xen-node/ · hola@9xadn.com
+Descarrega 9xADN v0.04.0: https://9xadn.com/ca/xen-node/ · hola@9xadn.com
