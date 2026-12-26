@@ -7,7 +7,7 @@ Updated: 2026-12-26
 
 Create, replicate, and govern your own digital organisms.
 
-A digital organism is easier to understand when you can start from one. v0.04.0 includes three starter templates:
+A digital organism is easier to understand when you can start from one. v0.04.1 includes three starter templates:
 
 - **Multi-LLM Context** · “Change your AI, not your mind.” Shared criteria, read-only human rules and MCP approvals across Claude Desktop, Grok Build and other local MCP assistants. Ready today.
 - **Project / Client Guardian** · a dedicated organism for one project or client, with human rules to check pricing, scope and decisions before anything ships.
@@ -17,12 +17,12 @@ Any organism can be exported as a free `.9x-template.json` file, and a template 
 
 Replication, in 9xADN, means encrypted `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Since v0.04.0, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
 
-And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.04.0 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
+And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.04.1 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.0](https://9xadn.com/xen-node/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.1](https://9xadn.com/xen-node/)
 
 ## Try it with the starter organism
 
-Download 9xADN v0.04.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
+Download 9xADN v0.04.1 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.04.0](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.1](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)

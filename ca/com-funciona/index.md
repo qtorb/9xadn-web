@@ -9,13 +9,13 @@ Crea, replica i governa els teus organismes digitals.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN v0.04.1](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 El cicle de vida d’un organisme digital
 
 ## El cicle de vida d’un organisme digital de 9xADN
 
-9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.04.0, cada organisme segueix el mateix cicle de vida:
+9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.04.1, cada organisme segueix el mateix cicle de vida:
 
 1. **Crear**
 
@@ -99,7 +99,7 @@ El panell mostra els assistents connectats a 9xADN al teu ordinador i les propos
 
 núvols obligatoris
 
-La memòria `.9x` viu al teu ordinador. 9xADN no té telemetria.
+La memòria `.9x` viu al teu ordinador. Des de la v0.04.1, 9xADN pot enviar mètriques d’ús anònimes opcionals, que pots desactivar.
 
 1. **Connecta**
 
@@ -141,8 +141,8 @@ Transparència
 
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
-- **No és un núvol.** No hi ha cap núvol obligatori ni telemetria, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-- **No està signat.** La v0.04.0 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No és un núvol.** No hi ha cap núvol obligatori i, des de la v0.04.1, només mètriques d’ús anònimes opcionals que pots desactivar, però el que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
+- **No està signat.** La v0.04.1 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 L’arquitectura
 

@@ -21,10 +21,10 @@ Juntes descriuen el que necessita un organisme digital: una memòria que continu
 - [Cloud Security Alliance, 01/12/2026: Hacking the Hacker’s Agent, target-side code execution against ARTEX](https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-target-side-compromise-20261201-csa/)
 - [Documentació de Letta AI: memory blocks](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/)
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.04.1](https://9xadn.com/ca/xen-node/)
 
 ## Prova-ho amb l’organisme inicial
 
-Descarrega 9xADN v0.04.0 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
+Descarrega 9xADN v0.04.1 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.04.0](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.1](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)

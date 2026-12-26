@@ -11,7 +11,7 @@ If you work with more than one AI assistant, for example Claude Desktop and Grok
 
 The fix is to separate what assistants may change from what only you may change. [Letta AI’s memory blocks](https://docs.letta.com/guides/agents/memory-blocks) do this with a `read_only` flag: blocks are read-write by default, but when a block is read-only, the agent cannot update it. Letta suggests this for shared policies that every agent should read but none should rewrite. That idea inspired the read-only human rules in 9xADN.
 
-## How read-only human rules work in 9xADN v0.04.0
+## How read-only human rules work in 9xADN v0.04.1
 
 - **Stored with the organism.** Each digital organism keeps its human rules in `organismes.json`, a local file on your computer.
 - **Visible to assistants, marked read-only.** When an assistant calls `9x_memoria_llegeix`, it receives the human rules of the active organism (or of the organism it asks for), each marked `read_only: true`.
@@ -29,10 +29,10 @@ The suggestion appears in the panel, and nothing changes until you press Apply o
 
 - [Letta AI documentation: memory blocks and read-only blocks](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.0](https://9xadn.com/xen-node/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.1](https://9xadn.com/xen-node/)
 
 ## Try it with the starter organism
 
-Download 9xADN v0.04.0 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
+Download 9xADN v0.04.1 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.04.0](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.1](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
