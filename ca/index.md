@@ -151,7 +151,7 @@ En poques paraules
 
 Els assistents es connecten a l’organisme actiu a través d’MCP, el protocol obert que permet que aplicacions d’IA d’escriptori com Claude Desktop i Grok Build es connectin a eines locals. Al panell aproves o rebutges el que et proposen a través de 9xADN.
 
-9xADN no té cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori pot enviar mètriques d’ús anònimes opcionals, que pots desactivar al panell. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
+9xADN no té cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud, sense cap dada personal. Els pots desactivar amb un clic al peu del panell, o amb DO_NOT_TRACK=1 o XEN_TELEMETRIA=0. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
 Pas a pas
 
@@ -176,7 +176,7 @@ Transparència
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
 - **No és una eina de còpies de seguretat de carpetes.** Les carpetes són només el lloc on viuen les teves dades; el valor són els teus organismes: la seva memòria, les seves regles i la teva aprovació.
-- **No és un núvol.** No hi ha cap núvol obligatori i, des de la v0.04.1, només mètriques d’ús anònimes opcionals que pots desactivar, però el que envies a una IA remota arriba a aquell proveïdor com sempre.
+- **No és un núvol.** No hi ha cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud; els pots desactivar amb un clic. El que envies a una IA remota arriba a aquell proveïdor com sempre.
 - **La governança personalitzada encara no viatja amb la sincronització.** A la v0.04.1, la sincronització xifrada d’extrem a extrem entre els teus dispositius cobreix tots els organismes, incloent-hi les marques de només lectura, el projecte, les regles humanes, els camps temporals i els esborrats. La governança declarativa personalitzada encara no viatja amb aquesta sincronització: a l’altre dispositiu s’aplica la governança per defecte de la plantilla d’origen.
 
 Nou · versió de proves
@@ -263,4 +263,4 @@ Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la mem�
 
 ### Les meves dades surten del meu ordinador?
 
-9xADN no té cap núvol obligatori, i la memòria .9x viu al teu ordinador. Si sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
+Els teus organismes, la seva memòria i les seves regles es queden al teu ordinador, i 9xADN no té cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud (inici de l’app, organisme creat, assistent connectat, sincronització aparellada, plantilla exportada), mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria. Els pots desactivar amb un clic al peu del panell, o amb DO_NOT_TRACK=1. Si sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.

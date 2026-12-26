@@ -151,7 +151,7 @@ In short
 
 Assistants connect to the active organism through MCP, the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. In the panel you approve or reject what they propose through 9xADN.
 
-9xADN has no mandatory cloud. Since v0.04.1, the desktop app can send optional anonymous usage metrics, which you can turn off in the panel. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
+9xADN has no mandatory cloud. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
 
 Step by step
 
@@ -176,7 +176,7 @@ Transparency
 - **It isn’t an antivirus or an operating-system block.** Your approval only covers what assistants propose through 9xADN. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 - **“Pause coordination” doesn’t close your assistants.** While it is active, 9xADN refuses the writes, reservations and proposals that reach it from your assistants.
 - **It isn’t a folder backup tool.** Folders are just where your data lives; the value is your organisms: their memory, their rules and your approval.
-- **It isn’t a cloud.** There is no mandatory cloud and, since v0.04.1, only optional anonymous usage metrics that you can turn off, but whatever you send to a remote AI reaches that provider as usual.
+- **It isn’t a cloud.** There is no mandatory cloud. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default; you can turn them off in one click. Whatever you send to a remote AI reaches that provider as usual.
 - **Custom governance doesn’t travel in sync yet.** In v0.04.1, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
 
 New · test version
@@ -263,4 +263,4 @@ It pauses coordination: while it is active, 9xADN refuses writes to the shared m
 
 ### Does my data leave my computer?
 
-9xADN has no mandatory cloud, and the .9x memory lives on your computer. If you sync between your devices, the data travels end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
+Your organisms, their memory and their rules stay on your computer, and 9xADN has no mandatory cloud. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default (app start, organism created, assistant connected, sync paired, template exported), never organism names, file paths, rules or memory content. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1. If you sync between your devices, the data travels end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.

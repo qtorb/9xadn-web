@@ -151,7 +151,7 @@ En pocas palabras
 
 Los asistentes se conectan al organismo activo a través de MCP, el protocolo abierto que permite que aplicaciones de IA de escritorio como Claude Desktop y Grok Build se conecten a herramientas locales. En el panel apruebas o rechazas lo que te proponen a través de 9xADN.
 
-9xADN no tiene ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio puede enviar métricas de uso anónimas opcionales, que puedes desactivar en el panel. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+9xADN no tiene ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud, sin ningún dato personal. Puedes desactivarlos con un clic en el pie del panel, o con DO_NOT_TRACK=1 o XEN_TELEMETRIA=0. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 
 Paso a paso
 
@@ -176,7 +176,7 @@ Transparencia
 - **No es un antivirus ni un bloqueo del sistema operativo.** Tu aprobación solo cubre lo que los asistentes proponen a través de 9xADN. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 - **«Pausar la coordinación» no cierra tus asistentes.** Mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
 - **No es una herramienta de copias de seguridad de carpetas.** Las carpetas son solo el lugar donde viven tus datos; el valor son tus organismos: su memoria, sus reglas y tu aprobación.
-- **No es una nube.** No hay ninguna nube obligatoria y, desde la v0.04.1, solo métricas de uso anónimas opcionales que puedes desactivar, pero lo que envías a una IA remota llega a ese proveedor como siempre.
+- **No es una nube.** No hay ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud; puedes desactivarlos con un clic. Lo que envías a una IA remota llega a ese proveedor como siempre.
 - **La gobernanza personalizada todavía no viaja con la sincronización.** En la v0.04.1, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
 
 Nuevo · versión de pruebas
@@ -263,4 +263,4 @@ Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras en l
 
 ### ¿Mis datos salen de mi ordenador?
 
-9xADN no tiene ninguna nube obligatoria, y la memoria .9x vive en tu ordenador. Si sincronizas entre tus dispositivos, los datos viajan cifrados de extremo a extremo por una carpeta que ya sincronizas. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+Tus organismos, su memoria y sus reglas se quedan en tu ordenador, y 9xADN no tiene ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud (inicio de la app, organismo creado, asistente conectado, sincronización emparejada, plantilla exportada), nunca nombres de organismos, rutas de archivos, reglas ni contenido de la memoria. Puedes desactivarlos con un clic en el pie del panel, o con DO_NOT_TRACK=1. Si sincronizas entre tus dispositivos, los datos viajan cifrados de extremo a extremo por una carpeta que ya sincronizas. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.

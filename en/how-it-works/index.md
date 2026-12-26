@@ -99,7 +99,7 @@ The panel shows the assistants connected to 9xADN on your computer and the propo
 
 mandatory clouds
 
-The `.9x` memory lives on your computer. Since v0.04.1, 9xADN can send optional anonymous usage metrics, which you can turn off.
+The `.9x` memory lives on your computer. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default; you can turn them off in one click.
 
 1. **Connect**
 
@@ -143,7 +143,7 @@ Transparency
 
 - **It isn’t an antivirus or an operating-system lock.** Your approval only covers what assistants propose through 9xADN. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 - **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses writes, reservations and proposals that reach it from your assistants.
-- **It isn’t a cloud.** There is no mandatory cloud and, since v0.04.1, only optional anonymous usage metrics that you can turn off, but whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
+- **It isn’t a cloud.** There is no mandatory cloud. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default; you can turn them off in one click. Whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
 - **It isn’t signed.** v0.04.1 is a test version without code signing: Windows or macOS may show a warning the first time you open it.
 
 The architecture

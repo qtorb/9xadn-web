@@ -54,7 +54,7 @@ Have a Mac? If it’s from 2020 or later, it’s usually Apple Silicon. If you�
 
 - Digital organisms with their own memory. What you save with one AI, another can read, with no copy and paste. Each entry records which assistant wrote it.
 - You approve what they propose through 9xADN. Actions that Claude Desktop, Grok Build or other assistants propose to you through 9xADN wait for your approval in the panel. Assistants connect through MCP, the open protocol that lets desktop AI apps connect to local tools.
-- Local, with no mandatory cloud and, since v0.04.1, optional anonymous usage metrics that you can turn off. The `.9x` memory lives on your computer. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
+- Local, with no mandatory cloud. The `.9x` memory lives on your computer. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default; you can turn them off in one click. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
 
 Want to see how it works before installing anything? [Try the interactive demo →](https://9xadn.com/en/#demo-hub)
 
@@ -250,7 +250,7 @@ It pauses coordination: while it is active, 9xADN refuses writes to the shared m
 
 ### Does my data leave my computer?
 
-9xADN has no mandatory cloud, and the .9x memory lives on your computer. If you sync across your devices, the data travels end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
+Your organisms, their memory and their rules stay on your computer, and 9xADN has no mandatory cloud. Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default (app start, organism created, assistant connected, sync paired, template exported), never organism names, file paths, rules or memory content. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1. If you sync between your devices, the data travels end-to-end encrypted through a folder you already sync. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
 
 ### Why do Windows or macOS warn me when I open it?
 
