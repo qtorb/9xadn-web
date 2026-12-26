@@ -19,7 +19,16 @@ The fix is to separate what assistants may change from what only you may change.
 - **Visible to assistants, marked read-only.** When an assistant calls `9x_memoria_llegeix`, it receives the human rules of the active organism (or of the organism it asks for), each marked `read_only: true`.
 - **Not writable by any MCP tool.** No Model Context Protocol tool can create, change or delete a human rule. Assistants can read the rules and are told to respect them, but they cannot edit them.
 - **Edited only by you.** Only you can create, edit or delete human rules, in the local panel.
-- **Versioned history.** Every edit or deletion you make is kept in `regles-historial.json`, with the text before and after, so you can review how a rule changed.
+- **Versioned history.** Every edit or deletion you make is kept in `regles-historial.json`, with the text before and after, so you can review how a rule changed. This history is capped, not unlimited: `regles-historial.json` keeps at most the latest 200 changes across your organisms and stays within 128 KiB, and when either limit is reached the oldest changes are dropped. The panel shows the 20 most recent changes for each organism.
+
+## Who can do what with human rules
+
+| Actor | What they can do |
+| --- | --- |
+| **Human (local panel)** | Read, create, edit and delete human rules; pause or hibernate organisms; approve or reject the changes assistants propose through MCP. |
+| **Connected AI assistant (via local MCP)** | Read the human rules, marked `read_only: true`, and the memory view it is authorized to see, subject to per-assistant minimum access; propose changes with `9x_accio_proposa`, which wait for your decision; never create, edit or delete human rules directly, because no MCP tool can write them. |
+
+One boundary to keep in mind: this protection covers what assistants do through 9xADN. If an assistant writes to files on disk directly, outside 9xADN, 9xADN does not stop it.
 
 ## From repeated rejections to a rule, with your approval
 

@@ -20,9 +20,24 @@ Create, replicate, and govern your own digital organisms.
 
 ## Where they differ
 
-**Letta AI** is a developer platform, with an API and SDK and a server that persists agent state, for developers and teams who build custom stateful agents from scratch: their prompts, tools, memory blocks and multi-agent setups.
+**Letta AI** is a platform for building, running and managing stateful agents, aimed at developers and teams who design custom agents: their prompts, tools, memory and multi-agent setups. To be fair, Letta already runs locally: its CLI can run agents in-process with all agent state kept on the device and no Letta account required, alongside its self-hosted App Server and Letta Cloud. Its long-term memory is [MemFS](https://docs.letta.com/concepts/memfs/), a Git-backed memory filesystem of Markdown files with full version history.
 
 **9xADN** (v0.04.2) is a single-binary local desktop app for Windows, macOS and Linux, with no Docker, no database and no cloud account. It is for individuals who already use Claude Desktop, Grok Build and other local MCP assistants and want portable personal `.9x` digital organisms, with bi-temporal memory (entries can carry validity dates and be queried as of a given date), deterministic consolidation that you approve, a local Coverage Ledger of the governance decisions made by the harness, and free exportable `.9x` templates.
+
+|  | 9xADN | Letta AI |
+| --- | --- | --- |
+| **Local execution** | Yes (single local binary + MCP server) | Yes (local CLI / server) |
+| **Managed object** | `.9x` personal digital organism | Stateful Letta agent |
+| **Primary use case** | Share memory & human rules across existing desktop assistants (Claude Desktop, Grok Build, etc.) | Build, run, and manage stateful agents |
+| **Governance** | Read-only human rules, per-assistant minimum access, and MCP approvals in a local panel | Depends on agent mode and developer configuration |
+
+## Looking for a local alternative to Letta AI?
+
+If you want stateful agents that run on your own computer, Letta itself already offers that: its local CLI keeps agent state on the device, needs no Letta account, and stores memory in Git-backed MemFS. In that sense, you do not need an alternative to Letta to run agents locally.
+
+9xADN answers a different need. It does not build or run agents of its own. It is a local app and MCP server that lets the desktop assistants you already use, such as Claude Desktop and Grok Build, share one memory and one set of read-only human rules, with changes proposed through 9xADN waiting for your approval in a local panel.
+
+The two are complementary when you build stateful agents with Letta and also want the assistants on your computer to respect the same memory and rules. Pick Letta when your job is to build, run and manage stateful agents. Pick 9xADN when your job is to govern existing desktop assistants locally, with human rules that only you can edit.
 
 ## Verdict: complementary, not mutually exclusive
 
@@ -34,6 +49,8 @@ Pick Letta AI when you are building custom agent backends and want a platform to
 - [Letta AI documentation: introduction to stateful agents](https://docs.letta.com/guides/agents/memory)
 - [Letta AI documentation: archival memory](https://docs.letta.com/guides/agents/archival-memory/)
 - [Letta blog: Sleep-time Compute](https://www.letta.com/blog/sleep-time-compute)
+- [Letta documentation: self-hosting and local runtime](https://docs.letta.com/self-hosting/)
+- [Letta documentation: MemFS](https://docs.letta.com/concepts/memfs/)
 
 [← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.2](https://9xadn.com/xen-node/)
 

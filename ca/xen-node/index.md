@@ -188,70 +188,16 @@ Preguntes freqüents
 
 ## Què fa 9xADN, i què no fa
 
-### Què és 9xADN?
+Busques preguntes de producte, com què és un organisme digital o què és MCP? Consulta les [preguntes freqüents completes del producte a la portada de 9xADN](https://9xadn.com/ca/#faq).
 
-9xADN és el creador i gestor dels teus organismes digitals personals (.9x): una app local per a Windows, macOS i Linux (el fitxer de descàrrega es diu xen-node). A la v0.04.2 pots crear, canviar, pausar, hibernar, exportar i governar organismes, amb regles humanes de només lectura i un panell on aproves o rebutges el que els assistents et proposen a través de 9xADN. És una versió de proves gratuïta.
+### Per què Windows o macOS m’avisen quan l’obro?
 
-### Què és un organisme digital a 9xADN?
-
-Un organisme digital personal .9x és una entitat local amb un nom, una missió, regles humanes de només lectura i la seva pròpia memòria. El crees des de zero o des d’una plantilla inicial, i des del panell el pots canviar, pausar, hibernar, exportar o eliminar. Viu al teu ordinador i només actua amb la teva aprovació.
-
-### Quines són les plantilles inicials?
-
-La v0.04.2 inclou tres plantilles inicials: Multi-LLM Context («Canvia d’IA, no de criteri.»), Project / Client Guardian i Personal Sentinel. Pots crear un organisme a partir de qualsevol d’elles amb un clic.
-
-### Què inclou una plantilla .9x exportada?
-
-L’exportació genera un fitxer .9x-template.json amb el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format de l’organisme. Mai no inclou notes privades, memòria, historial ni secrets. Pots importar una plantilla .9x amb un clic: 9xADN en comprova el format i la mida (64 KiB com a màxim) i rebutja els secrets.
-
-### Què són les regles humanes de només lectura?
-
-Són regles que només tu pots crear, editar o esborrar al panell. Els assistents les reben a través d’MCP marcades com a només lectura i no les poden canviar.
-
-### Què passa si un organisme està pausat o hibernat?
-
-Si l’organisme actiu està pausat o hibernat, 9xADN rebutja les escriptures a la memòria, les reserves i les propostes d’acció que li arriben a través d’MCP.
-
-### La sincronització entre dispositius cobreix tots els organismes?
-
-Sí. A la v0.04.2, la sincronització xifrada d’extrem a extrem entre els teus dispositius cobreix tots els organismes, incloent-hi les marques de només lectura, el projecte, les regles humanes, els camps temporals i els esborrats, i respecta els organismes pausats o hibernats. Un límit: la governança declarativa personalitzada encara no viatja amb aquesta sincronització, de manera que a l’altre dispositiu s’aplica la governança per defecte de la plantilla d’origen.
-
-### Què és MCP?
-
-MCP és el protocol obert que permet que aplicacions d’IA d’escriptori com Claude Desktop i Grok Build es connectin a eines locals. 9xADN el fa servir perquè els assistents compatibles puguin llegir i desar la memòria compartida i proposar-te accions perquè les aprovis.
-
-### Funciona amb ChatGPT o Gemini?
-
-9xADN funciona directament amb Claude Desktop, Grok Build i qualsevol assistent d’escriptori compatible amb servidors MCP locals. ChatGPT web i Gemini web avui no tenen connexió MCP local directa. Allà, fes servir el botó d’un clic «Copia resum en Markdown» del panell i enganxa el resum al xat.
-
-### És gratuït? És codi obert?
-
-És una versió de proves gratuïta (v0.04.2). El codi font és públic a github.com/qtorb/9xadn; de moment tots els drets són reservats i encara no s’ha triat llicència.
-
-### En què es diferencia de la memòria integrada de cada IA?
-
-Cada IA guarda la seva memòria dins del seu propi servei. Un organisme digital de 9xADN guarda la teva memòria, la missió i les regles humanes en fitxers .9x locals al teu ordinador, perquè diversos assistents puguin llegir i actualitzar el mateix context i el teu criteri continuï sent teu quan canviïs d’IA.
-
-### L’assistent la llegeix automàticament?
-
-Depèn de l’assistent. Alguns la llegeixen quan és rellevant; també li pots demanar directament que consulti la teva memòria de 9xADN.
-
-### Està xifrada al disc?
-
-Es guarda localment al teu ordinador i no s’envia a cap servidor de 9xADN. Quan sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem. Els fitxers locals depenen del xifratge de disc del teu sistema operatiu (FileVault, BitLocker o LUKS).
-
-### Com el desinstal·lo?
-
-Tanca 9xADN, desconnecta els assistents des del panell (o restaura la còpia de seguretat de configuració .9xadn.bak) i elimina l’app o el programa i la carpeta de dades locals.
-
-### Què fa el botó «Pausa la coordinació»?
-
-Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures a la memòria compartida, les reserves de recursos i les propostes d’acció que li arriben dels assistents. No tanca els teus assistents.
+Perquè la v0.04.2 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS.
 
 ### Les meves dades surten del meu ordinador?
 
 Els teus organismes, la seva memòria i les seves regles es queden al teu ordinador, i 9xADN no té cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud (inici de l’app, organisme creat, assistent connectat, sincronització aparellada, plantilla exportada), mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria. Els pots desactivar amb un clic al peu del panell, o amb DO_NOT_TRACK=1. Si sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
 
-### Per què Windows o macOS m’avisen quan l’obro?
+### Com el desinstal·lo?
 
-Perquè la v0.04.2 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS.
+Tanca 9xADN, desconnecta els assistents des del panell (o restaura la còpia de seguretat de configuració .9xadn.bak) i elimina l’app o el programa i la carpeta de dades locals.

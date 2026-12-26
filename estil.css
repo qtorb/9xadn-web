@@ -589,3 +589,11 @@ html{scroll-behavior:smooth}
 .home-hero .acts .stl{margin-top:0}
 .home-hero .cta-note{margin-top:10px}
 }
+.note-article .note-taula-w{margin-top:18px;overflow-x:auto}
+.note-article .note-taula{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.note-article .note-taula th,.note-article .note-taula td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--ghost)}
+.note-article .note-taula thead th{font-size:14px;font-weight:700;color:var(--soft);border-bottom:2px solid var(--ink)}
+.note-article .note-taula tbody th{font-weight:700;width:26%}
+.note-article .note-taula tbody tr:last-child th,.note-article .note-taula tbody tr:last-child td{border-bottom:0}
+@media(max-width:600px){.note-article .note-taula,.note-article .note-taula thead,.note-article .note-taula tbody,.note-article .note-taula tr,.note-article .note-taula th,.note-article .note-taula td{display:block}.note-article .note-taula thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.note-article .note-taula tbody th{width:auto;padding-bottom:2px;border-bottom:0}.note-article .note-taula tbody td{padding-top:2px}}
+@media(max-width:600px){.note-article .note-taula tbody td[data-l]::before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:var(--soft)}}

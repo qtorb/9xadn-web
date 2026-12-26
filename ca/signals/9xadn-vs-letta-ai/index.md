@@ -20,9 +20,24 @@ Crea, replica i governa els teus organismes digitals.
 
 ## En què es diferencien
 
-**Letta AI** és una plataforma per a desenvolupadors, amb una API i un SDK i un servidor que desa l’estat dels agents, per a desenvolupadors i equips que construeixen des de zero agents amb estat a mida: els seus prompts, eines, blocs de memòria i configuracions multiagent.
+**Letta AI** és una plataforma per construir, executar i gestionar agents amb estat, pensada per a desenvolupadors i equips que dissenyen agents a mida: els seus prompts, eines, memòria i configuracions multiagent. Per ser justos, Letta ja s’executa en local: la seva CLI pot executar agents dins del mateix procés, amb tot l’estat de l’agent al dispositiu i sense cap compte de Letta obligatori, a més del seu App Server autoallotjat i de Letta Cloud. La seva memòria a llarg termini és [MemFS](https://docs.letta.com/concepts/memfs/), un sistema de fitxers de memòria basat en Git, fet de fitxers Markdown amb historial de versions complet.
 
 **9xADN** (v0.04.2) és una aplicació d’escriptori local en un sol binari per a Windows, macOS i Linux, sense Docker, sense base de dades i sense compte al núvol. És per a persones que ja fan servir Claude Desktop, Grok Build i altres assistents MCP locals i volen organismes digitals personals `.9x` portables, amb memòria bitemporal (les entrades poden tenir dates de vigència i es poden consultar tal com eren en una data), consolidació determinista que aproves tu, un Coverage Ledger local de les decisions de governança del harness i plantilles `.9x` gratuïtes exportables.
+
+|  | 9xADN | Letta AI |
+| --- | --- | --- |
+| **Execució local** | Sí (un sol binari local + servidor MCP) | Sí (CLI / servidor local) |
+| **Objecte gestionat** | Organisme digital personal `.9x` | Agent Letta amb estat |
+| **Ús principal** | Compartir memòria i regles humanes entre assistents d’escriptori existents (Claude Desktop, Grok Build, etc.) | Construir, executar i gestionar agents amb estat |
+| **Governança** | Regles humanes de només lectura, accés mínim per assistent i aprovacions MCP en un panell local | Depèn del mode de l’agent i de la configuració del desenvolupador |
+
+## Busques una alternativa local a Letta AI?
+
+Si el que vols són agents amb estat que s’executin al teu ordinador, Letta mateix ja ho ofereix: la seva CLI local manté l’estat de l’agent al dispositiu, no necessita cap compte de Letta i desa la memòria en un MemFS basat en Git. En aquest sentit, no cal cap alternativa a Letta per executar agents en local.
+
+9xADN respon a una necessitat diferent. No construeix ni executa agents propis. És una app local i un servidor MCP que permet que els assistents d’escriptori que ja fas servir, com Claude Desktop i Grok Build, comparteixin una mateixa memòria i un mateix conjunt de regles humanes de només lectura, i els canvis proposats a través de 9xADN esperen la teva aprovació en un panell local.
+
+Tots dos són complementaris quan construeixes agents amb estat amb Letta i també vols que els assistents del teu ordinador respectin la mateixa memòria i les mateixes regles. Tria Letta quan la teva feina és construir, executar i gestionar agents amb estat. Tria 9xADN quan la teva feina és governar localment assistents d’escriptori existents, amb regles humanes que només tu pots editar.
 
 ## Veredicte: complementaris, no excloents
 
@@ -34,6 +49,8 @@ Tria Letta AI quan construeixes backends d’agents a mida i vols una plataforma
 - [Documentació de Letta AI: introducció als agents amb estat](https://docs.letta.com/guides/agents/memory)
 - [Documentació de Letta AI: memòria d’arxiu](https://docs.letta.com/guides/agents/archival-memory/)
 - [Blog de Letta: Sleep-time Compute](https://www.letta.com/blog/sleep-time-compute)
+- [Documentació de Letta: autoallotjament i execució local](https://docs.letta.com/self-hosting/)
+- [Documentació de Letta: MemFS](https://docs.letta.com/concepts/memfs/)
 
 [← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.04.2](https://9xadn.com/ca/xen-node/)
 
