@@ -25,6 +25,18 @@ Nota 3 · 26/12/2026
 
 Tres plantillas iniciales, exportación e importación gratuita de plantillas .9x y los límites honestos de la replicación, las aprobaciones y la sincronización en la v0.04.0.
 
+Nota 4 · 26/12/2026
+
+## [Reglas humanas de solo lectura para asistentes de IA](https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/)
+
+Por qué las reglas derivan cuando varios asistentes de IA pueden editar la memoria compartida, y cómo las reglas humanas de solo lectura, el historial de versiones y la consolidación propuesta las mantienen tuyas.
+
+Nota 5 · 26/12/2026
+
+## [9xADN vs. Letta AI: qué comparten y en qué se diferencian](https://9xadn.com/es/signals/9xadn-vs-letta-ai/)
+
+Las ideas de memoria que comparten 9xADN y Letta AI, en qué se diferencian una plataforma para desarrolladores y una app de escritorio local, y cuándo elegir cada una.
+
 ## Pruébalo con el organismo inicial
 
 Descarga 9xADN v0.04.0 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
