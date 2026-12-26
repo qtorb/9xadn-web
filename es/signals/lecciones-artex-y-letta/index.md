@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← Todas las notas de Signals](https://9xadn.com/es/signals/) · Nota 2 · 26/12/2026
 
+Por [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Lecciones de ARTEX y Letta AI
 
 Crea, replica y gobierna tus organismos digitales.

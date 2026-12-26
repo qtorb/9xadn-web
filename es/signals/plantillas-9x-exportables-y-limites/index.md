@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← Todas las notas de Signals](https://9xadn.com/es/signals/) · Nota 3 · 26/12/2026
 
+Por [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Plantillas .9x gratuitas exportables y límites honestos
 
 Crea, replica y gobierna tus organismos digitales.
@@ -13,9 +15,9 @@ Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La
 - **Project / Client Guardian** · un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada.
 - **Personal Sentinel** · un organismo de higiene local con reglas humanas para vigilar carpetas clave, mantener los secretos fuera de notas y archivos compartidos y pedir permiso antes de cambiar archivos.
 
-Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación solo contiene el nombre, la misión y las reglas humanas: nunca notas privadas, nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos.
+Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos.
 
-Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propios dispositivos autorizados. Nunca significa ejecutables, y nunca significa extenderse a dispositivos que no son tuyos. Desde la v0.04.0, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
+Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propios dispositivos autorizados. Nunca significa ejecutables, y nunca significa extenderse a dispositivos que no son tuyos. Desde la v0.03.2, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
 
 Y los límites siguen siendo los mismos: 9xADN no es un antivirus y no bloquea lo que un asistente hace directamente en el disco fuera de 9xADN. Tu aprobación cubre lo que los asistentes proponen a través de 9xADN. La v0.04.1 es una versión de pruebas sin firma de código, y la validación en ordenadores Windows y macOS reales todavía está pendiente.
 

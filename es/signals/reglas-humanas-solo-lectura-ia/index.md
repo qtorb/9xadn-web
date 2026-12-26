@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← Todas las notas de Signals](https://9xadn.com/es/signals/) · Nota 4 · 26/12/2026
 
+Por [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Reglas humanas de solo lectura para asistentes de IA
 
 Crea, replica y gobierna tus organismos digitales.

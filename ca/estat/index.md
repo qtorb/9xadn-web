@@ -13,7 +13,7 @@ Actualitzat el 26/12/2026
 
 ## D’un cop d’ull
 
-1. **Què pots provar avui (v0.04.1)**: Panell local, 3 plantilles inicials, exportació/importació .9x, regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
+1. **Què pots provar avui (v0.04.1)**: Panell local, 3 plantilles inicials, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
 2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura/notarització del codi.
 3. **Fora d’abast**: Comptes al núvol, propagació no autoritzada i execució en segon pla sense la teva aprovació.
 

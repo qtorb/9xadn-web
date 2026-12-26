@@ -28,7 +28,7 @@ Els teus organismes són portables: es repliquen com a dades `.9x` xifrades entr
 
 ### Governar
 
-Tu continues manant. Les regles humanes de només lectura, inspirades en [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), només les pots editar tu al panell, i cada acció que els assistents proposen a través de 9xADN espera la teva aprovació al panell.
+Tu continues manant. Les regles humanes de només lectura, inspirades en [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), només les pots editar tu al panell, i cada acció que els assistents proposen a través de 9xADN espera la teva aprovació al panell. Vegeu la [Nota 4 · Regles humanes de només lectura per a assistents d’IA](https://9xadn.com/ca/signals/regles-humanes-nomes-lectura-ia/).
 
 
 Exemples · plantilles .9x inicials gratuïtes i exportables
@@ -61,7 +61,7 @@ Un organisme d’higiene local amb regles humanes per vigilar carpetes clau, man
 
 **Exemple:** quan 9xADN detecta un secret en un fitxer de text dins d’una carpeta vigilada, Sentinel impedeix copiar-lo a través de 9xADN.
 
-Les tres plantilles venen incloses a la v0.04.1. Les comprovacions només s’apliquen a l’activitat que passa per 9xADN.
+Les tres plantilles venen incloses a la v0.04.1. Les comprovacions només s’apliquen a l’activitat que passa per 9xADN. Més informació sobre l’exportació de plantilles i els seus límits: [Nota 3 · Plantilles .9x gratuïtes exportables i límits honestos](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/).
 
 Per què organismes digitals
 
@@ -69,11 +69,11 @@ Per què organismes digitals
 
 Un orquestrador encadena passos dins d’una app o d’un núvol. Si canvies d’app, de model o de proveïdor, el flux es queda enrere. Un organisme digital `.9x` és una altra cosa: és una entitat personal portable que viu als teus dispositius; les seves dades viatgen xifrades quan es mouen entre ells. Conserva la teva memòria, la teva missió i les teves regles humanes, i evoluciona amb les teves correccions.
 
-Els models d’IA que fas servir passen a ser intercanviables. El teu organisme continua sent teu, i només actua a través de 9xADN amb la teva aprovació.
+Els models d’IA que fas servir passen a ser intercanviables. El teu organisme continua sent teu, i només actua a través de 9xADN amb la teva aprovació. La [Nota 1 · Per què organismes digitals, i no orquestradors estàtics](https://9xadn.com/ca/signals/organismes-digitals-no-orquestradors/) ho explica a Signals.
 
 ### Memòria persistent i regles humanes de només lectura, amb inspiració de [Letta AI](https://docs.letta.com/guides/agents/memory-blocks)
 
-[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) va demostrar que els agents poden mantenir una memòria persistent compartida entre models i sessions, amb blocs de memòria que l’agent pot llegir però no editar. 9xADN porta aquesta idea al teu ordinador: memòria `.9x` compartida, historial versionat i regles humanes de només lectura que només tu pots editar al panell.
+[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) va demostrar que els agents poden mantenir una memòria persistent compartida entre models i sessions, amb blocs de memòria que l’agent pot llegir però no editar. 9xADN porta aquesta idea al teu ordinador: memòria `.9x` compartida, historial versionat i regles humanes de només lectura que només tu pots editar al panell. Per comparar-los costat per costat, llegeix la [Nota 5 · 9xADN vs. Letta AI](https://9xadn.com/ca/signals/9xadn-vs-letta-ai/).
 
 ### Els assistents proposen, tu decideixes
 
@@ -207,7 +207,7 @@ La v0.04.1 inclou tres plantilles inicials: Multi-LLM Context («Canvia d’IA, 
 
 ### Què inclou una plantilla .9x exportada?
 
-L’exportació genera un fitxer .9x-template.json només amb el nom, la missió i les regles humanes de l’organisme. Mai no inclou notes privades ni secrets. Pots importar una plantilla .9x amb un clic: 9xADN en comprova el format i la mida (64 KiB com a màxim) i rebutja els secrets.
+L’exportació genera un fitxer .9x-template.json amb el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format de l’organisme. Mai no inclou notes privades, memòria, historial ni secrets. Pots importar una plantilla .9x amb un clic: 9xADN en comprova el format i la mida (64 KiB com a màxim) i rebutja els secrets.
 
 ### Què són les regles humanes de només lectura?
 
@@ -224,6 +224,10 @@ Sí. A la v0.04.1, la sincronització xifrada d’extrem a extrem entre els teus
 ### Què és MCP?
 
 MCP és el protocol obert que permet que aplicacions d’IA d’escriptori com Claude Desktop i Grok Build es connectin a eines locals. 9xADN el fa servir perquè els assistents compatibles puguin llegir i desar la memòria compartida i proposar-te accions perquè les aprovis.
+
+### 9xADN és un servidor de memòria MCP?
+
+Sí, i més. 9xADN executa un servidor MCP (Model Context Protocol) local al teu ordinador, amb 7 eines per a l’estat, la memòria compartida, les reserves i les aprovacions. Claude Desktop, Grok Build i altres assistents amb MCP local llegeixen i desen la mateixa memòria .9x. A més d’aquesta memòria, 9xADN hi afegeix regles humanes de només lectura que els assistents no poden editar i un panell on aproves o rebutges el que proposen.
 
 ### Funciona amb ChatGPT o Gemini?
 

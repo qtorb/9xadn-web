@@ -13,7 +13,7 @@ Updated on 2026-12-26
 
 ## At a glance
 
-1. **What you can try today (v0.04.1)**: Local panel, 3 starter templates, .9x export/import, read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.04.1)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 

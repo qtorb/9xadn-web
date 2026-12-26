@@ -13,7 +13,7 @@ Actualizado el 26/12/2026
 
 ## De un vistazo
 
-1. **Qué puedes probar hoy (v0.04.1)**: Panel local, 3 plantillas iniciales, exportación/importación .9x, reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
+1. **Qué puedes probar hoy (v0.04.1)**: Panel local, 3 plantillas iniciales, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
 2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma/notarización del código.
 3. **Fuera de alcance**: Cuentas en la nube, propagación no autorizada y ejecución en segundo plano sin tu aprobación.
 

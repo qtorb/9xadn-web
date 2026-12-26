@@ -28,7 +28,7 @@ Tus organismos son portables: se replican como datos `.9x` cifrados entre tus pr
 
 ### Gobernar
 
-Tú sigues al mando. Las reglas humanas de solo lectura, inspiradas en [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), solo las puedes editar tú en el panel, y cada acción que los asistentes proponen a través de 9xADN espera tu aprobación en el panel.
+Tú sigues al mando. Las reglas humanas de solo lectura, inspiradas en [Letta AI](https://docs.letta.com/guides/agents/memory-blocks), solo las puedes editar tú en el panel, y cada acción que los asistentes proponen a través de 9xADN espera tu aprobación en el panel. Consulta la [Nota 4 · Reglas humanas de solo lectura para asistentes de IA](https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/).
 
 
 Ejemplos · plantillas .9x iniciales gratuitas y exportables
@@ -61,7 +61,7 @@ Un organismo de higiene local con reglas humanas para vigilar carpetas clave, ma
 
 **Ejemplo:** cuando 9xADN detecta un secreto en un archivo de texto dentro de una carpeta vigilada, Sentinel impide copiarlo a través de 9xADN.
 
-Las tres plantillas vienen incluidas en la v0.04.1. Las comprobaciones solo se aplican a la actividad que pasa por 9xADN.
+Las tres plantillas vienen incluidas en la v0.04.1. Las comprobaciones solo se aplican a la actividad que pasa por 9xADN. Más información sobre la exportación de plantillas y sus límites: [Nota 3 · Plantillas .9x gratuitas exportables y límites honestos](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/).
 
 Por qué organismos digitales
 
@@ -69,11 +69,11 @@ Por qué organismos digitales
 
 Un orquestador encadena pasos dentro de una app o de una nube. Si cambias de app, de modelo o de proveedor, el flujo se queda atrás. Un organismo digital `.9x` es otra cosa: es una entidad personal portable que vive en tus dispositivos; sus datos viajan cifrados cuando se mueven entre ellos. Conserva tu memoria, tu misión y tus reglas humanas, y evoluciona con tus correcciones.
 
-Los modelos de IA que usas pasan a ser intercambiables. Tu organismo sigue siendo tuyo, y solo actúa a través de 9xADN con tu aprobación.
+Los modelos de IA que usas pasan a ser intercambiables. Tu organismo sigue siendo tuyo, y solo actúa a través de 9xADN con tu aprobación. La [Nota 1 · Por qué organismos digitales, y no orquestadores estáticos](https://9xadn.com/es/signals/organismos-digitales-no-orquestadores/) lo explica en Signals.
 
 ### Memoria persistente y reglas humanas de solo lectura, con inspiración de [Letta AI](https://docs.letta.com/guides/agents/memory-blocks)
 
-[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) demostró que los agentes pueden mantener una memoria persistente compartida entre modelos y sesiones, con bloques de memoria que el agente puede leer pero no editar. 9xADN lleva esa idea a tu ordenador: memoria `.9x` compartida, historial versionado y reglas humanas de solo lectura que solo tú puedes editar en el panel.
+[Letta AI](https://docs.letta.com/guides/agents/memory-blocks) demostró que los agentes pueden mantener una memoria persistente compartida entre modelos y sesiones, con bloques de memoria que el agente puede leer pero no editar. 9xADN lleva esa idea a tu ordenador: memoria `.9x` compartida, historial versionado y reglas humanas de solo lectura que solo tú puedes editar en el panel. Para compararlos lado a lado, lee la [Nota 5 · 9xADN vs. Letta AI](https://9xadn.com/es/signals/9xadn-vs-letta-ai/).
 
 ### Los asistentes proponen, tú decides
 
@@ -207,7 +207,7 @@ La v0.04.1 incluye tres plantillas iniciales: Multi-LLM Context («Cambia de IA,
 
 ### ¿Qué incluye una plantilla .9x exportada?
 
-La exportación genera un archivo .9x-template.json solo con el nombre, la misión y las reglas humanas del organismo. Nunca incluye notas privadas ni secretos. Puedes importar una plantilla .9x con un clic: 9xADN comprueba el formato y el tamaño (64 KiB como máximo) y rechaza los secretos.
+La exportación genera un archivo .9x-template.json con el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato del organismo. Nunca incluye notas privadas, memoria, historial ni secretos. Puedes importar una plantilla .9x con un clic: 9xADN comprueba el formato y el tamaño (64 KiB como máximo) y rechaza los secretos.
 
 ### ¿Qué son las reglas humanas de solo lectura?
 
@@ -224,6 +224,10 @@ Sí. En la v0.04.1, la sincronización cifrada de extremo a extremo entre tus di
 ### ¿Qué es MCP?
 
 MCP es el protocolo abierto que permite que aplicaciones de IA de escritorio como Claude Desktop y Grok Build se conecten a herramientas locales. 9xADN lo usa para que los asistentes compatibles puedan leer y guardar la memoria compartida y proponerte acciones para que las apruebes.
+
+### ¿9xADN es un servidor de memoria MCP?
+
+Sí, y más. 9xADN ejecuta un servidor MCP (Model Context Protocol) local en tu ordenador, con 7 herramientas para el estado, la memoria compartida, las reservas y las aprobaciones. Claude Desktop, Grok Build y otros asistentes con MCP local leen y guardan la misma memoria .9x. Además de esa memoria, 9xADN añade reglas humanas de solo lectura que los asistentes no pueden editar y un panel donde apruebas o rechazas lo que proponen.
 
 ### ¿Funciona con ChatGPT o Gemini?
 

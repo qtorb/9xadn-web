@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← All Signals notes](https://9xadn.com/en/signals/) · Note 4 · 26 Dec 2026
 
+By [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Read-only human rules for AI assistants
 
 Create, replicate, and govern your own digital organisms.

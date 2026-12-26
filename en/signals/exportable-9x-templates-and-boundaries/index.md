@@ -3,6 +3,8 @@ Updated: 2026-12-26
 
 [← All Signals notes](https://9xadn.com/en/signals/) · Note 3 · 26 Dec 2026
 
+By [Albert Garcia Pujadas](https://www.qtorb.com/)
+
 # Free exportable .9x templates and honest boundaries
 
 Create, replicate, and govern your own digital organisms.
@@ -13,9 +15,9 @@ A digital organism is easier to understand when you can start from one. v0.04.1 
 - **Project / Client Guardian** · a dedicated organism for one project or client, with human rules to check pricing, scope and decisions before anything ships.
 - **Personal Sentinel** · a local hygiene organism with human rules to guard key folders, keep secrets out of notes and shared files, and ask before file changes.
 
-Any organism can be exported as a free `.9x-template.json` file, and a template can be imported in one click. The export contains only the name, the mission and the human rules: never private notes, never secrets. 9xADN checks the format and the size (64 KiB at most) of an imported template and refuses secrets.
+Any organism can be exported as a free `.9x-template.json` file, and a template can be imported in one click. The export contains the name, the mission, the source template, the human rules, optional governance rules and format metadata: never private notes, memory or history, and never secrets. 9xADN checks the format and the size (64 KiB at most) of an imported template and refuses secrets.
 
-Replication, in 9xADN, means encrypted `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Since v0.04.0, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
+Replication, in 9xADN, means encrypted `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Since v0.03.2, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
 
 And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.04.1 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
 
