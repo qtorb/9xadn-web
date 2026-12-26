@@ -26,4 +26,4 @@ En esa misma dirección puedes solicitar acceso, rectificación, supresión, lim
 2026-12-23
 
 ---
-Beta con cuenta: te aviso cuando abra https://9xadn.com/es/signals/#llista · hola@9xadn.com
+Descarga 9xADN v0.03.0: https://9xadn.com/es/xen-node/ · hola@9xadn.com

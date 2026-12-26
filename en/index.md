@@ -1,13 +1,13 @@
 Canonical: https://9xadn.com/en/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
-# Switch AI without starting from scratch.
+# Create, replicate, and govern your own digital organisms.
 
-Change your AI, not your mind.
+Creator and manager of your personal digital organisms (.9x), on your own devices.
 
-If you work with more than one AI assistant, 9xADN keeps the notes they share on your computer and lets you approve or reject what they propose through it.
+9xADN v0.03.0 is a local app for Windows, macOS and Linux to create, switch, pause, hibernate, export and govern your `.9x` digital organisms, with read-only human rules and MCP approvals.
 
-Shared memory and approvals for your AI assistants, on your computer.
+Only on your own authorized devices: it replicates encrypted `.9x` data, never executables. No account required, no telemetry.
 
 [Download 9xADN](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
 
@@ -20,6 +20,50 @@ Direct downloads · 9xADN v0.03.0 · test release
 [Download for Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/xen-node-windows-amd64.exe)[Download for Mac](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-apple-silicon.zip)[Download for Linux](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.deb)
 
 Mac with an Intel processor: [Intel version](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-macos-intel.zip). Other Linux distributions (Fedora, Arch…): [.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.03.0/9xADN-linux-amd64.tar.gz). [How to install it step by step](https://9xadn.com/xen-node/) and check the SHA-256 sum.
+
+Free exportable .9x starter templates
+
+## Three starter templates to create your first digital organisms
+
+Each template is a starting genome: a name, a mission and read-only human rules. Create an organism from one in one click, adapt it, and export it as a `.9x-template.json` file to share.
+
+### Template #1 · Multi-LLM Context
+
+Ready today in v0.03.0 · “Change your AI, not your mind.”
+
+Shared criteria, read-only human rules and MCP approvals across Claude Desktop, Grok Build and other local MCP assistants. This is the starter organism that holds your existing shared memory, and the free `.9x` template is included and exportable.
+
+### Template #2 · Project / Client Guardian
+
+Starter template included in v0.03.0
+
+A dedicated organism for one project or client, with human rules to check pricing, scope and decisions before anything ships. Full ARTEX-style evidence and coverage automation comes next.
+
+### Template #3 · Personal Sentinel
+
+Starter template included in v0.03.0
+
+A local hygiene organism with human rules to guard key folders, keep secrets out of notes and shared files, and ask for your approval before file changes. Multi-device sync for additional organisms comes next.
+
+Templates #2 and #3 are included as starter templates: they create an organism with its mission and human rules. They don’t watch folders or check documents on their own yet.
+
+Why digital organisms
+
+## Why digital organisms, not another static orchestrator
+
+An orchestrator chains steps inside one app or one cloud. Change apps, models or providers, and the pipeline stays behind. A `.9x` digital organism is different: it is a portable, encrypted personal entity that lives on your own devices, keeps your memory, your mission and your human rules, and evolves from your corrections.
+
+The AI models you use become interchangeable. Your organism stays yours, and it only acts through 9xADN with your approval.
+
+### Persistent memory and read-only human rules, inspired by Letta AI
+
+Letta AI showed that agents can keep a persistent memory shared across models and sessions, with memory blocks the agent can read but not edit. 9xADN brings that idea to your computer: shared `.9x` memory, versioned history, and read-only human rules that only you can edit in the panel.
+
+### The model proposes, the harness enforces, inspired by ARTEX
+
+ARTEX separates what a model knows from what it intends, and lets the harness enforce the rules. 9xADN follows that line: assistants propose, reservations (leases) keep two of them from colliding, secrets stay out of the memory, and every proposal that reaches 9xADN waits for your decision in the panel.
+
+[Read Signals: the 9xADN brand and architecture journal](https://9xadn.com/en/signals/)
 
 Interactive demo
 
@@ -85,11 +129,11 @@ Simulation with example data from project Tramuntana. Scene 1: Claude Desktop sa
 
 In short
 
-## What is 9xADN?
+## What is 9xADN? The creator and manager of your personal digital organisms (.9x)
 
-9xADN is for people who work with more than one AI assistant. It is a small local program for Windows, macOS and Linux that opens with a double click and shows its panel in your browser. It keeps the notes your assistants share in `.9x` files on your computer, and in the panel you approve or reject what they propose through 9xADN.
+9xADN is a small local program for Windows, macOS and Linux that opens with a double click and shows its panel in your browser. In v0.03.0 you create digital organisms from scratch or from a starter template, switch between them, and pause, hibernate, export or delete them. Each organism has its own name, mission, read-only human rules and memory in local `.9x` files.
 
-Assistants connect to 9xADN through MCP, the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools.
+Assistants connect to the active organism through MCP, the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. In the panel you approve or reject what they propose through 9xADN.
 
 9xADN has no mandatory cloud and no telemetry. Whatever you send to a remote assistant, such as Claude or ChatGPT, still goes to that provider as usual.
 
@@ -133,6 +177,7 @@ Transparency
 - **“Pause coordination” doesn’t close your assistants.** While it is active, 9xADN refuses the writes, reservations and proposals that reach it from your assistants.
 - **It isn’t a folder backup tool.** Folders are just where your data lives; the value is the shared memory and your approval.
 - **It isn’t a cloud.** There is no mandatory cloud and no telemetry, but whatever you send to a remote AI reaches that provider as usual.
+- **Sync doesn’t cover every organism yet.** In v0.03.0, sync between your own devices covers only the starter organism, Multi-LLM Context. Other organisms stay on the computer where you created them.
 
 New · test version
 
@@ -150,7 +195,31 @@ FAQ
 
 ### What is 9xADN?
 
-9xADN is for people who work with more than one AI assistant. It keeps the notes they share on your computer, in local .9x files, and gives you a panel where you approve or reject what they propose through 9xADN. It is a free test release, v0.03.0, for Windows, macOS and Linux.
+9xADN is the creator and manager of your personal digital organisms (.9x): a local app for Windows, macOS and Linux. In v0.03.0 you can create, switch, pause, hibernate, export and govern organisms, with read-only human rules and a panel where you approve or reject what assistants propose through 9xADN. It is a free test release.
+
+### What is a digital organism in 9xADN?
+
+A personal .9x digital organism is a local entity with a name, a mission, read-only human rules and its own memory. You create it from scratch or from a starter template, and you can switch, pause, hibernate, export or delete it from the panel. It lives on your computer and acts only with your approval.
+
+### What are the starter templates?
+
+v0.03.0 includes three starter templates: Multi-LLM Context (“Change your AI, not your mind.”), Project / Client Guardian and Personal Sentinel. You can create an organism from any of them in one click.
+
+### What does an exported .9x template include?
+
+Exporting writes a .9x-template.json file with the organism’s name, mission and human rules only. It never includes private notes or secrets. You can import a .9x template in one click: 9xADN checks the format and the size (64 KiB at most) and refuses secrets.
+
+### What are read-only human rules?
+
+They are rules that only you can create, edit or delete in the panel. Assistants receive them through MCP marked as read-only and cannot change them.
+
+### What happens if an organism is paused or hibernated?
+
+If the active organism is paused or hibernated, 9xADN refuses memory writes, reservations and action proposals that reach it through MCP.
+
+### Does sync between devices cover every organism?
+
+Not yet. In v0.03.0, sync between your own devices covers only the starter organism, Multi-LLM Context. Other organisms stay on the computer where you created them.
 
 ### What is MCP?
 
@@ -166,7 +235,7 @@ It is a free test release (v0.03.0). The source code is public at github.com/qto
 
 ### How is it different from each AI’s built-in memory?
 
-Exporting a memory once is not the same as working from one live shared memory updated across assistants on your computer. 9xADN keeps your notes in local .9x files, so several assistants can read and update the same context.
+Each AI keeps its memory inside its own service. A 9xADN digital organism keeps your memory, mission and human rules in local .9x files on your computer, so several assistants can read and update the same context, and your criteria stay yours when you change AI.
 
 ### Does the assistant read the memory automatically?
 

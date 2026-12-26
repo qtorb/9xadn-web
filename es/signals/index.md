@@ -1,59 +1,54 @@
 Canonical: https://9xadn.com/es/signals/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Signals
 
-Lo que aprendemos de la investigación y de nuestro laboratorio sobre vida artificial. Cada señal tiene fecha y fuente, y solo está si cambia algo en 9xADN.
+Crea, replica y gobierna tus organismos digitales.
 
-Actualizado el 23/12/2026 · Borrador, pendiente de revisar
+El cuaderno de marca y arquitectura de 9xADN: por qué construimos organismos digitales, qué tomamos de ARTEX y de Letta AI y dónde están los límites honestos.
 
-- 21/12/2026 — Cambiar de modelo: ARTEX, Letta y el organismo — Comparativa de la semana · débil · ARTEX: análisis de seguridad · Letta: documentación oficial, 2026 · [Akin Gump, 1/12/2026](https://www.akingump.com/en/insights/alerts/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization) · [Sophos](https://www.sophos.com/en-us/cybersecurity-explained/what-is-artex) · [Letta FAQ](https://docs.letta.com/reference/faq) Qué hemos vistoARTEX, un marco de agentes de IA de código abierto reutilizado en ataques en 2026, no trae modelo propio: según los análisis publicados, cuando un modelo se niega a hacer algo, usa otro. Letta hace agentes que conservan la memoria cuando se cambia de modelo. Había creado un formato de archivo abierto para moverlos (.af), pero en 2026 lo retiró de sus productos. Tu organismo, hoy, decide sin ningún modelo de IA. La prueba de apagarle o cambiarle el modelo la hicimos el 23/12, en laboratorio. Hasta que no publiquemos el resultado, no decimos que el cambio no le mueva ningún permiso.Qué aprendemosCambiar de modelo no es ningún mérito por sí solo. Lo que cuenta es qué se conserva y qué no se puede mover: permisos, fuentes y presupuesto. Propusimos al CTO añadirlo a la prueba del modelo: si un modelo se niega, el organismo calla y lo registra, y nunca busca otro para hacer lo mismo.Qué cambia en 9xADN — Lo pone a prueba — D04 Identidad portable, IA voluntaria y sustituible. — La decisión ya estaba tomada antes. — Corregido el 23/12/2026. — 22/12: decíamos que Letta tiene un formato de archivo abierto para mover agentes; lo retiró de sus productos en 2026. 23/12: decíamos que la prueba del modelo era el 24/12; la hicimos el 23/12, en laboratorio, y el resultado aún no está publicado.
+Nota 1 · 26/12/2026
 
-- 20/12/2026 — La experiencia propia funciona, pero depende del mundo — Laboratorio 9xADN · débil · Lab de 9xADN · prueba de gemelos · mundos v4 y twins-v2, 2026 · Builder · encargo 08 (documento interno) Qué hemos vistoDos organismos gemelos que viven cosas diferentes acaban explorando diferente. Pero la vuelta al equilibrio pasa justo (27 de 30, hacen falta 25) en un mundo y no pasa en otro (12 de 30).Qué aprendemosLa evolución propia se mantiene, pero hay que ver si aguanta con datos reales antes de decir que el organismo «evoluciona».Qué cambia en 9xADN — Lo pone en duda — CTO12 Evolución propia: el organismo ajusta cómo explora según lo que vive.
+## Por qué organismos digitales, y no orquestadores estáticos
 
-- 20/12/2026 — Siete días reales con Wikidata — Laboratorio 9xADN · pendiente · Organismo de Albert · servidor en la UE · Wikidata y Wikipedia, 2026 · CTO36 · 7 días reales (documento interno) Qué hemos vistoEl primer organismo explora Wikidata una vez al día durante siete días, con las reglas cerradas. Si no supera al azar en al menos 3 de 5 puntos de partida, se para y decide Albert.Qué aprendemosEs la prueba que dice si lo que hemos visto en los mundos sintéticos sirve para algo.Qué cambia en 9xADN — Lo pone a prueba — CTO36 Primera prueba con datos reales de Wikidata, sin calibrar.
+La mayoría de configuraciones de IA actuales son flujos: una cadena de prompts, herramientas y pasos montada dentro de una app o de una nube. Funcionan hasta que cambias de app, de modelo o de proveedor. Entonces el contexto, las reglas y las decisiones que has construido se quedan atrás, encerrados dentro del producto de otro.
 
-- 20/12/2026 — Programas aleatorios acaban haciendo copias de sí mismos — Preprint · moderada · Agüera y Arcas, Alakuijala, Evans, Laurie, Mordvintsev, Niklasson, Randazzo, Versari, 2024 · [arXiv 2406.19108](https://arxiv.org/abs/2406.19108) Qué hemos vistoEn una sopa de programas aleatorios que interactúan, sin ningún premio por copiarse, aparecen solos programas que se replican y ocupan la sopa.Qué aprendemosSi la descendencia puede surgir sola, la de los organismos no debería diseñarse toda a mano.Qué cambia en 9xADN — Abre una pregunta sobre — MARCA7 Las palabras de la marca y el límite de cada una (revisadas por las MARCA25–MARCA27). — La decisión ya estaba tomada antes.
+Un organismo digital `.9x` parte del otro extremo. Es una entidad personal portable y cifrada que vive en tus propios dispositivos. Tiene un nombre, una misión, reglas humanas y una memoria, y cambia a medida que lo corriges. Los modelos de IA que lo leen y trabajan con él son intercambiables: puedes cambiar de IA sin perder tu criterio.
 
-- 20/12/2026 — La evolución digital crea funciones complejas paso a paso — Estudio revisado · sólida · Lenski, Ofria, Pennock, Adami · Nature 423, 2003 · [doi:10.1038/nature01568](https://doi.org/10.1038/nature01568) Qué hemos vistoOrganismos digitales que mutan y compiten por recursos (Avida) llegan a una función lógica compleja sumando funciones más simples, y algunos pasos intermedios eran perjudiciales.Qué aprendemosAquí evolucionar significa mutación y selección entre muchos. Un organismo solo no evoluciona así: cambia con lo que vive. Debemos decirlo con estas palabras.Qué cambia en 9xADN — Lo pone en duda — MARCA7 Las palabras de la marca y el límite de cada una (revisadas por las MARCA25–MARCA27). — La decisión ya estaba tomada antes.
+Por eso 9xADN es un creador y gestor de organismos digitales, y no un orquestador más. En la v0.03.0 ya puedes crear organismos desde cero o desde una plantilla inicial, cambiar de uno a otro, pausarlos, hibernarlos, exportarlos y eliminarlos, y gobernar desde un solo panel lo que los asistentes proponen a través de 9xADN.
 
-- 20/12/2026 — Buscar lo nuevo gana a buscar el objetivo — Estudio revisado · sólida · Lehman, Stanley · Evolutionary Computation 19(2), 2011 · [doi:10.1162/EVCO_a_00025](https://doi.org/10.1162/EVCO_a_00025) Qué hemos vistoEn problemas engañosos, como un laberinto con callejones sin salida, premiar solo el comportamiento nuevo llega a la solución más a menudo que premiar el acercamiento al objetivo.Qué aprendemosPoner el descubrimiento autónomo y la serendipia en el centro tiene base, no solo intuición. Como aquí, el organismo mide la novedad contra lo que ya ha encontrado, no contra todo lo que ha visto.Qué cambia en 9xADN — Confirma — D10 Descubrimiento autónomo y serendipia en el centro. — La decisión ya estaba tomada antes. — Confirma — CTO19 La novedad se mide contra lo que el organismo ya ha encontrado. — La decisión ya estaba tomada antes.
+Un organismo no es libre de hacer lo que quiera. Vive solo en tus dispositivos autorizados, replica datos `.9x` cifrados y nunca ejecutables, y todo lo que se propone a través de 9xADN espera tu aprobación.
 
-- 20/12/2026 — Algo es abierto si sigue siendo nuevo y se puede aprender de ello — Ensayo de posición · débil · Hughes, Dennis, Parker-Holder, Behbahani, Mavalankar, Shi, Schaul, Rocktäschel · ICML, 2024 · [arXiv 2406.04268](https://arxiv.org/abs/2406.04268) Qué hemos vistoProponen una definición: un sistema es abierto si, para quien lo observa, produce cosas nuevas y a la vez comprensibles. Sin observador, no hay apertura.Qué aprendemosLa trayectoria solo vale si la persona encuentra cosas nuevas que entiende. Es lo que significa «trayectoria singular». Medir regresos con una pregunta nueva es medir «nuevo y comprensible» desde el observador.Qué cambia en 9xADN — Confirma — D06 v2 La trayectoria singular como hipótesis de permanencia. — La decisión ya estaba tomada antes. — Confirma — MARCA9 Métrica norte: regresos espontáneos con pregunta nueva. — La decisión ya estaba tomada antes.
+Nota 2 · 26/12/2026
 
-- 20/12/2026 — Un modelo de imágenes puede juzgar qué vida artificial es interesante — Preprint · moderada · Kumar, Lu, Kirsch, Tang, Stanley, Isola, Ha, 2024 · [arXiv 2412.17799](https://arxiv.org/abs/2412.17799) Qué hemos vistoUsan un modelo que entiende imágenes y texto para buscar, entre millones de simulaciones de vida artificial, las que hacen lo que se pide o las que no paran de hacer cosas nuevas.Qué aprendemosEl núcleo del organismo sigue sin IA. Pero un modelo así podría hacer de juez en el laboratorio, fuera del organismo.Qué cambia en 9xADN — Abre una pregunta sobre — D11 Núcleo determinista, sin IA generativa. — La decisión ya estaba tomada antes.
+## Sobre los hombros de ARTEX y Letta AI
 
-- 20/12/2026 — Sin memoria y reflexión, los agentes dejan de parecer creíbles — Estudio revisado · moderada · Park, O’Brien, Cai, Morris, Liang, Bernstein · UIST, 2023 · [arXiv 2304.03442](https://arxiv.org/abs/2304.03442) Qué hemos visto25 agentes en un pueblo virtual guardan todo lo que viven en un registro, hacen reflexiones y planifican. Si se les quita cualquiera de estas piezas, las personas los encuentran menos creíbles.Qué aprendemosGuardar el registro entero del organismo, y no solo el estado final, es la pieza que aquí más pesa.Qué cambia en 9xADN — Confirma — CTO13 El registro del organismo (Trajectory) se congela antes del primer día real. — La decisión ya estaba tomada antes.
+9xADN se basa en dos líneas públicas de trabajo sobre agentes de IA y memoria.
 
-- 20/12/2026 — Un agente que guarda lo que aprende como habilidades llega más lejos — Preprint · moderada · Wang, Xie, Jiang, Mandlekar, Xiao, Zhu, Fan, Anandkumar, 2023 · [arXiv 2305.16291](https://arxiv.org/abs/2305.16291) Qué hemos vistoEn Minecraft, un agente que guarda cada habilidad nueva en una biblioteca y la reutiliza descubre más objetos y llega más lejos que agentes sin biblioteca.Qué aprendemosLos superpoderes como módulos que se enchufan al organismo son la misma idea: crecer sumando capacidades, sin rehacerlo.Qué cambia en 9xADN — Confirma — CTO14 Superpoderes como módulos con un contrato común. — La decisión ya estaba tomada antes.
+**Letta AI** demostró que un agente puede mantener una memoria persistente que sobrevive entre modelos y sesiones, que la memoria se puede compartir y que algunos bloques de memoria se pueden marcar como solo lectura para que el agente pueda leerlos pero nunca reescribirlos. 9xADN lleva esa idea a tu ordenador: memoria `.9x` compartida, un historial versionado que puedes revisar y restaurar, y reglas humanas de solo lectura que solo tú puedes crear, editar o borrar en el panel. Los asistentes reciben esas reglas a través de MCP marcadas como solo lectura.
 
-- 20/12/2026 — La memoria puede vivir fuera del modelo — Preprint · moderada · Packer, Wooders, Lin, Fang, Patil, Stoica, Gonzalez, 2023 · [arXiv 2310.08560](https://arxiv.org/abs/2310.08560) Qué hemos vistoUn modelo de lenguaje que gestiona su memoria por capas, como un sistema operativo, recuerda conversaciones y documentos mucho más largos de lo que cabe de golpe.Qué aprendemosSi la memoria es del organismo y no del modelo, la IA se puede cambiar sin perder quién es.Qué cambia en 9xADN — Confirma — D04 Identidad portable, IA voluntaria y sustituible. — La decisión ya estaba tomada antes.
+**ARTEX** trabaja desde otro ángulo: el modelo propone, el arnés hace cumplir. Separa lo que un modelo sabe de lo que pretende hacer, usa reservas (leases) para que el trabajo no choque, mantiene los secretos aislados y pide evidencias verificables. 9xADN sigue la misma línea en local: los asistentes proponen acciones a través de 9xADN, las reservas evitan que dos asistentes trabajen a la vez sobre el mismo recurso, la memoria compartida rechaza secretos, tokens y claves, y cada propuesta espera en el panel hasta que la apruebas o la rechazas.
 
-- 19/12/2026 — El organismo encuentra más que el azar, pero varía un poco menos — Laboratorio 9xADN · moderada · Lab de 9xADN · mundo sintético v3 · 30 semillas × 3 anclas × 7 ciclos, 2026 · Revisión de la PR 31 (documento interno) Qué hemos vistoContra un explorador que elige al azar, el motor gana en hallazgos (29 de 30) y en relación (30 de 30), pero no en variedad de caminos (0 de 30: 6,83 contra 6,98 tipos).Qué aprendemosPedir que el organismo varíe más que el azar es pedirle que no tenga criterio. Ahora basta con que no varíe menos. Como el criterio cambió, hacía falta un mundo de prueba que nadie hubiera visto.Qué cambia en 9xADN — Hemos cambiado — CTO24 En la prueba, la variedad debe ser no inferior al azar. — Hemos cambiado — CTO25 Un mundo de validación nuevo, generado antes de mirarlo.
+Juntas describen lo que necesita un organismo digital: una memoria que sigue siendo tuya y aprende de tus correcciones, y un arnés que mantiene las propuestas de los modelos bajo tus reglas.
 
-- 19/12/2026 — En un mundo nuevo, el organismo gana en 30 de 30 semillas — Laboratorio 9xADN · moderada · Lab de 9xADN · mundo sintético v4 (semilla 20261223) · 30 semillas, 2026 · Builder · encargo 07 (documento interno) Qué hemos vistoCon el criterio nuevo fijado antes, el motor supera al azar en las 30 semillas. Dos criterios iniciales diferentes hacen caminos muy diferentes (solo comparten el 16 % de lo que visitan).Qué aprendemosSi el criterio inicial cambia tanto el camino, sortearlo y no dejar elegirlo es lo que hace único a cada organismo. El mundo nuevo confirmó el resultado sin tocar el motor.Qué cambia en 9xADN — Confirma — MARCA3 El criterio inicial sale al azar y no se elige. — Confirma — CTO25 Un mundo de validación nuevo, generado antes de mirarlo.
+Nota 3 · 26/12/2026
 
-## Cómo lo hacemos
+## Plantillas .9x gratuitas exportables y límites honestos
 
-- De dónde salen — De publicaciones de vida artificial, sistemas multiagente e IA (arXiv y la revista Artificial Life), y de cada prueba de nuestro laboratorio.
+Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La v0.03.0 incluye tres plantillas iniciales:
 
-- Qué pasa — Solo lo que nos enseña algo que cambia el producto o el proyecto. Si no cambia nada, no es una señal y no sale.
+- **Multi-LLM Context** · «Cambia de IA, no de criterio.» Criterios compartidos, reglas humanas de solo lectura y aprobaciones MCP entre Claude Desktop, Grok Build y otros asistentes MCP locales. Disponible hoy.
+- **Project / Client Guardian** · un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada.
+- **Personal Sentinel** · un organismo de higiene local con reglas humanas para vigilar carpetas clave, mantener los secretos fuera de notas y archivos compartidos y pedir permiso antes de cambiar archivos.
 
-- Cómo se escribe — Tres líneas: qué hemos visto, qué aprendemos y qué cambia. Si es un preprint o un ensayo, lo decimos. Si nos perjudica, también sale.
+Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación solo contiene el nombre, la misión y las reglas humanas: nunca notas privadas, nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos.
 
-- Quién decide — Albert. Si una señal cambia una decisión, la decisión nueva lleva su número y la señal lo dice.
+Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propios dispositivos autorizados. Nunca significa ejecutables, y nunca significa extenderse a dispositivos que no son tuyos. Hoy, la sincronización entre tus dispositivos cubre el organismo inicial, Multi-LLM Context; la sincronización de los organismos adicionales llegará después.
 
-### Las reglas
+Y los límites siguen siendo los mismos: 9xADN no es un antivirus y no bloquea lo que un asistente hace directamente en el disco fuera de 9xADN. Tu aprobación cubre lo que los asistentes proponen a través de 9xADN. La v0.03.0 es una versión de pruebas sin firma de código, y la validación en ordenadores Windows y macOS reales todavía está pendiente.
 
-- Nadie paga por salir aquí.
+## Pruébalo con el organismo inicial
 
-- No se borra nada. Si una señal estaba mal, se corrige y queda escrito cuándo y por qué.
+Descarga 9xADN v0.03.0 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-- Si ves una equivocada, escribe a hola@9xadn.com con la fuente.
-
-- Los datos están en JSON, con licencia CC BY 4.0.
-
-[Datos (JSON) ](https://9xadn.com/dades/signals.json)
-
----
-Beta con cuenta: te aviso cuando abra https://9xadn.com/es/signals/#llista · hola@9xadn.com
+[Descarga 9xADN v0.03.0](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

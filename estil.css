@@ -367,7 +367,7 @@ html:has(.nav){scroll-padding-top:80px}
 .hub-lk1::before{right:-2px;top:48.2%;border-width:6px 0 6px 11px;border-left-color:var(--hline);transform:translateY(-50%)}
 .hub-lk1::after{left:-2px;top:46.4%;border-width:6px 11px 6px 0;border-right-color:var(--hline);transform:translateY(-50%)}
 }
-/* mòbil i tauleta: Claude, Cursor, node i altres clients, de dalt a baix */
+/* mòbil i tauleta: Claude, Grok Build, node i altres clients, de dalt a baix */
 @media(max-width:859px){
 .hub-ld{display:none}
 .hub-stage{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 124px auto 52px auto;padding:16px 14px 18px}
@@ -530,3 +530,24 @@ html{scroll-behavior:smooth}
 .hgrid .lead{font-size:clamp(18px,1.7vw,22px);line-height:1.45}
 #organisme figure{margin-top:28px;max-width:460px}
 #organisme figure svg{width:100%;height:auto}
+/* v0.03.0 · organismes digitals */
+.home-hero .hx h1{max-width:16em}
+.home-hero .hx .tagline.org-desc{font-size:clamp(19px,2vw,26px);font-weight:600;opacity:.82}
+.perimeter{font-weight:600}
+.tpls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.tpl{background:var(--bg);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px;border:1.5px solid light-dark(#E2E8F0,rgba(241,242,243,.14))}
+.tpl-n{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.82}
+.tpl h3{font-size:24px;letter-spacing:-.015em}
+.tpl-state{display:inline-block;align-self:flex-start;font-size:13.5px;font-weight:700;border-radius:999px;padding:4px 12px;background:light-dark(#ECFDF9,#0f2f2c);color:light-dark(#0F766E,#5eead4);border:1.5px solid light-dark(#99E0D8,#1f5f58)}
+.tpl-tag{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.tpl p:last-child{color:var(--soft);font-size:16px;line-height:1.5}
+.pils.dos{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px}
+#organismes .more{margin-top:28px}
+.notes{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:18px;max-width:52em}
+.notes>li{background:var(--bg);border-radius:22px;padding:26px 28px;border:1.5px solid light-dark(#E2E8F0,rgba(241,242,243,.14))}
+.notes .tpl-n{margin-bottom:6px}
+.notes h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:12px}
+.notes p{margin-top:10px;line-height:1.55}
+.notes ul{margin:10px 0 0 1.2em;line-height:1.55}
+.notes li li{margin-top:6px}
+@media(max-width:900px){.tpls{grid-template-columns:minmax(0,1fr)}.pils.dos{grid-template-columns:minmax(0,1fr)}}

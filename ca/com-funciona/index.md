@@ -1,19 +1,19 @@
 Canonical: https://9xadn.com/ca/com-funciona/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 # Com funciona 9xADN, amb un exemple real
 
-Canvia d’IA, no de criteri.
+Crea, replica i governa els teus organismes digitals.
 
-Si treballes amb més d’una IA, aquest és el cas de cada dia. Acordes amb Claude Desktop un criteri per a la proposta Tramuntana, i 9xADN el desa a la memòria compartida del teu ordinador. Més tard obres Grok Build per continuar la proposta: pot llegir el mateix criteri, sense copiar i enganxar. Si Grok Build proposa un canvi a través de 9xADN, la proposta espera al panell fins que l’aproves o la rebutges.
+9xADN és el creador i gestor dels teus organismes digitals personals (.9x). L’exemple de sota mostra la Plantilla #1, l’organisme Multi-LLM Context («Canvia d’IA, no de criteri.»). Si treballes amb més d’una IA, aquest és el cas de cada dia. Acordes amb Claude Desktop un criteri per a la proposta Tramuntana, i 9xADN el desa a la memòria compartida del teu ordinador. Més tard obres Grok Build per continuar la proposta: pot llegir el mateix criteri, sense copiar i enganxar. Si Grok Build proposa un canvi a través de 9xADN, la proposta espera al panell fins que l’aproves o la rebutges.
 
-Memòria compartida i aprovacions per als teus assistents d’IA, al teu ordinador.
+Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
 [Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 D’un cop d’ull
 
-## Com treballen junts els teus assistents amb 9xADN
+## Plantilla #1 · Multi-LLM Context: comparteix context entre Claude Desktop i Grok Build
 
 Exemple: Claude Desktop desa un criteri a la memòria compartida i Grok Build el vol aplicar. 9xADN, al teu ordinador, t’ensenya la proposta i espera la teva decisió.
 
@@ -123,7 +123,7 @@ L’arquitectura
 
 ## Detalls tècnics: com està feta la memòria
 
-La memòria de 9xADN viu en fitxers `.9x`: peces petites amb identitat pròpia que es poden verificar i replicar entre els teus propis dispositius. Per això la teva memòria és local i teva, i no depèn del núvol d’un sol proveïdor d’IA.
+Cada organisme digital de 9xADN guarda la seva memòria en fitxers `.9x`: peces petites amb identitat pròpia que es poden verificar i replicar entre els teus propis dispositius. Per això la teva memòria és local i teva, i no depèn del núvol d’un sol proveïdor d’IA.
 
 Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les dades ni on es guarden: rep peticions pels ports i aplica les regles.
 

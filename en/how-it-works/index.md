@@ -1,19 +1,19 @@
 Canonical: https://9xadn.com/en/how-it-works/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 # How 9xADN works, with a real example
 
-Change your AI, not your mind.
+Create, replicate, and govern your own digital organisms.
 
-If you work with more than one AI assistant, this is the everyday case. You agree a rule for the Tramuntana proposal with Claude Desktop, and 9xADN saves it to the shared memory on your computer. Later you open Grok Build to continue the proposal: it can read the same rule, with no copy and paste. If Grok Build proposes a change through 9xADN, the proposal waits in the panel until you approve or reject it.
+9xADN is the creator and manager of your personal digital organisms (.9x). The example below shows starter Template #1, the Multi-LLM Context organism (“Change your AI, not your mind.”). If you work with more than one AI assistant, this is the everyday case. You agree a rule for the Tramuntana proposal with Claude Desktop, and 9xADN saves it to the shared memory on your computer. Later you open Grok Build to continue the proposal: it can read the same rule, with no copy and paste. If Grok Build proposes a change through 9xADN, the proposal waits in the panel until you approve or reject it.
 
-Shared memory and approvals for your AI assistants, on your computer.
+Creator and manager of your personal digital organisms (.9x), on your own devices.
 
 [Download 9xADN v0.03.0](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
 
 At a glance
 
-## How your assistants work together with 9xADN
+## Template #1 · Multi-LLM Context: share context between Claude Desktop and Grok Build
 
 Example: Claude Desktop saves a rule to the shared memory and Grok Build wants to apply it. 9xADN, on your computer, shows you the proposal and waits for your decision.
 
@@ -125,7 +125,7 @@ The architecture
 
 ## Technical details: how the memory is built
 
-9xADN’s memory lives in `.9x` files: small pieces with their own identity that can be verified and replicated across your own devices. That’s why your memory is local and yours, and doesn’t depend on any single AI provider’s cloud.
+Each 9xADN digital organism keeps its memory in `.9x` files: small pieces with their own identity that can be verified and replicated across your own devices. That’s why your memory is local and yours, and doesn’t depend on any single AI provider’s cloud.
 
 Hexagonal architecture (ports and adapters). The core doesn’t know where data comes from or where it’s stored: it receives requests through the ports and applies the rules.
 

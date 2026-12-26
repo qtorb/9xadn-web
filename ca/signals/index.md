@@ -1,59 +1,54 @@
 Canonical: https://9xadn.com/ca/signals/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Signals
 
-El que aprenem de la recerca i del nostre laboratori sobre vida artificial. Cada senyal té data i font, i només hi és si canvia alguna cosa a 9xADN.
+Crea, replica i governa els teus organismes digitals.
 
-Actualitzat el 23/12/2026 · Esborrany, pendent de revisar
+El quadern de marca i arquitectura de 9xADN: per què construïm organismes digitals, què prenem d’ARTEX i de Letta AI i on són els límits honestos.
 
-- 21/12/2026 — Canviar de model: ARTEX, Letta i l’organisme — Comparativa de la setmana · feble · ARTEX: anàlisis de seguretat · Letta: documentació oficial, 2026 · [Akin Gump, 1/12/2026](https://www.akingump.com/en/insights/alerts/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization) · [Sophos](https://www.sophos.com/en-us/cybersecurity-explained/what-is-artex) · [Letta FAQ](https://docs.letta.com/reference/faq) Què hem vistARTEX, un marc d’agents d’IA de codi obert reutilitzat en atacs el 2026, no porta model propi: segons les anàlisis publicades, quan un model es nega a fer una cosa, en fa servir un altre. Letta fa agents que conserven la memòria quan es canvia de model. Havia creat un format de fitxer obert per moure’ls (.af), però el 2026 el va retirar dels seus productes. El teu organisme, avui, decideix sense cap model d’IA. La prova d’apagar-li o canviar-li el model la vam fer el 23/12, en laboratori. Fins que no en publiquem el resultat, no diem que el canvi no li mogui cap permís.Què aprenemCanviar de model no és cap mèrit per si sol. El que compta és què es conserva i què no es pot moure: permisos, fonts i pressupost. Vam proposar al CTO afegir-ho a la prova del model: si un model es nega, l’organisme calla i ho registra, i mai en busca un altre per fer el mateix.Què canvia a 9xADN — Ho posa a prova — D04 Identitat portable, IA voluntària i substituïble. — La decisió ja estava presa abans. — Corregit el 23/12/2026. — 22/12: dèiem que Letta té un format de fitxer obert per moure agents; el va retirar dels seus productes el 2026. 23/12: dèiem que la prova del model era el 24/12; la vam fer el 23/12, en laboratori, i el resultat encara no és publicat.
+Nota 1 · 26/12/2026
 
-- 20/12/2026 — L’experiència pròpia funciona, però depèn del món — Laboratori 9xADN · feble · Lab de 9xADN · prova de bessons · mons v4 i twins-v2, 2026 · Builder · encàrrec 08 (document intern) Què hem vistDos organismes bessons que viuen coses diferents acaben explorant diferent. Però la tornada a l’equilibri passa just (27 de 30, en calen 25) en un món i no passa en un altre (12 de 30).Què aprenemL’evolució pròpia es manté, però cal veure si aguanta amb dades reals abans de dir que l’organisme «evoluciona».Què canvia a 9xADN — Ho posa en dubte — CTO12 Evolució pròpia: l’organisme ajusta com explora segons el que viu.
+## Per què organismes digitals, i no orquestradors estàtics
 
-- 20/12/2026 — Set dies reals amb Wikidata — Laboratori 9xADN · pendent · Organisme d’Albert · servidor a la UE · Wikidata i Wikipedia, 2026 · CTO36 · 7 dies reals (document intern) Què hem vistEl primer organisme explora Wikidata un cop al dia durant set dies, amb les regles tancades. Si no supera l’atzar en almenys 3 de 5 punts de partida, s’atura i decideix Albert.Què aprenemÉs la prova que diu si el que hem vist als mons sintètics serveix per a alguna cosa.Què canvia a 9xADN — Ho posa a prova — CTO36 Primera prova amb dades reals de Wikidata, sense calibrar.
+La majoria de configuracions d’IA actuals són fluxos: una cadena de prompts, eines i passos muntada dins d’una app o d’un núvol. Funcionen fins que canvies d’app, de model o de proveïdor. Llavors el context, les regles i les decisions que has construït es queden enrere, tancats dins del producte d’algú altre.
 
-- 20/12/2026 — Programes aleatoris acaben fent còpies de si mateixos — Preprint · moderada · Agüera y Arcas, Alakuijala, Evans, Laurie, Mordvintsev, Niklasson, Randazzo, Versari, 2024 · [arXiv 2406.19108](https://arxiv.org/abs/2406.19108) Què hem vistEn una sopa de programes aleatoris que interactuen, sense cap premi per copiar-se, apareixen sols programes que es repliquen i ocupen la sopa.Què aprenemSi la descendència pot sorgir sola, la dels organismes no s’hauria de dissenyar tota a mà.Què canvia a 9xADN — Obre una pregunta sobre — MARCA7 Les paraules de la marca i el límit de cadascuna (revisades per les MARCA25–MARCA27). — La decisió ja estava presa abans.
+Un organisme digital `.9x` parteix de l’altre extrem. És una entitat personal portable i xifrada que viu als teus propis dispositius. Té un nom, una missió, regles humanes i una memòria, i canvia a mesura que el corregeixes. Els models d’IA que el llegeixen i hi treballen són intercanviables: pots canviar d’IA sense perdre el teu criteri.
 
-- 20/12/2026 — L’evolució digital crea funcions complexes pas a pas — Estudi revisat · sòlida · Lenski, Ofria, Pennock, Adami · Nature 423, 2003 · [doi:10.1038/nature01568](https://doi.org/10.1038/nature01568) Què hem vistOrganismes digitals que muten i competeixen per recursos (Avida) arriben a una funció lògica complexa sumant funcions més simples, i alguns passos intermedis eren perjudicials.Què aprenemAquí evolucionar vol dir mutació i selecció entre molts. Un organisme sol no evoluciona així: canvia amb el que viu. Ho hem de dir amb aquestes paraules.Què canvia a 9xADN — Ho posa en dubte — MARCA7 Les paraules de la marca i el límit de cadascuna (revisades per les MARCA25–MARCA27). — La decisió ja estava presa abans.
+Per això 9xADN és un creador i gestor d’organismes digitals, i no un orquestrador més. A la v0.03.0 ja pots crear organismes des de zero o des d’una plantilla inicial, canviar d’un a l’altre, pausar-los, hibernar-los, exportar-los i eliminar-los, i governar des d’un sol panell el que els assistents proposen a través de 9xADN.
 
-- 20/12/2026 — Buscar el que és nou guanya a buscar l’objectiu — Estudi revisat · sòlida · Lehman, Stanley · Evolutionary Computation 19(2), 2011 · [doi:10.1162/EVCO_a_00025](https://doi.org/10.1162/EVCO_a_00025) Què hem vistEn problemes enganyosos, com un laberint amb atzucacs, premiar només el comportament nou arriba a la solució més sovint que premiar l’acostament a l’objectiu.Què aprenemPosar la descoberta autònoma i la serendipitat al centre té base, no només intuïció. Com aquí, l’organisme mesura la novetat contra el que ja ha trobat, no contra tot el que ha vist.Què canvia a 9xADN — Confirma — D10 Descoberta autònoma i serendipitat al centre. — La decisió ja estava presa abans. — Confirma — CTO19 La novetat es mesura contra el que l’organisme ja ha trobat. — La decisió ja estava presa abans.
+Un organisme no és lliure de fer el que vulgui. Viu només als teus dispositius autoritzats, replica dades `.9x` xifrades i mai executables, i tot el que es proposa a través de 9xADN espera la teva aprovació.
 
-- 20/12/2026 — Una cosa és oberta si continua sent nova i s’hi pot aprendre — Assaig de posició · feble · Hughes, Dennis, Parker-Holder, Behbahani, Mavalankar, Shi, Schaul, Rocktäschel · ICML, 2024 · [arXiv 2406.04268](https://arxiv.org/abs/2406.04268) Què hem vistProposen una definició: un sistema és obert si, per a qui l’observa, produeix coses noves i alhora comprensibles. Sense observador, no hi ha obertura.Què aprenemLa trajectòria només val si la persona hi troba coses noves que entén. És el que vol dir «trajectòria singular». Mesurar retorns amb una pregunta nova és mesurar «nou i comprensible» des de l’observador.Què canvia a 9xADN — Confirma — D06 v2 La trajectòria singular com a hipòtesi de permanència. — La decisió ja estava presa abans. — Confirma — MARCA9 Mètrica nord: retorns espontanis amb pregunta nova. — La decisió ja estava presa abans.
+Nota 2 · 26/12/2026
 
-- 20/12/2026 — Un model d’imatges pot jutjar quina vida artificial és interessant — Preprint · moderada · Kumar, Lu, Kirsch, Tang, Stanley, Isola, Ha, 2024 · [arXiv 2412.17799](https://arxiv.org/abs/2412.17799) Què hem vistFan servir un model que entén imatges i text per buscar, entre milions de simulacions de vida artificial, les que fan el que es demana o les que no paren de fer coses noves.Què aprenemEl nucli de l’organisme continua sense IA. Però un model així podria fer de jutge al laboratori, fora de l’organisme.Què canvia a 9xADN — Obre una pregunta sobre — D11 Nucli determinista, sense IA generativa. — La decisió ja estava presa abans.
+## Sobre les espatlles d’ARTEX i Letta AI
 
-- 20/12/2026 — Sense memòria i reflexió, els agents deixen de semblar creïbles — Estudi revisat · moderada · Park, O’Brien, Cai, Morris, Liang, Bernstein · UIST, 2023 · [arXiv 2304.03442](https://arxiv.org/abs/2304.03442) Què hem vist25 agents en un poble virtual guarden tot el que viuen en un registre, en fan reflexions i planifiquen. Si se’ls treu qualsevol d’aquestes peces, les persones els troben menys creïbles.Què aprenemGuardar el registre sencer de l’organisme, i no només l’estat final, és la peça que aquí més pesa.Què canvia a 9xADN — Confirma — CTO13 El registre de l’organisme (Trajectory) es congela abans del primer dia real. — La decisió ja estava presa abans.
+9xADN es basa en dues línies públiques de treball sobre agents d’IA i memòria.
 
-- 20/12/2026 — Un agent que guarda el que aprèn com a habilitats va més lluny — Preprint · moderada · Wang, Xie, Jiang, Mandlekar, Xiao, Zhu, Fan, Anandkumar, 2023 · [arXiv 2305.16291](https://arxiv.org/abs/2305.16291) Què hem vistA Minecraft, un agent que desa cada habilitat nova en una biblioteca i la reutilitza descobreix més objectes i arriba més lluny que agents sense biblioteca.Què aprenemEls superpoders com a mòduls que s’endollen a l’organisme són la mateixa idea: créixer sumant capacitats, sense refer-lo.Què canvia a 9xADN — Confirma — CTO14 Superpoders com a mòduls amb un contracte comú. — La decisió ja estava presa abans.
+**Letta AI** va demostrar que un agent pot mantenir una memòria persistent que sobreviu entre models i sessions, que la memòria es pot compartir i que alguns blocs de memòria es poden marcar com a només lectura perquè l’agent els pugui llegir però mai reescriure. 9xADN porta aquesta idea al teu ordinador: memòria `.9x` compartida, un historial versionat que pots revisar i restaurar, i regles humanes de només lectura que només tu pots crear, editar o esborrar al panell. Els assistents reben aquestes regles a través d’MCP marcades com a només lectura.
 
-- 20/12/2026 — La memòria pot viure fora del model — Preprint · moderada · Packer, Wooders, Lin, Fang, Patil, Stoica, Gonzalez, 2023 · [arXiv 2310.08560](https://arxiv.org/abs/2310.08560) Què hem vistUn model de llenguatge que gestiona la seva memòria per capes, com un sistema operatiu, recorda converses i documents molt més llargs del que hi cap de cop.Què aprenemSi la memòria és de l’organisme i no del model, la IA es pot canviar sense perdre qui és.Què canvia a 9xADN — Confirma — D04 Identitat portable, IA voluntària i substituïble. — La decisió ja estava presa abans.
+**ARTEX** treballa des d’un altre angle: el model proposa, l’arnès fa complir. Separa el que un model sap del que pretén fer, fa servir reserves (leases) perquè la feina no xoqui, manté els secrets aïllats i demana evidències verificables. 9xADN segueix la mateixa línia en local: els assistents proposen accions a través de 9xADN, les reserves eviten que dos assistents treballin alhora sobre el mateix recurs, la memòria compartida rebutja secrets, tokens i claus, i cada proposta espera al panell fins que l’aproves o la rebutges.
 
-- 19/12/2026 — L’organisme troba més que l’atzar, però varia una mica menys — Laboratori 9xADN · moderada · Lab de 9xADN · món sintètic v3 · 30 llavors × 3 àncores × 7 cicles, 2026 · Revisió de la PR 31 (document intern) Què hem vistContra un explorador que tria a l’atzar, el motor guanya en troballes (29 de 30) i en relació (30 de 30), però no en varietat de camins (0 de 30: 6,83 contra 6,98 tipus).Què aprenemDemanar que l’organisme variï més que l’atzar és demanar-li que no tingui criteri. Ara n’hi ha prou que no variï menys. Com que el criteri va canviar, calia un món de prova que ningú hagués vist.Què canvia a 9xADN — Hem canviat — CTO24 A la prova, la varietat ha de ser no inferior a l’atzar. — Hem canviat — CTO25 Un món de validació nou, generat abans de mirar-lo.
+Juntes descriuen el que necessita un organisme digital: una memòria que continua sent teva i aprèn de les teves correccions, i un arnès que manté les propostes dels models sota les teves regles.
 
-- 19/12/2026 — En un món nou, l’organisme guanya en 30 de 30 llavors — Laboratori 9xADN · moderada · Lab de 9xADN · món sintètic v4 (llavor 20261223) · 30 llavors, 2026 · Builder · encàrrec 07 (document intern) Què hem vistAmb el criteri nou fixat abans, el motor supera l’atzar en les 30 llavors. Dos criteris inicials diferents fan camins molt diferents (només comparteixen el 16 % del que visiten).Què aprenemSi el criteri inicial canvia tant el camí, sortejar-lo i no deixar-lo triar és el que fa cada organisme únic. El món nou va confirmar el resultat sense tocar el motor.Què canvia a 9xADN — Confirma — MARCA3 El criteri inicial surt a l’atzar i no es tria. — Confirma — CTO25 Un món de validació nou, generat abans de mirar-lo.
+Nota 3 · 26/12/2026
 
-## Com ho fem
+## Plantilles .9x gratuïtes exportables i límits honestos
 
-- D’on surten — De publicacions de vida artificial, sistemes multiagent i IA (arXiv i la revista Artificial Life), i de cada prova del nostre laboratori.
+Un organisme digital s’entén millor quan pots començar a partir d’un. La v0.03.0 inclou tres plantilles inicials:
 
-- Què passa — Només el que ens ensenya alguna cosa que canvia el producte o el projecte. Si no canvia res, no és un senyal i no surt.
+- **Multi-LLM Context** · «Canvia d’IA, no de criteri.» Criteris compartits, regles humanes de només lectura i aprovacions MCP entre Claude Desktop, Grok Build i altres assistents MCP locals. Disponible avui.
+- **Project / Client Guardian** · un organisme dedicat a un sol projecte o client, amb regles humanes per revisar preus, abast i decisions abans de lliurar res.
+- **Personal Sentinel** · un organisme d’higiene local amb regles humanes per vigilar carpetes clau, mantenir els secrets fora de notes i fitxers compartits i demanar permís abans de canviar fitxers.
 
-- Com s’escriu — Tres línies: què hem vist, què aprenem i què canvia. Si és un preprint o un assaig, ho diem. Si ens perjudica, també surt.
+Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació només conté el nom, la missió i les regles humanes: mai notes privades, mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets.
 
-- Qui decideix — Albert. Si un senyal canvia una decisió, la decisió nova porta el seu número i el senyal ho diu.
+Replicar, a 9xADN, vol dir que dades `.9x` xifrades es mouen entre els teus propis dispositius autoritzats. Mai vol dir executables, i mai vol dir estendre’s a dispositius que no són teus. Avui, la sincronització entre els teus dispositius cobreix l’organisme inicial, Multi-LLM Context; la sincronització dels organismes addicionals vindrà després.
 
-### Les regles
+I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.03.0 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.
 
-- Ningú paga per sortir aquí.
+## Prova-ho amb l’organisme inicial
 
-- No s’esborra res. Si un senyal estava malament, es corregeix i queda escrit quan i per què.
+Descarrega 9xADN v0.03.0 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-- Si en veus un d’equivocat, escriu a hola@9xadn.com amb la font.
-
-- Les dades són en JSON, amb llicència CC BY 4.0.
-
-[Dades (JSON) ](https://9xadn.com/dades/signals.json)
-
----
-Beta amb compte: t’aviso quan obri https://9xadn.com/ca/signals/#llista · hola@9xadn.com
+[Descarrega 9xADN v0.03.0](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
