@@ -7,7 +7,7 @@ I’m Albert Garcia Pujadas, the data controller. You can reach me at [hola@9xad
 
 **The 9xADN app.** 9xADN v0.04.0 is a local app for Windows, macOS and Linux. It needs no account and has no telemetry: your digital organisms (.9x), their memory and their rules stay on your computer, and the app sends no usage data to me or to any 9xADN server. If you sync between your own devices, the .9x data travels end-to-end encrypted through a folder you already sync; I don’t receive it.
 
-**What happens when you visit 9xadn.com?** GitHub Pages hosts this site and logs visitors’ IP addresses for security purposes, under [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This site sets no cookies and uses no analytics or tracking scripts.
+**What happens when you visit 9xadn.com?** GitHub Pages hosts this site and logs visitors’ IP addresses for security purposes, under [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This site sets no cookies. It uses Umami Cloud, a cookieless analytics service, to count aggregated page views, referrers and clicks on the download buttons. Umami sets no cookies, collects no personal data and does not track you across other websites. The 9xADN desktop app is separate and sends no telemetry.
 
 **Downloads.** The download buttons link to files published on GitHub. When you download one, GitHub receives your request and sees your IP address.
 
