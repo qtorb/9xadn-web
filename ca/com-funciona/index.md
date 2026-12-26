@@ -31,7 +31,7 @@ El cicle de vida d’un organisme digital
    Pausa o hiberna un organisme. Mentre l’organisme actiu està pausat o hibernat, 9xADN rebutja les escriptures a la memòria, les reserves i les propostes d’acció que li arriben a través d’MCP.
 5. **Exportar i importar**
 
-   Exporta qualsevol organisme com a plantilla `.9x-template.json` neta, només amb el nom, la missió i les regles humanes, mai notes privades ni secrets, o com a paquet `.9x` complet (`<slug>.9x.json`) amb la seva identitat, els trets, les regles humanes, la memòria i l’estat del cicle de vida, i importa una plantilla o un paquet amb un clic.
+   Exporta qualsevol organisme com a plantilla `.9x-template.json` neta, amb el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format, mai notes privades, memòria, historial ni secrets, o com a paquet `.9x` complet (`<slug>.9x.json`) amb la seva identitat, els trets, les regles humanes, la memòria i l’estat del cicle de vida, i importa una plantilla o un paquet amb un clic.
 
 Els assistents es connecten a l’organisme actiu, i tu governes des del panell el que proposen a través de 9xADN. L’exemple de sota mostra com la Plantilla inicial #1, l’organisme Multi-LLM Context, connecta Claude Desktop i Grok Build.
 

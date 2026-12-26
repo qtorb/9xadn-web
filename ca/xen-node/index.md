@@ -202,7 +202,7 @@ La v0.04.1 inclou tres plantilles inicials: Multi-LLM Context («Canvia d’IA, 
 
 ### Què inclou una plantilla .9x exportada?
 
-L’exportació genera un fitxer .9x-template.json només amb el nom, la missió i les regles humanes de l’organisme. Mai no inclou notes privades ni secrets. Pots importar una plantilla .9x amb un clic: 9xADN en comprova el format i la mida (64 KiB com a màxim) i rebutja els secrets.
+L’exportació genera un fitxer .9x-template.json amb el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format de l’organisme. Mai no inclou notes privades, memòria, historial ni secrets. Pots importar una plantilla .9x amb un clic: 9xADN en comprova el format i la mida (64 KiB com a màxim) i rebutja els secrets.
 
 ### Què són les regles humanes de només lectura?
 

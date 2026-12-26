@@ -1,0 +1,94 @@
+{
+  "name": "9xADN",
+  "version": "0.04.1",
+  "description": "Desktop app and local MCP memory server for Claude Desktop, Grok Build and other compatible assistants. A .9x digital organism stores a mission, shared memory and human rules that assistants can read but cannot edit through MCP.",
+  "website": "https://9xadn.com/en/",
+  "repository": "https://github.com/qtorb/9xadn",
+  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.1",
+  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.1/SHA256SUMS.txt",
+  "download_page": "https://9xadn.com/xen-node/",
+  "llms_txt": "https://9xadn.com/llms.txt",
+  "example_template": "https://9xadn.com/examples/project-client-guardian.9x-template.json",
+  "markdown_twins": "Every page has a Markdown twin at the same URL plus index.md, advertised in the HTML head with <link rel=\"alternate\" type=\"text/markdown\">.",
+  "platforms": [
+    "windows-amd64",
+    "macos-apple-silicon",
+    "macos-intel",
+    "linux-amd64"
+  ],
+  "mcp_transport": "local stdio / loopback MCP server",
+  "mcp_tools": [
+    {
+      "name": "9x_estat",
+      "description": "Node status: identifier, whether Pause coordination (Atura tot) is active, active organisms, pending approvals, active intent leases and memory entry counts. Never keys or contents. Optional «organisme» (default: the active one)."
+    },
+    {
+      "name": "9x_memoria_llegeix",
+      "description": "Reads the shared memory, filtered by key, key prefix, contained text and/or project. Returns the organism and its human rules marked read_only: true, plus recent rejected proposals (with «reconsidera_si» when written). Supports bitemporal «as_of»; core/archive tiers via «inclou_arxiu»."
+    },
+    {
+      "name": "9x_memoria_desa",
+      "description": "Saves or updates a shared memory entry. Refuses secrets, tokens and keys, is blocked while coordination is paused, and cannot overwrite an entry the owner marked read-only. Optional project, organism, bitemporal fields (valid_from, valid_until, superseded_by) and tier. In Project / Client Guardian, overwriting an active price, scope, deadline or decision with a different value is refused with contradiccio_detectada: propose the change with 9x_accio_proposa and evidence."
+    },
+    {
+      "name": "9x_intent_reclama",
+      "description": "Claims an intent lease on a resource (e.g. a file) so two agents do not work on it at once. Returns a conflict if another agent holds a valid lease. Leases are per organism."
+    },
+    {
+      "name": "9x_intent_allibera",
+      "description": "Releases an intent lease; only the agent holding it can release it (with the token, if one was given)."
+    },
+    {
+      "name": "9x_accio_proposa",
+      "description": "Proposes an action to the owner and opens a real approval request; the agent never approves it. Optional «evidencies» (up to 10 texts) show what the assistant checked before proposing."
+    },
+    {
+      "name": "9x_accio_estat",
+      "description": "Checks whether the owner approved, denied or has not yet decided an approval request."
+    }
+  ],
+  "approvals": "Assistants propose; only the person approves or rejects, in the local panel. Approvals cover only what assistants propose through 9xADN.",
+  "template_format": {
+    "format": "9xadn-organism-template",
+    "schema_version": 1,
+    "contains": [
+      "nom",
+      "missio",
+      "plantilla_origen",
+      "regles_humanes",
+      "governanca (optional)",
+      "format metadata (format, schema_version, exported_at)"
+    ],
+    "never_contains": [
+      "private notes",
+      "memory",
+      "history",
+      "secrets"
+    ],
+    "max_import_size": "64 KiB"
+  },
+  "telemetry": {
+    "default_enabled": true,
+    "since": "0.04.1",
+    "destination": "Umami Cloud",
+    "events": [
+      "app_start",
+      "app_organism_created",
+      "app_assistant_connected",
+      "app_sync_paired",
+      "app_template_exported"
+    ],
+    "sent_with_events": [
+      "app version",
+      "operating system",
+      "architecture"
+    ],
+    "opt_out": [
+      "panel footer toggle",
+      "DO_NOT_TRACK=1",
+      "XEN_TELEMETRIA=0"
+    ],
+    "pii": false,
+    "summary": "Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0."
+  }
+}

@@ -31,7 +31,7 @@ The digital organism lifecycle
    Pause or hibernate an organism. While the active organism is paused or hibernated, 9xADN refuses memory writes, reservations and action proposals that reach it through MCP.
 5. **Export and import**
 
-   Export any organism as a clean `.9x-template.json` template with its name, mission and human rules only, never private notes or secrets, or as a full `.9x` package (`<slug>.9x.json`) with its identity, traits, human rules, memory and lifecycle state, and import a template or a package in one click.
+   Export any organism as a clean `.9x-template.json` template with its name, mission, source template, human rules, optional governance rules and format metadata, never private notes, memory, history or secrets, or as a full `.9x` package (`<slug>.9x.json`) with its identity, traits, human rules, memory and lifecycle state, and import a template or a package in one click.
 
 Assistants connect to the active organism, and you govern what they propose through 9xADN from the panel. The example below shows how starter Template #1, the Multi-LLM Context organism, connects Claude Desktop and Grok Build.
 

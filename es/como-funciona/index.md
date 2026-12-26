@@ -31,7 +31,7 @@ El ciclo de vida de un organismo digital
    Pausa o hiberna un organismo. Mientras el organismo activo está pausado o hibernado, 9xADN rechaza las escrituras en la memoria, las reservas y las propuestas de acción que le llegan a través de MCP.
 5. **Exportar e importar**
 
-   Exporta cualquier organismo como plantilla `.9x-template.json` limpia, solo con el nombre, la misión y las reglas humanas, nunca notas privadas ni secretos, o como paquete `.9x` completo (`<slug>.9x.json`) con su identidad, los rasgos, las reglas humanas, la memoria y el estado del ciclo de vida, e importa una plantilla o un paquete con un clic.
+   Exporta cualquier organismo como plantilla `.9x-template.json` limpia, con el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato, nunca notas privadas, memoria, historial ni secretos, o como paquete `.9x` completo (`<slug>.9x.json`) con su identidad, los rasgos, las reglas humanas, la memoria y el estado del ciclo de vida, e importa una plantilla o un paquete con un clic.
 
 Los asistentes se conectan al organismo activo, y tú gobiernas desde el panel lo que proponen a través de 9xADN. El ejemplo de abajo muestra cómo la Plantilla inicial #1, el organismo Multi-LLM Context, conecta Claude Desktop y Grok Build.
 
