@@ -9,6 +9,8 @@ Descarrega 9xADN v0.04.2 al teu ordinador. S’obre amb un doble clic i mostra e
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius. Només als teus dispositius autoritzats: replica dades .9x xifrades, mai executables. Sense compte obligatori.
 
+> Versió vigent: v0.04.2 · Codi i CI verificats: 26 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
+
 [Descarrega 9xADN v0.04.2](https://9xadn.com/ca/xen-node/#descarrega)
 
 Descàrrega

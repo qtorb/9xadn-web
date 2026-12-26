@@ -11,11 +11,20 @@ We’d rather say it plainly. Today you can download **9xADN v0.04.2** for Windo
 
 Updated on 2026-12-26
 
+> Current release: v0.04.2 · Code & CI verified: 26 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
+
 ## At a glance
 
 1. **What you can try today (v0.04.2)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
+
+
+## What changed last
+
+1. **26 Dec 2026 · v0.04.2 — Per-assistant minimum access (`acces_assistents`)** — Added per-assistant read filters (`core` tier, project allowlist, amount/email redaction) to `9x_memoria_llegeix` with Coverage Ledger counts. **Why:** Not every AI assistant needs to see every client email or agreed price.
+2. **26 Dec 2026 · v0.04.1 — Five anonymous usage events enabled by default** — Added 5 closed-enum Umami Cloud counters (opt-out in 1 click or `DO_NOT_TRACK=1`) and updated the FAQ and privacy notice to state “by default”. **Why:** Shipping without knowing whether installs actually connect an assistant leaves product work blind, and honesty requires disclosing default-on behavior before download.
+3. **26 Dec 2026 · v0.04.0 — Live Guardian and Sentinel checks** — Enabled real contradiction blocking (Project / Client Guardian) and secret-in-file blocking (Personal Sentinel) with declarative governance and Coverage Ledger logging. **Why:** Starter templates are more useful when their rules enforce real checks inside 9xADN rather than acting as passive notes.
 
 
 ## Shipped today

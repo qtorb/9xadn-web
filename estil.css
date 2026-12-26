@@ -597,3 +597,21 @@ html{scroll-behavior:smooth}
 .note-article .note-taula tbody tr:last-child th,.note-article .note-taula tbody tr:last-child td{border-bottom:0}
 @media(max-width:600px){.note-article .note-taula,.note-article .note-taula thead,.note-article .note-taula tbody,.note-article .note-taula tr,.note-article .note-taula th,.note-article .note-taula td{display:block}.note-article .note-taula thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.note-article .note-taula tbody th{width:auto;padding-bottom:2px;border-bottom:0}.note-article .note-taula tbody td{padding-top:2px}}
 @media(max-width:600px){.note-article .note-taula tbody td[data-l]::before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:var(--soft)}}
+
+/* patrons de confiança: segells de verificació, «What changed last» i «9xADN in brief» */
+.vstamp{margin:0 0 22px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font-size:15.5px;font-weight:600;line-height:1.5;max-width:64em}
+.vstamp-hero{display:inline-block;margin:24px 0 0;background:light-dark(#fff,#0f1112);color:light-dark(#0b0b0b,#f1f2f3);border-color:light-dark(#0b0b0b,#f1f2f3)}
+.vstamp-hero+.acts .go{margin-top:20px}
+.vstamp-note{display:inline-block;margin:12px 0 0;padding:6px 12px;font-size:14.5px;background:light-dark(#fff,#0f1112);color:light-dark(#0b0b0b,#f1f2f3);border-color:light-dark(#0b0b0b,#f1f2f3)}
+.changed-sec{padding-block:clamp(28px,4vw,56px)}
+.changed-sec h2{font-size:clamp(26px,3vw,34px)}
+.changed{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px;max-width:64em}
+.changed li{padding:16px 18px;border-radius:18px;background:var(--fog);color:var(--ink)}
+.changed-h{font-weight:700;font-size:18px;line-height:1.35}
+.changed li p+p{margin-top:8px;line-height:1.5}
+.brief-sec{padding-block:clamp(28px,4vw,56px)}
+.brief{padding:22px 24px;border-radius:22px;background:var(--fog);color:var(--ink);max-width:64em;border:1.5px solid var(--ink)}
+.brief h2{font-size:clamp(26px,3vw,34px)}
+.brief ol{margin:16px 0 0;padding-left:1.4em}
+.brief li{margin-top:10px;line-height:1.5}
+.brief li::marker{font-weight:700}

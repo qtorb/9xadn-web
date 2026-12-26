@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 Per [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verificat contra el codi: v0.04.2 · 26 des 2026
+
 # Regles humanes de només lectura per a assistents d’IA
 
 Crea, replica i governa els teus organismes digitals.
@@ -29,6 +31,8 @@ La solució és separar el que els assistents poden canviar del que només pots 
 | **Assistent d’IA connectat (per MCP local)** | Llegir les regles humanes, marcades `read_only: true`, i la vista de la memòria que té autoritzada, subjecta a l’accés mínim per assistent; proposar canvis amb `9x_accio_proposa`, que esperen la teva decisió; mai crear, editar ni esborrar regles humanes directament, perquè cap eina MCP no les pot escriure. |
 
 Un límit que cal tenir present: aquesta protecció cobreix el que els assistents fan a través de 9xADN. Si un assistent escriu directament als fitxers del disc, fora de 9xADN, 9xADN no ho atura.
+
+Per què han de ser les regles estrictament de només lectura per als assistents? En incidents reals amb agents, quan un agent pot escriure les seves pròpies regles permanents, una sola instrucció es pot convertir en una regla permanent que se salta les peticions d’aprovació futures. Mantenir les regles humanes editables només per tu, al panell local, evita aquest mode de fallada per disseny.
 
 ## De rebutjos repetits a una regla, amb la teva aprovació
 

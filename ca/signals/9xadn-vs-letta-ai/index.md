@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 Per [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verificat contra el codi: v0.04.2 · 26 des 2026
+
 # 9xADN vs. Letta AI: què comparteixen i en què es diferencien
 
 Crea, replica i governa els teus organismes digitals.

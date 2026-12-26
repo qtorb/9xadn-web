@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 By [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verified against code: v0.04.2 · 26 Dec 2026
+
 # Lessons from ARTEX and Letta AI
 
 Create, replicate, and govern your own digital organisms.

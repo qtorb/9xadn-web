@@ -5,6 +5,8 @@ Updated: 2026-12-26
 
 Por [Albert Garcia Pujadas](https://www.qtorb.com/)
 
+Verificado contra el código: v0.04.2 · 26 dic 2026
+
 # Lecciones de ARTEX y Letta AI
 
 Crea, replica y gobierna tus organismos digitales.
