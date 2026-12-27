@@ -1,205 +1,44 @@
 Canonical: https://9xadn.com/ca/xen-node/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
-# Descarrega el creador i gestor dels teus organismes digitals.
+# Descarrega 9xADN
 
-Crea, replica i governa els teus organismes digitals.
+App d'escriptori per a Windows, macOS i Linux. Funciona amb Claude Desktop i Grok Build. No és un connector web de ChatGPT.
 
-Descarrega 9xADN v0.04.5 al teu ordinador. S’obre amb un doble clic i mostra el panell al navegador, on crees, canvies, pauses, hibernes i exportes organismes digitals `.9x` i aproves o rebutges el que els teus assistents et proposen a través de 9xADN.
+Versió de proves gratuïta v0.04.6 · Sense compte de 9xADN · Les regles es queden en aquest ordinador.
 
-Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius. Només als teus dispositius autoritzats: replica dades .9x xifrades, mai executables. Sense compte obligatori.
+- Windows: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/xen-node-windows-amd64.exe
+- macOS Apple Silicon: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/9xADN-macos-apple-silicon.zip
+- macOS Intel: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/9xADN-macos-intel.zip
+- Linux: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/9xADN-linux-amd64.deb
 
-> Versió vigent: v0.04.5 · Codi i CI verificats: 27 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
+## Què passa després
 
-[Descarrega 9xADN v0.04.5](https://9xadn.com/ca/xen-node/#descarrega)
+1. Obre 9xADN. El panell s'obre al navegador d'aquest ordinador.
+2. Tria SEO, Google Ads, visibilitat de marca o un espai en blanc, i connecta Claude Desktop o Grok Build.
+3. Envia la primera petició a l'assistent. Torna a 9xADN per aprovar una nota o un CSV.
 
-Descàrrega
+Veus un quadre blau «Windows ha protegit el PC»?
 
-## Descàrregues
+És normal en versions independents sense signar: fes clic a Més informació → Executa igualment.
 
-- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-windows-amd64.exe)
-- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-apple-silicon.zip)
-- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-intel.zip)
-- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.deb)
-- Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.tar.gz)
+## Per a equips d'IT i seguretat
 
-Abans de descarregar
+SHA-256 comprova que el fitxer és l'original publicat. No substitueix una signatura de codi.
 
-Versió de proves v0.04.5, sense signatura: SmartScreen de Windows o Gatekeeper de macOS poden mostrar-te un avís, i la validació en Windows i macOS reals encara està en curs. Què veuràs i com obrir-lo →
+- `xen-node-windows-amd64.exe`: `1a06da70f0317fd7f2cf8fb59e24c3cec838320fd7b97ad1db31bda27f2004ff`
+- `9xADN-macos-apple-silicon.zip`: `2b312aecece2c8530e59e9651aa825feb71e9d14aed65000a55ffe02384c0dd4`
+- `9xADN-macos-intel.zip`: `06642c61cc50b583106298c796961d59d21c5b287ac2a27485c33d7941402449`
+- `9xADN-linux-amd64.deb`: `bcdafceb0a959e390c2aea44369393cb6f7a1ca4884b660dc93056ff49e20828`
+- `9xADN-linux-amd64.tar.gz`: `b395057d254e8d1ee5d6276e90fb6759c33a3594c464a61ce1cbbcb98711abfa`
+- `xen-node-darwin-arm64`: `ff13b88e8112d109753c073eca5dbce86cd59aca7142b0e3f41b317abc3daecd`
+- `xen-node-darwin-amd64`: `708373248138cf03512c49b950f0f4912dc73b8e87a2d4bca4aca9513c39065d`
+- `xen-node-linux-amd64`: `42aa263c1a254d8ee6668ab1d37a0f7c8e445e01c5693be0321af94f153cef4f`
+- SHA256SUMS.txt: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/SHA256SUMS.txt
 
-**Què passa després**
 
-1. El panell local s’obre al navegador, a `127.0.0.1`.
-2. Connecta Claude Desktop o Grok Build des del panell (primer desa una còpia de seguretat de la configuració de l’assistent).
-3. Reinicia l’assistent i comprova que pot llegir 1 nota d’exemple.
-
-Quan acabi la descàrrega, obre aquest fitxer (`xen-node-windows-amd64.exe`). 9xADN obrirà el panell local al navegador (`127.0.0.1`) — funciona al teu ordinador.
-
-## Descarrega 9xADN
-
-### Aquest programa és per a l’ordinador.
-
-Obre aquest enllaç des del teu PC o Mac i descarrega’l allà:
-
-`9xadn.com/ca/xen-node`
-
- Per al teu ordinador
-
-### Windows
- [Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-windows-amd64.exe) `xen-node-windows-amd64.exe` · v0.04.5 · un sol fitxer, sense instal·lador
-
-Fas servir Fedora, Arch, openSUSE o una altra distribució? [Descarrega 9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.tar.gz)
-
-### Altres sistemes
-Tens un Mac? Si és del 2020 o posterior, normalment és Apple Silicon. Si no ho saps, mira el menú de la poma → Quant a aquest Mac: si hi diu «Xip», és Apple Silicon; si hi diu «Processador», és Intel.
-
-
-- Organismes digitals amb memòria pròpia. El que deses amb una IA, una altra ho pot llegir, sense copiar i enganxar. Cada entrada registra quin assistent l’ha escrita.
-- Aproves el que et proposen a través de 9xADN. Les accions que Claude Desktop, Grok Build o altres assistents et proposen a través de 9xADN esperen la teva aprovació al panell. Els assistents s’hi connecten mitjançant MCP, el protocol obert que permet que les aplicacions d’IA d’escriptori es connectin a eines locals.
-- Local, sense núvol obligatori. La memòria `.9x` viu al teu ordinador. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud; els pots desactivar amb un clic. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-
-Prefereixes veure com funciona abans d’instal·lar res? [Prova la demo interactiva →](https://9xadn.com/ca/#demo-hub)
-
-D’un cop d’ull
-
-## Com treballen junts els teus assistents amb 9xADN
-
-Exemple: Claude Desktop desa un criteri a la memòria compartida i Grok Build el vol aplicar. 9xADN, al teu ordinador, t’ensenya la proposta i espera la teva decisió.
-
-Diagrama d’exemple: Claude Desktop desa un criteri a la memòria compartida .9x de 9xADN, al teu ordinador. Grok Build llegeix aquesta memòria i demana permís per aplicar el criteri. La proposta apareix al panell, on tu decideixes: Aprova, Rebutja o Pausa. Altres assistents compatibles es poden connectar al mateix 9xADN del teu ordinador.
-
-Després de descarregar
-
-## Tres passos, sense terminal
-
-- Descarrega 9xADN
-
-Descarrega’l per al teu ordinador amb el botó de dalt.
-
-- Obre’l amb un doble clic
-
-Fes doble clic a `xen-node-windows-amd64.exe`. 9xADN s’obrirà automàticament al teu navegador.
-
-Fes doble clic al `.zip` per descomprimir 9xADN.app. Després fes clic dret sobre 9xADN.app → «Obre» → «Obre», i 9xADN s’obrirà al teu navegador, sense cap finestra de terminal.
-
-Amb el `.deb` (Ubuntu, Debian, Mint), fes-hi doble clic per instal·lar-lo i obre 9xADN des del menú d’aplicacions. Amb el `.tar.gz` (Fedora, Arch…), descomprimeix-lo i fes doble clic a `install-desktop.sh` o a `xen-node`: ja porten el permís d’execució.
-
-Obre el fitxer descarregat amb un doble clic. 9xADN s’obrirà automàticament al teu navegador.
-
-- Segueix l’assistent
-
-La configuració guiada et porta per 4 passos: connectar el primer assistent, reiniciar-lo, crear la primera nota compartida i comprovar que es pot llegir. Quan acabis, prem «Tanca 9xADN» al peu del panell i confirma: 9xADN s’atura del tot, sense terminal.
-
-Permisos
-
-## Què controles amb 9xADN?
-
-Què poden fer els assistents connectats a través de 9xADN, i què queda fora del seu control.
-
-9xADN no és un antivirus ni bloqueja el sistema operatiu. L’aprovació és cooperativa: només cobreix les accions i les escriptures de fitxers que els assistents proposen a través de 9xADN, que esperen al panell fins que les aproves o les rebutges. Si un assistent escriu directament al disc, fora de 9xADN, 9xADN no l’atura.
-
- | Acció de l’assistent | Què passa
- | Consultar notes compartides | Els assistents connectats les poden consultar.
- | Desar una nota editable | Els assistents la poden crear o actualitzar via 9xADN.
- | Modificar una nota protegida | 9xADN rebutja la modificació de l’assistent.
- | Presentar una proposta d’acció | Espera la teva aprovació.
- | Accedir directament a fitxers del disc | Queda fora del control de 9xADN.
-
-Si el teu ordinador t’avisa
-
-## Si Windows o macOS t’avisen en obrir-lo
-
-La v0.04.5 és una versió de proves i encara no té signatura digital de codi. Per això Windows i macOS et demanen confirmació abans d’obrir un programa d’un editor que no poden verificar. Si decideixes continuar, pots fer-ho així, sense escriure cap ordre. A Linux no apareix cap avís:
-
-### Windows
-
-Fes doble clic al `.exe`. Si surt una pantalla blava que diu «Windows ha protegit el PC»:
-
-- Fes clic a «Més informació».
-- Fes clic a «Executa igualment».
-
-### macOS
-
-Fes doble clic al `.zip` per descomprimir 9xADN.app. Si diu que «No es pot obrir…» perquè Apple no pot verificar-ne el desenvolupador:
-
-- Fes clic dret (o Control + clic) sobre 9xADN.app.
-- Tria «Obre».
-- Torna a fer clic a «Obre».
-
-A macOS Sequoia, si Apple t’ho impedeix, ves a Ajustos del sistema → Privacitat i seguretat i prem «Obre igualment». No s’obre cap finestra de terminal.
-
-### Linux
-
-- Ubuntu, Debian, Mint (`.deb`): fes doble clic al fitxer per instal·lar-lo i obre 9xADN des del menú d’aplicacions.
-- Fedora, Arch, openSUSE… (`.tar.gz`): descomprimeix-lo i fes doble clic a `install-desktop.sh` (l’afegeix al menú d’aplicacions només per a tu, sense contrasenya d’administrador) o a `xen-node`. Ja porten el permís d’execució.
-
-### Comprova que el fitxer és l’original (SHA-256)
-
-Una suma SHA-256 comprova la integritat del fitxer: que és exactament el que s’ha publicat i no s’ha alterat. No verifica la identitat de qui el publica.
-
-- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-windows-amd64.exe) · SHA-256 `a910da3ef05417826b4e4dfa0b54641900f74a5322f7794ed3dc44cb18fd958f`
-- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-apple-silicon.zip) · SHA-256 `40954b55d66dfc278fe4a4e0d16cac71e2572a269acf621aaa0d692e782d47ca`
-- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-intel.zip) · SHA-256 `f2498d0721d91e300830ed04fe66dd8b926ec7ef68e2aff4d8fc13b481343b8f`
-- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.deb) · SHA-256 `3ce9f18ff758c7aa814811a1b13dcd55ecfc8c1c907e3e0c730aab5baffd2704`
-- Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.tar.gz) · SHA-256 `69834b51d0457faadb65577fac5425a20df07d2ef85f90e61d6847e0cb60ac64`
-- macOS Apple Silicon · binari per a la terminal (arm64): [xen-node-darwin-arm64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-darwin-arm64) · SHA-256 `3dd64498423493ca7c718bf721cc5e9d6d129e10d300357b9e98bfd17e03d7c2`
-- macOS Intel · binari per a la terminal (amd64): [xen-node-darwin-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-darwin-amd64) · SHA-256 `084ce5e02c73f8ffd355ac053ee11dcbfe58c03144ac90c61f3de317c070ee8a`
-- Linux · binari per a la terminal (amd64): [xen-node-linux-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-linux-amd64) · SHA-256 `84d53a563c8f400e551b3d41196acda68a159e93cf898d0a20ba08f41cd3d521`
-- Sumes de verificació: [SHA256SUMS.txt](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/SHA256SUMS.txt)
-
-Per comprovar la descàrrega: a Windows, `Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256`; a macOS, `shasum -a 256 9xADN-macos-*.zip`; a Linux, `sha256sum -c SHA256SUMS.txt`. Ha de coincidir amb la suma de dalt.
-
-### Per a usuaris avançats (terminal i múltiples dispositius)
-
-### Des de la terminal
-
-Sense arguments, `xen-node` arrenca el mode aplicació: prepara la carpeta privada de l’usuari, obre el panell local a `127.0.0.1` i obre el navegador. Totes les ordres de la CLI continuen demanant `--casa` i `--bustia`.
-
-```
-# Windows (PowerShell), des de la carpeta Descàrregues
-cd $HOME\Downloads
-Rename-Item .\xen-node-windows-amd64.exe xen-node.exe
-.\xen-node.exe            # mode aplicació: obre el panell al navegador
-.\xen-node.exe --help
-```
-
-```
-# macOS / Linux, des de la carpeta Baixades
-cd ~/Downloads
-mv xen-node-darwin-arm64 xen-node   # o xen-node-darwin-amd64 / xen-node-linux-amd64
-chmod +x xen-node
-./xen-node               # mode aplicació: obre el panell al navegador
-./xen-node --help
-```
-
-A macOS, si Gatekeeper encara el bloqueja, també pots treure la marca de quarantena amb `xattr -d com.apple.quarantine xen-node`.
-
-### Entre diversos dispositius
-
-Per connectar dos dispositius teus, crea un node a cada un amb `inicialitza`, aparella’ls amb `aparella` i posa la bústia dins d’una carpeta que ja sincronitzis (Dropbox, iCloud o Syncthing). Els fitxers `.9x` viatgen xifrats d’extrem a extrem, i des de la versió 0.2.2 també hi viatgen la memòria compartida i els resums de les reserves dels assistents d’IA, mai els tokens ni els valors.
-
-```
-./xen-node inicialitza --casa ./node --node "dispositiu:portatil" --propietari "el-meu-nom" --classe dispositiu
-./xen-node aparella --casa ./node --bustia ./bustia-compartida --node <node-de-l-altre> --x25519 <clau> --ed25519 <clau> --classe dispositiu
-./xen-node panell --casa ./node --bustia ./bustia-compartida --addr 127.0.0.1:8790
-```
-
-[Versió a GitHub](https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.5)
-
-Preguntes freqüents
-
-## Què fa 9xADN, i què no fa
-
-Busques preguntes de producte, com què és un organisme digital o què és MCP? Consulta les [preguntes freqüents completes del producte a la portada de 9xADN](https://9xadn.com/ca/#faq).
-
-### Per què Windows o macOS m’avisen quan l’obro?
-
-Perquè la v0.04.5 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS.
+gh attestation verify xen-node-windows-amd64.exe --repo qtorb/9xadn
 
 ### Les meves dades surten del meu ordinador?
 
 Els teus organismes, la seva memòria i les seves regles es queden al teu ordinador, i 9xADN no té cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 5 esdeveniments d’ús anònims a Umami Cloud (inici de l’app, organisme creat, assistent connectat, sincronització aparellada, plantilla exportada), mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria. Els pots desactivar amb un clic al peu del panell, o amb DO_NOT_TRACK=1. Si sincronitzes entre els teus dispositius, les dades viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzis. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-
-### Com el desinstal·lo?
-
-Tanca 9xADN, desconnecta els assistents des del panell (o restaura la còpia de seguretat de configuració .9xadn.bak) i elimina l’app o el programa i la carpeta de dades locals.

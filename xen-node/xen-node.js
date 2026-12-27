@@ -3,39 +3,39 @@
 // canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
 // Idioma: el de la pàgina (<html lang="ca|es|en">), amb /xen-node/ en anglès per defecte.
 (function () {
-  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/";
+  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/";
   const T = {
     ca: {
-      enllac: "https://9xadn.com/ca/xen-node/",
+      enllac: "",
       os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.04.5 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.04.5 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.04.6 · interfície de Windows, sense finestra de consola", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.04.6 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
       },
       detectat: "Detectat: el teu sistema", detectatMac: "Detectat: macOS", quinMac: "Quin Mac tens?", perA: "Descàrrega per a",
       copia: "Copia", copiat: "Copiat",
       copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/ca/xen-node",
     },
     es: {
-      enllac: "https://9xadn.com/es/xen-node/",
+      enllac: "",
       os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.04.5 · un solo archivo, sin instalador", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.04.5 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.04.6 · interfaz de Windows, sin ventana de consola", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.04.6 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
       },
       detectat: "Detectado: tu sistema", detectatMac: "Detectado: macOS", quinMac: "¿Qué Mac tienes?", perA: "Descarga para",
       copia: "Copiar", copiat: "Copiado",
       copiaEnllac: "Copiar el enlace", enllacCopiat: "Enlace copiado", copiaMa: "Cópialo a mano: 9xadn.com/es/xen-node",
     },
     en: {
-      enllac: "https://9xadn.com/xen-node/",
+      enllac: "",
       os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.04.5 · a single file, no installer", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.04.5 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.04.6 · Windows GUI, no console window", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.04.6 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
       },
       detectat: "Detected: your system", detectatMac: "Detected: macOS", quinMac: "Which Mac do you have?", perA: "Download for",
       copia: "Copy", copiat: "Copied",
@@ -45,7 +45,7 @@
   const codi = (document.documentElement.getAttribute("lang") || "en").toLowerCase().slice(0, 2);
   const L = T[codi] || T.en;
   const OS = L.os;
-  const ENLLAC = L.enllac;
+  const ENLLAC = location.origin + location.pathname;
 
   const macTria = document.getElementById("mac-tria");
   const fitxerLinia = document.querySelector("#dl .fitxer");

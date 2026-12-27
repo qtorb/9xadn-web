@@ -13,7 +13,7 @@
     es: { escena: "Escena", aprovat: "Has aprobado esta propuesta", rebutjat: "Has rechazado esta propuesta", pausat: "Coordinación pausada", reinici: "La simulación vuelve a la escena 1" },
     en: { escena: "Scene", aprovat: "You approved this proposal", rebutjat: "You rejected this proposal", pausat: "Coordination paused", reinici: "The simulation is back at scene 1" },
   };
-  const M = MSG[codi] || MSG.ca;
+  const M = MSG[codi] || MSG.en;
   let escena = 1;
   let decisio = null;
 
