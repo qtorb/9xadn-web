@@ -5,29 +5,35 @@ Updated: 2026-12-26
 
 Crea, replica y gobierna tus organismos digitales.
 
-Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.2** para Windows, macOS y Linux: el creador y gestor de tus organismos digitales personales (`.9x`), con tres plantillas iniciales, reglas humanas de solo lectura y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.3** para Windows, macOS y Linux: el creador y gestor de tus organismos digitales personales (`.9x`), con tres plantillas iniciales, reglas humanas de solo lectura y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
 
-[Descarga 9xADN v0.04.2](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.3](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
 
 Actualizado el 26/12/2026
 
-> Versión vigente: v0.04.2 · Código y CI verificados: 26 dic 2026 · Prueba en hardware real Windows/macOS: prevista 27 dic 2026
+> Versión vigente: v0.04.3 · Código y CI verificados: 27 dic 2026 · Prueba en hardware real Windows/macOS: prevista 27 dic 2026
 
 ## De un vistazo
 
-1. **Qué puedes probar hoy (v0.04.2)**: Panel local, 3 plantillas iniciales, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
+1. **Qué puedes probar hoy (v0.04.3)**: Panel local, 3 plantillas iniciales, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
 2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma/notarización del código.
 3. **Fuera de alcance**: Cuentas en la nube, propagación no autorizada y ejecución en segundo plano sin tu aprobación.
 
 
 ## Qué ha cambiado últimamente
 
-1. **26 dic 2026 · v0.04.2 — Acceso mínimo por asistente (`acces_assistents`)** — Se han añadido filtros de lectura por asistente (nivel `core`, lista de proyectos permitidos, redacción de importes y correos) a `9x_memoria_llegeix`, con recuentos en el Coverage Ledger. **Por qué:** No todos los asistentes de IA necesitan ver todos los correos de clientes ni todos los precios acordados.
-2. **26 dic 2026 · v0.04.1 — Cinco eventos de uso anónimos activados por defecto** — Se han añadido 5 contadores de Umami Cloud de enumeración cerrada (desactivables con 1 clic o `DO_NOT_TRACK=1`) y se han actualizado las FAQ y el aviso de privacidad para que digan «por defecto». **Por qué:** Publicar sin saber si las instalaciones conectan realmente un asistente deja el trabajo de producto a ciegas, y la honestidad exige explicar el comportamiento activado por defecto antes de la descarga.
-3. **26 dic 2026 · v0.04.0 — Comprobaciones en vivo de Guardian y Sentinel** — Se ha activado el bloqueo real de contradicciones (Project / Client Guardian) y el bloqueo de secretos en archivos (Personal Sentinel), con gobernanza declarativa y registro en el Coverage Ledger. **Por qué:** Las plantillas iniciales son más útiles cuando sus reglas aplican comprobaciones reales dentro de 9xADN, en lugar de ser notas pasivas.
+1. **27 dic 2026 · v0.04.3 — Panel nuevo, notas protegidas por defecto y sincronización de todos los organismos** — Interfaz nueva del panel (Inicio, Memoria, Asistentes, Actividad y Configuración; el panel anterior se queda en `/tecnic`). Las notas que creas o editas quedan protegidas por defecto, Grok Build se reconoce por su nombre, «Oculta los importes» oculta más formas de escribir un importe, y las notas de todos los organismos llegan al otro ordenador emparejado. **Por qué:** El panel debe decirte dónde estás y qué hacer después, lo que escribes tú no lo debe cambiar un asistente, y trabajar con dos ordenadores no debe perder notas.
+2. **26 dic 2026 · v0.04.2 — Acceso mínimo por asistente (`acces_assistents`)** — Se han añadido filtros de lectura por asistente (nivel `core`, lista de proyectos permitidos, redacción de importes y correos) a `9x_memoria_llegeix`, con recuentos en el Coverage Ledger. **Por qué:** No todos los asistentes de IA necesitan ver todos los correos de clientes ni todos los precios acordados.
+3. **26 dic 2026 · v0.04.1 — Cinco eventos de uso anónimos activados por defecto** — Se han añadido 5 contadores de Umami Cloud de enumeración cerrada (desactivables con 1 clic o `DO_NOT_TRACK=1`) y se han actualizado las FAQ y el aviso de privacidad para que digan «por defecto». **Por qué:** Publicar sin saber si las instalaciones conectan realmente un asistente deja el trabajo de producto a ciegas, y la honestidad exige explicar el comportamiento activado por defecto antes de la descarga.
+4. **26 dic 2026 · v0.04.0 — Comprobaciones en vivo de Guardian y Sentinel** — Se ha activado el bloqueo real de contradicciones (Project / Client Guardian) y el bloqueo de secretos en archivos (Personal Sentinel), con gobernanza declarativa y registro en el Coverage Ledger. **Por qué:** Las plantillas iniciales son más útiles cuando sus reglas aplican comprobaciones reales dentro de 9xADN, en lugar de ser notas pasivas.
 
 
 ## Publicado hoy
+
+### v0.04.3
+
+- **9xADN v0.04.3 para Windows, macOS y Linux**Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas. El .exe de Windows lo compila y lo comprueba GitHub Actions, se analiza con Microsoft Defender y tiene una atestación de procedencia de compilación de GitHub.
+- **v0.04.3 · Panel nuevo, las notas que escribes quedan protegidas y sincronización de todos los organismos**El panel tiene una interfaz nueva: Inicio, Memoria, Asistentes, Actividad y Configuración, en inglés, catalán y español; el panel anterior se queda en /tecnic, dentro de Configuración > Opciones técnicas. Las notas que creas o editas quedan protegidas («solo lectura») por defecto. Grok Build se reconoce por su nombre, y un asistente solo cuenta como conectado si ha leído la memoria después de conectarlo. «Oculta los importes» ahora también oculta importes escritos como «12.400 euros», «15 k€», «12 400 €» y con espacios Unicode. Las notas de todos los organismos, no solo del primero, llegan ahora al otro ordenador emparejado. Una nota protegida editada en el otro ordenador sigue sin sobrescribirse aquí.
 
 ### v0.04.2
 
@@ -82,7 +88,7 @@ Actualizado el 26/12/2026
 
 3
 
-- **Validación en ordenadores reales**Probar la v0.04.2 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
+- **Validación en ordenadores reales**Probar la v0.04.3 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
 - **Validación con 5 personas**Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 - **Guía visual de los avisos**Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
@@ -115,4 +121,4 @@ Actualizado el 26/12/2026
 - Que el panel se entiendaQuién trabaja, quién espera permiso y qué comparten, de un vistazo.
 - Que haya uso recurrenteAntes de añadir funciones nuevas o pagar la firma de código.
 
-[Cómo funciona 9xADN v0.04.2](https://9xadn.com/es/como-funciona/)
+[Cómo funciona 9xADN v0.04.3](https://9xadn.com/es/como-funciona/)

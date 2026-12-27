@@ -5,29 +5,35 @@ Updated: 2026-12-26
 
 Create, replicate, and govern your own digital organisms.
 
-We’d rather say it plainly. Today you can download **9xADN v0.04.2** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.04.3** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
-[Download 9xADN v0.04.2](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.3](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-26
 
-> Current release: v0.04.2 · Code & CI verified: 26 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
+> Current release: v0.04.3 · Code & CI verified: 27 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
 
 ## At a glance
 
-1. **What you can try today (v0.04.2)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.04.3)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 
 
 ## What changed last
 
-1. **26 Dec 2026 · v0.04.2 — Per-assistant minimum access (`acces_assistents`)** — Added per-assistant read filters (`core` tier, project allowlist, amount/email redaction) to `9x_memoria_llegeix` with Coverage Ledger counts. **Why:** Not every AI assistant needs to see every client email or agreed price.
-2. **26 Dec 2026 · v0.04.1 — Five anonymous usage events enabled by default** — Added 5 closed-enum Umami Cloud counters (opt-out in 1 click or `DO_NOT_TRACK=1`) and updated the FAQ and privacy notice to state “by default”. **Why:** Shipping without knowing whether installs actually connect an assistant leaves product work blind, and honesty requires disclosing default-on behavior before download.
-3. **26 Dec 2026 · v0.04.0 — Live Guardian and Sentinel checks** — Enabled real contradiction blocking (Project / Client Guardian) and secret-in-file blocking (Personal Sentinel) with declarative governance and Coverage Ledger logging. **Why:** Starter templates are more useful when their rules enforce real checks inside 9xADN rather than acting as passive notes.
+1. **27 Dec 2026 · v0.04.3 — New panel, protected notes by default and sync of every organism** — New panel interface (Home, Memory, Assistants, Activity and Settings; the previous panel stays at `/tecnic`). Notes you create or edit are protected by default, Grok Build is recognised by its name, “Hide amounts” covers more ways of writing an amount, and notes of every organism reach your other paired computer. **Why:** The panel should tell you where you are and what to do next, what you write yourself should not be changed by an assistant, and working on two computers should not lose notes.
+2. **26 Dec 2026 · v0.04.2 — Per-assistant minimum access (`acces_assistents`)** — Added per-assistant read filters (`core` tier, project allowlist, amount/email redaction) to `9x_memoria_llegeix` with Coverage Ledger counts. **Why:** Not every AI assistant needs to see every client email or agreed price.
+3. **26 Dec 2026 · v0.04.1 — Five anonymous usage events enabled by default** — Added 5 closed-enum Umami Cloud counters (opt-out in 1 click or `DO_NOT_TRACK=1`) and updated the FAQ and privacy notice to state “by default”. **Why:** Shipping without knowing whether installs actually connect an assistant leaves product work blind, and honesty requires disclosing default-on behavior before download.
+4. **26 Dec 2026 · v0.04.0 — Live Guardian and Sentinel checks** — Enabled real contradiction blocking (Project / Client Guardian) and secret-in-file blocking (Personal Sentinel) with declarative governance and Coverage Ledger logging. **Why:** Starter templates are more useful when their rules enforce real checks inside 9xADN rather than acting as passive notes.
 
 
 ## Shipped today
+
+### v0.04.3
+
+- **9xADN v0.04.3 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums. The Windows .exe is built and checked by GitHub Actions, scanned with Microsoft Defender and has a GitHub build provenance attestation.
+- **v0.04.3 · New panel, notes you write are protected, and sync of every organism**The panel has a new interface: Home, Memory, Assistants, Activity and Settings, in English, Catalan and Spanish; the previous panel stays at /tecnic, under Settings > Technical options. Notes you create or edit are protected (“read-only”) by default. Grok Build is recognised by its name, and an assistant counts as connected only after it has read the memory after being connected. “Hide amounts” now also covers amounts written as “12.400 euros”, “15 k€”, “12 400 €” and with Unicode spaces. Notes of every organism, not only the first one, now reach your other paired computer. A protected note edited on another computer is still not overwritten here.
 
 ### v0.04.2
 
@@ -82,7 +88,7 @@ Updated on 2026-12-26
 
 3
 
-- **Validation on real computers**Test v0.04.2 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
+- **Validation on real computers**Test v0.04.3 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 - **Validation with 5 people**Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 - **Visual guide to the warnings**Real screenshots of the SmartScreen (Windows) and Gatekeeper (macOS) warnings, to add a mini-guide to the download.
 
@@ -115,4 +121,4 @@ Updated on 2026-12-26
 - That the panel is understoodWho is working, who is waiting for permission and what they share, at a glance.
 - That there is recurring usageBefore adding new features or paying for code signing.
 
-[How 9xADN v0.04.2 works](https://9xadn.com/en/how-it-works/)
+[How 9xADN v0.04.3 works](https://9xadn.com/en/how-it-works/)
