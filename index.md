@@ -1,25 +1,55 @@
 Canonical: https://9xadn.com/
 Updated: 2026-12-27
 
-# Stop repeating your SEO, Ads, and brand rules in every AI chat.
+# Create, replicate, and govern your own digital organisms.
 
-9xADN gives Claude Desktop and Grok Build one shared set of rules stored locally on your computer — so your AIs audit your site, flag wasted ad spend, and prepare work with read-only checks and human approval before any note or CSV is written.
+The 2nd generation of personal agents.
 
-Desktop app for Windows, macOS & Linux · Works with Claude Desktop & Grok Build (not a ChatGPT web plugin).
+9xADN is the 2nd generation of personal agents: self-contained digital organisms (.9x) that live locally on your computer. They carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build — with your approval before any note is updated or file is exported.
+
+Desktop app for Windows, macOS & Linux · Works with Claude Desktop & Grok Build — not a ChatGPT web plugin
 
 [Download 9xADN](https://9xadn.com/en/download/)
 
 Your rules, notes, and files stay on this computer · No 9xADN account · Scanned with Microsoft Defender · GitHub build provenance attestation · Anonymous usage metrics on by default (1-click opt-out).
 
-## This is 9xADN on your computer
+## A real digital organism governing Claude Desktop and Grok Build
 
-Real screenshots of the 9xADN panel: Home after setup, and the first-run choice of SEO, GEO, Google Ads or a blank workspace.
+Real screenshots of the 9xADN panel: Home after setup, and first-run creation of your own organism or a specialized SEO, GEO or Google Ads organism.
 
 ![9xADN Home panel showing Claude Desktop connected and Grok Build not connected, with anonymous metrics off in this session.](https://9xadn.com/assets/img/panel-home.png)
 
-![9xADN first-run screen: choose SEO Technical Guardian, GEO Entity and Authority, Google Ads Performance, or Personal.](https://9xadn.com/assets/img/panel-choose.png)
+![9xADN first-run screen: create a Personal organism from scratch, or start from SEO Technical Guardian, GEO Entity and Authority, or Google Ads Performance.](https://9xadn.com/assets/img/panel-choose.png)
 
-## Start with the job you already repeat
+## Why own your own digital organism?
+
+A digital organism is an asset you keep. The assistants that read it can change. Your memory, rules and decisions stay yours.
+
+### Zero AI vendor lock-in
+
+Your memory, decisions and rules belong to you. Switch between Claude Desktop, Grok Build or tomorrow’s AI without starting over.
+
+### Lives and replicates only on your devices
+
+A portable .9x file stored locally on your computer, replicated only to devices you authorize. No mandatory SaaS holds your business brain.
+
+### True governance and human sovereignty
+
+Human rules no AI can overwrite, per-assistant read boundaries, read-only web checks, and your explicit Approve click before any note changes or file exports.
+
+### An asset that compounds over time
+
+Start from scratch, or from a specialized SEO, Google Ads or GEO organism. Every verified audit and approved decision stays in your organism and grows your own digital asset.
+
+## Create your own digital organism from scratch
+
+Your own rules, memory and boundaries — a portable .9x file across your devices. The three specialized organisms below are concrete proof of what a digital organism can do.
+
+### Create from scratch
+
+Write your own rules, memory and boundaries. Export a portable .9x file and carry the same organism across your authorized devices.
+
+Example: start blank, write the rules only you can edit, then connect Claude Desktop or Grok Build.
 
 ### SEO Technical Guardian
 
@@ -33,33 +63,27 @@ Search terms and wasted spend, Meridian marginal ROI and incrementality rules, n
 
 Example: propose negative-keywords.csv from the search terms report. 9xADN does not edit your campaigns.
 
-### AI Search & Brand Visibility
+### GEO Entity & Authority
 
-GEO: how AIs name and cite your brand, using verified facts and sources.
+How AIs name and cite your brand, using verified facts and sources.
 
 Example: list brand claims on your site that need a source, without inventing citations.
 
-### Custom Workspace
-
-Start blank with your own rules.
-
-Example: write the rules only you can edit, then connect Claude Desktop or Grok Build.
-
 ## Claude Desktop proposes a file. You approve. Grok Build reads the decision.
 
-This demo does not connect to any assistant or save anything. It replays a Google Ads approval: Claude Desktop proposes negative-keywords.csv, you click Approve in 9xADN, and Grok Build reads the approved decision without copy-pasting.
+This demo does not connect to any assistant or save anything. It shows a real digital organism governing Claude Desktop and Grok Build with human approval: Claude Desktop proposes negative-keywords.csv, you click Approve in 9xADN, and Grok Build reads the approved decision without copy-pasting.
 
 Simulation with example Ads data. Scene 1: Claude Desktop proposes negative-keywords.csv. Scene 2: you Approve, Reject or Pause in 9xADN. Scene 3: Grok Build reads the approved decision without copy-pasting.
 
 ## Three steps, then you stay in charge
 
-1. **Save the rules once** Put SEO, Ads and brand rules in 9xADN on this computer. Only you can edit them in the panel.
+1. **Create your digital organism** Start from scratch, or from SEO, Google Ads or GEO. Your memory, rules and boundaries live in a portable .9x file on this computer.
 2. **Connect Claude Desktop or Grok Build** The guided setup connects the assistant and keeps a backup of its configuration.
 3. **Approve before anything is written** Read-only checks can run. Notes and CSV exports wait for your approval in 9xADN.
 
 ## Personal digital organisms (.9x)
 
-Each workspace in 9xADN is a personal digital organism (.9x): a local set of files with a name, a mission, a memory and read-only rules. That is the storage format. The job on this page is simpler: keep one set of SEO, Ads and brand rules, and reuse them in Claude Desktop and Grok Build.
+A personal digital organism (.9x) is a self-contained local entity: a name, a mission, a memory, human rules no AI can overwrite, and executable checks. It lives on your computer and replicates only to devices you authorize. Claude Desktop and Grok Build work against that organism. Nothing they propose through 9xADN is written until you approve it.
 
 ## What 9xADN doesn’t do
 
@@ -72,19 +96,19 @@ Each workspace in 9xADN is a personal digital organism (.9x): a local set of fil
 
 ### What is 9xADN?
 
-9xADN is a desktop app for Windows, macOS and Linux. It stores one shared set of SEO, Ads and brand rules on your computer so Claude Desktop and Grok Build can reuse them. You approve notes and CSV exports in the panel. It is a free test release.
+9xADN is a desktop app for Windows, macOS and Linux. It is the 2nd generation of personal agents: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, human rules and executable checks, and govern Claude Desktop and Grok Build. You approve every note update and file export. It is a free test release.
 
 ### Does it work with ChatGPT?
 
 9xADN works with Claude Desktop, Grok Build and other desktop assistants that support local MCP. ChatGPT on the web is not a direct connection. It is not a ChatGPT web plugin.
 
-### What are the starter templates?
+### How do I start an organism?
 
-The current setup offers SEO Technical Guardian, GEO Entity & Authority (AI Search & Brand Visibility), Google Ads Performance, and Personal / Custom Workspace.
+Create your own digital organism from scratch, or start from SEO Technical Guardian, Google Ads Performance, or GEO Entity & Authority.
 
 ### What is a digital organism in 9xADN?
 
-A personal .9x digital organism is a local entity with a name, a mission, read-only human rules and its own memory. It lives on your computer. It is data and rules, never self-replicating code.
+A personal .9x digital organism is a local entity with a name, a mission, human rules no AI can overwrite, and its own memory. It lives on your computer and replicates only to devices you authorize. It is data and rules, never self-replicating code.
 
 ### Is it free?
 

@@ -1,7 +1,7 @@
 {
   "name": "9xADN",
   "version": "0.04.6",
-  "description": "Desktop app for Windows, macOS and Linux. Gives Claude Desktop and Grok Build one shared set of SEO, Ads and brand rules stored locally. Assistants propose notes and CSV files; a person approves them in 9xADN. Not a ChatGPT web plugin. Under the hood, each workspace is a personal digital organism (.9x): local files with a mission, shared memory and read-only human rules.",
+  "description": "Create, replicate, and govern your own digital organisms. 9xADN is the 2nd generation of personal agents: self-contained .9x digital organisms that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your authorized devices, and govern Claude Desktop and Grok Build. A person approves every note update and file export. Not a ChatGPT web plugin.",
   "website": "https://9xadn.com/",
   "repository": "https://github.com/qtorb/9xadn",
   "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.6",
@@ -9,7 +9,7 @@
   "download_page": "https://9xadn.com/en/download/",
   "download_page_legacy": "https://9xadn.com/xen-node/",
   "compatibility": "Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Not a ChatGPT web plugin.",
-  "digital_organisms": "Under the hood, 9xADN stores each workspace as a personal digital organism (.9x): local files with a name, a mission, a memory and read-only human rules. Data and rules only; never self-replicating code.",
+  "digital_organisms": "A personal digital organism (.9x) is a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. It lives on your computer and replicates only to devices you authorize. Data and rules only; never self-replicating code. Create one from scratch, or start from SEO Technical Guardian, Google Ads Performance, or GEO Entity & Authority.",
   "llms_txt": "https://9xadn.com/llms.txt",
   "example_template": "https://9xadn.com/examples/project-client-guardian.9x-template.json",
   "specialized_templates": [
