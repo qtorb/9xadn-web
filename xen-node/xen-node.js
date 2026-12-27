@@ -6,7 +6,7 @@
   const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/";
   const T = {
     ca: {
-      enllac: "https://9xadn.com/ca/xen-node/",
+      enllac: "",
       os: {
         "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.04.5 · un sol fitxer, sense instal·lador", avis: "windows", pas: "windows" },
         "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
@@ -18,7 +18,7 @@
       copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/ca/xen-node",
     },
     es: {
-      enllac: "https://9xadn.com/es/xen-node/",
+      enllac: "",
       os: {
         "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.04.5 · un solo archivo, sin instalador", avis: "windows", pas: "windows" },
         "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
@@ -30,7 +30,7 @@
       copiaEnllac: "Copiar el enlace", enllacCopiat: "Enlace copiado", copiaMa: "Cópialo a mano: 9xadn.com/es/xen-node",
     },
     en: {
-      enllac: "https://9xadn.com/xen-node/",
+      enllac: "",
       os: {
         "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.04.5 · a single file, no installer", avis: "windows", pas: "windows" },
         "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.04.5 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
@@ -45,7 +45,7 @@
   const codi = (document.documentElement.getAttribute("lang") || "en").toLowerCase().slice(0, 2);
   const L = T[codi] || T.en;
   const OS = L.os;
-  const ENLLAC = L.enllac;
+  const ENLLAC = location.origin + location.pathname;
 
   const macTria = document.getElementById("mac-tria");
   const fitxerLinia = document.querySelector("#dl .fitxer");

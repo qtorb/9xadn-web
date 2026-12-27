@@ -615,3 +615,23 @@ html{scroll-behavior:smooth}
 .brief ol{margin:16px 0 0;padding-left:1.4em}
 .brief li{margin-top:10px;line-height:1.5}
 .brief li::marker{font-weight:700}
+
+/* conversion overhaul: outcome-first home, real panel shots, 4 use-case templates */
+.home-hero .hx h1{max-width:18em}
+.compat{margin-top:14px;font-size:16px;font-weight:700;line-height:1.45;max-width:46em}
+.trust-micro{margin-top:12px;font-size:14.5px;font-weight:600;line-height:1.5;max-width:52em}
+.shots{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:16px;margin-top:28px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;display:block;border-radius:18px;border:1.5px solid light-dark(#E2E8F0,rgba(241,242,243,.14));background:#fff}
+.shots figcaption{margin-top:10px;font-size:14.5px;color:var(--soft);max-width:none}
+.tpls.quatre{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:1000px){.tpls.quatre{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:800px){.shots{grid-template-columns:minmax(0,1fr)}}
+.menu .lg[aria-current=page]{opacity:1;background:rgba(11,11,11,.12)}
+.under{max-width:46em}
+.under p{margin-top:14px;line-height:1.55}
+.verify-badges{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.verify-badges li{font-size:15.5px;font-weight:700}
+.smartscreen{margin-top:18px;border-radius:18px;padding:16px 18px;background:var(--fog);max-width:46em}
+.smartscreen p{margin-top:8px;line-height:1.5}
+.it-pack{margin-top:8px}

@@ -1,12 +1,15 @@
 {
   "name": "9xADN",
   "version": "0.04.5",
-  "description": "Desktop app and local MCP memory server for Claude Desktop, Grok Build and other compatible assistants. A .9x digital organism stores a mission, shared memory and human rules that assistants can read but cannot edit through MCP.",
-  "website": "https://9xadn.com/en/",
+  "description": "Desktop app for Windows, macOS and Linux. Gives Claude Desktop and Grok Build one shared set of SEO, Ads and brand rules stored locally. Assistants propose notes and CSV files; a person approves them in 9xADN. Not a ChatGPT web plugin. Under the hood, each workspace is a personal digital organism (.9x): local files with a mission, shared memory and read-only human rules.",
+  "website": "https://9xadn.com/",
   "repository": "https://github.com/qtorb/9xadn",
   "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.5",
   "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/SHA256SUMS.txt",
-  "download_page": "https://9xadn.com/xen-node/",
+  "download_page": "https://9xadn.com/en/download/",
+  "download_page_legacy": "https://9xadn.com/xen-node/",
+  "compatibility": "Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Not a ChatGPT web plugin.",
+  "digital_organisms": "Under the hood, 9xADN stores each workspace as a personal digital organism (.9x): local files with a name, a mission, a memory and read-only human rules. Data and rules only; never self-replicating code.",
   "llms_txt": "https://9xadn.com/llms.txt",
   "example_template": "https://9xadn.com/examples/project-client-guardian.9x-template.json",
   "specialized_templates": [
