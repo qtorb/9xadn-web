@@ -19,6 +19,14 @@ Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La
 
 Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos. Puedes inspeccionar un ejemplo sintético exportado por 9xADN v0.04.3: [project-client-guardian.9x-template.json](https://9xadn.com/examples/project-client-guardian.9x-template.json).
 
+## Plantillas especializadas (.9x-template.json)
+
+Tres plantillas especializadas de nivel profesional separan la [EVIDENCIA] (datos primarios observados o medidos con fuente, herramienta y fecha) de la [HIPÓTESIS] (cualquier inferencia o recomendación no validada, con cómo se comprobará). Las puedes importar directamente en 9xADN v0.04.3 (Configuración → Importar un archivo .9x).
+
+- [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json) · `seo-technical-guardian.es.9x-template.json`
+- [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.es.9x-template.json) · `geo-entity-authority.es.9x-template.json`
+- [Google Ads: rendimiento y control de gasto](https://9xadn.com/examples/google-ads-performance.es.9x-template.json) · `google-ads-performance.es.9x-template.json`
+
 Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propios dispositivos autorizados. Nunca significa ejecutables, y nunca significa extenderse a dispositivos que no son tuyos. Desde la v0.03.2, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
 
 Y los límites siguen siendo los mismos: 9xADN no es un antivirus y no bloquea lo que un asistente hace directamente en el disco fuera de 9xADN. Tu aprobación cubre lo que los asistentes proponen a través de 9xADN. La v0.04.3 es una versión de pruebas sin firma de código, y la validación en ordenadores Windows y macOS reales todavía está pendiente.

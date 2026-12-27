@@ -68,6 +68,9 @@ Free, exportable .9x templates included in v0.04.3:
   - [Note 5 · 9xADN vs. Letta AI: what they share and where they differ](https://9xadn.com/en/signals/9xadn-vs-letta-ai/index.md)
 - [Agent manifest (JSON)](https://9xadn.com/agent-manifest.json): machine-readable release, checksums, platforms, MCP tools and telemetry summary
 - [Example .9x template (JSON)](https://9xadn.com/examples/project-client-guardian.9x-template.json): synthetic Project / Client Guardian template
+- [SEO Technical Guardian template (JSON)](https://9xadn.com/examples/seo-technical-guardian.9x-template.json): specialized technical SEO template; separates [EVIDENCE] from [HYPOTHESIS]. Also in [Catalan](https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json)
+- [GEO Entity & Authority template (JSON)](https://9xadn.com/examples/geo-entity-authority.9x-template.json): specialized GEO template; separates [EVIDENCE] from [HYPOTHESIS]. Also in [Catalan](https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/geo-entity-authority.es.9x-template.json)
+- [Google Ads Performance & Spend Control template (JSON)](https://9xadn.com/examples/google-ads-performance.9x-template.json): specialized Google Ads template; separates [EVIDENCE] from [HYPOTHESIS]. Also in [Catalan](https://9xadn.com/examples/google-ads-performance.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/google-ads-performance.es.9x-template.json)
 
 ## Other languages
 
