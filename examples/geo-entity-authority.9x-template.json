@@ -43,6 +43,39 @@
       {
         "titol": "Standards vs operational hypotheses",
         "regla": "Treat identical key facts across HTML, llms.txt, Markdown, FAQ and manifest, and dated primary sources for every figure, as verifiable standards. Treat answer-first placement in the first 2 paragraphs and the comparison table format as recommended operational hypotheses to adapt per site, as long as the facts stay accurate."
+      },
+      {
+        "titol": "Playbook 1: Entity & AI Citation Audit (trigger)",
+        "regla": "When I say \"Run Playbook 1\", \"entity audit\" or \"AI citation audit\", execute P1-A to P1-D in order, read-only. Sources: live HTML and JSON-LD, /llms.txt, Markdown twins, /agent-manifest.json, Wikidata, Wikipedia, and dated answers from ChatGPT, Perplexity, Claude and Grok. Record the domain, the canonical entity facts stored in core memory and the date before starting.",
+        "excepcio": "If a source or assistant is unavailable, say which one; never invent a citation, a Wikidata statement or an AI answer."
+      },
+      {
+        "titol": "P1-A: Wikidata, Wikipedia and Knowledge Graph consistency",
+        "regla": "Look up the entity in Wikidata and Wikipedia: item ID, label, description, official name, official website, founder or author, inception date and external identifiers. Compare each value with the canonical facts in core memory and the live site. If a Knowledge Panel is visible, record the name, category and links it shows. List every mismatch with URL and date as [EVIDENCE]; label any explanation of why it differs [HYPOTHESIS]."
+      },
+      {
+        "titol": "P1-B: JSON-LD sameAs graph and entity @id",
+        "regla": "Extract every JSON-LD block on the key pages. Check Organization or Person: stable @id reused across pages and languages, name, url, logo, founder, and sameAs links to Wikidata, Wikipedia, LinkedIn, X and other official profiles, each resolving with HTTP 200 to the right entity. Check FAQPage and Product blocks: valid JSON, questions and answers identical to visible text, and references to the same organization @id. Report syntax errors, broken sameAs and mismatched facts as [EVIDENCE]."
+      },
+      {
+        "titol": "P1-C: llms.txt and Markdown twins for AI crawlers",
+        "regla": "Fetch /llms.txt and every Markdown twin it links: HTTP 200, Content-Type, no noindex header or meta, and not blocked in robots.txt for OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended or the crawlers listed in core. Check that key facts are in static HTML, not only client-side JavaScript. Compare name, category, version, limits and privacy statements across HTML, llms.txt, Markdown, FAQ and manifest; list each discrepancy with both texts as [EVIDENCE]."
+      },
+      {
+        "titol": "P1-D: repeatable citation test, baseline and proposals",
+        "regla": "Use a fixed prompt set (brand query, category queries, comparison queries) stored in memory. Ask each prompt in ChatGPT, Perplexity, Claude and Grok; record date, assistant, model if shown, prompt, whether the brand is cited, and the exact citation URL, as [EVIDENCE]. Why the brand was or was not cited is [HYPOTHESIS]. Save the baseline with 9x_memoria_desa under geo/baseline/YYYY-MM-DD. Propose schema or copy changes via 9x_accio_proposa with the exact diff, and wait for my approval."
+      },
+      {
+        "titol": "Playbook 2: Competitor Citation Gap Check (trigger)",
+        "regla": "When I say \"Run Playbook 2\", \"competitor citation gap\" or \"citation gap\", execute P2-A to P2-B in order, read-only. Use the core category queries stored in memory, or agree the list with me first. Never invent competitor facts, traffic or rankings."
+      },
+      {
+        "titol": "P2-A: compare cited sources for core category queries",
+        "regla": "For each core category query, record the sources cited by ChatGPT, Perplexity, Claude and Grok, and the top organic results if visible: date, assistant, model if shown, query, cited URL and domain, and whether it is our site, a competitor, or a third party (review site, directory, forum, press, Wikipedia). Present a table of cited domains per query as [EVIDENCE]. Repeat each prompt the same way so results stay comparable with the baseline."
+      },
+      {
+        "titol": "P2-B: third-party authority gaps and record",
+        "regla": "Identify third-party domains cited for competitors but not for us, and third-party pages that mention competitors without mentioning us. Observed citations and mentions are [EVIDENCE]. Any claim that a source carries ranking or citation weight, or that a listing there would increase citations, is [HYPOTHESIS] with a test. Save the gap list with 9x_memoria_desa under geo/gaps/YYYY-MM-DD. Propose outreach, listings or copy changes via 9x_accio_proposa; never contact third parties yourself."
       }
     ],
     "governanca": {
