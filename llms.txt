@@ -2,8 +2,8 @@
 
 > Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of your personal digital organisms (.9x): portable personal entities that live on your own devices; their data travels encrypted when it moves between them. They keep your memory, mission and human rules, and coordinate your AI assistants only with your approval.
 
-Definition: 9xADN is a local desktop app for Windows, macOS and Linux (the download file is named xen-node) and a local MCP memory server. The current test release is v0.04.3: free, unsigned.
-- Organisms: in v0.04.3 you create personal digital organisms from scratch or from a starter template, and switch, pause, resume, hibernate, export or delete them from the panel.
+Definition: 9xADN is a local desktop app for Windows, macOS and Linux (the download file is named xen-node) and a local MCP memory server. The current test release is v0.04.4: free, unsigned.
+- Organisms: in v0.04.4 you create personal digital organisms from scratch or from a starter template, and switch, pause, resume, hibernate, export or delete them from the panel.
 - Contents: each organism has a name, a mission, read-only human rules (editable only by you, in the panel) and its own memory in local .9x files.
 - Account: 9xADN has no mandatory account.
 MCP: Claude Desktop, Grok Build and other desktop assistants that support local MCP servers connect to the active organism through MCP (local stdio, or loopback HTTP).
@@ -21,9 +21,9 @@ Perimeter: organisms live only on your own authorized devices; replication means
 Not: not an antivirus or an operating-system block (your approval covers only what assistants propose through 9xADN; if an assistant has direct disk access outside 9xADN, the system does not stop it); not a cloud. Not a digital organism in the artificial-life sense (self-replicating programs such as Avida or Tierra): a .9x organism is data and rules, never code that copies itself.
 - Pause coordination: the “Pause coordination” button suspends coordination by refusing writes to the shared memory, resource reservations and action proposals that reach 9xADN from your assistants, and does not close the assistants.
 - Remote assistants: whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
-- Known limit: v0.04.3 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened.
+- Known limit: v0.04.4 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened.
 Agent manifest: https://9xadn.com/agent-manifest.json (release, checksums, platforms and the 7 local MCP tools, in JSON).
-Example template: https://9xadn.com/examples/project-client-guardian.9x-template.json (a synthetic Project / Client Guardian .9x template exported by 9xADN v0.04.3).
+Example template: https://9xadn.com/examples/project-client-guardian.9x-template.json (a synthetic Project / Client Guardian .9x template exported by 9xADN v0.04.4).
 Markdown twins: every page has a Markdown twin at the same URL plus `index.md`, linked from the HTML `<head>` as `<link rel="alternate" type="text/markdown">`.
 
 Tagline: Create, replicate, and govern your own digital organisms. · Crea, replica i governa els teus organismes digitals. · Crea, replica y gobierna tus organismos digitales.
@@ -32,7 +32,7 @@ Descriptor: Creator and manager of your personal digital organisms (.9x), on you
 
 ## Starter templates
 
-Free, exportable .9x templates included in v0.04.3:
+Free, exportable .9x templates included in v0.04.4:
 - Template #1 · Multi-LLM Context (“Change your AI, not your mind.”): shared criteria, read-only human rules and MCP approvals across Claude Desktop, Grok Build and other local MCP assistants. It is the starter organism that holds the existing shared memory.
 - Template #2 · Project / Client Guardian: a dedicated organism for one project or client. Since v0.04.0, it blocks an assistant from overwriting a recorded price, cost, scope, deadline or decision with a different value, and asks it to propose the change with evidence for your approval.
 - Template #3 · Personal Sentinel: a local hygiene organism. Since v0.04.0, it blocks folder-copy proposals and copies of text files that contain a real secret, and no folder copy is proposed or run while every Sentinel organism is paused or hibernated.
@@ -48,7 +48,7 @@ Free, exportable .9x templates included in v0.04.3:
 
 ## Price, source and status
 
-- Price and source: 9xADN v0.04.3 is a free test release. The source code is public at https://github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
+- Price and source: 9xADN v0.04.4 is a free test release. The source code is public at https://github.com/qtorb/9xadn; all rights are reserved for now, and a license has not been chosen yet.
 - What is real today, 27 Dec 2026: see the status pages, the source of truth, dated: https://9xadn.com/en/status/index.md. Earlier releases, from v0.02.0 to v0.02.11, are listed there with dates.
 - Demo: the interactive demo is on the home page: https://9xadn.com/en/#demo-hub.
 - Next: validation on real Windows and macOS computers with two assistants, validation sessions with 5 people, and a visual guide to the SmartScreen and Gatekeeper warnings.
@@ -57,8 +57,8 @@ Free, exportable .9x templates included in v0.04.3:
 ## Start here
 
 - [9xADN home](https://9xadn.com/en/index.md): creator and manager of personal digital organisms (.9x); the three free exportable starter templates, why digital organisms, memory and approvals, the interactive demo, limits and FAQ
-- [Download 9xADN v0.04.3](https://9xadn.com/xen-node/index.md) (English, default): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/index.md) and [Catalan](https://9xadn.com/ca/xen-node/index.md)
-- [How 9xADN v0.04.3 works](https://9xadn.com/en/how-it-works/index.md): the lifecycle of a digital organism (create, switch, read-only human rules, pause or hibernate, export or import), then a real example with Claude Desktop and Grok Build, shown with starter Template #1 (Multi-LLM Context), three steps (connect, share, decide), the panel with approval and pause, the limits, and the technical details at the end
+- [Download 9xADN v0.04.4](https://9xadn.com/xen-node/index.md) (English, default): Windows, macOS and Linux downloads, SHA-256 sums and install steps. Also in [Spanish](https://9xadn.com/es/xen-node/index.md) and [Catalan](https://9xadn.com/ca/xen-node/index.md)
+- [How 9xADN v0.04.4 works](https://9xadn.com/en/how-it-works/index.md): the lifecycle of a digital organism (create, switch, read-only human rules, pause or hibernate, export or import), then a real example with Claude Desktop and Grok Build, shown with starter Template #1 (Multi-LLM Context), three steps (connect, share, decide), the panel with approval and pause, the limits, and the technical details at the end
 - [What is real today](https://9xadn.com/en/status/index.md): shipped today, next and deliberately paused, dated
 - [Signals](https://9xadn.com/en/signals/index.md): the 9xADN brand and architecture journal, index of five notes, each with its own page:
   - [Note 1 · Why digital organisms, not static orchestrators](https://9xadn.com/en/signals/digital-organisms-not-orchestrators/index.md)
@@ -71,6 +71,9 @@ Free, exportable .9x templates included in v0.04.3:
 - [SEO Technical Guardian template (JSON)](https://9xadn.com/examples/seo-technical-guardian.9x-template.json): specialized technical SEO template; separates [EVIDENCE] from [HYPOTHESIS]. Also in [Catalan](https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json)
 - [GEO Entity & Authority template (JSON)](https://9xadn.com/examples/geo-entity-authority.9x-template.json): specialized GEO template; separates [EVIDENCE] from [HYPOTHESIS]. Also in [Catalan](https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/geo-entity-authority.es.9x-template.json)
 - [Google Ads Performance & Spend Control template (JSON)](https://9xadn.com/examples/google-ads-performance.9x-template.json): specialized Google Ads template; separates [EVIDENCE] from [HYPOTHESIS]. Also in [Catalan](https://9xadn.com/examples/google-ads-performance.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/google-ads-performance.es.9x-template.json)
+- [SEO Technical Guardian Level 2 template (JSON)](https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json): requires v0.04.4; native execution stays inactive until you activate it in the panel. Also in [Catalan](https://9xadn.com/examples/seo-technical-guardian.v0044.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/seo-technical-guardian.v0044.es.9x-template.json)
+- [GEO Entity & Authority Level 2 template (JSON)](https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json): requires v0.04.4; native execution stays inactive until you activate it in the panel. Also in [Catalan](https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json)
+- [Google Ads Performance & Spend Control Level 2 template (JSON)](https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json): requires v0.04.4; native execution stays inactive until you activate it in the panel. Also in [Catalan](https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json) and [Spanish](https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json)
 
 ## Other languages
 

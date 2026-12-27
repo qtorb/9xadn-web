@@ -1,18 +1,42 @@
 {
   "name": "9xADN",
-  "version": "0.04.3",
+  "version": "0.04.4",
   "description": "Desktop app and local MCP memory server for Claude Desktop, Grok Build and other compatible assistants. A .9x digital organism stores a mission, shared memory and human rules that assistants can read but cannot edit through MCP.",
   "website": "https://9xadn.com/en/",
   "repository": "https://github.com/qtorb/9xadn",
-  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.3",
-  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.3/SHA256SUMS.txt",
+  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.4",
+  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/SHA256SUMS.txt",
   "download_page": "https://9xadn.com/xen-node/",
   "llms_txt": "https://9xadn.com/llms.txt",
   "example_template": "https://9xadn.com/examples/project-client-guardian.9x-template.json",
   "specialized_templates": [
-    {"name": "SEO Technical Guardian", "url": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json", "languages": {"en": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json", "ca": "https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json", "es": "https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json"}},
-    {"name": "GEO Entity & Authority", "url": "https://9xadn.com/examples/geo-entity-authority.9x-template.json", "languages": {"en": "https://9xadn.com/examples/geo-entity-authority.9x-template.json", "ca": "https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json", "es": "https://9xadn.com/examples/geo-entity-authority.es.9x-template.json"}},
-    {"name": "Google Ads Performance & Spend Control", "url": "https://9xadn.com/examples/google-ads-performance.9x-template.json", "languages": {"en": "https://9xadn.com/examples/google-ads-performance.9x-template.json", "ca": "https://9xadn.com/examples/google-ads-performance.ca.9x-template.json", "es": "https://9xadn.com/examples/google-ads-performance.es.9x-template.json"}}
+    {
+      "name": "SEO Technical Guardian",
+      "url": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json",
+        "ca": "https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json"
+      }
+    },
+    {
+      "name": "GEO Entity & Authority",
+      "url": "https://9xadn.com/examples/geo-entity-authority.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/geo-entity-authority.9x-template.json",
+        "ca": "https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/geo-entity-authority.es.9x-template.json"
+      }
+    },
+    {
+      "name": "Google Ads Performance & Spend Control",
+      "url": "https://9xadn.com/examples/google-ads-performance.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/google-ads-performance.9x-template.json",
+        "ca": "https://9xadn.com/examples/google-ads-performance.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/google-ads-performance.es.9x-template.json"
+      }
+    }
   ],
   "markdown_twins": "Every page has a Markdown twin at the same URL plus index.md, advertised in the HTML head with <link rel=\"alternate\" type=\"text/markdown\">.",
   "platforms": [
@@ -95,5 +119,37 @@
     ],
     "pii": false,
     "summary": "Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0."
-  }
+  },
+  "execution_templates": [
+    {
+      "name": "SEO Technical Guardian",
+      "requires": "0.04.4",
+      "url": "https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json",
+        "ca": "https://9xadn.com/examples/seo-technical-guardian.v0044.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/seo-technical-guardian.v0044.es.9x-template.json"
+      }
+    },
+    {
+      "name": "GEO Entity & Authority",
+      "requires": "0.04.4",
+      "url": "https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json",
+        "ca": "https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json"
+      }
+    },
+    {
+      "name": "Google Ads Performance & Spend Control",
+      "requires": "0.04.4",
+      "url": "https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json",
+        "ca": "https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json"
+      }
+    }
+  ]
 }
