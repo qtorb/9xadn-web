@@ -43,6 +43,44 @@
       {
         "titol": "Estàndards vs hipòtesis operatives",
         "regla": "Tracta les respostes HTTP 200, el JSON-LD vàlid, l’hreflang recíproc i els mapes 301 1:1 com a estàndards tècnics verificables. Tracta la meta description de ≤ 159 caràcters, el title de 50–60 caràcters i la profunditat de ≤ 3 clics com a hipòtesis operatives recomanades a adaptar per domini, i revisa-les quan les dades mesurades d’aquest domini diguin una altra cosa."
+      },
+      {
+        "titol": "Playbook 1: auditoria completa de rastreig i indexació",
+        "regla": "Quan digui «Executa el Playbook 1», «rastreig tècnic complet» o «auditoria d’indexació», executa P1-A a P1-D en ordre i només en lectura. Fonts: Google Search Console (Rendiment, Pàgines/Indexació, Inspecció d’URL, Sitemaps, Core Web Vitals, Millores), peticions HTTP en viu i logs del servidor o una exportació de rastreig. Abans de començar, registra el domini, el període i les eines usades.",
+        "excepcio": "Si falta una font necessària, digues quina és i continua amb les altres; no omplis mai una mesura que falta amb una estimació."
+      },
+      {
+        "titol": "P1-A: robots.txt, sitemaps XML i accés de rastreig",
+        "regla": "Demana /robots.txt: codi HTTP, sintaxi, grups User-agent, regles Disallow/Allow que bloquegin CSS, JS o seccions clau, i línies Sitemap:. Demana cada sitemap declarat i cada índex de sitemaps: codi, XML vàlid, nombre d’URL, lastmod. Marca les URL del sitemap que siguin no canòniques, noindex, 3xx, 4xx, 5xx o amb paràmetres, i les URL indexables que no hi surtin. Compara-ho amb els informes Sitemaps i Pàgines de GSC. Etiqueta cada troballa [EVIDÈNCIA] amb URL, codi i data."
+      },
+      {
+        "titol": "P1-B: codis HTTP, cadenes de redirecció, canonical i hreflang",
+        "regla": "Per a cada URL rastrejada, registra el codi HTTP i la cadena de redirecció completa (salts, 301 o 302, bucles, cadenes de 2+ salts, redireccions a l’inici). Compara rel=canonical, URL final, URL del sitemap i canonical triat per Google a la Inspecció d’URL. Revisa l’hreflang: codis vàlids, autoreferència, reciprocitat, x-default i canonicals cap a un altre idioma. Llista cada conflicte com a [EVIDÈNCIA]; etiqueta’n la causa sospitada [HIPÒTESI] amb la prova que la confirmi."
+      },
+      {
+        "titol": "P1-C: Core Web Vitals, dades estructurades i profunditat",
+        "regla": "Core Web Vitals: dades de camp de CrUX (LCP, INP, CLS al p75, mòbil i escriptori) de GSC o PageSpeed Insights; si només n’hi ha de laboratori, digues-ho. Dades estructurades: analitza cada bloc JSON-LD (JSON vàlid, @type, @id estable, paritat amb el text visible) i contrasta-ho amb Millores de GSC. Enllaçat intern: profunditat de clics des de l’inici, pàgines indexables òrfenes i enllaços interns que no retornin 200. Les mesures són [EVIDÈNCIA]; l’impacte previst d’una correcció és [HIPÒTESI]."
+      },
+      {
+        "titol": "P1-D: resultat, instantània i correccions aprovades",
+        "regla": "Presenta una taula per comprovació: comprovació | URL | valor observat | font | data | [EVIDÈNCIA] o [HIPÒTESI]. Acaba amb les correccions prioritzades, cadascuna amb URL, diff exacte, [HIPÒTESI], pla de verificació i pla de reversió. Desa la instantània amb 9x_memoria_desa amb la clau seo/auditoria/AAAA-MM-DD. Passa cada correcció en viu per 9x_accio_proposa i espera la meva aprovació; no l’apliquis mai directament.",
+        "excepcio": "No canviïs mai URL, canonicals, robots.txt, noindex ni redireccions sense la meva aprovació explícita."
+      },
+      {
+        "titol": "Playbook 2: triatge de caiguda de trànsit (incident 48 h)",
+        "regla": "Quan digui «Executa el Playbook 2», «caiguda de trànsit» o «triatge», executa P2-A a P2-C en ordre. Tracta les primeres 48 hores com un incident: només diagnostica, no canviïs res del lloc. Registra la data d’inici de la caiguda, la magnitud en clics i impressions i el període de comparació (període equivalent anterior i, si hi ha estacionalitat, el mateix període de l’any passat)."
+      },
+      {
+        "titol": "P2-A: aïllar la caiguda a Search Console",
+        "regla": "A Rendiment de GSC, compara clics, impressions, CTR i posició mitjana de la finestra de l’incident amb el període de comparació. Desglossa per pàgina, consulta, país, dispositiu i aparença a la cerca per trobar quins segments han perdut trànsit. Indica si la pèrdua és de tot el lloc o limitada a URL, consultes, països o dispositius concrets, amb els períodes, com a [EVIDÈNCIA]. Digues explícitament si les dades de GSC van amb retard o són incompletes."
+      },
+      {
+        "titol": "P2-B: regressions d’indexació, canonical i robots",
+        "regla": "A les URL afectades, revisa: canvis a l’informe Pàgines/Indexació, Inspecció d’URL (indexada o no, canonical seleccionat per Google), canvis de robots.txt o noindex, canvis de canonical o redireccions, presència al sitemap, desplegaments recents, errors de servidor i accions manuals o problemes de seguretat. Fes servir peticions en viu, GSC i logs o historial de canvis. Registra cada regressió amb abans/després i data com a [EVIDÈNCIA]; si no en trobes cap, digues-ho com a [EVIDÈNCIA]."
+      },
+      {
+        "titol": "P2-C: canvis d’algoritme o de SERP, conclusió i registre",
+        "regla": "Comprova els avisos públics datats d’actualitzacions principals o de brossa que cobreixin la finestra de la caiguda, i inspecciona la SERP en viu de les consultes perdudes per detectar canvis (AI Overviews, fragments destacats, competidors nous). Conclou amb causes confirmades [EVIDÈNCIA] i teories no confirmades [HIPÒTESI], cadascuna amb la comprovació que la confirmi o descarti. Desa el triatge amb 9x_memoria_desa a seo/triatge/AAAA-MM-DD; proposa correccions només via 9x_accio_proposa."
       }
     ],
     "governanca": {

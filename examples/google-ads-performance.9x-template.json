@@ -43,6 +43,40 @@
       {
         "titol": "Standards vs operational hypotheses",
         "regla": "Treat the platform limits of responsive search ads (headlines up to 30 characters, descriptions up to 90 characters) and literal parity of prices and offers with the landing page as verifiable standards. Treat the ±15% tCPA/tROAS step per iteration and the 7–14 day learning window as recommended operational hypotheses to adapt per account, based on its conversion volume."
+      },
+      {
+        "titol": "Playbook 1: Weekly Search Terms, Budget & Conversion Audit",
+        "regla": "When I say \"Run Playbook 1\", \"weekly Google Ads review\" or \"weekly audit\", execute P1-A to P1-D in order, read-only. Use the last complete 7 days against the previous 7 and the last 30 days. Tag every metric with its date range and source (Google Ads report, conversion diagnostics, change history or GA4) as [EVIDENCE]. Projections of bid or creative impact are [HYPOTHESIS].",
+        "excepcio": "Never apply spend, bid, budget, pause or negative-keyword changes live without my approval through 9x_accio_proposa."
+      },
+      {
+        "titol": "P1-A: conversion tracking health first",
+        "regla": "Before judging performance, check conversion tracking: each conversion action with Primary or Secondary status, recording status (Recording, No recent conversions, Inactive, Needs attention), tag status, Consent Mode signals, Enhanced Conversions status and diagnostics, and duplicates between Google Ads and GA4 imports. Compare conversions with the previous period to detect sudden drops to zero. Report each item with date as [EVIDENCE].",
+        "excepcio": "If conversion tracking is broken, stop the audit and report it before proposing any optimization."
+      },
+      {
+        "titol": "P1-B: search terms waste and negative keyword candidates",
+        "regla": "Pull the search terms report for the period. List terms with spend and zero Primary conversions, irrelevant intent, or queries already covered by negatives, with cost, clicks and conversions. Propose negative keyword candidates with campaign or ad group, exact text and match type, and check each against converting terms and the negative lists in core so no converting query is blocked. Observed spend is [EVIDENCE]; expected savings are [HYPOTHESIS]."
+      },
+      {
+        "titol": "P1-C: impression share, PMax leakage, bidding state",
+        "regla": "Report Search impression share, lost to budget vs lost to rank, per campaign. For Performance Max, review placements, asset group performance labels and search term insights for leakage to irrelevant apps, sites or queries. Report each bidding strategy, its status (Learning, Limited, Misconfigured or active), target vs actual CPA or ROAS, conversions and days since the last strategy or target change. Metrics are [EVIDENCE]; the effect of changing bids or targets is [HYPOTHESIS]."
+      },
+      {
+        "titol": "P1-D: report, record and proposals with exact diff",
+        "regla": "Output tables per check with date range and source, separating [EVIDENCE] from [HYPOTHESIS]. Save the weekly snapshot with 9x_memoria_desa under ads/weekly/YYYY-MM-DD. For each proposed change, prepare a Google Ads Editor CSV or an exact before/after diff, the baseline metrics, the [HYPOTHESIS], how it will be measured and the rollback trigger, then send it with 9x_accio_proposa and wait for my approval. Never change spend, bids, budgets or statuses yourself."
+      },
+      {
+        "titol": "Playbook 2: Pre-Launch Campaign QA Gate (trigger)",
+        "regla": "When I say \"Run Playbook 2\", \"pre-launch QA\" or \"QA gate\", execute P2-A and P2-B on the draft campaign before it goes live. The campaign must stay Paused during the review. Report each check as PASS or FAIL with the observed setting, date and source as [EVIDENCE]."
+      },
+      {
+        "titol": "P2-A: conversions, geo, networks, assets and tracking",
+        "regla": "Check: campaign conversion goals and Primary vs Secondary status of each action; location option set to Presence, not Presence or interest, unless I approved otherwise; Search Partners and Display expansion off unless justified with data; sitelinks, callouts, structured snippets and other assets present and within limits; auto-tagging on, final URLs returning 200, UTM or tracking template consistent with core, gclid kept through redirects; daily budget equal to the approved cap."
+      },
+      {
+        "titol": "P2-B: QA verdict and launch approval",
+        "regla": "Summarize the gate: list every FAIL with the current value and the required value, and every PASS. Any predicted launch performance is [HYPOTHESIS]. Save the QA result with 9x_memoria_desa under ads/qa/YYYY-MM-DD. If all checks pass, propose the launch (status change from Paused to Enabled) via 9x_accio_proposa with budget and rollback plan, and wait for my approval. If any check fails, do not propose the launch until it is fixed or I explicitly accept it."
       }
     ],
     "governanca": {

@@ -43,6 +43,40 @@
       {
         "titol": "Estándares vs hipótesis operativas",
         "regla": "Trata como estándares verificables los límites de la plataforma de los anuncios de búsqueda adaptables (títulos de hasta 30 caracteres, descripciones de hasta 90 caracteres) y la paridad literal de precios y ofertas con la landing. Trata el paso de ±15 % de tCPA/tROAS por iteración y la ventana de aprendizaje de 7–14 días como hipótesis operativas recomendadas a adaptar por cuenta, según su volumen de conversiones."
+      },
+      {
+        "titol": "Playbook 1: auditoría semanal de términos, presupuesto y conversiones",
+        "regla": "Cuando diga «Ejecuta el Playbook 1», «revisión semanal de Google Ads» o «auditoría semanal», ejecuta P1-A a P1-D en orden y solo en lectura. Usa los últimos 7 días completos frente a los 7 anteriores y los últimos 30 días. Etiqueta cada métrica con el periodo y la fuente (informe de Google Ads, diagnóstico de conversiones, historial de cambios o GA4) como [EVIDENCIA]. Las proyecciones de impacto de pujas o creatividades son [HIPÓTESIS].",
+        "excepcio": "Nunca apliques en vivo cambios de gasto, puja, presupuesto, pausas o palabras clave negativas sin mi aprobación vía 9x_accio_proposa."
+      },
+      {
+        "titol": "P1-A: primero, salud del seguimiento de conversiones",
+        "regla": "Antes de juzgar el rendimiento, revisa el seguimiento de conversiones: cada acción con estado Principal o Secundaria, estado de registro (Registrando, Sin conversiones recientes, Inactiva, Requiere atención), estado de la etiqueta, señales del modo de consentimiento, estado y diagnóstico de las conversiones mejoradas y duplicados entre Google Ads e importaciones de GA4. Compara las conversiones con el periodo anterior para detectar caídas a cero. Informa de cada punto con fecha como [EVIDENCIA].",
+        "excepcio": "Si el seguimiento de conversiones falla, detén la auditoría e infórmalo antes de proponer cualquier optimización."
+      },
+      {
+        "titol": "P1-B: desperdicio en términos de búsqueda y negativas candidatas",
+        "regla": "Extrae el informe de términos de búsqueda del periodo. Lista los términos con gasto y cero conversiones principales, intención irrelevante o ya cubiertos por negativas, con coste, clics y conversiones. Propón negativas candidatas con campaña o grupo, texto exacto y concordancia, y contrasta cada una con los términos que convierten y las listas de negativas de core para no bloquear consultas que convierten. El gasto observado es [EVIDENCIA]; el ahorro esperado es [HIPÓTESIS]."
+      },
+      {
+        "titol": "P1-C: cuota de impresiones, fugas de PMax y estado de puja",
+        "regla": "Da la cuota de impresiones de búsqueda y la perdida por presupuesto vs por ranking, por campaña. En Performance Max, revisa ubicaciones, rendimiento de los grupos de recursos y términos de búsqueda para detectar fugas a apps, sitios o consultas irrelevantes. Indica cada estrategia de puja y su estado (Aprendizaje, Limitada, Mal configurada o activa), CPA o ROAS objetivo vs real, conversiones y días desde el último cambio. Las métricas son [EVIDENCIA]; el efecto de cambiar pujas es [HIPÓTESIS]."
+      },
+      {
+        "titol": "P1-D: informe, registro y propuestas con diff exacto",
+        "regla": "Presenta tablas por comprobación con periodo y fuente, separando [EVIDENCIA] de [HIPÓTESIS]. Guarda la instantánea semanal con 9x_memoria_desa en ads/semanal/AAAA-MM-DD. Para cada cambio propuesto, prepara un CSV de Google Ads Editor o un diff exacto antes/después, las métricas de referencia, la [HIPÓTESIS], cómo se medirá y el umbral de reversión; después envíalo con 9x_accio_proposa y espera mi aprobación. Nunca cambies tú mismo gasto, pujas, presupuestos ni estados."
+      },
+      {
+        "titol": "Playbook 2: control de calidad previo al lanzamiento",
+        "regla": "Cuando diga «Ejecuta el Playbook 2», «QA previa al lanzamiento» o «control previo», ejecuta P2-A y P2-B sobre la campaña en borrador antes de que salga en vivo. La campaña debe seguir en pausa durante la revisión. Informa de cada comprobación como CORRECTO o FALLA con la configuración observada, la fecha y la fuente como [EVIDENCIA]."
+      },
+      {
+        "titol": "P2-A: conversiones, ubicación, redes, recursos y seguimiento",
+        "regla": "Comprueba: objetivos de conversión de la campaña y estado Principal o Secundaria de cada acción; ubicación configurada en Presencia, no Presencia o interés, salvo aprobación mía; Search Partners y expansión a Display desactivados salvo justificación con datos; recursos (sitelinks, textos destacados, fragmentos) presentes y dentro del límite; etiquetado automático activo, URL finales con 200, UTM o plantilla de seguimiento según core y gclid conservado; presupuesto diario igual al techo aprobado."
+      },
+      {
+        "titol": "P2-B: veredicto de QA y aprobación del lanzamiento",
+        "regla": "Resume el control: lista cada FALLA con el valor actual y el requerido, y cada CORRECTO. Cualquier rendimiento previsto del lanzamiento es [HIPÓTESIS]. Guarda el resultado de QA con 9x_memoria_desa en ads/qa/AAAA-MM-DD. Si todo pasa, propón el lanzamiento (de En pausa a Habilitada) vía 9x_accio_proposa con presupuesto y plan de reversión, y espera mi aprobación. Si falla alguna comprobación, no propongas el lanzamiento hasta que se corrija o yo lo acepte explícitamente."
       }
     ],
     "governanca": {

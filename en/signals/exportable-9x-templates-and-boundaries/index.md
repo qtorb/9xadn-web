@@ -27,6 +27,8 @@ Three specialized, practitioner-grade templates separate [EVIDENCE] (primary dat
 - [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.9x-template.json) · `geo-entity-authority.9x-template.json`
 - [Google Ads Performance & Spend Control](https://9xadn.com/examples/google-ads-performance.9x-template.json) · `google-ads-performance.9x-template.json`
 
+Each template now includes two executable playbooks, stored as read-only human rules: SEO Technical Guardian (full technical crawl and indexation audit; 48-hour traffic drop triage), GEO Entity & Authority (entity and AI citation audit; competitor citation gap check) and Google Ads Performance (weekly search terms, budget and conversion audit; pre-launch campaign QA gate). When you ask for one by name, a connected assistant follows its steps, saves the snapshot with `9x_memoria_desa` and sends every live change through `9x_accio_proposa` for your approval.
+
 Replication, in 9xADN, means encrypted `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Since v0.03.2, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
 
 And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.04.3 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
