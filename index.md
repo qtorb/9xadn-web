@@ -88,7 +88,7 @@ A personal .9x digital organism is a local entity with a name, a mission, read-o
 
 ### Is it free?
 
-It is a free test release (v0.04.5). The source code is public at github.com/qtorb/9xadn.
+It is a free test release (v0.04.6). The source code is public at github.com/qtorb/9xadn.
 
 ### Does my data leave my computer?
 
