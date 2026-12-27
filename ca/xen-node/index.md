@@ -5,27 +5,27 @@ Updated: 2026-12-26
 
 Crea, replica i governa els teus organismes digitals.
 
-Descarrega 9xADN v0.04.4 al teu ordinador. S’obre amb un doble clic i mostra el panell al navegador, on crees, canvies, pauses, hibernes i exportes organismes digitals `.9x` i aproves o rebutges el que els teus assistents et proposen a través de 9xADN.
+Descarrega 9xADN v0.04.5 al teu ordinador. S’obre amb un doble clic i mostra el panell al navegador, on crees, canvies, pauses, hibernes i exportes organismes digitals `.9x` i aproves o rebutges el que els teus assistents et proposen a través de 9xADN.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius. Només als teus dispositius autoritzats: replica dades .9x xifrades, mai executables. Sense compte obligatori.
 
-> Versió vigent: v0.04.4 · Codi i CI verificats: 27 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
+> Versió vigent: v0.04.5 · Codi i CI verificats: 27 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
 
-[Descarrega 9xADN v0.04.4](https://9xadn.com/ca/xen-node/#descarrega)
+[Descarrega 9xADN v0.04.5](https://9xadn.com/ca/xen-node/#descarrega)
 
 Descàrrega
 
 ## Descàrregues
 
-- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/xen-node-windows-amd64.exe)
-- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-macos-apple-silicon.zip)
-- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-macos-intel.zip)
-- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-linux-amd64.deb)
-- Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-linux-amd64.tar.gz)
+- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-windows-amd64.exe)
+- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-apple-silicon.zip)
+- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-intel.zip)
+- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.deb)
+- Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.tar.gz)
 
 Abans de descarregar
 
-Versió de proves v0.04.4, sense signatura: SmartScreen de Windows o Gatekeeper de macOS poden mostrar-te un avís, i la validació en Windows i macOS reals encara està en curs. Què veuràs i com obrir-lo →
+Versió de proves v0.04.5, sense signatura: SmartScreen de Windows o Gatekeeper de macOS poden mostrar-te un avís, i la validació en Windows i macOS reals encara està en curs. Què veuràs i com obrir-lo →
 
 **Què passa després**
 
@@ -46,9 +46,9 @@ Obre aquest enllaç des del teu PC o Mac i descarrega’l allà:
  Per al teu ordinador
 
 ### Windows
- [Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/xen-node-windows-amd64.exe) `xen-node-windows-amd64.exe` · v0.04.4 · un sol fitxer, sense instal·lador
+ [Descarrega per a Windows](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-windows-amd64.exe) `xen-node-windows-amd64.exe` · v0.04.5 · un sol fitxer, sense instal·lador
 
-Fas servir Fedora, Arch, openSUSE o una altra distribució? [Descarrega 9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-linux-amd64.tar.gz)
+Fas servir Fedora, Arch, openSUSE o una altra distribució? [Descarrega 9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.tar.gz)
 
 ### Altres sistemes
 Tens un Mac? Si és del 2020 o posterior, normalment és Apple Silicon. Si no ho saps, mira el menú de la poma → Quant a aquest Mac: si hi diu «Xip», és Apple Silicon; si hi diu «Processador», és Intel.
@@ -109,7 +109,7 @@ Si el teu ordinador t’avisa
 
 ## Si Windows o macOS t’avisen en obrir-lo
 
-La v0.04.4 és una versió de proves i encara no té signatura digital de codi. Per això Windows i macOS et demanen confirmació abans d’obrir un programa d’un editor que no poden verificar. Si decideixes continuar, pots fer-ho així, sense escriure cap ordre. A Linux no apareix cap avís:
+La v0.04.5 és una versió de proves i encara no té signatura digital de codi. Per això Windows i macOS et demanen confirmació abans d’obrir un programa d’un editor que no poden verificar. Si decideixes continuar, pots fer-ho així, sense escriure cap ordre. A Linux no apareix cap avís:
 
 ### Windows
 
@@ -137,15 +137,15 @@ A macOS Sequoia, si Apple t’ho impedeix, ves a Ajustos del sistema → Privaci
 
 Una suma SHA-256 comprova la integritat del fitxer: que és exactament el que s’ha publicat i no s’ha alterat. No verifica la identitat de qui el publica.
 
-- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/xen-node-windows-amd64.exe) · SHA-256 `1b021bf575c2f4f00a66996fb1c9336c761c4d67550a4ff4e0d080eac6bc90ff`
-- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-macos-apple-silicon.zip) · SHA-256 `17bbc4bc6a8ffb7f69a697c9502ed27f1ff4f1b5ccd40ca27a4e83e03497b3a0`
-- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-macos-intel.zip) · SHA-256 `8fb17441887340d8981652d21c64e34fe60876b371a5765015bca0057084b066`
-- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-linux-amd64.deb) · SHA-256 `5b4e3ca1afee81cce54884ff7c55019f0d4eb47e788284a6c59bd413a73a8df1`
-- Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/9xADN-linux-amd64.tar.gz) · SHA-256 `d0abf379c5bec33d69bc97018ebd040d04e53ec3cf5a6e085525f763b31a49a0`
-- macOS Apple Silicon · binari per a la terminal (arm64): [xen-node-darwin-arm64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/xen-node-darwin-arm64) · SHA-256 `00547f79b5abddc8266895a9a926abd329ecbac5f1577fa1b0def863fe327238`
-- macOS Intel · binari per a la terminal (amd64): [xen-node-darwin-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/xen-node-darwin-amd64) · SHA-256 `971f886527168045f74c497a2207b939e93b3d20f30e05707f1b738942c41c86`
-- Linux · binari per a la terminal (amd64): [xen-node-linux-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/xen-node-linux-amd64) · SHA-256 `e6482400076ac15c0402631964229d4d34ac08686951b49b0c160a90bec8a13a`
-- Sumes de verificació: [SHA256SUMS.txt](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.4/SHA256SUMS.txt)
+- Windows (amd64): [xen-node-windows-amd64.exe](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-windows-amd64.exe) · SHA-256 `a910da3ef05417826b4e4dfa0b54641900f74a5322f7794ed3dc44cb18fd958f`
+- macOS Apple Silicon · 9xADN.app (.zip): [9xADN-macos-apple-silicon.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-apple-silicon.zip) · SHA-256 `40954b55d66dfc278fe4a4e0d16cac71e2572a269acf621aaa0d692e782d47ca`
+- macOS Intel · 9xADN.app (.zip): [9xADN-macos-intel.zip](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-macos-intel.zip) · SHA-256 `f2498d0721d91e300830ed04fe66dd8b926ec7ef68e2aff4d8fc13b481343b8f`
+- Linux · Ubuntu, Debian, Mint (.deb): [9xADN-linux-amd64.deb](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.deb) · SHA-256 `3ce9f18ff758c7aa814811a1b13dcd55ecfc8c1c907e3e0c730aab5baffd2704`
+- Linux · altres distribucions (.tar.gz): [9xADN-linux-amd64.tar.gz](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/9xADN-linux-amd64.tar.gz) · SHA-256 `69834b51d0457faadb65577fac5425a20df07d2ef85f90e61d6847e0cb60ac64`
+- macOS Apple Silicon · binari per a la terminal (arm64): [xen-node-darwin-arm64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-darwin-arm64) · SHA-256 `3dd64498423493ca7c718bf721cc5e9d6d129e10d300357b9e98bfd17e03d7c2`
+- macOS Intel · binari per a la terminal (amd64): [xen-node-darwin-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-darwin-amd64) · SHA-256 `084ce5e02c73f8ffd355ac053ee11dcbfe58c03144ac90c61f3de317c070ee8a`
+- Linux · binari per a la terminal (amd64): [xen-node-linux-amd64](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/xen-node-linux-amd64) · SHA-256 `84d53a563c8f400e551b3d41196acda68a159e93cf898d0a20ba08f41cd3d521`
+- Sumes de verificació: [SHA256SUMS.txt](https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.5/SHA256SUMS.txt)
 
 Per comprovar la descàrrega: a Windows, `Get-FileHash .\xen-node-windows-amd64.exe -Algorithm SHA256`; a macOS, `shasum -a 256 9xADN-macos-*.zip`; a Linux, `sha256sum -c SHA256SUMS.txt`. Ha de coincidir amb la suma de dalt.
 
@@ -184,7 +184,7 @@ Per connectar dos dispositius teus, crea un node a cada un amb `inicialitza`, ap
 ./xen-node panell --casa ./node --bustia ./bustia-compartida --addr 127.0.0.1:8790
 ```
 
-[Versió a GitHub](https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.4)
+[Versió a GitHub](https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.04.5)
 
 Preguntes freqüents
 
@@ -194,7 +194,7 @@ Busques preguntes de producte, com què és un organisme digital o què és MCP?
 
 ### Per què Windows o macOS m’avisen quan l’obro?
 
-Perquè la v0.04.4 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS.
+Perquè la v0.04.5 és una versió de proves sense signatura de codi. Pots continuar amb «Més informació» i «Executa igualment» a Windows, o amb clic dret → «Obre» → «Obre» a macOS.
 
 ### Les meves dades surten del meu ordinador?
 
