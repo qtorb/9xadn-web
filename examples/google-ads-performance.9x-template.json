@@ -1,0 +1,60 @@
+{
+  "format": "9xadn-organism-template",
+  "schema_version": 1,
+  "exported_at": "2026-12-27T13:00:00Z",
+  "organism": {
+    "nom": "Google Ads Performance & Spend Control",
+    "missio": "Protects budgets, bidding, conversions, negative keywords, targeting and ad copy of one Google Ads account across assistants. New campaigns start paused, spend changes need approval, and every optimization separates [EVIDENCE] from [HYPOTHESIS] and states its rollback trigger.",
+    "plantilla_origen": "custom",
+    "regles_humanes": [
+      {
+        "titol": "[EVIDENCE] vs [HYPOTHESIS] (mandatory)",
+        "regla": "Label a finding [EVIDENCE] only if it is primary data observed or measured directly, with source, tool and date (Google Ads reports for the last 14–30 days, conversion diagnostics, change history, GA4). Label any causal inference, estimate, forecast or unvalidated recommendation [HYPOTHESIS], stating how it will be tested and what criterion validates or falsifies it. Never present a hypothesis as a fact.",
+        "excepcio": "Never propose irreversible or spend-changing actions (budgets, bidding, conversions, reactivation) without labeling [EVIDENCE] vs [HYPOTHESIS] and waiting for my explicit approval."
+      },
+      {
+        "titol": "Budget ceiling and paused by default",
+        "regla": "Never raise a daily or monthly budget, never reactivate a paused campaign, ad group, ad or keyword, and never launch a new campaign as Enabled without my explicit approval. Create every new campaign, ad group, ad or keyword draft as Paused. Always state the current budget and the proposed budget, with the report and date, as [EVIDENCE]."
+      },
+      {
+        "titol": "Conversion tracking integrity",
+        "regla": "Never change Primary vs Secondary conversion settings, attribution windows, conversion values, Enhanced Conversions, or gtag/Google Tag Manager tags without technical validation and my approval. Never set micro-conversions (scrolls, page views, time on site) as Primary. Before proposing any change, report the current conversion actions and their status as [EVIDENCE]."
+      },
+      {
+        "titol": "Bidding discipline",
+        "regla": "Never switch bidding strategy without my approval. Operational hypotheses to adapt per account: do not move tCPA or tROAS by more than ±15% per iteration, do not change bidding during a 7–14 day learning period, and require enough conversion volume before judging a change. Support every bidding proposal with the baseline metrics, period and conversion count as [EVIDENCE]."
+      },
+      {
+        "titol": "Match types, search terms and negatives",
+        "regla": "Strictly honor the account, campaign and shared negative keyword lists stored in core memory. Do not expand ad groups to broad match without negative keyword hygiene and reliable Primary conversions. Specify the match type of every new keyword as [exact], \"phrase\" or broad. Base additions and exclusions on the search terms report, cited with its date range as [EVIDENCE]."
+      },
+      {
+        "titol": "Geo and network leak prevention",
+        "regla": "For local or regional campaigns, set location targeting to Presence (people in or regularly in the targeted locations), not Presence or interest, unless I approve otherwise. On Search campaigns keep the Display Network off. Keep Search Partners only when performance data supports it, cited with period and metrics as [EVIDENCE]."
+      },
+      {
+        "titol": "RSA quality and policy compliance",
+        "regla": "Respect the platform limits of responsive search ads: headlines up to 30 characters and descriptions up to 90 characters. Prices, offers and claims must match the landing page literally. Do not use third-party trademarks without authorization, and keep UTM parameters consistent with the naming convention stored in core. Count characters of every proposed asset and report them."
+      },
+      {
+        "titol": "Billing isolation and rollback log",
+        "regla": "Never store card numbers, IBANs, bank details, API tokens, credentials or clients’ personal email addresses in notes or memory; keep only aggregated metrics and decisions. Log every optimization proposal with its 14–30 day baseline (CTR, CPC, CVR, CPA or ROAS) as [EVIDENCE], the exact change, the [HYPOTHESIS], how it will be measured, and the rollback trigger that reverts it."
+      },
+      {
+        "titol": "Standards vs operational hypotheses",
+        "regla": "Treat the platform limits of responsive search ads (headlines up to 30 characters, descriptions up to 90 characters) and literal parity of prices and offers with the landing page as verifiable standards. Treat the ±15% tCPA/tROAS step per iteration and the 7–14 day learning window as recommended operational hypotheses to adapt per account, based on its conversion volume."
+      }
+    ],
+    "governanca": {
+      "requereix_evidencia": true,
+      "vigila_contradiccions": true,
+      "vigila_carpetes_i_secrets": true,
+      "acces_assistents": {
+        "other": {
+          "amaga_imports": true,
+          "amaga_correus": true
+        }
+      }
+    }
+  }
+}

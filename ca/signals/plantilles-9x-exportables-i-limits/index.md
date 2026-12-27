@@ -19,6 +19,14 @@ Un organisme digital s’entén millor quan pots començar a partir d’un. La v
 
 Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació conté el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format: mai notes privades, memòria ni historial, i mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets. Pots inspeccionar un exemple sintètic exportat per 9xADN v0.04.3: [project-client-guardian.9x-template.json](https://9xadn.com/examples/project-client-guardian.9x-template.json).
 
+## Plantilles especialitzades (.9x-template.json)
+
+Tres plantilles especialitzades de nivell professional separen l’[EVIDÈNCIA] (dades primàries observades o mesurades amb font, eina i data) de la [HIPÒTESI] (qualsevol inferència o recomanació no validada, amb com es comprovarà). Les pots importar directament a 9xADN v0.04.3 (Configuració → Importa un fitxer .9x).
+
+- [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json) · `seo-technical-guardian.ca.9x-template.json`
+- [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json) · `geo-entity-authority.ca.9x-template.json`
+- [Google Ads: rendiment i control de despesa](https://9xadn.com/examples/google-ads-performance.ca.9x-template.json) · `google-ads-performance.ca.9x-template.json`
+
 Replicar, a 9xADN, vol dir que dades `.9x` xifrades es mouen entre els teus propis dispositius autoritzats. Mai vol dir executables, i mai vol dir estendre’s a dispositius que no són teus. Des de la v0.03.2, la sincronització xifrada d’extrem a extrem entre els teus dispositius cobreix tots els organismes, incloent-hi les marques de només lectura, el projecte, les regles humanes, els camps temporals i els esborrats. La governança declarativa personalitzada encara no viatja amb aquesta sincronització: a l’altre dispositiu s’aplica la governança per defecte de la plantilla d’origen.
 
 I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.04.3 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.

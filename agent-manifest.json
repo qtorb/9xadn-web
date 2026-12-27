@@ -9,6 +9,11 @@
   "download_page": "https://9xadn.com/xen-node/",
   "llms_txt": "https://9xadn.com/llms.txt",
   "example_template": "https://9xadn.com/examples/project-client-guardian.9x-template.json",
+  "specialized_templates": [
+    {"name": "SEO Technical Guardian", "url": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json", "languages": {"en": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json", "ca": "https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json", "es": "https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json"}},
+    {"name": "GEO Entity & Authority", "url": "https://9xadn.com/examples/geo-entity-authority.9x-template.json", "languages": {"en": "https://9xadn.com/examples/geo-entity-authority.9x-template.json", "ca": "https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json", "es": "https://9xadn.com/examples/geo-entity-authority.es.9x-template.json"}},
+    {"name": "Google Ads Performance & Spend Control", "url": "https://9xadn.com/examples/google-ads-performance.9x-template.json", "languages": {"en": "https://9xadn.com/examples/google-ads-performance.9x-template.json", "ca": "https://9xadn.com/examples/google-ads-performance.ca.9x-template.json", "es": "https://9xadn.com/examples/google-ads-performance.es.9x-template.json"}}
+  ],
   "markdown_twins": "Every page has a Markdown twin at the same URL plus index.md, advertised in the HTML head with <link rel=\"alternate\" type=\"text/markdown\">.",
   "platforms": [
     "windows-amd64",
