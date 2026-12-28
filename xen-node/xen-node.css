@@ -138,3 +138,34 @@
 .x-pre-next{margin-top:6px}
 .x-pre-steps{margin:0;padding-left:1.3em;display:grid;gap:4px;font-size:16px;line-height:1.5}
 @media(max-width:600px){.x-mac-opts{flex-direction:column;align-items:stretch;width:100%}.x-dl .x-mac-opts .go{width:100%}}
+
+/* v0.04.9: macOS, Linux i Windows visibles alhora, una targeta per sistema */
+.x-dl.x-os-wrap{background:none;padding:0;border-radius:0;display:grid;gap:16px;margin-top:16px}
+.x-os-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.x-os{display:flex;flex-direction:column;align-items:stretch;gap:10px;min-width:0;border-radius:24px;background:var(--water);padding:clamp(18px,2vw,26px);border:2px solid transparent;transition:border-color .15s,box-shadow .15s}
+.x-os-det{align-self:flex-start;visibility:hidden;font-size:13px;font-weight:700;line-height:1.2;padding:5px 11px;border-radius:999px;background:var(--ink);color:var(--bg);white-space:nowrap;max-width:100%}
+.x-os.x-os-detectat{border-color:var(--line);box-shadow:0 0 0 3px color-mix(in srgb,var(--line) 28%,transparent)}
+.x-os.x-os-detectat .x-os-det{visibility:visible}
+.x-dl .x-os-nom{display:flex;align-items:center;gap:10px;font-size:clamp(26px,2.6vw,34px);letter-spacing:-.025em;margin:0 0 4px;line-height:1.1}
+.x-os-ico{flex:none;width:30px;height:30px;fill:currentColor}
+.x-os-ico-linux{fill:none}
+.x-dl .x-os .go{margin-top:0;width:100%;justify-content:center;text-align:center;min-height:54px;padding:10px 16px;font-size:17px;line-height:1.2;white-space:normal}
+.x-dl .x-os .go svg{flex:none}
+.x-dl .x-os .x-os-sec{background:transparent;color:var(--ink);border:2px solid var(--ink);min-height:48px;font-size:16px}
+.x-dl .x-os .x-os-sec:hover{background:var(--ink);color:var(--bg)}
+.x-os-tip{margin:4px 0 0;font-size:15px;font-weight:700;line-height:1.45}
+.x-os-note{margin:0;font-size:14.5px;line-height:1.45;opacity:.88}
+.x-os-note a{font-weight:700;overflow-wrap:anywhere}
+.x-os-file{margin:2px 0 0;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+.x-os-file code{overflow-wrap:anywhere}
+.x-os .verify-badges{margin-top:4px;gap:6px}
+.x-os .verify-badges li{font-size:14.5px}
+.x-trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;justify-content:center}
+.x-trust li{font-size:15px}
+@media(max-width:899px){
+.x-os-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+.x-os.x-os-detectat{order:-1}
+.x-os-det{display:none}
+.x-os.x-os-detectat .x-os-det{display:inline-block}
+.x-dl .x-os .go{font-size:17px}
+}
