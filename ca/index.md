@@ -136,7 +136,7 @@ Un organisme digital personal .9x és una entitat local amb un nom, una missió,
 
 ### És gratuït?
 
-És una versió de proves gratuïta (v0.04.9). El codi font és públic a github.com/qtorb/9xadn.
+És una versió de proves gratuïta (v0.05.0). El codi font és públic a github.com/qtorb/9xadn.
 
 ### Les meves dades surten del meu ordinador?
 
