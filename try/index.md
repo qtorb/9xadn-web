@@ -26,7 +26,7 @@ Not sure where to start?
 - [Google Ads Performance](https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json)
 - [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json)
 
-## Learn 9xADN in 4 short lessons — at your own pace, in any order
+## Your first organism in 4 steps
 
 1. Create your first `.9x` organism.
 2. Connect Claude Desktop or Grok Build via MCP.

@@ -22,7 +22,7 @@ Tria un camí per començar. Cadascun obre un organisme digital a punt per impor
 - [Google Ads: rendiment](https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json)
 - [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json)
 
-## Aprèn 9xADN en 4 lliçons curtes — al teu ritme, en qualsevol ordre
+## El teu primer organisme en 4 passos
 
 1. Crea el teu primer organisme `.9x`.
 2. Connecta Claude Desktop o Grok Build per MCP.

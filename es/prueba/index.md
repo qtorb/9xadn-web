@@ -22,7 +22,7 @@ Elige un camino para empezar. Cada uno abre un organismo digital listo para impo
 - [Google Ads: rendimiento](https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json)
 - [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json)
 
-## Aprende 9xADN en 4 lecciones cortas — a tu ritmo, en cualquier orden
+## Tu primer organismo en 4 pasos
 
 1. Crea tu primer organismo `.9x`.
 2. Conecta Claude Desktop o Grok Build por MCP.
