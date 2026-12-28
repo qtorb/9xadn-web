@@ -1,97 +1,41 @@
 "use strict";
-// xen-node: detecta si el visitant és en un mòbil o tauleta, o el sistema de l'ordinador,
-// canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
-// Idioma: el de la pàgina (<html lang="ca|es|en">), amb /xen-node/ en anglès per defecte.
+// xen-node: pàgina de descàrrega amb una targeta per sistema (macOS, Linux, Windows).
+// Detecta el sistema de l'ordinador i només destaca la seva targeta: les tres es veuen sempre.
+// En mòbil o tauleta, mostra l'avís que el programa és per a l'ordinador.
+// Idioma: el de la pàgina (<html lang="ca|es|en">), amb anglès per defecte.
 (function () {
-  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/";
   const T = {
     ca: {
-      enllac: "",
-      os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.04.9 · interfície de Windows, sense finestra de consola", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.04.9 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.04.9 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.04.9 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
-      },
-      detectat: "Detectat: el teu sistema", detectatMac: "Detectat: macOS", quinMac: "Quin Mac tens?", perA: "Descàrrega per a",
       copia: "Copia", copiat: "Copiat",
       copiaEnllac: "Copia l’enllaç", enllacCopiat: "Enllaç copiat", copiaMa: "Copia’l a mà: 9xadn.com/ca/xen-node",
     },
     es: {
-      enllac: "",
-      os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.04.9 · interfaz de Windows, sin ventana de consola", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.04.9 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.04.9 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.04.9 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
-      },
-      detectat: "Detectado: tu sistema", detectatMac: "Detectado: macOS", quinMac: "¿Qué Mac tienes?", perA: "Descarga para",
       copia: "Copiar", copiat: "Copiado",
       copiaEnllac: "Copiar el enlace", enllacCopiat: "Enlace copiado", copiaMa: "Cópialo a mano: 9xadn.com/es/xen-node",
     },
     en: {
-      enllac: "",
-      os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.04.9 · Windows GUI, no console window", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.04.9 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.04.9 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.04.9 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
-      },
-      detectat: "Detected: your system", detectatMac: "Detected: macOS", quinMac: "Which Mac do you have?", perA: "Download for",
       copia: "Copy", copiat: "Copied",
       copiaEnllac: "Copy the link", enllacCopiat: "Link copied", copiaMa: "Copy it manually: 9xadn.com/xen-node",
     },
   };
   const codi = (document.documentElement.getAttribute("lang") || "en").toLowerCase().slice(0, 2);
   const L = T[codi] || T.en;
-  const OS = L.os;
   const ENLLAC = location.origin + location.pathname;
 
-  const macTria = document.getElementById("mac-tria");
-  const fitxerLinia = document.querySelector("#dl .fitxer");
-
-  // macOS: el navegador no diu si el Mac és Apple Silicon o Intel.
-  // No triem Apple Silicon en silenci: mostrem les dues opcions al mateix nivell.
-  function mostraMac() {
-    for (const b of document.querySelectorAll(".x-tria")) b.setAttribute("aria-pressed", "false");
-    document.getElementById("dl-k").textContent = L.detectatMac;
-    document.getElementById("dl-nom").textContent = L.quinMac;
-    document.getElementById("dl-enllac").hidden = true;
-    if (fitxerLinia) fitxerLinia.hidden = true;
-    document.getElementById("linux-alt").hidden = true;
-    if (macTria) macTria.hidden = false;
-    for (const c of document.querySelectorAll(".x-avis-os")) {
-      c.classList.toggle("x-destacat", c.dataset.avis === "mac");
+  function destaca(os) {
+    for (const c of document.querySelectorAll(".x-os")) {
+      const seu = !!os && c.dataset.os === os;
+      c.classList.toggle("x-os-detectat", seu);
     }
-    for (const p of document.querySelectorAll("[data-pas]")) {
-      p.hidden = p.dataset.pas !== "mac";
-    }
-  }
-
-  function tria(os, detectat) {
-    const o = OS[os];
-    if (!o) return;
-    if (macTria) macTria.hidden = true;
-    document.getElementById("dl-enllac").hidden = false;
-    if (fitxerLinia) fitxerLinia.hidden = false;
-    for (const b of document.querySelectorAll(".x-tria")) {
-      b.setAttribute("aria-pressed", b.dataset.os === os ? "true" : "false");
-    }
-    document.getElementById("dl-k").textContent = detectat ? L.detectat : L.perA;
-    document.getElementById("dl-nom").textContent = o.nom;
-    document.getElementById("dl-fitxer").textContent = o.fitxer;
-    const seg = document.getElementById("seguent-fitxer");
-    if (seg) seg.textContent = o.fitxer;
-    document.getElementById("dl-desc").textContent = o.desc;
-    const a = document.getElementById("dl-enllac");
-    a.href = BASE + o.fitxer;
-    a.firstChild.textContent = o.boto + " ";
-    document.getElementById("linux-alt").hidden = os !== "linux";
-    for (const c of document.querySelectorAll(".x-avis-os")) {
-      c.classList.toggle("x-destacat", c.dataset.avis === o.avis);
-    }
-    for (const p of document.querySelectorAll("[data-pas]")) {
-      p.hidden = p.dataset.pas !== o.pas;
+    for (const c of document.querySelectorAll(".x-os")) {
+      const pill = c.querySelector(".x-os-det");
+      if (!pill) continue;
+      if (c.classList.contains("x-os-detectat")) {
+        if (!pill.id) pill.id = "det-" + c.dataset.os;
+        c.setAttribute("aria-describedby", pill.id);
+      } else {
+        c.removeAttribute("aria-describedby");
+      }
     }
   }
 
@@ -149,15 +93,8 @@
   }
 
   window.addEventListener("DOMContentLoaded", () => {
-    for (const b of document.querySelectorAll(".x-tria")) {
-      b.addEventListener("click", () => {
-        tria(b.dataset.os, false);
-        document.getElementById("altres-sys").open = false;
-        document.getElementById("dl-enllac").focus();
-      });
-    }
     for (const b of document.querySelectorAll(".x-copia")) b.addEventListener("click", () => copia(b));
-    // Continuïtat després del clic: mostra el pas següent sense afirmar que la descàrrega ja ha acabat.
+    // Continuïtat després del clic: mostra el fitxer triat sense afirmar que la descàrrega ja ha acabat.
     const seguent = document.getElementById("seguent");
     if (seguent) {
       const mostraSeguent = (fitxer) => {
@@ -165,37 +102,28 @@
         if (seg && fitxer) seg.textContent = fitxer;
         seguent.hidden = false;
       };
-      const principal = document.getElementById("dl-enllac");
-      principal.addEventListener("click", () => mostraSeguent(document.getElementById("dl-fitxer").textContent));
-      const tar = document.getElementById("linux-tar");
-      if (tar) tar.addEventListener("click", () => mostraSeguent("9xADN-linux-amd64.tar.gz"));
-      const macArm = document.getElementById("mac-arm");
-      if (macArm) macArm.addEventListener("click", () => mostraSeguent("9xADN-macos-apple-silicon.zip"));
-      const macIntel = document.getElementById("mac-intel");
-      if (macIntel) macIntel.addEventListener("click", () => mostraSeguent("9xADN-macos-intel.zip"));
+      for (const a of document.querySelectorAll("#dl a[download]")) {
+        a.addEventListener("click", () => {
+          const href = a.getAttribute("href") || "";
+          mostraSeguent(href.split("/").pop());
+        });
+      }
     }
-    document.getElementById("copia-enllac").addEventListener("click", (e) => copiaEnllac(e.currentTarget));
-    document.getElementById("mostra-dl").addEventListener("click", () => {
+    const copiaBtn = document.getElementById("copia-enllac");
+    if (copiaBtn) copiaBtn.addEventListener("click", (e) => copiaEnllac(e.currentTarget));
+    const mostra = document.getElementById("mostra-dl");
+    if (mostra) mostra.addEventListener("click", () => {
       document.getElementById("dl").hidden = false;
-      document.getElementById("dl-enllac").focus();
+      const primer = document.querySelector("#dl a.go");
+      if (primer) primer.focus();
     });
 
     if (esMobil()) {
       document.getElementById("mobil").hidden = false;
       document.getElementById("dl").hidden = true;
-      if (macTria) macTria.hidden = true;
-      tria("windows", false);
-      document.getElementById("dl-k").textContent = L.perA;
-      for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";
-      for (const c of document.querySelectorAll(".x-avis-os")) c.classList.remove("x-destacat");
+      destaca(null);
       return;
     }
-    const d = detecta();
-    if (d === "mac") mostraMac();
-    else if (d) tria(d, true);
-    else {
-      tria("windows", false);
-      for (const p of document.querySelectorAll("[data-pas]")) p.hidden = p.dataset.pas !== "tots";
-    }
+    destaca(detecta());
   });
 })();

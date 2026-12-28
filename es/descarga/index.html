@@ -15,8 +15,8 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="9xADN"><meta property="og:title" content="Descarga 9xADN · Claude Desktop y Grok Build"><meta property="og:description" content="Descarga 9xADN para Windows, macOS o Linux. App de escritorio para Claude Desktop y Grok Build, con reglas locales y aprobación humana."><meta property="og:url" content="https://9xadn.com/es/descarga/"><meta property="og:locale" content="es_ES"><meta property="og:image" content="https://9xadn.com/og/es-v5.png"><meta property="og:image:alt" content="Descarga 9xADN">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Descarga 9xADN · Claude Desktop y Grok Build"><meta name="twitter:description" content="Descarga 9xADN para Windows, macOS o Linux. App de escritorio para Claude Desktop y Grok Build, con reglas locales y aprobación humana."><meta name="twitter:image" content="https://9xadn.com/og/es-v5.png">
 <link rel="stylesheet" href="/estil.css?v=cv5">
-<link rel="stylesheet" href="/xen-node/xen-node.css?v=11">
-<script src="/xen-node/xen-node.js?v=27" defer></script>
+<link rel="stylesheet" href="/xen-node/xen-node.css?v=12">
+<script src="/xen-node/xen-node.js?v=28" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"9xADN","softwareVersion":"0.04.9","operatingSystem":"Windows, macOS, Linux","description":"Descarga 9xADN para Windows, macOS o Linux. App de escritorio para Claude Desktop y Grok Build, con reglas locales y aprobación humana.","url":"https://9xadn.com/es/descarga/","downloadUrl":"https://9xadn.com/es/descarga/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 <script>(function(){try{var p=new URLSearchParams(location.search);var v=p.get("9xadn_internal");if(v==="1"||v==="0"){if(v==="1")localStorage.setItem("umami.disabled","1");else localStorage.removeItem("umami.disabled");p.delete("9xadn_internal");var q=p.toString();history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);}}catch(e){}})();</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="8d9db082-c572-4c61-8f29-a3aad32c5979"></script>
@@ -39,26 +39,33 @@
 <button type="button" class="go x-copia-enllac" id="copia-enllac">Copiar el enlace</button>
 <p class="x-petit"><button type="button" class="x-mostra-dl" id="mostra-dl">Aun así, quiero ver las descargas para ordenador</button></p>
 </div>
-<div class="x-dl" id="dl">
-<span class="k" id="dl-k">Para tu ordenador</span>
-<h2 id="dl-nom">Windows</h2>
-<a class="go x-gran" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/xen-node-windows-amd64.exe" download data-umami-event="download-primary">Descargar para Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-<div class="x-mac" id="mac-tria" hidden>
-<div class="x-mac-opts"><a class="go x-gran x-mac-op" id="mac-arm" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-macos-apple-silicon.zip" download data-umami-event="download-macos-arm">Apple Silicon</a><a class="go x-gran x-mac-op" id="mac-intel" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-macos-intel.zip" download data-umami-event="download-macos-intel">Intel</a></div>
-<p class="x-nota">¿Tienes un Mac? Si es de 2020 o posterior, normalmente es Apple Silicon. Si no lo sabes, mira el menú de la manzana → Acerca de este Mac.</p>
+<div class="x-dl x-os-wrap" id="dl">
+<div class="x-os-grid" role="group" aria-label="Descarga 9xADN para macOS, Linux o Windows">
+<article class="x-os" data-os="mac" aria-labelledby="os-mac">
+<span class="x-os-det">Detectado · tu sistema</span>
+<h2 class="x-os-nom" id="os-mac"><svg class="x-os-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.6c.6-.8 1.1-1.9 1-3-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2-.5 2.7-1.3z"/></svg>macOS</h2>
+<a class="go x-os-pri" id="mac-arm" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-macos-apple-silicon.zip" download data-umami-event="download-macos-arm">Apple Silicon (M1–M4) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<a class="go x-os-sec" id="mac-intel" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-macos-intel.zip" download data-umami-event="download-macos-intel">Intel <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<p class="x-os-tip">¿Mac de 2020 o posterior? Elige Apple Silicon.</p>
+<p class="x-os-note">9xADN.app (.zip). Si macOS te avisa, clic derecho en 9xADN.app → Abrir.</p>
+</article>
+<article class="x-os" data-os="linux" aria-labelledby="os-linux">
+<span class="x-os-det">Detectado · tu sistema</span>
+<h2 class="x-os-nom" id="os-linux"><svg class="x-os-ico x-os-ico-linux" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 9l3 3-3 3M11.5 15.2h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Linux</h2>
+<a class="go x-os-pri" id="linux-deb" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-linux-amd64.deb" download data-umami-event="download-linux-deb">Debian / Ubuntu (.deb) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<a class="go x-os-sec" id="linux-tar" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-linux-amd64.tar.gz" download data-umami-event="download-linux-tar">Tarball (.tar.gz) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<p class="x-os-note">v0.04.9 · .deb para Ubuntu, Debian y Mint · doble clic para instalar. ¿Fedora, Arch u otra distribución? Usa el .tar.gz.</p>
+<p class="x-os-note x-os-bin">Binario de terminal: <a href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/xen-node-linux-amd64" data-umami-event="download-linux-tar">xen-node-linux-amd64</a></p>
+</article>
+<article class="x-os" data-os="windows" aria-labelledby="os-windows">
+<span class="x-os-det">Detectado · tu sistema</span>
+<h2 class="x-os-nom" id="os-windows"><svg class="x-os-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.4l7.6-1.1v7.2H3V5.4zm8.8-1.3L21 3v8.5h-9.2V4.1zM3 12.5h7.6v7.2L3 18.6v-6.1zm8.8 0H21V21l-9.2-1.3v-7.2z"/></svg>Windows</h2>
+<a class="go x-os-pri" id="dl-enllac" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/xen-node-windows-amd64.exe" download data-umami-event="download-primary">Descargar para Windows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<p class="fitxer x-os-file"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · <span id="dl-desc">v0.04.9 · interfaz de Windows, sin ventana de consola</span></p>
+<ul class="verify-badges x-os-badges"><li>✓ Analizado con Microsoft Defender</li><li>✓ Atestación de procedencia de compilación de GitHub Actions</li></ul>
+</article>
 </div>
-<span class="fitxer"><code id="dl-fitxer">xen-node-windows-amd64.exe</code> · <span id="dl-desc">v0.04.9</span></span>
-<ul class="verify-badges"><li>✓ Analizado con Microsoft Defender</li><li>✓ Atestación de procedencia de compilación de GitHub Actions</li><li>✓ Código fuente público</li></ul>
-<p class="x-linux-alt" id="linux-alt" hidden>¿Usas Fedora, Arch u otra distribución? <a id="linux-tar" href="https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.9/9xADN-linux-amd64.tar.gz" data-umami-event="download-linux-tar">Descargar el .tar.gz</a></p>
-<details class="x-altres-sys" id="altres-sys"><summary>Otros sistemas</summary>
-<ul class="x-triats">
-<li><button type="button" class="x-tria" data-os="windows">Windows</button></li>
-<li><button type="button" class="x-tria" data-os="mac-arm">macOS · Apple Silicon</button></li>
-<li><button type="button" class="x-tria" data-os="mac-intel">macOS · Intel</button></li>
-<li><button type="button" class="x-tria" data-os="linux">Linux</button></li>
-</ul>
-<p class="x-nota">¿Tienes un Mac? Si es de 2020 o posterior, normalmente es Apple Silicon. Si no lo sabes, mira el menú de la manzana → Acerca de este Mac.</p>
-</details>
+<ul class="verify-badges x-trust"><li>✓ Analizado con Microsoft Defender</li><li>✓ Atestación de procedencia de compilación de GitHub Actions</li><li>✓ Código fuente público</li><li>v0.04.9</li></ul>
 </div>
 <div class="smartscreen">
 <p><b>¿Ves un cuadro azul «Windows protegió su PC»?</b></p>
