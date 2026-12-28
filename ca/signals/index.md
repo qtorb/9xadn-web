@@ -41,4 +41,4 @@ Les idees de memòria que comparteixen 9xADN i Letta AI, en què es diferencien 
 
 Descarrega 9xADN v0.04.8 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.04.8](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.8](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)

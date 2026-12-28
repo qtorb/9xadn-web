@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/es/como-funciona/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Cómo funciona 9xADN, con un ejemplo real
 
@@ -9,7 +9,7 @@ Crea, replica y gobierna tus organismos digitales.
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
-[Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
+[Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
 
 ## 9xADN en resumen
 
@@ -26,7 +26,7 @@ El ciclo de vida de un organismo digital
 
 1. **Crear**
 
-   Crea un organismo desde cero o desde una de las tres plantillas iniciales: Multi-LLM Context, Project / Client Guardian o Personal Sentinel.
+   Crea un organismo desde cero, o parte de Guardián SEO técnico, GEO: entidad y autoridad, Google Ads: rendimiento (20 reglas Meridian) o Digital Defense Explorer.
 2. **Cambiar**
 
    Cambia de un organismo a otro con el selector de arriba del panel. Cada organismo conserva su nombre, su misión, su memoria y sus reglas humanas.
@@ -157,7 +157,7 @@ La arquitectura
 
 ## Detalles técnicos: cómo está hecha la memoria
 
-Técnicamente, 9xADN ejecuta un servidor MCP (Model Context Protocol) local en tu ordenador, con 7 herramientas para el estado, la memoria compartida, las reservas y las aprobaciones.
+Técnicamente, 9xADN ejecuta un servidor MCP (Model Context Protocol) local en tu ordenador, con 8 herramientas para el estado, la memoria compartida, las reservas, las aprobaciones y las comprobaciones de solo lectura.
 
 Cada organismo digital de 9xADN guarda su memoria en archivos `.9x`: piezas pequeñas con identidad propia que se pueden verificar y replicar entre tus propios dispositivos. Por eso tu memoria es local y tuya, y no depende de la nube de un solo proveedor de IA.
 

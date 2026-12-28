@@ -1,7 +1,7 @@
 Canonical: https://9xadn.com/en/how-it-works/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
-# How 9xADN works, with a real example
+# How 9xADN digital organisms work
 
 Create, replicate, and govern your own digital organisms.
 
@@ -9,7 +9,17 @@ Create, replicate, and govern your own digital organisms.
 
 Creator and manager of your personal digital organisms (.9x), on your own devices.
 
-[Download 9xADN v0.04.8](https://9xadn.com/xen-node/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+[Download 9xADN v0.04.8](https://9xadn.com/en/download/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+
+## How 9xADN works in 3 seconds
+
+1. Your `.9x` digital organism (owned by you): live memory, immutable human rules, and read-only sensors (Wi-Fi, Web 20-point, HTTP).
+2. Local 9xADN engine (human governance): explores your digital ecosystem, returns [EVIDENCE], and waits for your Approve click.
+3. Action and replication: governs Claude Desktop and Grok Build via MCP, and replicates with local Ed25519 signing.
+
+## 1st-gen AI agents vs. 2nd-gen digital organisms — 9xADN
+
+Ownership, memory, motion and governance differ: 2nd-gen organisms are owned by you, keep live local memory, can run scheduled exploration (off by default), and wait for your Approve click.
 
 ## 9xADN in brief
 
@@ -26,7 +36,7 @@ The digital organism lifecycle
 
 1. **Create**
 
-   Create an organism from scratch or from one of the three starter templates: Multi-LLM Context, Project / Client Guardian or Personal Sentinel.
+   Create an organism from scratch, or start from SEO Technical Guardian, GEO Entity & Authority, Google Ads Performance (20 Meridian rules) or Digital Defense Explorer.
 2. **Switch**
 
    Switch between your organisms from the selector at the top of the panel. Each organism keeps its own name, mission, memory and human rules.
@@ -90,7 +100,7 @@ Step by step
 
 Assistants connect to 9xADN through MCP, the open protocol that lets desktop AI apps like Claude Desktop and Grok Build connect to local tools. You stay the one who decides what gets applied through 9xADN.
 
-7
+8
 
 MCP tools
 
@@ -157,7 +167,7 @@ The architecture
 
 ## Technical details: how the memory is built
 
-Technically, 9xADN runs a local MCP (Model Context Protocol) server on your computer, with 7 tools for status, shared memory, reservations and approvals.
+Technically, 9xADN runs a local MCP (Model Context Protocol) server on your computer, with 8 tools for status, shared memory, reservations, approvals and read-only checks.
 
 Each 9xADN digital organism keeps its memory in `.9x` files: small pieces with their own identity that can be verified and replicated across your own devices. That’s why your memory is local and yours, and doesn’t depend on any single AI provider’s cloud.
 

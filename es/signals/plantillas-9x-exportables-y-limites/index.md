@@ -11,21 +11,24 @@ Verificado contra el código: v0.04.8 · 27 dic 2026
 
 Crea, replica y gobierna tus organismos digitales.
 
-Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La v0.04.8 incluye tres plantillas iniciales:
+Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La v0.04.8 te permite crear desde cero, o partir de una plantilla especializada actual:
 
-- **Multi-LLM Context** · «Cambia de IA, no de criterio.» Criterios compartidos, reglas humanas de solo lectura y aprobaciones MCP entre Claude Desktop, Grok Build y otros asistentes MCP locales. Disponible hoy.
-- **Project / Client Guardian** · un organismo dedicado a un solo proyecto o cliente, con reglas humanas para revisar precios, alcance y decisiones antes de entregar nada.
-- **Personal Sentinel** · un organismo de higiene local con reglas humanas para vigilar carpetas clave, mantener los secretos fuera de notas y archivos compartidos y pedir permiso antes de cambiar archivos.
+- **Crea desde cero** · escribe tus reglas, memoria y límites en un archivo .9x portable.
+- **Guardián SEO técnico** · comprobaciones de SEO técnico con [EVIDENCIA] vs [HIPÓTESIS].
+- **GEO: entidad y autoridad** · cómo las IA nombran y citan una marca.
+- **Google Ads: rendimiento** · 20 reglas Meridian.
+- **Digital Defense Explorer** · postura Wi-Fi de solo lectura y auditoría web de 20 puntos.
 
-Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos. Puedes inspeccionar un ejemplo sintético exportado por 9xADN v0.04.8: [project-client-guardian.9x-template.json](https://9xadn.com/examples/project-client-guardian.9x-template.json).
+Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos. Puedes inspeccionar un ejemplo sintético exportado por 9xADN v0.04.8: [digital-defense-explorer.v0047.es.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json).
 
 ## Plantillas especializadas (.9x-template.json)
 
-Tres plantillas especializadas de nivel profesional separan la [EVIDENCIA] (datos primarios observados o medidos con fuente, herramienta y fecha) de la [HIPÓTESIS] (cualquier inferencia o recomendación no validada, con cómo se comprobará). Las puedes importar directamente en 9xADN v0.04.8 (Configuración → Importar un archivo .9x).
+Cuatro plantillas especializadas de nivel profesional separan la [EVIDENCIA] (datos primarios observados o medidos con fuente, herramienta y fecha) de la [HIPÓTESIS] (cualquier inferencia o recomendación no validada, con cómo se comprobará). Las puedes importar directamente en 9xADN v0.04.8 (Configuración → Importar un archivo .9x).
 
 - [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json) · `seo-technical-guardian.es.9x-template.json`
 - [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.es.9x-template.json) · `geo-entity-authority.es.9x-template.json`
 - [Google Ads: rendimiento y control de gasto](https://9xadn.com/examples/google-ads-performance.es.9x-template.json) · `google-ads-performance.es.9x-template.json`
+- [Digital Defense Explorer](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json) · `digital-defense-explorer.v0047.es.9x-template.json`
 
 Cada plantilla incluye ahora dos playbooks ejecutables, guardados como reglas humanas de solo lectura: Guardián SEO técnico (auditoría completa de rastreo e indexación; triaje de caída de tráfico en 48 h), GEO: entidad y autoridad (auditoría de entidad y citas de IA; brecha de citas frente a competidores) y Google Ads: rendimiento y control de gasto (auditoría semanal de términos de búsqueda, presupuesto y conversiones; control de calidad previo al lanzamiento). Cuando pides uno por su nombre, el asistente conectado sigue sus pasos, guarda la instantánea con `9x_memoria_desa` y envía cada cambio en vivo por `9x_accio_proposa` para que lo apruebes.
 
@@ -40,10 +43,10 @@ Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propi
 
 Y los límites siguen siendo los mismos: 9xADN no es un antivirus y no bloquea lo que un asistente hace directamente en el disco fuera de 9xADN. Tu aprobación cubre lo que los asistentes proponen a través de 9xADN. La v0.04.8 es una versión de pruebas sin firma de código, y la validación en ordenadores Windows y macOS reales todavía está pendiente.
 
-[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/)
+[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/)
 
 ## Pruébalo con el organismo inicial
 
 Descarga 9xADN v0.04.8 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

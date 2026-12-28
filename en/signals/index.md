@@ -41,4 +41,4 @@ The memory ideas 9xADN and Letta AI share, where a developer platform and a loca
 
 Download 9xADN v0.04.8 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.04.8](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.8](https://9xadn.com/en/download/) · [How it works](https://9xadn.com/en/how-it-works/)

@@ -25,10 +25,10 @@ Un organismo no es libre de hacer lo que quiera. Vive solo en tus dispositivos a
 
 - [Wikipedia (en inglés): Digital organism (vida artificial)](https://en.wikipedia.org/wiki/Digital_organism)
 
-[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/)
+[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/)
 
 ## Pruébalo con el organismo inicial
 
 Descarga 9xADN v0.04.8 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

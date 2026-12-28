@@ -54,10 +54,10 @@ Elige Letta AI cuando construyes backends de agentes a medida y quieres una plat
 - [Documentación de Letta: autoalojamiento y ejecución local](https://docs.letta.com/self-hosting/)
 - [Documentación de Letta: MemFS](https://docs.letta.com/concepts/memfs/)
 
-[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/)
+[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/)
 
 ## Pruébalo con el organismo inicial
 
 Descarga 9xADN v0.04.8 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.04.8](https://9xadn.com/es/xen-node/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/ca/com-funciona/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Com funciona 9xADN, amb un exemple real
 
@@ -9,7 +9,7 @@ Crea, replica i governa els teus organismes digitals.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-[Descarrega 9xADN v0.04.8](https://9xadn.com/ca/xen-node/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN v0.04.8](https://9xadn.com/ca/descarrega/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
 
 ## 9xADN en resum
 
@@ -26,7 +26,7 @@ El cicle de vida d’un organisme digital
 
 1. **Crear**
 
-   Crea un organisme des de zero o des d’una de les tres plantilles inicials: Multi-LLM Context, Project / Client Guardian o Personal Sentinel.
+   Crea un organisme des de zero, o parteix de Guardià SEO tècnic, GEO: entitat i autoritat, Google Ads: rendiment (20 regles Meridian) o Digital Defense Explorer.
 2. **Canviar**
 
    Canvia d’un organisme a un altre amb el selector de dalt del panell. Cada organisme conserva el seu nom, la seva missió, la seva memòria i les seves regles humanes.
@@ -155,7 +155,7 @@ L’arquitectura
 
 ## Detalls tècnics: com està feta la memòria
 
-Tècnicament, 9xADN executa un servidor MCP (Model Context Protocol) local al teu ordinador, amb 7 eines per a l’estat, la memòria compartida, les reserves i les aprovacions.
+Tècnicament, 9xADN executa un servidor MCP (Model Context Protocol) local al teu ordinador, amb 8 eines per a l’estat, la memòria compartida, les reserves, les aprovacions i les comprovacions de només lectura.
 
 Cada organisme digital de 9xADN guarda la seva memòria en fitxers `.9x`: peces petites amb identitat pròpia que es poden verificar i replicar entre els teus propis dispositius. Per això la teva memòria és local i teva, i no depèn del núvol d’un sol proveïdor d’IA.
 

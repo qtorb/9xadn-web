@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/es/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Crea, replica y gobierna tus organismos digitales.
 
@@ -12,6 +12,26 @@ App de escritorio para Windows, macOS y Linux · Funciona con Claude Desktop y G
 [Descargar 9xADN](https://9xadn.com/es/descarga/)
 
 Tus reglas, notas y archivos se quedan en este ordenador · Sin cuenta de 9xADN · Analizado con Microsoft Defender · Atestación de procedencia de compilación de GitHub · Métricas de uso anónimas activadas por defecto (baja con 1 clic).
+
+
+## Cómo funciona 9xADN en 3 segundos
+
+1. Tu organismo digital `.9x` (es tuyo): memoria viva, reglas humanas inmutables y sensores de solo lectura (Wi-Fi, web de 20 puntos, HTTP).
+2. Motor local 9xADN (gobernanza humana): explora tu ecosistema digital, devuelve [EVIDENCIA] y espera tu clic de Aprobar antes de que nada cambie.
+3. Acción y réplica: gobierna Claude Desktop y Grok Build por MCP y replica con firma Ed25519 local en tus otros dispositivos autorizados (cero SaaS obligatorio).
+
+## Agentes de IA de 1.ª generación vs. organismos digitales de 2.ª generación — 9xADN
+
+| Dimensión | Agentes de IA de 1.ª generación | Organismos digitales de 2.ª generación — 9xADN |
+| --- | --- | --- |
+| Propiedad | El proveedor guarda la memoria y la cuenta. | Tú eres dueño del archivo .9x, la memoria y las reglas. |
+| Memoria | Contexto de sesión que se reinicia o vive en la nube del proveedor. | Memoria local viva que se queda en tu ordenador. |
+| Movimiento | Prompts pasivos: espera a que escribas. | Exploración programada de tu ecosistema autorizado, apagada por defecto. |
+| Gobernanza | El agente actúa y después descubres qué cambió. | Los sensores de solo lectura devuelven [EVIDENCIA]; tu clic de Aprobar va primero. |
+
+## Organismos en movimiento
+
+v0.04.7 y v0.04.8: exploración programada apagada por defecto, wifi_posture, web_launch_audit de 20 puntos, http_audit, [EVIDENCIA], réplica Ed25519 entre dispositivos autorizados y relevo al actualizar.
 
 ## Un organismo digital real que gobierna Claude Desktop y Grok Build
 
@@ -43,7 +63,7 @@ Empieza desde cero, o desde un organismo especializado de SEO, Google Ads o GEO.
 
 ## Crea tu propio organismo digital desde cero
 
-Tus propias reglas, memoria y límites — un archivo .9x portable entre tus dispositivos. Los tres organismos especializados de abajo son la prueba concreta de lo que puede hacer un organismo digital.
+Tus propias reglas, memoria y límites — un archivo .9x portable entre tus dispositivos. Los cuatro organismos especializados de abajo son la prueba concreta de lo que puede hacer un organismo digital.
 
 ### Crea desde cero
 
@@ -69,6 +89,10 @@ Cómo las IA nombran y citan tu marca, con hechos y fuentes verificados.
 
 Ejemplo: lista afirmaciones de marca en tu web que necesitan una fuente, sin inventar citas.
 
+### Digital Defense Explorer
+
+Postura Wi-Fi de solo lectura y auditoría web de 20 puntos, registradas como [EVIDENCIA].
+
 ## Claude Desktop propone un archivo. Tú lo apruebas. Grok Build lee la decisión.
 
 Esta demo no se conecta a ningún asistente ni guarda nada. Muestra un organismo digital real que gobierna Claude Desktop y Grok Build con aprobación humana: Claude Desktop propone negative-keywords.csv, tú pulsas Aprueba en 9xADN y Grok Build lee la decisión aprobada sin copiar y pegar.
@@ -77,7 +101,7 @@ Simulación con datos de ejemplo de Ads. Escena 1: Claude Desktop propone negati
 
 ## Tres pasos, y tú sigues decidiendo
 
-1. **Crea tu organismo digital** Empieza desde cero, o desde SEO, Google Ads o GEO. Tu memoria, tus reglas y tus límites viven en un archivo .9x portable en este ordenador.
+1. **Crea tu organismo digital** Empieza desde cero, o desde SEO, Google Ads, GEO o Digital Defense Explorer. Tu memoria, tus reglas y tus límites viven en un archivo .9x portable en este ordenador.
 2. **Conecta Claude Desktop o Grok Build** La configuración guiada conecta el asistente y guarda una copia de su configuración.
 3. **Aprueba antes de escribir nada** Las comprobaciones de solo lectura pueden ejecutarse. Las notas y los CSV esperan tu aprobación en 9xADN.
 
@@ -104,7 +128,7 @@ Un organismo digital personal (.9x) es una entidad local autónoma: un nombre, u
 
 ### ¿Cómo empiezo un organismo?
 
-Crea tu propio organismo digital desde cero, o parte de Guardián SEO técnico, Google Ads: rendimiento o GEO: entidad y autoridad.
+Crea tu propio organismo digital desde cero, o parte de Guardián SEO técnico, Google Ads: rendimiento, GEO: entidad y autoridad o Digital Defense Explorer.
 
 ### ¿Qué es un organismo digital en 9xADN?
 

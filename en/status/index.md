@@ -1,21 +1,21 @@
 Canonical: https://9xadn.com/en/status/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What’s real today and what’s next
 
 Create, replicate, and govern your own digital organisms.
 
-We’d rather say it plainly. Today you can download **9xADN v0.04.8** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.04.8** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with 4 specialized templates + build from scratch, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
-[Download 9xADN v0.04.8](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.8](https://9xadn.com/en/download/) [How it works](https://9xadn.com/en/how-it-works/)
 
-Updated on 2026-12-26
+Updated on 2026-12-28
 
-> Current release: v0.04.8 · Code & CI verified: 27 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
+> Current release: v0.04.8 · Code & CI verified: 27 Dec 2026
 
 ## At a glance
 
-1. **What you can try today (v0.04.8)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.04.8)**: Local panel, 4 specialized templates + build from scratch, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 
@@ -73,7 +73,7 @@ Updated on 2026-12-26
 ### v0.04.1
 
 - **9xADN v0.04.1 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
-- **v0.04.1 · Optional anonymous usage metrics (opt-out)**Starting in v0.04.1, the desktop app can send optional anonymous usage metrics to Umami Cloud (app.9xadn.com): 5 basic events (app_start, app_organism_created, app_assistant_connected, app_sync_paired and app_template_exported) with the app version, operating system, architecture and closed-enum tags only, and zero personal data (never organism names, file paths, rules or memory content). They are on by default and can be turned off with the 1-click toggle in the panel footer (EN / CA / ES) or by setting DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
+- **v0.04.1 · Anonymous usage metrics on by default (1-click opt-out)**Starting in v0.04.1, the desktop app can send anonymous usage metrics on by default (1-click opt-out) to Umami Cloud (app.9xadn.com): 5 basic events (app_start, app_organism_created, app_assistant_connected, app_sync_paired and app_template_exported) with the app version, operating system, architecture and closed-enum tags only, and zero personal data (never organism names, file paths, rules or memory content). They are on by default and can be turned off with the 1-click toggle in the panel footer (EN / CA / ES) or by setting DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
 
 ### v0.04.0
 
@@ -140,7 +140,7 @@ Updated on 2026-12-26
 
 ### Already shipped
 
-- Shared memory between assistantsIn .9x files on your computer, with no mandatory cloud and, since v0.04.1, optional anonymous usage metrics that you can turn off.
+- Shared memory between assistantsIn .9x files on your computer, with no mandatory cloud and, since v0.04.1, anonymous usage metrics on by default (1-click opt-out).
 - You decide in the panelApprove, Reject or Pause, in one place.
 - Encrypted sync across your devicesThe .9x files travel end-to-end encrypted (X25519) and signed (Ed25519) through a folder you already sync.
 
