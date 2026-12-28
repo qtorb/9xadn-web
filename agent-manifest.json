@@ -8,10 +8,11 @@
   "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.8/SHA256SUMS.txt",
   "download_page": "https://9xadn.com/en/download/",
   "download_page_legacy": "https://9xadn.com/xen-node/",
+  "try_page": "https://9xadn.com/try/",
   "compatibility": "Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Not a ChatGPT web plugin.",
-  "digital_organisms": "A personal digital organism (.9x) is a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. It lives on your computer and replicates only to devices you authorize. Data and rules only; never self-replicating code. Create one from scratch, or start from SEO Technical Guardian, Google Ads Performance, or GEO Entity & Authority.",
+  "digital_organisms": "A personal digital organism (.9x) is a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. It lives on your computer and replicates only to devices you authorize. Data and rules only; never self-replicating code. Create one from scratch, or start from SEO Technical Guardian, Google Ads Performance, GEO Entity & Authority, or Digital Defense Explorer.",
   "llms_txt": "https://9xadn.com/llms.txt",
-  "example_template": "https://9xadn.com/examples/project-client-guardian.9x-template.json",
+  "example_template": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
   "specialized_templates": [
     {
       "name": "SEO Technical Guardian",
@@ -39,8 +40,24 @@
         "ca": "https://9xadn.com/examples/google-ads-performance.ca.9x-template.json",
         "es": "https://9xadn.com/examples/google-ads-performance.es.9x-template.json"
       }
+    },
+    {
+      "name": "Digital Defense Explorer",
+      "url": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
+        "ca": "https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json"
+      }
     }
   ],
+  "organisms_in_motion": {
+    "scheduled_exploration": "off by default",
+    "sensors": ["wifi_posture", "web_launch_audit", "http_audit"],
+    "evidence": "[EVIDENCE] before any note or file change",
+    "replication": "Ed25519 signatures across authorized devices only",
+    "upgrade_handoff": "local token-authenticated handoff from an older running copy"
+  },
   "markdown_twins": "Every page has a Markdown twin at the same URL plus index.md, advertised in the HTML head with <link rel=\"alternate\" type=\"text/markdown\">.",
   "platforms": [
     "windows-amd64",
@@ -60,7 +77,7 @@
     },
     {
       "name": "9x_memoria_desa",
-      "description": "Saves or updates a shared memory entry. Refuses secrets, tokens and keys, is blocked while coordination is paused, and cannot overwrite an entry the owner marked read-only. Optional project, organism, bitemporal fields (valid_from, valid_until, superseded_by) and tier. In Project / Client Guardian, overwriting an active price, scope, deadline or decision with a different value is refused with contradiccio_detectada: propose the change with 9x_accio_proposa and evidence."
+      "description": "Saves or updates a shared memory entry. Refuses secrets, tokens and keys, is blocked while coordination is paused, and cannot overwrite an entry the owner marked read-only. Optional project, organism, bitemporal fields (valid_from, valid_until, superseded_by) and tier."
     },
     {
       "name": "9x_intent_reclama",
@@ -77,6 +94,10 @@
     {
       "name": "9x_accio_estat",
       "description": "Checks whether the owner approved, denied or has not yet decided an approval request."
+    },
+    {
+      "name": "9x_comprova_executa",
+      "description": "Runs a declared read-only check on the active organism: http_audit, wifi_posture or web_launch_audit. Results are recorded as evidence. Writing a note or exporting a file still waits for human approval."
     }
   ],
   "approvals": "Assistants propose; only the person approves or rejects, in the local panel. Approvals cover only what assistants propose through 9xADN.",
@@ -121,7 +142,7 @@
       "XEN_TELEMETRIA=0"
     ],
     "pii": false,
-    "summary": "Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0."
+    "summary": "Since v0.04.1, anonymous usage metrics are on by default (1-click opt-out). The desktop app sends 5 anonymous usage events to Umami Cloud, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0."
   },
   "execution_templates": [
     {
@@ -152,6 +173,16 @@
         "en": "https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json",
         "ca": "https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json",
         "es": "https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json"
+      }
+    },
+    {
+      "name": "Digital Defense Explorer",
+      "requires": "0.04.7",
+      "url": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
+      "languages": {
+        "en": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
+        "ca": "https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json"
       }
     }
   ]

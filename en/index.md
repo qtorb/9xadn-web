@@ -1,5 +1,5 @@
-Canonical: https://9xadn.com/en/
-Updated: 2026-12-27
+Canonical: https://9xadn.com/
+Updated: 2026-12-28
 
 # Create, replicate, and govern your own digital organisms.
 
@@ -12,6 +12,26 @@ Desktop app for Windows, macOS & Linux · Works with Claude Desktop & Grok Build
 [Download 9xADN](https://9xadn.com/en/download/)
 
 Your rules, notes, and files stay on this computer · No 9xADN account · Scanned with Microsoft Defender · GitHub build provenance attestation · Anonymous usage metrics on by default (1-click opt-out).
+
+
+## How 9xADN works in 3 seconds
+
+1. Your `.9x` digital organism (owned by you): live memory, immutable human rules, and read-only sensors (Wi-Fi, Web 20-point, HTTP).
+2. Local 9xADN engine (human governance): explores your digital ecosystem, returns [EVIDENCE], and waits for your Approve click before anything changes.
+3. Action and replication: governs Claude Desktop and Grok Build via MCP, and replicates with local Ed25519 signing across your other authorized devices (zero mandatory SaaS).
+
+## 1st-gen AI agents vs. 2nd-gen digital organisms — 9xADN
+
+| Dimension | 1st-gen AI agents | 2nd-gen digital organisms — 9xADN |
+| --- | --- | --- |
+| Ownership | The vendor holds the memory and the account. | You own the .9x file, the memory and the rules. |
+| Memory | Session context that resets or lives in a vendor cloud. | Live local memory that stays on your computer. |
+| Motion | Passive prompts: it waits until you type. | Scheduled exploration of your authorized ecosystem, off by default. |
+| Governance | The agent acts, then you discover what changed. | Read-only sensors return [EVIDENCE]; your Approve click comes first. |
+
+## Organisms in motion
+
+v0.04.7 and v0.04.8: scheduled exploration off by default, wifi_posture, 20-point web_launch_audit, http_audit, [EVIDENCE], Ed25519 replication across authorized devices, and seamless upgrade handoff.
 
 ## A real digital organism governing Claude Desktop and Grok Build
 
@@ -43,7 +63,7 @@ Start from scratch, or from a specialized SEO, Google Ads or GEO organism. Every
 
 ## Create your own digital organism from scratch
 
-Your own rules, memory and boundaries — a portable .9x file across your devices. The three specialized organisms below are concrete proof of what a digital organism can do.
+Your own rules, memory and boundaries — a portable .9x file across your devices. The four specialized organisms below are concrete proof of what a digital organism can do.
 
 ### Create from scratch
 
@@ -69,6 +89,12 @@ How AIs name and cite your brand, using verified facts and sources.
 
 Example: list brand claims on your site that need a source, without inventing citations.
 
+### Digital Defense Explorer
+
+Read-only Wi-Fi posture and the 20-point website launch audit, recorded as [EVIDENCE].
+
+Example: record this computer’s Wi-Fi posture and a 20-point site check, then wait for your approval before any note is written.
+
 ## Claude Desktop proposes a file. You approve. Grok Build reads the decision.
 
 This demo does not connect to any assistant or save anything. It shows a real digital organism governing Claude Desktop and Grok Build with human approval: Claude Desktop proposes negative-keywords.csv, you click Approve in 9xADN, and Grok Build reads the approved decision without copy-pasting.
@@ -77,7 +103,7 @@ Simulation with example Ads data. Scene 1: Claude Desktop proposes negative-keyw
 
 ## Three steps, then you stay in charge
 
-1. **Create your digital organism** Start from scratch, or from SEO, Google Ads or GEO. Your memory, rules and boundaries live in a portable .9x file on this computer.
+1. **Create your digital organism** Start from scratch, or from SEO, Google Ads, GEO or Digital Defense Explorer. Your memory, rules and boundaries live in a portable .9x file on this computer.
 2. **Connect Claude Desktop or Grok Build** The guided setup connects the assistant and keeps a backup of its configuration.
 3. **Approve before anything is written** Read-only checks can run. Notes and CSV exports wait for your approval in 9xADN.
 
@@ -104,7 +130,7 @@ A personal digital organism (.9x) is a self-contained local entity: a name, a mi
 
 ### How do I start an organism?
 
-Create your own digital organism from scratch, or start from SEO Technical Guardian, Google Ads Performance, or GEO Entity & Authority.
+Create your own digital organism from scratch, or start from SEO Technical Guardian, Google Ads Performance, GEO Entity & Authority, or Digital Defense Explorer.
 
 ### What is a digital organism in 9xADN?
 

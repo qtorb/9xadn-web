@@ -25,10 +25,10 @@ An organism is not free to do whatever it wants. It lives only on your own autho
 
 - [Wikipedia: Digital organism (artificial life)](https://en.wikipedia.org/wiki/Digital_organism)
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.8](https://9xadn.com/xen-node/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.8](https://9xadn.com/en/download/)
 
 ## Try it with the starter organism
 
 Download 9xADN v0.04.8 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.04.8](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.8](https://9xadn.com/en/download/) · [How it works](https://9xadn.com/en/how-it-works/)

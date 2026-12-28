@@ -1,13 +1,13 @@
 Canonical: https://9xadn.com/ca/privacitat/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Avís de privacitat · 9xADN
 
 Soc l’Albert Garcia Pujadas, responsable del tractament de les teves dades. Em pots escriure a [hola@9xadn.com](mailto:hola@9xadn.com).
 
-**L’app 9xADN.** 9xADN v0.04.8 és una app local per a Windows, macOS i Linux. No necessita cap compte, i els teus organismes digitals (.9x), la seva memòria i les seves regles es queden al teu ordinador. A partir de la v0.04.1, l’app d’escriptori envia mètriques d’ús anònimes opcionals (opt-out) a Umami Cloud (app.9xadn.com): 5 esdeveniments bàsics (app_start, app_organism_created, app_assistant_connected, app_sync_paired i app_template_exported) només amb la versió de l’app, el sistema operatiu, l’arquitectura i etiquetes d’una llista tancada — zero dades personals (mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria). Estan actives per defecte; les pots desactivar amb l’interruptor d’1 clic al peu del panell, o definint DO_NOT_TRACK=1 o XEN_TELEMETRIA=0. A part d’aquestes mètriques, l’app no m’envia dades d’ús ni les envia a cap servidor de 9xADN. Si sincronitzes entre els teus dispositius, les dades .9x viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzes; jo no les rebo. Tot el que envies a un assistent d’IA remot (com Claude Desktop o Grok Build) continua anant a aquell proveïdor, d’acord amb les seves condicions.
+**L’app 9xADN.** 9xADN v0.04.8 és una app local per a Windows, macOS i Linux. No necessita cap compte, i els teus organismes digitals (.9x), la seva memòria i les seves regles es queden al teu ordinador. A partir de la v0.04.1, l’app d’escriptori envia mètriques d’ús anònimes activades per defecte (desactivació amb 1 clic) a Umami Cloud (app.9xadn.com): 5 esdeveniments bàsics (app_start, app_organism_created, app_assistant_connected, app_sync_paired i app_template_exported) només amb la versió de l’app, el sistema operatiu, l’arquitectura i etiquetes d’una llista tancada — zero dades personals (mai noms d’organismes, rutes de fitxers, regles ni contingut de la memòria). Estan actives per defecte; les pots desactivar amb l’interruptor d’1 clic al peu del panell, o definint DO_NOT_TRACK=1 o XEN_TELEMETRIA=0. A part d’aquestes mètriques, l’app no m’envia dades d’ús ni les envia a cap servidor de 9xADN. Si sincronitzes entre els teus dispositius, les dades .9x viatgen xifrades d’extrem a extrem per una carpeta que ja sincronitzes; jo no les rebo. Tot el que envies a un assistent d’IA remot (com Claude Desktop o Grok Build) continua anant a aquell proveïdor, d’acord amb les seves condicions.
 
-**Què passa quan visites 9xadn.com?** GitHub Pages allotja aquest web i registra l’adreça IP dels visitants per motius de seguretat, d’acord amb la [declaració de privacitat de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Aquest web no desa galetes. Fa servir Umami Cloud, un servei d’analítica sense galetes, per comptar de manera agregada les pàgines vistes, els llocs d’origen de les visites i els clics als botons de descàrrega. Umami no desa galetes, no recull dades personals i no et segueix per altres webs. L’app d’escriptori 9xADN és a part; a partir de la v0.04.1 pot enviar les mètriques d’ús anònimes opcionals descrites més amunt, que pots desactivar.
+**Què passa quan visites 9xadn.com?** GitHub Pages allotja aquest web i registra l’adreça IP dels visitants per motius de seguretat, d’acord amb la [declaració de privacitat de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Aquest web no desa galetes. Fa servir Umami Cloud, un servei d’analítica sense galetes, per comptar de manera agregada les pàgines vistes, els llocs d’origen de les visites i els clics als botons de descàrrega. Umami no desa galetes, no recull dades personals i no et segueix per altres webs. L’app d’escriptori 9xADN és a part; a partir de la v0.04.1 pot enviar les mètriques d’ús anònimes descrites més amunt, activades per defecte (desactivació amb 1 clic).
 
 **Descàrregues.** Els botons de descàrrega enllacen a fitxers publicats a GitHub. Quan en descarregues un, GitHub rep la teva petició i veu la teva adreça IP.
 
@@ -15,7 +15,7 @@ Soc l’Albert Garcia Pujadas, responsable del tractament de les teves dades. Em
 
 A la mateixa adreça pots demanar accés, rectificació, supressió, limitació i portabilitat de les dades o oposar-te al tractament quan correspongui. També pots reclamar davant l’[Agència Espanyola de Protecció de Dades](https://www.aepd.es/).
 
-2026-12-26
+2026-12-28
 
 ---
-Descarrega 9xADN v0.04.8: https://9xadn.com/ca/xen-node/ · hola@9xadn.com
+Descarrega 9xADN v0.04.8: https://9xadn.com/ca/descarrega/ · hola@9xadn.com

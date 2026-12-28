@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/ca/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Crea, replica i governa els teus organismes digitals.
 
@@ -12,6 +12,26 @@ App d'escriptori per a Windows, macOS i Linux · Funciona amb Claude Desktop i G
 [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
 
 Les teves regles, notes i fitxers es queden en aquest ordinador · Sense compte de 9xADN · Analitzat amb Microsoft Defender · Atestació de procedència de compilació de GitHub · Mètriques d'ús anònimes activades per defecte (desactivació amb 1 clic).
+
+
+## Com funciona 9xADN en 3 segons
+
+1. El teu organisme digital `.9x` (és teu): memòria viva, regles humanes immutables i sensors de només lectura (Wi-Fi, web de 20 punts, HTTP).
+2. Motor local 9xADN (governança humana): explora el teu ecosistema digital, retorna [EVIDÈNCIA] i espera el teu clic d'Aprova abans que res canviï.
+3. Acció i rèplica: governa Claude Desktop i Grok Build per MCP i replica amb signatura Ed25519 local als teus altres dispositius autoritzats (zero SaaS obligatori).
+
+## Agents d'IA de 1a generació vs. organismes digitals de 2a generació — 9xADN
+
+| Dimensió | Agents d'IA de 1a generació | Organismes digitals de 2a generació — 9xADN |
+| --- | --- | --- |
+| Propietat | El proveïdor guarda la memòria i el compte. | Tu ets el propietari del fitxer .9x, la memòria i les regles. |
+| Memòria | Context de sessió que es reinicia o viu al núvol del proveïdor. | Memòria local viva que es queda al teu ordinador. |
+| Moviment | Prompts passius: espera que escriguis. | Exploració programada del teu ecosistema autoritzat, apagada per defecte. |
+| Governança | L'agent actua i després descobreixes què ha canviat. | Els sensors de només lectura retornen [EVIDÈNCIA]; el teu clic d'Aprova va primer. |
+
+## Organismes en moviment
+
+v0.04.7 i v0.04.8: exploració programada apagada per defecte, wifi_posture, web_launch_audit de 20 punts, http_audit, [EVIDÈNCIA], rèplica Ed25519 entre dispositius autoritzats i relleu en actualitzar.
 
 ## Un organisme digital real que governa Claude Desktop i Grok Build
 
@@ -43,7 +63,7 @@ Comença des de zero, o des d'un organisme especialitzat de SEO, Google Ads o GE
 
 ## Crea el teu propi organisme digital des de zero
 
-Les teves regles, la teva memòria i els teus límits — un fitxer .9x portable entre els teus dispositius. Els tres organismes especialitzats de sota són la prova concreta del que pot fer un organisme digital.
+Les teves regles, la teva memòria i els teus límits — un fitxer .9x portable entre els teus dispositius. Els quatre organismes especialitzats de sota són la prova concreta del que pot fer un organisme digital.
 
 ### Crea des de zero
 
@@ -69,6 +89,10 @@ Com les IA anomenen i citen la teva marca, amb fets i fonts verificats.
 
 Exemple: llista afirmacions de marca al web que necessiten una font, sense inventar citacions.
 
+### Digital Defense Explorer
+
+Postura Wi-Fi de només lectura i auditoria web de 20 punts, registrades com a [EVIDÈNCIA].
+
 ## Claude Desktop proposa un fitxer. Tu l'aproves. Grok Build llegeix la decisió.
 
 Aquesta demo no es connecta a cap assistent ni desa res. Mostra un organisme digital real que governa Claude Desktop i Grok Build amb aprovació humana: Claude Desktop proposa negative-keywords.csv, tu prems Aprova a 9xADN i Grok Build llegeix la decisió aprovada sense copiar i enganxar.
@@ -77,7 +101,7 @@ Simulació amb dades d'exemple d'Ads. Escena 1: Claude Desktop proposa negative-
 
 ## Tres passos, i tu continues decidint
 
-1. **Crea el teu organisme digital** Comença des de zero, o des de SEO, Google Ads o GEO. La teva memòria, les teves regles i els teus límits viuen en un fitxer .9x portable en aquest ordinador.
+1. **Crea el teu organisme digital** Comença des de zero, o des de SEO, Google Ads, GEO o Digital Defense Explorer. La teva memòria, les teves regles i els teus límits viuen en un fitxer .9x portable en aquest ordinador.
 2. **Connecta Claude Desktop o Grok Build** La configuració guiada connecta l'assistent i desa una còpia de la seva configuració.
 3. **Aprova abans d'escriure res** Les comprovacions de només lectura es poden executar. Les notes i els CSV esperen la teva aprovació a 9xADN.
 
@@ -104,7 +128,7 @@ Un organisme digital personal (.9x) és una entitat local autònoma: un nom, una
 
 ### Com començo un organisme?
 
-Crea el teu propi organisme digital des de zero, o parteix de Guardià SEO tècnic, Google Ads: rendiment o GEO: entitat i autoritat.
+Crea el teu propi organisme digital des de zero, o parteix de Guardià SEO tècnic, Google Ads: rendiment, GEO: entitat i autoritat o Digital Defense Explorer.
 
 ### Què és un organisme digital a 9xADN?
 

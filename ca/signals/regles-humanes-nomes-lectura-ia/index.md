@@ -44,10 +44,10 @@ La proposta apareix al panell, i res no canvia fins que prems Aplica o Descarta.
 
 - [Documentació de Letta AI: blocs de memòria i blocs de només lectura](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.04.8](https://9xadn.com/ca/xen-node/)
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.04.8](https://9xadn.com/ca/descarrega/)
 
 ## Prova-ho amb l’organisme inicial
 
 Descarrega 9xADN v0.04.8 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.04.8](https://9xadn.com/ca/xen-node/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.8](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)

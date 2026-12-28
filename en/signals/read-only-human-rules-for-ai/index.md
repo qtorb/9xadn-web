@@ -44,10 +44,10 @@ The suggestion appears in the panel, and nothing changes until you press Apply o
 
 - [Letta AI documentation: memory blocks and read-only blocks](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.8](https://9xadn.com/xen-node/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.8](https://9xadn.com/en/download/)
 
 ## Try it with the starter organism
 
 Download 9xADN v0.04.8 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.04.8](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.8](https://9xadn.com/en/download/) · [How it works](https://9xadn.com/en/how-it-works/)

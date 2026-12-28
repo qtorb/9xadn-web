@@ -1,6 +1,6 @@
-Canonical: https://9xadn.com/xen-node/
+Canonical: https://9xadn.com/en/download/
 Updated: 2026-12-26
 
 # Download 9xADN v0.04.8
 
-This page has moved to [9xadn.com/xen-node](https://9xadn.com/xen-node/). Markdown version: [xen-node/index.md](https://9xadn.com/xen-node/index.md).
+This page has moved to [9xadn.com/xen-node](https://9xadn.com/en/download/). Markdown version: [xen-node/index.md](https://9xadn.com/en/download/index.md).
