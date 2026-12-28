@@ -5,13 +5,13 @@ Updated: 2026-12-26
 
 Por [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verificado contra el código: v0.04.8 · 27 dic 2026
+Verificado contra el código: v0.04.9 · 27 dic 2026
 
 # Plantillas .9x gratuitas exportables y límites honestos
 
 Crea, replica y gobierna tus organismos digitales.
 
-Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La v0.04.8 te permite crear desde cero, o partir de una plantilla especializada actual:
+Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La v0.04.9 te permite crear desde cero, o partir de una plantilla especializada actual:
 
 - **Crea desde cero** · escribe tus reglas, memoria y límites en un archivo .9x portable.
 - **Guardián SEO técnico** · comprobaciones de SEO técnico con [EVIDENCIA] vs [HIPÓTESIS].
@@ -19,11 +19,11 @@ Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La
 - **Google Ads: rendimiento** · 20 reglas Meridian.
 - **Digital Defense Explorer** · postura Wi-Fi de solo lectura y auditoría web de 20 puntos.
 
-Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos. Puedes inspeccionar un ejemplo sintético exportado por 9xADN v0.04.8: [digital-defense-explorer.v0047.es.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json).
+Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos. Puedes inspeccionar un ejemplo sintético exportado por 9xADN v0.04.9: [digital-defense-explorer.v0047.es.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json).
 
 ## Plantillas especializadas (.9x-template.json)
 
-Cuatro plantillas especializadas de nivel profesional separan la [EVIDENCIA] (datos primarios observados o medidos con fuente, herramienta y fecha) de la [HIPÓTESIS] (cualquier inferencia o recomendación no validada, con cómo se comprobará). Las puedes importar directamente en 9xADN v0.04.8 (Configuración → Importar un archivo .9x).
+Cuatro plantillas especializadas de nivel profesional separan la [EVIDENCIA] (datos primarios observados o medidos con fuente, herramienta y fecha) de la [HIPÓTESIS] (cualquier inferencia o recomendación no validada, con cómo se comprobará). Las puedes importar directamente en 9xADN v0.04.9 (Configuración → Importar un archivo .9x).
 
 - [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json) · `seo-technical-guardian.es.9x-template.json`
 - [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.es.9x-template.json) · `geo-entity-authority.es.9x-template.json`
@@ -41,12 +41,12 @@ Las plantillas de nivel 2 añaden ejecución nativa (`organism.execucio`) y requ
 
 Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propios dispositivos autorizados. Nunca significa ejecutables, y nunca significa extenderse a dispositivos que no son tuyos. Desde la v0.03.2, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.
 
-Y los límites siguen siendo los mismos: 9xADN no es un antivirus y no bloquea lo que un asistente hace directamente en el disco fuera de 9xADN. Tu aprobación cubre lo que los asistentes proponen a través de 9xADN. La v0.04.8 es una versión de pruebas sin firma de código, y la validación en ordenadores Windows y macOS reales todavía está pendiente.
+Y los límites siguen siendo los mismos: 9xADN no es un antivirus y no bloquea lo que un asistente hace directamente en el disco fuera de 9xADN. Tu aprobación cubre lo que los asistentes proponen a través de 9xADN. La v0.04.9 es una versión de pruebas sin firma de código, y la validación en ordenadores Windows y macOS reales todavía está pendiente.
 
-[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/)
+[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.04.9](https://9xadn.com/es/descarga/)
 
 ## Pruébalo con el organismo inicial
 
-Descarga 9xADN v0.04.8 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
+Descarga 9xADN v0.04.9 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.04.8](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.9](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)

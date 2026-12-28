@@ -31,7 +31,7 @@ Your rules, notes, and files stay on this computer · No 9xADN account · Scanne
 
 ## Organisms in motion
 
-v0.04.7 and v0.04.8: scheduled exploration off by default, wifi_posture, 20-point web_launch_audit, http_audit, [EVIDENCE], Ed25519 replication across authorized devices, and seamless upgrade handoff.
+v0.04.7 and v0.04.9: scheduled exploration off by default, wifi_posture, 20-point web_launch_audit, http_audit, [EVIDENCE], Ed25519 replication across authorized devices, and seamless upgrade handoff.
 
 ## A real digital organism governing Claude Desktop and Grok Build
 
@@ -138,7 +138,7 @@ A personal .9x digital organism is a local entity with a name, a mission, human 
 
 ### Is it free?
 
-It is a free test release (v0.04.8). The source code is public at github.com/qtorb/9xadn.
+It is a free test release (v0.04.9). The source code is public at github.com/qtorb/9xadn.
 
 ### Does my data leave my computer?
 
