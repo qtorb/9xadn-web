@@ -5,24 +5,25 @@ Updated: 2026-12-26
 
 Crea, replica i governa els teus organismes digitals.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.04.6** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.04.7** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb tres plantilles inicials, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
-[Descarrega 9xADN v0.04.6](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.04.7](https://9xadn.com/ca/xen-node/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
 Actualitzat el 26/12/2026
 
-> Versió vigent: v0.04.6 · Codi i CI verificats: 27 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
+> Versió vigent: v0.04.7 · Codi i CI verificats: 27 des 2026 · Prova en maquinari real Windows/macOS: prevista 27 des 2026
 
 ## D’un cop d’ull
 
-1. **Què pots provar avui (v0.04.6)**: Panell local, 3 plantilles inicials, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
+1. **Què pots provar avui (v0.04.7)**: Panell local, 3 plantilles inicials, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
 2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura/notarització del codi.
 3. **Fora d’abast**: Comptes al núvol, propagació no autoritzada i execució en segon pla sense la teva aprovació.
 
 
 ## Què ha canviat últimament
 
-1. **27 des 2026 · v0.04.6 — Windows s’obre sense consola, amb icona a la safata i una sola còpia en marxa** — L’.exe de Windows és un programa amb interfície: en obrir-lo ja no surt una finestra negra de consola. Una icona a la safata ofereix Obre 9xADN i Surt de 9xADN. Només corre una còpia alhora. La posada en marxa fa servir Comença, Connecta i Primera comprovació. La compilació de Windows es passa per Microsoft Defender i té una atestació de procedència de GitHub de l’execució 52175110867. **Per què:** La primera obertura ha de semblar una app d’escriptori, i una segona obertura ha de tornar al mateix panell.
+1. **28 des 2026 · v0.04.7 — Exploració programada, comprovacions de només lectura de la Wi-Fi i del web, i rèplica entre dispositius autoritzats** — Un organisme pot fer rondes d’exploració periòdiques, apagades per defecte i que «Atura tot» també atura, i registrar el que troba com a evidència. El sensor de només lectura `wifi_posture` comprova la xarxa a què està connectat aquest ordinador, el DNS, la VPN i els ports que escolta aquest mateix ordinador, sense escanejar altres dispositius. `web_launch_audit` comprova un web que autoritzis amb la llista de 20 punts abans de publicar-lo. La nova plantilla Digital Defense Explorer és disponible en anglès, català i castellà. La rèplica mitjançant una carpeta que tries només accepta instantànies signades per dispositius que has autoritzat, cadascuna signada amb la seva pròpia clau Ed25519 local, i els conflictes es resolen al panell amb Keep local o Accept replica. **Per què:** Un organisme ha de poder sortir a comprovar el teu ecosistema digital autoritzat, i moure’s entre els teus propis dispositius, sense aplicar canvis que no hagis aprovat.
+2. **27 des 2026 · v0.04.6 — Windows s’obre sense consola, amb icona a la safata i una sola còpia en marxa** — L’.exe de Windows és un programa amb interfície: en obrir-lo ja no surt una finestra negra de consola. Una icona a la safata ofereix Obre 9xADN i Surt de 9xADN. Només corre una còpia alhora. La posada en marxa fa servir Comença, Connecta i Primera comprovació. La compilació de Windows es passa per Microsoft Defender i té una atestació de procedència de GitHub de l’execució 52175110867. **Per què:** La primera obertura ha de semblar una app d’escriptori, i una segona obertura ha de tornar al mateix panell.
 2. **27 des 2026 · v0.04.5 — Posada en marxa guiada en tres passos: Tria, Connecta, Comprova** — Una instal·lació nova ara comença amb una posada en marxa a pantalla completa en lloc del panell complet: tries amb què començar (SEO, GEO, Google Ads o Personal), connectes Claude Desktop o Grok Build i ho comproves amb una pregunta que copies. El pas de comprovació es posa verd només quan la IA ha llegit de debò les teves regles. Si una IA encara apunta a una còpia anterior de 9xADN, Inici ofereix tornar-la a connectar, i la barra lateral fa servir noms més clars. **Per què:** En obrir-la per primera vegada, el panell no deia què calia fer ni per on començar.
 3. **27 des 2026 · v0.04.4 — Comprovacions d’execució natives i accions que només s’executen després d’aprovar-les** — Els organismes poden declarar comprovacions `http_audit` de només lectura i accions aprovades. Importar una plantilla deixa aquestes capacitats inactives fins que les actives al panell. Una comprovació declarada es pot executar amb `9x_comprova_executa`; escriure una nota protegida o exportar un fitxer espera la teva aprovació, amb un diff o una vista prèvia a la targeta de decisió. **Per què:** Una plantilla ha de poder dir què cal comprovar i què cal preparar, sense donar a un assistent permís per actuar fins que tu ho decideixis.
 4. **27 des 2026 · v0.04.3 — Panell nou, notes protegides per defecte i sincronització de tots els organismes** — Interfície nova del panell (Inici, Memòria, Assistents, Activitat i Configuració; el panell anterior es queda a `/tecnic`). Les notes que crees o edites queden protegides per defecte, Grok Build es reconeix pel nom, «Amaga els imports» tapa més maneres d’escriure un import, i les notes de tots els organismes arriben a l’altre ordinador aparellat. **Per què:** El panell t’ha de dir on ets i què has de fer després, el que escrius tu no ho ha de canviar un assistent, i treballar amb dos ordinadors no ha de perdre notes.
@@ -32,6 +33,11 @@ Actualitzat el 26/12/2026
 
 
 ## Publicat avui
+
+### v0.04.7
+
+- **9xADN v0.04.7 per a Windows, macOS i Linux** Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), amb les sumes SHA-256 publicades. L’.exe de Windows el compila GitHub Actions, es passa per Microsoft Defender i té una atestació de procedència de compilació de GitHub (execució 52253500483).
+- **v0.04.7 · Exploració programada, wifi_posture, web_launch_audit i rèplica entre dispositius autoritzats** Rondes d’exploració periòdiques amb detecció estable de canvis, apagades per defecte. Dos sensors nous de només lectura: wifi_posture (només aquest ordinador) i web_launch_audit de 20 punts. Plantilla Digital Defense Explorer (EN/CA/ES). Rèplica d’organismes .9x entre dispositius autoritzats mitjançant una carpeta que tries, amb signatures Ed25519 i resolució humana de conflictes.
 
 ### v0.04.6
 
@@ -106,7 +112,7 @@ Actualitzat el 26/12/2026
 
 3
 
-- **Validació en ordinadors reals**Provar la v0.04.6 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
+- **Validació en ordinadors reals**Provar la v0.04.7 en Windows i macOS reals, amb dos assistents (Claude Desktop i Grok Build) en un cas real de memòria compartida i aprovació.
 - **Validació amb 5 persones**Sessions curtes amb persones que fan servir dues o més IAs al dia, per veure on es queden: instal·lació, MCP o valor.
 - **Guia visual dels avisos**Captures reals dels avisos de SmartScreen (Windows) i Gatekeeper (macOS) per afegir una mini-guia a la descàrrega.
 
@@ -139,4 +145,4 @@ Actualitzat el 26/12/2026
 - Que el panell s’entenguiQui treballa, qui espera permís i què comparteixen, d’un cop d’ull.
 - Que hi hagi ús recurrentAbans d’afegir funcions noves o pagar la signatura de codi.
 
-[Com funciona 9xADN v0.04.6](https://9xadn.com/ca/com-funciona/)
+[Com funciona 9xADN v0.04.7](https://9xadn.com/ca/com-funciona/)
