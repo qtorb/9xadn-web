@@ -31,7 +31,7 @@ Les teves regles, notes i fitxers es queden en aquest ordinador · Sense compte 
 
 ## Organismes en moviment
 
-v0.04.7 i v0.04.8: exploració programada apagada per defecte, wifi_posture, web_launch_audit de 20 punts, http_audit, [EVIDÈNCIA], rèplica Ed25519 entre dispositius autoritzats i relleu en actualitzar.
+v0.04.7 i v0.04.9: exploració programada apagada per defecte, wifi_posture, web_launch_audit de 20 punts, http_audit, [EVIDÈNCIA], rèplica Ed25519 entre dispositius autoritzats i relleu en actualitzar.
 
 ## Un organisme digital real que governa Claude Desktop i Grok Build
 
@@ -136,7 +136,7 @@ Un organisme digital personal .9x és una entitat local amb un nom, una missió,
 
 ### És gratuït?
 
-És una versió de proves gratuïta (v0.04.8). El codi font és públic a github.com/qtorb/9xadn.
+És una versió de proves gratuïta (v0.04.9). El codi font és públic a github.com/qtorb/9xadn.
 
 ### Les meves dades surten del meu ordinador?
 

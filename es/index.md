@@ -31,7 +31,7 @@ Tus reglas, notas y archivos se quedan en este ordenador · Sin cuenta de 9xADN 
 
 ## Organismos en movimiento
 
-v0.04.7 y v0.04.8: exploración programada apagada por defecto, wifi_posture, web_launch_audit de 20 puntos, http_audit, [EVIDENCIA], réplica Ed25519 entre dispositivos autorizados y relevo al actualizar.
+v0.04.7 y v0.04.9: exploración programada apagada por defecto, wifi_posture, web_launch_audit de 20 puntos, http_audit, [EVIDENCIA], réplica Ed25519 entre dispositivos autorizados y relevo al actualizar.
 
 ## Un organismo digital real que gobierna Claude Desktop y Grok Build
 
@@ -136,7 +136,7 @@ Un organismo digital personal .9x es una entidad local con un nombre, una misió
 
 ### ¿Es gratis?
 
-Es una versión de pruebas gratuita (v0.04.8). El código fuente es público en github.com/qtorb/9xadn.
+Es una versión de pruebas gratuita (v0.04.9). El código fuente es público en github.com/qtorb/9xadn.
 
 ### ¿Mis datos salen de mi ordenador?
 
