@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 By [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verified against code: v0.04.7 · 27 Dec 2026
+Verified against code: v0.04.8 · 27 Dec 2026
 
 # Why digital organisms, not static orchestrators
 
@@ -17,7 +17,7 @@ A `.9x` digital organism starts from the other end. It is a portable personal en
 
 Not a [digital organism](https://en.wikipedia.org/wiki/Digital_organism) in the artificial-life sense (self-replicating programs such as Avida or Tierra): a `.9x` organism is data and rules, never code that copies itself.
 
-That is why 9xADN is a creator and manager of digital organisms, and not one more orchestrator. In v0.04.7 you can already create organisms from scratch or from a starter template, switch between them, pause, hibernate, export and delete them, and govern what assistants propose through 9xADN from one panel.
+That is why 9xADN is a creator and manager of digital organisms, and not one more orchestrator. In v0.04.8 you can already create organisms from scratch or from a starter template, switch between them, pause, hibernate, export and delete them, and govern what assistants propose through 9xADN from one panel.
 
 An organism is not free to do whatever it wants. It lives only on your own authorized devices, it replicates encrypted `.9x` data and never executables, and anything proposed through 9xADN waits for your approval.
 
@@ -25,10 +25,10 @@ An organism is not free to do whatever it wants. It lives only on your own autho
 
 - [Wikipedia: Digital organism (artificial life)](https://en.wikipedia.org/wiki/Digital_organism)
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.7](https://9xadn.com/xen-node/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.04.8](https://9xadn.com/xen-node/)
 
 ## Try it with the starter organism
 
-Download 9xADN v0.04.7 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
+Download 9xADN v0.04.8 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.04.7](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.8](https://9xadn.com/xen-node/) · [How it works](https://9xadn.com/en/how-it-works/)
