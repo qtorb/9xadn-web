@@ -3,15 +3,15 @@
 // canvia la descàrrega (paquets natius per a macOS i Linux) i copia l'enllaç o les ordres.
 // Idioma: el de la pàgina (<html lang="ca|es|en">), amb /xen-node/ en anglès per defecte.
 (function () {
-  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.6/";
+  const BASE = "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.04.7/";
   const T = {
     ca: {
       enllac: "",
       os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.04.6 · interfície de Windows, sense finestra de consola", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.04.6 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descarrega per a Windows", desc: "v0.04.7 · interfície de Windows, sense finestra de consola", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descarrega per a macOS", desc: "v0.04.7 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descarrega per a macOS", desc: "v0.04.7 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descarrega per a Linux", desc: "v0.04.7 · .deb per a Ubuntu, Debian i Mint · doble clic per instal·lar", avis: "linux", pas: "linux" },
       },
       detectat: "Detectat: el teu sistema", detectatMac: "Detectat: macOS", quinMac: "Quin Mac tens?", perA: "Descàrrega per a",
       copia: "Copia", copiat: "Copiat",
@@ -20,10 +20,10 @@
     es: {
       enllac: "",
       os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.04.6 · interfaz de Windows, sin ventana de consola", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.04.6 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Descargar para Windows", desc: "v0.04.7 · interfaz de Windows, sin ventana de consola", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Descargar para macOS", desc: "v0.04.7 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Descargar para macOS", desc: "v0.04.7 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Descargar para Linux", desc: "v0.04.7 · .deb para Ubuntu, Debian y Mint · doble clic para instalar", avis: "linux", pas: "linux" },
       },
       detectat: "Detectado: tu sistema", detectatMac: "Detectado: macOS", quinMac: "¿Qué Mac tienes?", perA: "Descarga para",
       copia: "Copiar", copiat: "Copiado",
@@ -32,10 +32,10 @@
     en: {
       enllac: "",
       os: {
-        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.04.6 · Windows GUI, no console window", avis: "windows", pas: "windows" },
-        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.04.6 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
-        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.04.6 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
+        "windows": { nom: "Windows", fitxer: "xen-node-windows-amd64.exe", boto: "Download for Windows", desc: "v0.04.7 · Windows GUI, no console window", avis: "windows", pas: "windows" },
+        "mac-arm": { nom: "macOS · Apple Silicon", fitxer: "9xADN-macos-apple-silicon.zip", boto: "Download for macOS", desc: "v0.04.7 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "mac-intel": { nom: "macOS · Intel", fitxer: "9xADN-macos-intel.zip", boto: "Download for macOS", desc: "v0.04.7 · 9xADN.app (.zip)", avis: "mac", pas: "mac" },
+        "linux": { nom: "Linux", fitxer: "9xADN-linux-amd64.deb", boto: "Download for Linux", desc: "v0.04.7 · .deb for Ubuntu, Debian and Mint · double-click to install", avis: "linux", pas: "linux" },
       },
       detectat: "Detected: your system", detectatMac: "Detected: macOS", quinMac: "Which Mac do you have?", perA: "Download for",
       copia: "Copy", copiat: "Copied",

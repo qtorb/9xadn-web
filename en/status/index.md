@@ -5,24 +5,25 @@ Updated: 2026-12-26
 
 Create, replicate, and govern your own digital organisms.
 
-We’d rather say it plainly. Today you can download **9xADN v0.04.6** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.04.7** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with three starter templates, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
-[Download 9xADN v0.04.6](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.04.7](https://9xadn.com/xen-node/) [How it works](https://9xadn.com/en/how-it-works/)
 
 Updated on 2026-12-26
 
-> Current release: v0.04.6 · Code & CI verified: 27 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
+> Current release: v0.04.7 · Code & CI verified: 27 Dec 2026 · Real Windows/macOS hardware check: scheduled 27 Dec 2026
 
 ## At a glance
 
-1. **What you can try today (v0.04.6)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.04.7)**: Local panel, 3 starter templates, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 
 
 ## What changed last
 
-1. **27 Dec 2026 · v0.04.6 — Windows opens without a console, with a tray icon and one running copy** — The Windows .exe is a GUI program: opening it no longer shows a black console window. A tray icon offers Open 9xADN and Quit 9xADN. Only one copy runs at a time. First-run setup uses Start, Connect and First check. The Windows build is scanned with Microsoft Defender and has a GitHub build provenance attestation from run 52175110867. **Why:** A first open should look like a desktop app, and a second open should return to the same panel.
+1. **28 Dec 2026 · v0.04.7 — Scheduled exploration, read-only Wi-Fi and website checks, and replication between authorized devices** — An organism can run periodic exploration rounds, off by default and also stopped by Stop everything, and record what it finds as evidence. The read-only `wifi_posture` sensor checks the network this computer is connected to, DNS, VPN and the ports this computer itself is listening on, without scanning other devices. `web_launch_audit` checks a website you authorize against the 20-point pre-launch checklist. The new Digital Defense Explorer template is available in English, Catalan and Spanish. Replication through a folder you choose accepts only snapshots signed by devices you authorized, each signed with its own local Ed25519 key, and conflicts are resolved in the panel with Keep local or Accept replica. **Why:** An organism should be able to go out and check your authorized digital ecosystem, and move between your own devices, without applying changes you have not approved.
+2. **27 Dec 2026 · v0.04.6 — Windows opens without a console, with a tray icon and one running copy** — The Windows .exe is a GUI program: opening it no longer shows a black console window. A tray icon offers Open 9xADN and Quit 9xADN. Only one copy runs at a time. First-run setup uses Start, Connect and First check. The Windows build is scanned with Microsoft Defender and has a GitHub build provenance attestation from run 52175110867. **Why:** A first open should look like a desktop app, and a second open should return to the same panel.
 2. **27 Dec 2026 · v0.04.5 — Guided setup in three steps: Choose, Connect, Test** — A new installation now starts with a full-screen setup instead of the full panel: choose what to start with (SEO, GEO, Google Ads or Personal), connect Claude Desktop or Grok Build, and test with a prompt you copy. The test step turns green only when the AI has really read your rules. If an AI still points to a previous copy of 9xADN, Home offers Reconnect, and the sidebar uses clearer names. **Why:** On a first open, the panel did not say what to do or where to start.
 3. **27 Dec 2026 · v0.04.4 — Native execution checks and actions that run only after approval** — Organisms can declare read-only `http_audit` checks and approved actions. Importing a template leaves those capabilities inactive until you activate them in the panel. A declared check can run with `9x_comprova_executa`; writing a protected note or exporting a file waits for your approval, with a diff or preview on the decision card. **Why:** A template should be able to say what to check and what to prepare, without giving an assistant permission to act until you decide.
 4. **27 Dec 2026 · v0.04.3 — New panel, protected notes by default and sync of every organism** — New panel interface (Home, Memory, Assistants, Activity and Settings; the previous panel stays at `/tecnic`). Notes you create or edit are protected by default, Grok Build is recognised by its name, “Hide amounts” covers more ways of writing an amount, and notes of every organism reach your other paired computer. **Why:** The panel should tell you where you are and what to do next, what you write yourself should not be changed by an assistant, and working on two computers should not lose notes.
@@ -32,6 +33,11 @@ Updated on 2026-12-26
 
 
 ## Shipped today
+
+### v0.04.7
+
+- **9xADN v0.04.7 for Windows, macOS and Linux** Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums. The Windows .exe is built by GitHub Actions, scanned with Microsoft Defender and has a GitHub build provenance attestation (run 52253500483).
+- **v0.04.7 · Scheduled exploration, wifi_posture, web_launch_audit and authorized-device replication** Periodic exploration rounds with stable change detection, off by default. Two new read-only sensors: wifi_posture (this computer only) and the 20-point web_launch_audit. Digital Defense Explorer template (EN/CA/ES). Replication of .9x organisms between authorized devices through a folder you choose, with Ed25519 signatures and human conflict resolution.
 
 ### v0.04.6
 
@@ -106,7 +112,7 @@ Updated on 2026-12-26
 
 3
 
-- **Validation on real computers**Test v0.04.6 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
+- **Validation on real computers**Test v0.04.7 on real Windows and macOS machines, with two assistants (Claude Desktop and Grok Build) in a real shared-memory and approval case.
 - **Validation with 5 people**Short sessions with people who use two or more AIs a day, to see where they get stuck: installation, MCP or value.
 - **Visual guide to the warnings**Real screenshots of the SmartScreen (Windows) and Gatekeeper (macOS) warnings, to add a mini-guide to the download.
 
@@ -139,4 +145,4 @@ Updated on 2026-12-26
 - That the panel is understoodWho is working, who is waiting for permission and what they share, at a glance.
 - That there is recurring usageBefore adding new features or paying for code signing.
 
-[How 9xADN v0.04.6 works](https://9xadn.com/en/how-it-works/)
+[How 9xADN v0.04.7 works](https://9xadn.com/en/how-it-works/)

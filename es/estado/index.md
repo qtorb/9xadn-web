@@ -5,24 +5,25 @@ Updated: 2026-12-26
 
 Crea, replica y gobierna tus organismos digitales.
 
-Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.6** para Windows, macOS y Linux: el creador y gestor de tus organismos digitales personales (`.9x`), con tres plantillas iniciales, reglas humanas de solo lectura y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
+Preferimos decirlo claro. Hoy puedes descargar **9xADN v0.04.7** para Windows, macOS y Linux: el creador y gestor de tus organismos digitales personales (`.9x`), con tres plantillas iniciales, reglas humanas de solo lectura y el panel donde apruebas, rechazas o pausas lo que tus asistentes de IA proponen a través de 9xADN. Es una versión de pruebas. La validación en ordenadores reales y con usuarios viene después, y algunas piezas están en pausa consciente hasta tener esos datos.
 
-[Descarga 9xADN v0.04.6](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.04.7](https://9xadn.com/es/xen-node/) [Cómo funciona](https://9xadn.com/es/como-funciona/)
 
 Actualizado el 26/12/2026
 
-> Versión vigente: v0.04.6 · Código y CI verificados: 27 dic 2026 · Prueba en hardware real Windows/macOS: prevista 27 dic 2026
+> Versión vigente: v0.04.7 · Código y CI verificados: 27 dic 2026 · Prueba en hardware real Windows/macOS: prevista 27 dic 2026
 
 ## De un vistazo
 
-1. **Qué puedes probar hoy (v0.04.6)**: Panel local, 3 plantillas iniciales, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
+1. **Qué puedes probar hoy (v0.04.7)**: Panel local, 3 plantillas iniciales, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo.
 2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma/notarización del código.
 3. **Fuera de alcance**: Cuentas en la nube, propagación no autorizada y ejecución en segundo plano sin tu aprobación.
 
 
 ## Qué ha cambiado últimamente
 
-1. **27 dic 2026 · v0.04.6 — Windows se abre sin consola, con icono en la bandeja y una sola copia en marcha** — El .exe de Windows es un programa con interfaz: al abrirlo ya no aparece una ventana negra de consola. Un icono en la bandeja ofrece Abrir 9xADN y Salir de 9xADN. Solo corre una copia a la vez. La puesta en marcha usa Empieza, Conecta y Primera comprobación. La compilación de Windows se analiza con Microsoft Defender y tiene una atestación de procedencia de GitHub de la ejecución 52175110867. **Por qué:** La primera apertura debe parecer una app de escritorio, y una segunda apertura debe volver al mismo panel.
+1. **28 dic 2026 · v0.04.7 — Exploración programada, comprobaciones de solo lectura de la Wi-Fi y de la web, y réplica entre dispositivos autorizados** — Un organismo puede hacer rondas de exploración periódicas, apagadas por defecto y que «Detener todo» también detiene, y registrar lo que encuentra como evidencia. El sensor de solo lectura `wifi_posture` comprueba la red a la que está conectado este ordenador, el DNS, la VPN y los puertos que escucha este mismo ordenador, sin escanear otros dispositivos. `web_launch_audit` comprueba una web que autorices con la lista de 20 puntos antes de publicarla. La nueva plantilla Digital Defense Explorer está disponible en inglés, catalán y castellano. La réplica mediante una carpeta que eliges solo acepta instantáneas firmadas por dispositivos que has autorizado, cada una firmada con su propia clave Ed25519 local, y los conflictos se resuelven en el panel con Keep local o Accept replica. **Por qué:** Un organismo debe poder salir a comprobar tu ecosistema digital autorizado, y moverse entre tus propios dispositivos, sin aplicar cambios que no hayas aprobado.
+2. **27 dic 2026 · v0.04.6 — Windows se abre sin consola, con icono en la bandeja y una sola copia en marcha** — El .exe de Windows es un programa con interfaz: al abrirlo ya no aparece una ventana negra de consola. Un icono en la bandeja ofrece Abrir 9xADN y Salir de 9xADN. Solo corre una copia a la vez. La puesta en marcha usa Empieza, Conecta y Primera comprobación. La compilación de Windows se analiza con Microsoft Defender y tiene una atestación de procedencia de GitHub de la ejecución 52175110867. **Por qué:** La primera apertura debe parecer una app de escritorio, y una segunda apertura debe volver al mismo panel.
 2. **27 dic 2026 · v0.04.5 — Puesta en marcha guiada en tres pasos: Elige, Conecta, Comprueba** — Una instalación nueva ahora empieza con una puesta en marcha a pantalla completa en lugar del panel completo: eliges con qué empezar (SEO, GEO, Google Ads o Personal), conectas Claude Desktop o Grok Build y lo compruebas con una pregunta que copias. El paso de comprobación se pone verde solo cuando la IA ha leído de verdad tus reglas. Si una IA todavía apunta a una copia anterior de 9xADN, Inicio ofrece volver a conectarla, y la barra lateral usa nombres más claros. **Por qué:** Al abrirla por primera vez, el panel no decía qué había que hacer ni por dónde empezar.
 3. **27 dic 2026 · v0.04.4 — Comprobaciones de ejecución nativas y acciones que solo se ejecutan después de aprobarlas** — Los organismos pueden declarar comprobaciones `http_audit` de solo lectura y acciones aprobadas. Importar una plantilla deja esas capacidades inactivas hasta que las activas en el panel. Una comprobación declarada se puede ejecutar con `9x_comprova_executa`; escribir una nota protegida o exportar un archivo espera tu aprobación, con un diff o una vista previa en la tarjeta de decisión. **Por qué:** Una plantilla debe poder decir qué hay que comprobar y qué hay que preparar, sin dar a un asistente permiso para actuar hasta que tú lo decidas.
 4. **27 dic 2026 · v0.04.3 — Panel nuevo, notas protegidas por defecto y sincronización de todos los organismos** — Interfaz nueva del panel (Inicio, Memoria, Asistentes, Actividad y Configuración; el panel anterior se queda en `/tecnic`). Las notas que creas o editas quedan protegidas por defecto, Grok Build se reconoce por su nombre, «Oculta los importes» oculta más formas de escribir un importe, y las notas de todos los organismos llegan al otro ordenador emparejado. **Por qué:** El panel debe decirte dónde estás y qué hacer después, lo que escribes tú no lo debe cambiar un asistente, y trabajar con dos ordenadores no debe perder notas.
@@ -32,6 +33,11 @@ Actualizado el 26/12/2026
 
 
 ## Publicado hoy
+
+### v0.04.7
+
+- **9xADN v0.04.7 para Windows, macOS y Linux** Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), con las sumas SHA-256 publicadas. El .exe de Windows lo compila GitHub Actions, se analiza con Microsoft Defender y tiene una atestación de procedencia de compilación de GitHub (ejecución 52253500483).
+- **v0.04.7 · Exploración programada, wifi_posture, web_launch_audit y réplica entre dispositivos autorizados** Rondas de exploración periódicas con detección estable de cambios, apagadas por defecto. Dos sensores nuevos de solo lectura: wifi_posture (solo este ordenador) y web_launch_audit de 20 puntos. Plantilla Digital Defense Explorer (EN/CA/ES). Réplica de organismos .9x entre dispositivos autorizados mediante una carpeta que eliges, con firmas Ed25519 y resolución humana de conflictos.
 
 ### v0.04.6
 
@@ -106,7 +112,7 @@ Actualizado el 26/12/2026
 
 3
 
-- **Validación en ordenadores reales**Probar la v0.04.6 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
+- **Validación en ordenadores reales**Probar la v0.04.7 en Windows y macOS reales, con dos asistentes (Claude Desktop y Grok Build) en un caso real de memoria compartida y aprobación.
 - **Validación con 5 personas**Sesiones cortas con personas que usan dos o más IAs al día, para ver dónde se atascan: instalación, MCP o valor.
 - **Guía visual de los avisos**Capturas reales de los avisos de SmartScreen (Windows) y Gatekeeper (macOS) para añadir una miniguía a la descarga.
 
@@ -139,4 +145,4 @@ Actualizado el 26/12/2026
 - Que el panel se entiendaQuién trabaja, quién espera permiso y qué comparten, de un vistazo.
 - Que haya uso recurrenteAntes de añadir funciones nuevas o pagar la firma de código.
 
-[Cómo funciona 9xADN v0.04.6](https://9xadn.com/es/como-funciona/)
+[Cómo funciona 9xADN v0.04.7](https://9xadn.com/es/como-funciona/)
