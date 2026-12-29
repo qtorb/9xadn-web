@@ -14,12 +14,12 @@ Crea, replica y gobierna tus organismos digitales.
 Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. Puedes crear desde cero, compartir memoria entre tus IA, o partir de una plantilla actual. Activar abre una pantalla de confirmación en 9xADN en este ordenador. Tú creas el organismo allí.
 
 - **Crea desde cero** · Escribe tus reglas, memoria y límites. Lleva el mismo organismo a los dispositivos que autorices. Activar: http://127.0.0.1:18790/?activa=personal&lang=es
-- **Memoria compartida para tus IA** · Una sola memoria y las mismas reglas que Claude Desktop y Grok Build pueden leer. Tú apruebas cualquier cambio. Activar: http://127.0.0.1:18790/?activa=multi-llm-context&lang=es
+- **Memoria compartida para tus IA** · Una sola memoria y las mismas reglas que Claude Desktop y Grok Build pueden leer. Las reglas, las notas protegidas y las propuestas esperan tu aprobación. Activar: http://127.0.0.1:18790/?activa=multi-llm-context&lang=es
 - **Defensa integral** · Muestra qué apps de IA y conectores se ejecutan en tus ordenadores, cuáles se pueden alcanzar desde tu red y qué ha cambiado. Tú decides. Las comprobaciones son de solo lectura, y la exploración queda apagada hasta que la enciendes. Activar: http://127.0.0.1:18790/?activa=integral-defense&lang=es
-- **Guardián SEO técnico** · Encuentra problemas técnicos en tu web, como una dirección canónica incorrecta o una redirección rota. Tú revisas los hallazgos antes de que se escriba cualquier nota. Activar: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=es
+- **Guardián SEO técnico** · Encuentra problemas técnicos en tu web, como una dirección canónica incorrecta o una redirección rota. Los hallazgos se guardan como notas de evidencia; cambiar una nota protegida espera tu aprobación. Activar: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=es
 - **Google Ads: rendimiento** · Mira qué términos de búsqueda han gastado sin convertir, y obtén una lista propuesta de palabras clave negativas. 9xADN no edita tus campañas. Activar: http://127.0.0.1:18790/?activa=google-ads-performance&lang=es
 - **GEO: entidad y autoridad** · Mira cómo los asistentes de IA nombran y citan tu marca, con hechos y fuentes que puedes comprobar. Activar: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=es
-- **Digital Defense Explorer** · Revisa la Wi-Fi de este ordenador y una comprobación web de 20 puntos. Los hallazgos esperan tu aprobación antes de escribir cualquier nota. Activar: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=es
+- **Digital Defense Explorer** · Revisa la Wi-Fi de este ordenador y una comprobación web de 20 puntos. Los hallazgos se guardan como notas de evidencia; cambiar una nota protegida espera tu aprobación. Activar: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=es
 
 9xADN tiene que estar instalado y abierto en este ordenador. [Descargar 9xADN](https://9xadn.com/es/descarga/)
 

@@ -15,7 +15,7 @@ Creador y gestor de tus organismos digitales personales (.9x), en tus propios di
 
 1. **Organismos `.9x` locales:** Tu memoria, tu misión y tus reglas humanas de solo lectura viven como archivos locales en tu ordenador, sin cuenta obligatoria ni nube.
 2. **Acceso MCP local acotado:** Asistentes como Claude Desktop y Grok Build leen el mismo organismo por MCP local, bajo tus reglas de solo lectura y el acceso mínimo por asistente.
-3. **Aprobación humana antes de aplicar:** Las propuestas esperan en tu panel local con evidencia y registro de auditoría antes de que nada cambie a través de 9xADN.
+3. **Aprobación humana antes de aplicar:** Las propuestas esperan en tu panel local con evidencia y registro de auditoría antes de aplicar una propuesta a través de 9xADN.
 
 
 El ciclo de vida de un organismo digital
@@ -57,7 +57,7 @@ Activar: http://127.0.0.1:18790/?activa=personal&lang=es
 
 ### Memoria compartida para tus IA
 
-Una sola memoria y las mismas reglas que Claude Desktop y Grok Build pueden leer. Tú apruebas cualquier cambio.
+Una sola memoria y las mismas reglas que Claude Desktop y Grok Build pueden leer. Las reglas, las notas protegidas y las propuestas esperan tu aprobación.
 
 Activar: http://127.0.0.1:18790/?activa=multi-llm-context&lang=es
 
@@ -69,7 +69,7 @@ Activar: http://127.0.0.1:18790/?activa=integral-defense&lang=es
 
 ### Guardián SEO técnico
 
-Encuentra problemas técnicos en tu web, como una dirección canónica incorrecta o una redirección rota. Tú revisas los hallazgos antes de que se escriba cualquier nota.
+Encuentra problemas técnicos en tu web, como una dirección canónica incorrecta o una redirección rota. Los hallazgos se guardan como notas de evidencia; cambiar una nota protegida espera tu aprobación.
 
 Activar: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=es
 
@@ -87,7 +87,7 @@ Activar: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=es
 
 ### Digital Defense Explorer
 
-Revisa la Wi-Fi de este ordenador y una comprobación web de 20 puntos. Los hallazgos esperan tu aprobación antes de escribir cualquier nota.
+Revisa la Wi-Fi de este ordenador y una comprobación web de 20 puntos. Los hallazgos se guardan como notas de evidencia; cambiar una nota protegida espera tu aprobación.
 
 Activar: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=es
 

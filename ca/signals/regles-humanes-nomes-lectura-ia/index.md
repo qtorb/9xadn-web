@@ -38,7 +38,7 @@ Per què han de ser les regles estrictament de només lectura per als assistents
 
 Les regles sovint comencen com a correccions. Si rebutges dues vegades el mateix tipus de proposta, probablement aquest rebuig és una regla que encara no has escrit. La v0.04.0 afegeix una consolidació local determinista, sense cap model: 9xADN revisa la memòria i els descartes d’un organisme i proposa canvis. Detecta entrades caducades, duplicades o substituïdes, i rebutjos repetits (dos o més descartes amb el mateix resum o la mateixa condició «reconsidera si»), que proposa promoure a regla humana `read_only`.
 
-La proposta apareix al panell, i res no canvia fins que prems Aplica o Descarta. Cap model de llenguatge en segon pla no reescriu la teva memòria ni les teves regles sense demanar-t’ho. La regla només queda fixada quan tu decideixes que ho ha d’estar.
+La proposta apareix al panell, i res no canvia fins que prems Aplica o Descarta. Cap model de llenguatge en segon pla no reescriu les teves regles. Una IA connectada pot desar o actualitzar notes no protegides, però les notes protegides queden bloquejades. La regla només queda fixada quan tu decideixes que ho ha d’estar.
 
 ## Fonts
 

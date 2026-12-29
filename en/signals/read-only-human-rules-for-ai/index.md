@@ -38,7 +38,7 @@ Why must the rules be strictly read-only for assistants? In real-world agentic i
 
 Rules often start as corrections. If you reject the same kind of proposal twice, that rejection is probably a rule you have not written down yet. v0.04.0 adds deterministic local consolidation, with no model involved: 9xADN reviews an organism’s memory and rejections and suggests changes. It detects expired, duplicated or superseded entries, and repeated rejections (two or more discards with the same summary or the same “reconsider if” condition), which it proposes to promote to a `read_only` human rule.
 
-The suggestion appears in the panel, and nothing changes until you press Apply or Discard. No background language model rewrites your memory or your rules without asking. The rule becomes fixed only when you decide it should.
+The suggestion appears in the panel, and nothing changes until you press Apply or Discard. No background language model rewrites your rules. A connected AI can save or update unprotected notes, but protected notes stay locked. The rule becomes fixed only when you decide it should.
 
 ## Sources
 

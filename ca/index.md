@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Crea, replica i governa els teus organismes digitals.
 
-Un organisme viu als teus dispositius i dona a les IA que ja fas servir les teves regles i la teva memòria. Tu decideixes cada canvi.
+Un organisme viu als teus dispositius i dona a les IA que ja fas servir les teves regles i la teva memòria. Les regles i les propostes esperen la teva aprovació.
 
 [Tria què vols aconseguir ↓](https://9xadn.com/ca/#use-cases) · [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
 
@@ -63,7 +63,7 @@ Explicació més llarga: [Com funciona](https://9xadn.com/ca/com-funciona/) · [
 
 - Només lectura per defecte
 - Als teus dispositius
-- Tu decideixes cada canvi
+- Les regles i les propostes esperen la teva aprovació
 - Codi públic tots els drets reservats
 
 Mètriques d'ús anònimes activades per defecte (desactivació amb 1 clic).

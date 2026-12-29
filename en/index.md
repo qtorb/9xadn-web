@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Create, replicate, and govern your own digital organisms.
 
-An organism lives on your devices and gives the AIs you already use your rules and your memory. You decide every change.
+An organism lives on your devices and gives the AIs you already use your rules and your memory. Rules and proposals wait for your approval.
 
 [Choose what you want to achieve ↓](https://9xadn.com/#use-cases) · [Download 9xADN](https://9xadn.com/en/download/)
 
@@ -63,7 +63,7 @@ Longer explanation: [How it works](https://9xadn.com/en/how-it-works/) · [Signa
 
 - Read-only by default
 - On your devices
-- You decide every change
+- Rules and proposals wait for your approval
 - Public source all rights reserved
 
 Anonymous usage metrics on by default (1-click opt-out).

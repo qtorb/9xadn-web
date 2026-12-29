@@ -1,6 +1,6 @@
 # 9xADN
 
-> Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of personal digital organisms: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build. Nothing they propose through 9xADN is written until a person approves it.
+> Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of personal digital organisms: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build. AIs can save and update your unprotected notes. Rules, protected notes and proposed actions wait for your approval in the local panel.
 
 Definition: 9xADN is a local desktop app and a local MCP server. The current test release is v0.06.6: free, unsigned. It is not a ChatGPT web plugin.
 - Compatibility: Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Other desktop assistants with local MCP can connect. ChatGPT on the web and Gemini on the web have no direct local MCP connection today.
@@ -50,7 +50,7 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 
 - Zero AI vendor lock-in: your memory, decisions and rules belong to you.
 - Lives and replicates only on your devices: a portable `.9x` file, replicated only to devices you authorize. No mandatory SaaS holds your business brain.
-- True governance and human sovereignty: human rules no AI can overwrite, per-assistant read boundaries, read-only web checks, and your explicit Approve click before any note changes or file exports.
+- True governance and human sovereignty: human rules no AI can overwrite, per-assistant read boundaries, read-only web checks, and your explicit Approve click before a proposal changes a protected note or exports a file.
 - An asset that compounds over time: every verified audit and approved decision stays in your organism.
 
 ## The .9x organism
