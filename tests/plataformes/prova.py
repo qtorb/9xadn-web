@@ -553,14 +553,14 @@ def ui_tests(browser, n):
         nav(pg, "Inicio")
         txt = pg.locator("body").inner_text()
         assert "Esta página muestra el organismo actual" in txt, txt[:1200]
-        assert "9xADN v0.06.4" in txt
+        assert f"9xADN v{VERSION}" in txt
         assert pg.evaluate("document.documentElement.lang") == "es"
         shot(pg, "04-organismo")
         pg.mouse.move(5, 880)
         nav(pg, "Memoria")
         pg.wait_for_selector("h1:has-text('Memoria')")
         shot(pg, "05-memoria")
-        return "Pàgina de l'organisme i Memoria en castellà; peu 9xADN v0.06.4"
+        return f"Pàgina de l'organisme i Memoria en castellà; peu 9xADN v{VERSION}"
     check("Pàgina de l'organisme", organism)
 
     def settings():
@@ -864,7 +864,7 @@ def prepare_mac():
             desktop("00-macos-primer-intento-cuarentena")
             dialog_js = 'const se = Application("System Events");\nlet out = [];\nfor (const pr of se.processes()) {\n  try {\n    for (const w of pr.windows()) {\n      let texts = [], buttons = [], title = "";\n      try { texts = w.staticTexts().map(t => String(t.value() || t.name() || "")); } catch (e) {}\n      try { buttons = w.buttons().map(b => String(b.name() || "")); } catch (e) {}\n      try { title = String(w.name() || ""); } catch (e) {}\n      if (texts.length || buttons.length) out.push(pr.name() + " | " + title + " | " + texts.join(" / ") + " | botons: " + buttons.join(", "));\n    }\n  } catch (e) {}\n}\nout.join("\\n");'
             dialog = cmd(["osascript", "-l", "JavaScript", "-e", dialog_js], timeout=30)
-            INFO["quarantined_launch"]["dialog"] = dialog
+            INFO.setdefault("quarantined_launch", {})["dialog"] = dialog
             (OUT / "00-macos-avis-quarantena.txt").write_text(dialog["output"] + "\n", encoding="utf-8")
             logs = cmd(["log", "show", "--last", "2m", "--style", "compact", "--predicate",
                         '(process == "CoreServicesUIAgent" OR process == "syspolicyd") AND (eventMessage CONTAINS[c] "9xADN" OR eventMessage CONTAINS[c] "xen-node")'],
