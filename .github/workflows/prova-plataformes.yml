@@ -1,0 +1,55 @@
+name: Prova de plataformes de la versió publicada
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prova:
+    name: ${{ matrix.nom }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - nom: macos-apple-silicon
+            runner: macos-15
+          - nom: macos-intel
+            runner: macos-15-intel
+          - nom: windows
+            runner: windows-latest
+    defaults:
+      run:
+        shell: bash
+    env:
+      DO_NOT_TRACK: "1"
+      PYTHONUTF8: "1"
+      PROVA_RUNNER: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Instal·lar Playwright
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.65.2 pillow==12.0.0
+          python -m playwright install chromium
+
+      - name: Provar la versió publicada
+        run: python tests/plataformes/prova.py
+
+      - name: Guardar resultats i captures
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: prova-plataformes-${{ matrix.nom }}
+          path: resultats/
+          if-no-files-found: warn
+          retention-days: 14
