@@ -422,6 +422,177 @@ def mcp_test(n, binary, label):
                 pass
     return f'{len(tools)} eines, {len(prompts)} prompt; lectura 9x_memoria_llegeix correcta'
 
+def mcp_sense_args(binary, env, home, crides, label):
+    errpath = TMP / f"mcp-sense-args-{label}.stderr"
+    out = []
+    with open(errpath, "wb") as err:
+        p = subprocess.Popen([str(binary), "mcp"], env=env, cwd=str(home),
+                             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=err)
+        q = queue.Queue()
+        def reader():
+            for line in iter(p.stdout.readline, b""):
+                q.put(line)
+            q.put(None)
+        threading.Thread(target=reader, daemon=True).start()
+        def call(i, method, params=None):
+            msg = {"jsonrpc": "2.0", "id": i, "method": method}
+            if params is not None:
+                msg["params"] = params
+            p.stdin.write((json.dumps(msg) + "\n").encode())
+            p.stdin.flush()
+            end = time.time() + 20
+            while time.time() < end:
+                try:
+                    line = q.get(timeout=max(.1, end - time.time()))
+                except queue.Empty:
+                    break
+                if line is None:
+                    break
+                j = json.loads(line.decode("utf-8"))
+                if j.get("id") == i:
+                    return j
+            err.flush()
+            raise RuntimeError(f"MCP sense resposta a {method}; stderr: {errpath.read_text(errors='replace')[-1000:]}")
+        try:
+            out.append(call(1, "initialize", {"protocolVersion": "2024-11-05", "capabilities": {},
+                                              "clientInfo": {"name": "claude-desktop", "version": "1.0"}}))
+            p.stdin.write(b'{"jsonrpc":"2.0","method":"notifications/initialized"}\n')
+            p.stdin.flush()
+            i = 2
+            for name, args in crides:
+                out.append(call(i, "tools/call", {"name": name, "arguments": args}))
+                i += 1
+        finally:
+            try:
+                p.stdin.close()
+                p.wait(6)
+            except Exception:
+                stop(p)
+    return out, p.returncode
+
+def proves_v0066(browser, n, binary):
+    """v0.06.6: etiqueta de la carpeta de réplica, propostes només al seu organisme,
+    subtítols i imatges propis de les dues defenses, text de 10 esdeveniments,
+    MCP sense arguments i, a Windows, ACL privada en una carpeta personalitzada."""
+    pg = new_page(browser)
+    try:
+        open_replica(pg, n)
+        lab = pg.locator("label[for='e-rpl']")
+        assert lab.count() == 1 and lab.first.is_visible(), "sense etiqueta visible"
+        assert lab.first.inner_text().strip() == "Carpeta de sincronización", lab.first.inner_text()
+        shot(pg, "20-v0066-replica-etiqueta", full=True)
+    finally:
+        pg.context.close()
+    return "Etiqueta «Carpeta de sincronización» visible"
+
+def proves_v0066_plantilles(browser, n):
+    pg = new_page(browser)
+    try:
+        go(pg, n, "/?lang=es")
+        pg.locator("button.org-nou").first.click()
+        pg.wait_for_selector("button.tria-o.org-card")
+        pg.wait_for_timeout(800)
+        cards = pg.evaluate("""() => [...document.querySelectorAll('button.tria-o.org-card')].map(c => ({
+            nom: (c.querySelector('b')||{}).textContent || '', img: (c.querySelector('img')||{}).getAttribute ? c.querySelector('img').getAttribute('src') : '',
+            w: c.querySelector('img') ? c.querySelector('img').naturalWidth : 0,
+            sub: (c.querySelector('.org-start')||{}).textContent || ''}))""")
+        INFO["v0066_plantilles"] = cards
+        ci = next((c for c in cards if c["nom"].strip() == "Defensa integral"), None)
+        cd = next((c for c in cards if c["nom"].strip().startswith("Defensa digital")), None)
+        assert ci and cd, cards
+        assert ci["img"] != cd["img"] and "digital-defense-explorer" in cd["img"] and cd["w"] > 0, (ci, cd)
+        assert ci["sub"].strip() == "Empieza desde las apps de IA, los puertos y las conexiones de este ordenador", ci
+        assert cd["sub"].strip() == "Empieza desde el Wi-Fi de este ordenador y un sitio que elijas", cd
+        shot(pg, "21-v0066-plantilles", full=True)
+    finally:
+        pg.context.close()
+    return "Defensa integral i Defensa digital amb imatge i subtítol propis"
+
+def proves_v0066_proposta(browser, n, binary):
+    seo = api(n, "/api/organismes", {"plantilla_id": "seo-technical-guardian", "idioma": "es"})["id"]
+    res, code = mcp_sense_args(binary, n["env"], n["home"], [("9x_accio_proposa", {
+        "agent": "claude", "accio": "canvia", "resum": "Proposta de prova per a la memoria compartida",
+        "organisme": "multi-llm-context"})], "proposta")
+    assert "error" not in res[0] and res[0]["result"]["serverInfo"]["version"] == VERSION, res[0]
+    assert "error" not in res[1] and not res[1]["result"].get("isError"), res[1]
+    pg = new_page(browser)
+    try:
+        api(n, "/api/organismes/actiu", {"id": seo})
+        go(pg, n, "/?lang=es")
+        pg.wait_for_selector(".barra")
+        txt = pg.locator("body").inner_text()
+        assert "SEO" in txt, txt[:800]
+        assert "Proposta de prova per a la memoria compartida" not in txt and pg.locator("[data-a=detallp]").count() == 0, txt[:1500]
+        shot(pg, "22-v0066-seo-inici-sense-proposta", full=True)
+        api(n, "/api/organismes/actiu", {"id": "multi-llm-context"})
+        go(pg, n, "/?lang=es")
+        pg.wait_for_selector(".barra")
+        txt = pg.locator("body").inner_text()
+        assert "Proposta de prova per a la memoria compartida" in txt, txt[:1500]
+        d = pg.locator("[data-a=detallp]").first
+        fs = d.evaluate("e => getComputedStyle(e).fontSize")
+        assert d.inner_text().strip() == "Ver detalle" and fs == "13px", fs
+        shot(pg, "23-v0066-memoria-proposta-detall", full=True)
+    finally:
+        pg.context.close()
+    return "La proposta de memòria compartida surt al seu inici i no al del guardià SEO; «Ver detalle» a 13px"
+
+def proves_v0066_tecnic(browser, n):
+    pg = new_page(browser)
+    try:
+        pg.goto(n["url"].rstrip("/") + "/tecnic", wait_until="domcontentloaded")
+        pg.wait_for_timeout(1200)
+        txt = pg.locator("#telemetria-text").text_content() or ""
+        assert "10" in txt and "5 eventos" not in txt and "5 esdeveniments" not in txt and "5 basic" not in txt, txt
+        shot(pg, "24-v0066-panell-tecnic", full=True)
+    finally:
+        pg.context.close()
+    return "Panell tècnic: " + " ".join(txt.split())
+
+def proves_v0066_mcp(binary):
+    m = make_node("mcp-sense-args")
+    res, code = mcp_sense_args(binary, m["env"], m["home"], [("tools-placeholder", {})][:0] + [("9x_estat", {})], "defecte")
+    assert "error" not in res[0] and res[0]["result"]["serverInfo"]["version"] == VERSION, res[0]
+    assert code == 0, code
+    assert (m["casa"] / "node.json").exists() or any(m["casa"].iterdir()), list(m["data"].iterdir())
+    assert m["bustia"].is_dir(), str(m["bustia"])
+    return f"«mcp» sense arguments respon a initialize ({res[0]['result']['serverInfo']['version']}) i prepara {m['data'].name}/casa i bustia"
+
+def proves_v0066_acl(binary):
+    if not WIN:
+        return "Només Windows"
+    m = make_node("acl")
+    compartida = m["home"] / "compartida"
+    compartida.mkdir()
+    r = cmd(["icacls", str(compartida), "/grant", "*S-1-1-0:(OI)(CI)F"])
+    assert r["exit"] == 0, r
+    dades = compartida / "9xADN"
+    env = dict(m["env"], XEN_NODE_DADES=str(dades))
+    res, code = mcp_sense_args(binary, env, m["home"], [("9x_estat", {})], "acl")
+    assert "error" not in res[0], res[0]
+    api_files = []
+    for root, dirs, fs in os.walk(dades):
+        api_files.append(Path(root))
+        api_files += [Path(root) / f for f in fs]
+    dolents = {}
+    informe = {}
+    for f in api_files:
+        a = ps(f"$a=Get-Acl -LiteralPath {psq(f)}; [pscustomobject]@{{Protegit=$a.AreAccessRulesProtected; Regles=@($a.Access | ForEach-Object {{ $_.IdentityReference.Value + '|' + $_.AccessControlType + '|' + $_.IsInherited }}); Usuari=[System.Security.Principal.WindowsIdentity]::GetCurrent().Name}} | ConvertTo-Json -Compress")
+        informe[str(f.relative_to(compartida))] = a["output"].strip()
+        try:
+            j = json.loads(a["output"])
+        except Exception:
+            dolents[str(f)] = a
+            continue
+        regles = j.get("Regles") or []
+        if isinstance(regles, str):
+            regles = [regles]
+        if not j.get("Protegit") or len(regles) != 1 or not regles[0].lower().startswith(str(j.get("Usuari", "")).lower() + "|allow"):
+            dolents[str(f.relative_to(compartida))] = j
+    INFO["v0066_acl"] = informe
+    assert api_files and not dolents, dolents
+    return f"{len(api_files)} carpetes i fitxers de la carpeta de dades personalitzada amb DACL protegida només per a l'usuari actual"
+
 def org_state(n):
     d = api(n, "/api/organismes")
     return {"primera_vegada": d.get("primera_vegada"),
@@ -986,6 +1157,14 @@ def main():
                     ui_tests(browser, n)
                     check("Dades i claus", lambda: check_data(n))
                     check("MCP del binari de l'aplicació", lambda: mcp_test(n, binary, "app"))
+                    if VERSION >= "0.06.6":
+                        check("v0.06.6: etiqueta de la carpeta de rèplica", lambda: proves_v0066(browser, n, binary))
+                        check("v0.06.6: plantilles de defensa", lambda: proves_v0066_plantilles(browser, n))
+                        check("v0.06.6: proposta només al seu organisme i MCP sense arguments", lambda: proves_v0066_proposta(browser, n, binary))
+                        check("v0.06.6: panell tècnic, 10 esdeveniments", lambda: proves_v0066_tecnic(browser, n))
+                        check("v0.06.6: MCP sense arguments amb la carpeta per defecte", lambda: proves_v0066_mcp(binary))
+                        if WIN:
+                            check("v0.06.6: ACL privada a Windows en carpeta personalitzada", lambda: proves_v0066_acl(binary))
                     if cli:
                         check("MCP del binari CLI independent", lambda: mcp_test(n, cli, "cli"))
                     def csrf_after():
