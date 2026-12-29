@@ -9,7 +9,7 @@ Crea, replica y gobierna tus organismos digitales.
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
-[Descarga 9xADN v0.06.1](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
+[Descarga 9xADN v0.06.1](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#use-cases)
 
 ## 9xADN en resumen
 

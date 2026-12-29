@@ -9,7 +9,7 @@ Create, replicate, and govern your own digital organisms.
 
 Creator and manager of your personal digital organisms (.9x), on your own devices.
 
-[Download 9xADN v0.06.1](https://9xadn.com/en/download/) [See the interactive demo](https://9xadn.com/en/#demo-hub)
+[Download 9xADN v0.06.1](https://9xadn.com/en/download/) [See the interactive demo](https://9xadn.com/en/#use-cases)
 
 ## How 9xADN works in 3 seconds
 

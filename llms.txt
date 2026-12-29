@@ -66,7 +66,8 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 - Status: https://9xadn.com/en/status/index.md
 - Download: https://9xadn.com/en/download/
 - Try: https://9xadn.com/try/
-- Demo: https://9xadn.com/#demo-hub
+- Homepage templates: https://9xadn.com/#use-cases
+- Digital Defense Explorer stays on the try page, not the homepage cards: https://9xadn.com/try/
 
 ## Start here
 

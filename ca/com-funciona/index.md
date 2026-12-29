@@ -9,7 +9,7 @@ Crea, replica i governa els teus organismes digitals.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-[Descarrega 9xADN v0.06.1](https://9xadn.com/ca/descarrega/) [Veure la demo interactiva](https://9xadn.com/ca/#demo-hub)
+[Descarrega 9xADN v0.06.1](https://9xadn.com/ca/descarrega/) [Veure la demo interactiva](https://9xadn.com/ca/#use-cases)
 
 ## 9xADN en resum
 
