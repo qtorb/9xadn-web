@@ -1,0 +1,61 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "9xADN",
+    "identifier": "https://9xadn.com",
+    "documentationUrl": "https://9xadn.com/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:9xadn.com:mcp:9xadn",
+      "type": "application/mcp-server+json",
+      "displayName": "9xADN",
+      "description": "9xADN lets you create, replicate and govern your own digital organisms: local rules and memory for the AIs you already use, and you approve every change.",
+      "tags": [
+        "mcp",
+        "local",
+        "memory",
+        "rules",
+        "approval",
+        "claude-desktop"
+      ],
+      "representativeQueries": [
+        "share the same rules and memory between Claude Desktop and Grok Build",
+        "local memory for AI assistants that I control",
+        "approve what an AI assistant writes to my notes"
+      ],
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.qtorb/9xadn",
+        "title": "9xADN",
+        "description": "Local MCP server for your digital organisms: rules and memory for Claude Desktop and Grok Build.",
+        "version": "0.06.6",
+        "websiteUrl": "https://9xadn.com/",
+        "repository": {
+          "url": "https://github.com/qtorb/9xadn",
+          "source": "github",
+          "id": "1501764576"
+        },
+        "icons": [
+          {
+            "src": "https://9xadn.com/icon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ],
+        "packages": [
+          {
+            "registryType": "mcpb",
+            "identifier": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.6/9xADN-0.06.6.mcpb",
+            "fileSha256": "68014d65d9618515e3c102f93d436685bee90415a4f6211ad15ca448e3ee617a",
+            "transport": {
+              "type": "stdio"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
