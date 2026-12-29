@@ -15,7 +15,7 @@ Creador i gestor dels teus organismes digitals personals (.9x), als teus propis 
 
 1. **Organismes `.9x` locals:** La teva memòria, la missió i les regles humanes de només lectura viuen com a fitxers locals al teu ordinador, sense compte obligatori ni núvol.
 2. **Accés MCP local acotat:** Assistents com Claude Desktop i Grok Build llegeixen el mateix organisme per MCP local, sota les teves regles de només lectura i l’accés mínim per assistent.
-3. **Aprovació humana abans d’aplicar:** Les propostes esperen al teu panell local amb evidència i registre d’auditoria abans que res canviï a través de 9xADN.
+3. **Aprovació humana abans d’aplicar:** Les propostes esperen al teu panell local amb evidència i registre d’auditoria abans d'aplicar una proposta a través de 9xADN.
 
 
 El cicle de vida d’un organisme digital
@@ -57,7 +57,7 @@ Activa: http://127.0.0.1:18790/?activa=personal&lang=ca
 
 ### Memòria compartida per a les teves IA
 
-Una sola memòria i unes mateixes regles que Claude Desktop i Grok Build poden llegir. Tu aproves qualsevol canvi.
+Una sola memòria i unes mateixes regles que Claude Desktop i Grok Build poden llegir. Les regles, les notes protegides i les propostes esperen la teva aprovació.
 
 Activa: http://127.0.0.1:18790/?activa=multi-llm-context&lang=ca
 
@@ -69,7 +69,7 @@ Activa: http://127.0.0.1:18790/?activa=integral-defense&lang=ca
 
 ### Guardià SEO tècnic
 
-Troba problemes tècnics al web, com una adreça canònica incorrecta o una redirecció trencada. Tu revises les troballes abans que s’escrigui cap nota.
+Troba problemes tècnics al web, com una adreça canònica incorrecta o una redirecció trencada. Les troballes es desen com a notes d’evidència; canviar una nota protegida espera la teva aprovació.
 
 Activa: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=ca
 
@@ -87,7 +87,7 @@ Activa: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=ca
 
 ### Digital Defense Explorer
 
-Revisa la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts. Les troballes esperen la teva aprovació abans d’escriure cap nota.
+Revisa la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts. Les troballes es desen com a notes d’evidència; canviar una nota protegida espera la teva aprovació.
 
 Activa: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=ca
 

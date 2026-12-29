@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Crea, replica y gobierna tus organismos digitales.
 
-Un organismo vive en tus dispositivos y da a las IA que ya usas tus reglas y tu memoria. Tú decides cada cambio.
+Un organismo vive en tus dispositivos y da a las IA que ya usas tus reglas y tu memoria. Las reglas y las propuestas esperan tu aprobación.
 
 [Elige qué quieres conseguir ↓](https://9xadn.com/es/#use-cases) · [Descargar 9xADN](https://9xadn.com/es/descarga/)
 
@@ -63,7 +63,7 @@ Explicación más larga: [Cómo funciona](https://9xadn.com/es/como-funciona/) �
 
 - Solo lectura por defecto
 - En tus dispositivos
-- Tú decides cada cambio
+- Las reglas y las propuestas esperan tu aprobación
 - Código público todos los derechos reservados
 
 Métricas de uso anónimas activadas por defecto (baja con 1 clic).

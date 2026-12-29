@@ -25,7 +25,7 @@ Ownership, memory, motion and governance differ: 2nd-gen organisms are owned by 
 
 1. **Local `.9x` organisms:** Your memory, mission, and read-only human rules live as local files on your computer—no mandatory account or cloud.
 2. **Scoped local MCP access:** Assistants like Claude Desktop and Grok Build read the same organism over local MCP, under your read-only rules and per-assistant minimum access.
-3. **Human approval before applying:** Proposals wait in your local panel with evidence and audit logging before anything changes through 9xADN.
+3. **Human approval before applying:** Proposals wait in your local panel with evidence and audit logging before a proposal is applied through 9xADN.
 
 
 The digital organism lifecycle
@@ -67,7 +67,7 @@ Activate: http://127.0.0.1:18790/?activa=personal&lang=en
 
 ### Shared memory for your AIs
 
-Keep one set of rules and notes that Claude Desktop and Grok Build can both read. You approve any change.
+Keep one set of rules and notes that Claude Desktop and Grok Build can both read. Rules, protected notes and proposals wait for your approval.
 
 Activate: http://127.0.0.1:18790/?activa=multi-llm-context&lang=en
 
@@ -79,7 +79,7 @@ Activate: http://127.0.0.1:18790/?activa=integral-defense&lang=en
 
 ### SEO Technical Guardian
 
-Find technical problems on your site, such as a wrong canonical or a broken redirect. You review the findings before any note is written.
+Find technical problems on your site, such as a wrong canonical or a broken redirect. Findings are saved as evidence notes; changing a protected note waits for your approval.
 
 Activate: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=en
 
@@ -97,7 +97,7 @@ Activate: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=en
 
 ### Digital Defense Explorer
 
-Review this computer’s Wi-Fi setup and a 20-point website check. Findings wait for your approval before any note is written.
+Review this computer’s Wi-Fi setup and a 20-point website check. Findings are saved as evidence notes; changing a protected note waits for your approval.
 
 Activate: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=en
 

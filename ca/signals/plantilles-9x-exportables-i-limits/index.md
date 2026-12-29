@@ -14,12 +14,12 @@ Crea, replica i governa els teus organismes digitals.
 Un organisme digital s’entén millor quan pots començar a partir d’un. Pots crear des de zero, compartir memòria entre les teves IA, o partir d’una plantilla actual. Activa obre una pantalla de confirmació a 9xADN en aquest ordinador. Tu hi crees l’organisme.
 
 - **Crea des de zero** · Escriu les teves regles, la memòria i els límits. Porta el mateix organisme als dispositius que autoritzis. Activa: http://127.0.0.1:18790/?activa=personal&lang=ca
-- **Memòria compartida per a les teves IA** · Una sola memòria i unes mateixes regles que Claude Desktop i Grok Build poden llegir. Tu aproves qualsevol canvi. Activa: http://127.0.0.1:18790/?activa=multi-llm-context&lang=ca
+- **Memòria compartida per a les teves IA** · Una sola memòria i unes mateixes regles que Claude Desktop i Grok Build poden llegir. Les regles, les notes protegides i les propostes esperen la teva aprovació. Activa: http://127.0.0.1:18790/?activa=multi-llm-context&lang=ca
 - **Defensa integral** · Mostra quines apps d’IA i connectors s’executen als teus ordinadors, quins es poden assolir des de la teva xarxa i què ha canviat. Tu decideixes. Les comprovacions són de només lectura, i l’exploració queda apagada fins que l’engegues. Activa: http://127.0.0.1:18790/?activa=integral-defense&lang=ca
-- **Guardià SEO tècnic** · Troba problemes tècnics al web, com una adreça canònica incorrecta o una redirecció trencada. Tu revises les troballes abans que s’escrigui cap nota. Activa: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=ca
+- **Guardià SEO tècnic** · Troba problemes tècnics al web, com una adreça canònica incorrecta o una redirecció trencada. Les troballes es desen com a notes d’evidència; canviar una nota protegida espera la teva aprovació. Activa: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=ca
 - **Google Ads: rendiment** · Mira quins termes de cerca han gastat sense convertir, i obtén una llista proposada de paraules clau negatives. 9xADN no edita les campanyes. Activa: http://127.0.0.1:18790/?activa=google-ads-performance&lang=ca
 - **GEO: entitat i autoritat** · Mira com els assistents d’IA anomenen i citen la teva marca, amb fets i fonts que pots comprovar. Activa: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=ca
-- **Digital Defense Explorer** · Revisa la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts. Les troballes esperen la teva aprovació abans d’escriure cap nota. Activa: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=ca
+- **Digital Defense Explorer** · Revisa la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts. Les troballes es desen com a notes d’evidència; canviar una nota protegida espera la teva aprovació. Activa: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=ca
 
 9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
 

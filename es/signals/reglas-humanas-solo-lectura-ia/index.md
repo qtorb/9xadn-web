@@ -38,7 +38,7 @@ Un límite que conviene tener presente: esta protección cubre lo que los asiste
 
 Las reglas a menudo empiezan como correcciones. Si rechazas dos veces el mismo tipo de propuesta, probablemente ese rechazo es una regla que todavía no has escrito. La v0.04.0 añade una consolidación local determinista, sin ningún modelo: 9xADN revisa la memoria y los descartes de un organismo y propone cambios. Detecta entradas caducadas, duplicadas o sustituidas, y rechazos repetidos (dos o más descartes con el mismo resumen o la misma condición «reconsidera si»), que propone promover a regla humana `read_only`.
 
-La propuesta aparece en el panel, y nada cambia hasta que pulsas Aplica o Descarta. Ningún modelo de lenguaje en segundo plano reescribe tu memoria ni tus reglas sin preguntarte. La regla solo queda fijada cuando tú decides que debe estarlo.
+La propuesta aparece en el panel, y nada cambia hasta que pulsas Aplica o Descarta. Ningún modelo de lenguaje en segundo plano reescribe tus reglas. Una IA conectada puede guardar o actualizar notas no protegidas, pero las notas protegidas quedan bloqueadas. La regla solo queda fijada cuando tú decides que debe estarlo.
 
 ## Fuentes
 
