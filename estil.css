@@ -806,3 +806,12 @@ progress::-moz-progress-value{background:var(--brand)}
 .vs :focus-visible,.dark :focus-visible,.foot :focus-visible,.x-codi :focus-visible{outline-color:var(--brand-on-dark)}
 .dlb{color:inherit}
 .dlget.sec .dlb:first-child{color:var(--brand-on)}
+
+/* 9xADN wordmark: one name, the 9 in brand turquoise */
+.brand{font-size:24px;letter-spacing:-.035em;color:var(--ink)}
+.wm{font-weight:700;letter-spacing:-.035em;white-space:nowrap}
+.wm9{color:var(--brand)}
+.foot .wm{display:inline-block;font-size:28px;line-height:1;color:#f1f2f3}
+.menu a:not(.pill),.menu a.lg{color:var(--ink)}
+.menu a:not(.pill):hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.hero:not(.home-hero) .menu a:not(.pill):hover,.hero:not(.home-hero) .menu a:not(.pill)[aria-current]{color:var(--ink)}
