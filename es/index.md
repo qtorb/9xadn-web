@@ -136,7 +136,7 @@ Un organismo digital personal .9x es una entidad local con un nombre, una misió
 
 ### ¿Es gratis?
 
-Es una versión de pruebas gratuita (v0.05.2). El código fuente es público en github.com/qtorb/9xadn.
+Es una versión de pruebas gratuita (v0.06.0). El código fuente es público en github.com/qtorb/9xadn.
 
 ### ¿Mis datos salen de mi ordenador?
 

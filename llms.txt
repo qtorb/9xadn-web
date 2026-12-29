@@ -2,7 +2,7 @@
 
 > Create, replicate, and govern your own digital organisms. 9xADN is the 2nd generation of personal agents: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build. Nothing they propose through 9xADN is written until a person approves it.
 
-Definition: 9xADN is a local desktop app and a local MCP server. The current test release is v0.05.2: free, unsigned. It is not a ChatGPT web plugin.
+Definition: 9xADN is a local desktop app and a local MCP server. The current test release is v0.06.0: free, unsigned. It is not a ChatGPT web plugin.
 - Compatibility: Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Other desktop assistants with local MCP can connect. ChatGPT on the web and Gemini on the web have no direct local MCP connection today.
 - Account: 9xADN has no mandatory account.
 - Storage: organisms, rules, notes and files stay on this computer. Local files rely on the operating system’s disk encryption (FileVault, BitLocker or LUKS).
@@ -15,7 +15,7 @@ MCP: Claude Desktop, Grok Build and other desktop assistants that support local 
 - Secrets: the shared memory refuses secrets, tokens and keys.
 Telemetry: Since v0.04.1, the desktop app sends 5 anonymous usage events to Umami Cloud by default (app_start, app_organism_created, app_assistant_connected, app_sync_paired, app_template_exported), with the app version, operating system and architecture, and no personal data. Anonymous usage metrics are on by default (1-click opt-out) with the toggle in the panel footer, DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
 - Remote assistants: whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
-- Known limit: v0.05.2 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened. The Windows build is scanned with Microsoft Defender and has a GitHub Actions build provenance attestation. That attestation is not Authenticode code signing.
+- Known limit: v0.06.0 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened. The Windows build is scanned with Microsoft Defender and has a GitHub Actions build provenance attestation. That attestation is not Authenticode code signing.
 Agent manifest: https://9xadn.com/agent-manifest.json
 Markdown twins: every page has a Markdown twin at the same URL plus `index.md`.
 
@@ -54,7 +54,7 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 
 ## Price, source and status
 
-- Price and source: 9xADN v0.05.2 is a free test release. Source: https://github.com/qtorb/9xadn
+- Price and source: 9xADN v0.06.0 is a free test release. Source: https://github.com/qtorb/9xadn
 - Status: https://9xadn.com/en/status/index.md
 - Download: https://9xadn.com/en/download/
 - Try: https://9xadn.com/try/
