@@ -13,7 +13,7 @@ MCP: Claude Desktop, Grok Build and other desktop assistants that support local 
 - Approvals: assistants propose, and every proposal waits in the panel until you approve or reject it; the assistant never approves.
 - Read-only checks: organisms can declare read-only site checks. Notes and CSV exports wait for human approval.
 - Secrets: the shared memory refuses secrets, tokens and keys.
-Telemetry: Since v0.04.1, the desktop app sends 10 closed anonymous usage events to Umami Cloud by default (app_first_run, app_day, organism_created, mcp_connect_started, mcp_connected, mcp_connect_failed, first_approval, exploration_run, replication_done, error), with the app version, operating system, architecture, channel and language, plus closed-list values for some events, and no personal data. Anonymous usage metrics are on by default (1-click opt-out) with the toggle in the panel footer, DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
+Telemetry: Since v0.04.1, the desktop app sends 10 closed anonymous usage events to Umami Cloud by default (app_first_run, app_day, organism_created, mcp_connect_started, mcp_connected, mcp_connect_failed, first_approval, exploration_run, replication_done, error), with the app version, operating system, architecture, channel and language, plus closed-list values for some events, and no personal data. Anonymous usage metrics are on by default (1-click opt-out) with the toggle at the top of Settings, DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
 - Remote assistants: whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
 - Known limit: v0.06.2 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened. The Windows build is scanned with Microsoft Defender and has a GitHub Actions build provenance attestation. That attestation is not Authenticode code signing.
 Agent manifest: https://9xadn.com/agent-manifest.json
@@ -56,8 +56,8 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 ## The .9x organism
 
 - Personal digital organisms (`.9x`): a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. A `.9x` organism is data and rules, never self-replicating code.
-- Replication means encrypted `.9x` data moving between your own authorized devices, never executables.
-- Optional sync between computers you pair yourself is end-to-end encrypted. Custom declarative governance does not yet travel in that sync.
+- Replication means `.9x` data moving between your own authorized devices, never executables.
+- Optional sync between computers you pair yourself works through a synced folder. Each of your authorized computers signs what it shares (Ed25519), and only signed data from computers you paired is accepted. It is not encrypted: anyone who can read the synced folder can read the rules and notes, so use a folder only you control. Data only, never executables. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
 - Background on digital organisms: https://9xadn.com/en/signals/
 
 ## Price, source and status

@@ -171,12 +171,12 @@
       "language"
     ],
     "opt_out": [
-      "panel footer toggle",
+      "toggle at the top of Settings",
       "DO_NOT_TRACK=1",
       "XEN_TELEMETRIA=0"
     ],
     "pii": false,
-    "summary": "Since v0.04.1, anonymous usage metrics are on by default (1-click opt-out). The desktop app sends 10 closed anonymous usage events to Umami Cloud, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.",
+    "summary": "Since v0.04.1, anonymous usage metrics are on by default (1-click opt-out). The desktop app sends 10 closed anonymous usage events to Umami Cloud, with no personal data. You can turn them off with one click at the top of Settings, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.",
     "closed_list_values": {
       "app_day": {
         "age": [

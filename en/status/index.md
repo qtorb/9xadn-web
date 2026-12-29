@@ -15,7 +15,7 @@ Updated on 2026-12-29
 
 ## At a glance
 
-1. **What you can try today (v0.06.2)**: Local panel, 7 templates, including starting from scratch, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.06.2)**: Local panel, 7 templates, including starting from scratch, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and signed sync, without encryption.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 
@@ -115,18 +115,18 @@ Updated on 2026-12-29
 ### v0.04.1
 
 - **9xADN v0.04.1 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
-- **v0.04.1 · Anonymous usage metrics on by default (1-click opt-out)**Starting in v0.04.1, the desktop app can send anonymous usage metrics on by default (1-click opt-out) to Umami Cloud (app.9xadn.com): 5 basic events (app_start, app_organism_created, app_assistant_connected, app_sync_paired and app_template_exported) with the app version, operating system, architecture and closed-enum tags only, and zero personal data (never organism names, file paths, rules or memory content). They are on by default and can be turned off with the 1-click toggle in the panel footer (EN / CA / ES) or by setting DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
+- **v0.04.1 · Anonymous usage metrics on by default (1-click opt-out)**Starting in v0.04.1, the desktop app can send anonymous usage metrics on by default (1-click opt-out) to Umami Cloud (app.9xadn.com): 5 basic events (app_start, app_organism_created, app_assistant_connected, app_sync_paired and app_template_exported) with the app version, operating system, architecture and closed-enum tags only, and zero personal data (never organism names, file paths, rules or memory content). They are on by default and can be turned off with the 1-click toggle at the top of Settings (EN / CA / ES) or by setting DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
 
 ### v0.04.0
 
 - **9xADN v0.04.0 for Windows, macOS and Linux**Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), with published SHA-256 sums.
-- **v0.04.0 · Core and archive memory, consolidation, Coverage Ledger and live templates**Memory is split into core notes, returned by default, and archive notes, returned on search. Deterministic local consolidation proposes moving expired, duplicate or superseded entries to the archive and raising repeated rejections to a human rule; nothing changes until you apply or discard it in the panel. The Coverage Ledger records each harness decision with the rule that allowed or blocked it, and human-rule history is versioned. Organisms can carry declarative governance (allowed tools, evidence required). Project / Client Guardian blocks contradictions with recorded prices, costs, scope, deadlines or decisions, and Personal Sentinel blocks text files that contain a real secret and stops folder copies while it is paused or hibernated. Limit: custom declarative governance does not yet travel in end-to-end sync.
+- **v0.04.0 · Core and archive memory, consolidation, Coverage Ledger and live templates**Memory is split into core notes, returned by default, and archive notes, returned on search. Deterministic local consolidation proposes moving expired, duplicate or superseded entries to the archive and raising repeated rejections to a human rule; nothing changes until you apply or discard it in the panel. The Coverage Ledger records each harness decision with the rule that allowed or blocked it, and human-rule history is versioned. Organisms can carry declarative governance (allowed tools, evidence required). Project / Client Guardian blocks contradictions with recorded prices, costs, scope, deadlines or decisions, and Personal Sentinel blocks text files that contain a real secret and stops folder copies while it is paused or hibernated. Limit: governance and per-assistant minimum-access settings stay on the computer where you set them.
 
 ### v0.03.x
 
 - **v0.03.0 · Digital organism creator and manager**From the panel you can create, switch, pause, resume, hibernate and delete personal digital organisms (.9x). Three starter templates are included: Multi-LLM Context, Project / Client Guardian and Personal Sentinel. You can export an organism as a free .9x template (name, mission, source template, human rules, optional governance rules and format metadata, never private notes, memory or history) and import a template in one click. Human rules can be edited only in the panel; assistants receive them through MCP as read-only. If the active organism is paused or hibernated, MCP refuses memory writes, reservations and action proposals. The existing shared memory stays in Multi-LLM Context. Sync across your own devices still covers only that initial organism.
 - **v0.03.1 · Organism fixes**Human rules now reach assistants through MCP intact, even when they mention words such as “password” or “token”. The initial Multi-LLM Context organism starts with its two default rules, deleting it also removes its memory as the dialog says, MCP responses show the active organism and its state, the panel refreshes organisms, and a paused organism blocks intent release and sync.
-- **v0.03.2 · Per-organism routing, bi-temporal memory, .9x packages and sync**Every MCP tool accepts an organism parameter, and reservations and rejections are kept per organism. Assistants receive your “Reconsider if…” condition back through MCP. You can edit an organism’s name, mission and optional traits. Memory is bi-temporal (valid_from, valid_until, superseded_by, as_of). An organism can be exported and imported as a full .9x package, alongside the clean free templates, and end-to-end sync across your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions.
+- **v0.03.2 · Per-organism routing, bi-temporal memory, .9x packages and sync**Every MCP tool accepts an organism parameter, and reservations and rejections are kept per organism. Assistants receive your “Reconsider if…” condition back through MCP. You can edit an organism’s name, mission and optional traits. Memory is bi-temporal (valid_from, valid_until, superseded_by, as_of). An organism can be exported and imported as a full .9x package, alongside the clean free templates, and sync across your own devices was extended to all organisms, including their human rules and notes.
 
 ### Earlier
 
@@ -184,7 +184,7 @@ Updated on 2026-12-29
 
 - Shared memory between assistantsIn .9x files on your computer, with no mandatory cloud and, since v0.04.1, anonymous usage metrics on by default (1-click opt-out).
 - You decide in the panelApprove, Reject or Pause, in one place.
-- Encrypted sync across your devicesThe .9x files travel end-to-end encrypted (X25519) and signed (Ed25519) through a folder you already sync.
+- Signed sync across your devicesThe data travels through a folder you already sync. Each of your authorized computers signs what it shares (Ed25519), and only signed data from computers you paired is accepted. It is not encrypted: anyone who can read the synced folder can read the rules and notes, so use a folder only you control. Data only, never executables. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
 
 ### What we want to validate
 

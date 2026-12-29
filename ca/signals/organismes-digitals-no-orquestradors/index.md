@@ -13,13 +13,13 @@ Crea, replica i governa els teus organismes digitals.
 
 La majoria de configuracions d’IA actuals són fluxos: una cadena de prompts, eines i passos muntada dins d’una app o d’un núvol. Funcionen fins que canvies d’app, de model o de proveïdor. Llavors el context, les regles i les decisions que has construït es queden enrere, tancats dins del producte d’algú altre.
 
-Un organisme digital `.9x` parteix de l’altre extrem. És una entitat personal portable que viu als teus dispositius; les seves dades viatgen xifrades quan es mouen entre ells. Té un nom, una missió, regles humanes i una memòria, i canvia a mesura que el corregeixes. Els models d’IA que el llegeixen i hi treballen són intercanviables: pots canviar d’IA sense perdre el teu criteri.
+Un organisme digital `.9x` parteix de l’altre extrem. És una entitat personal portable que viu als teus dispositius; quan es replica entre ells, les seves dades estan signades però no xifrades. Té un nom, una missió, regles humanes i una memòria, i canvia a mesura que el corregeixes. Els models d’IA que el llegeixen i hi treballen són intercanviables: pots canviar d’IA sense perdre el teu criteri.
 
 No és un [organisme digital](https://en.wikipedia.org/wiki/Digital_organism) en el sentit de la vida artificial (programes que es repliquen sols, com Avida o Tierra): un organisme `.9x` són dades i regles, mai codi que es copia a si mateix.
 
 Per això 9xADN és un creador i gestor d’organismes digitals, i no un orquestrador més. A la v0.06.2 ja pots crear organismes des de zero o des d’una plantilla inicial, canviar d’un a l’altre, pausar-los, hibernar-los, exportar-los i eliminar-los, i governar des d’un sol panell el que els assistents proposen a través de 9xADN.
 
-Un organisme no és lliure de fer el que vulgui. Viu només als teus dispositius autoritzats, replica dades `.9x` xifrades i mai executables, i tot el que es proposa a través de 9xADN espera la teva aprovació.
+Un organisme no és lliure de fer el que vulgui. Viu només als teus dispositius autoritzats, replica dades `.9x` i mai executables, i tot el que es proposa a través de 9xADN espera la teva aprovació. Cadascun dels teus ordinadors autoritzats signa el que comparteix (Ed25519), i només s’accepten dades signades pels ordinadors que has aparellat. No està xifrat: qualsevol persona que pugui llegir la carpeta sincronitzada pot llegir les regles i les notes, així que fes servir una carpeta que només controlis tu. Només dades, mai executables.
 
 ## Fonts
 

@@ -186,9 +186,9 @@ Hexagonal architecture (ports and adapters). The core doesn’t know where data 
 
 The core and use cases are written in Go, using the standard library, and talk to everything else only through ports: the MCP server, the panel, the files and the sync mailbox.
 
-### End-to-end encryption
+### Signed sync, without encryption
 
-If you sync across your devices, `.9x` files are encrypted for each recipient device with X25519 and signed with Ed25519, and travel through a folder you already sync.
+If you sync across your devices, the data travels as a snapshot through a folder you already sync. Each of your authorized computers signs what it shares (Ed25519), and only signed data from computers you paired is accepted. It is not encrypted: anyone who can read the synced folder can read the rules and notes, so use a folder only you control. Data only, never executables. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
 
 ### SHA-256 chained log
 
