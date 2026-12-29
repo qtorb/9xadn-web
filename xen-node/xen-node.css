@@ -169,3 +169,8 @@
 .x-os.x-os-detectat .x-os-det{display:inline-block}
 .x-dl .x-os .go{font-size:17px}
 }
+
+/* brand color: preserve secondary download controls */
+.x-dl .x-mac-opts .go,.x-dl .x-os .x-os-sec{background:transparent;color:var(--ink)}
+.x-dl .x-mac-opts .go:hover,.x-dl .x-mac-opts .go:active,.x-dl .x-os .x-os-sec:hover,.x-dl .x-os .x-os-sec:active{background:var(--ink);color:var(--bg)}
+.x-dl .go:focus-visible{outline-color:var(--brand)}
