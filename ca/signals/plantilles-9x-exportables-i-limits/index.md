@@ -5,25 +5,31 @@ Updated: 2026-12-26
 
 Per [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verificat contra el codi: v0.06.1 · 27 des 2026
+Verificat contra el codi: v0.06.2 · 27 des 2026
 
 # Plantilles .9x gratuïtes exportables i límits honestos
 
 Crea, replica i governa els teus organismes digitals.
 
-Un organisme digital s’entén millor quan pots començar a partir d’un. La v0.06.1 et permet crear des de zero, o partir d’una plantilla especialitzada actual:
+Un organisme digital s’entén millor quan pots començar a partir d’un. Pots crear des de zero, compartir memòria entre les teves IA, o partir d’una plantilla actual. Activa obre una pantalla de confirmació a 9xADN en aquest ordinador. Tu hi crees l’organisme.
 
-- **Crea des de zero** · escriu les teves regles, memòria i límits en un fitxer .9x portable.
-- **Guardià SEO tècnic** · comprovacions de SEO tècnic amb [EVIDÈNCIA] vs [HIPÒTESI].
-- **GEO: entitat i autoritat** · com les IA anomenen i citen una marca.
-- **Google Ads: rendiment** · 20 regles Meridian.
-- **Digital Defense Explorer** · postura Wi-Fi de només lectura i auditoria web de 20 punts.
+- **Crea des de zero** · Escriu les teves regles, la memòria i els límits. Porta el mateix organisme als dispositius que autoritzis. Activa: http://127.0.0.1:18790/?activa=personal&lang=ca
+- **Memòria compartida per a les teves IA** · Una sola memòria i unes mateixes regles que Claude Desktop i Grok Build poden llegir. Tu aproves qualsevol canvi. Activa: http://127.0.0.1:18790/?activa=multi-llm-context&lang=ca
+- **Defensa integral** · Mostra quines apps d’IA i connectors s’executen als teus ordinadors, quins es poden assolir des de la teva xarxa i què ha canviat. Tu decideixes. Les comprovacions són de només lectura, i l’exploració queda apagada fins que l’engegues. Activa: http://127.0.0.1:18790/?activa=integral-defense&lang=ca
+- **Guardià SEO tècnic** · Troba problemes tècnics al web, com una adreça canònica incorrecta o una redirecció trencada. Tu revises les troballes abans que s’escrigui cap nota. Activa: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=ca
+- **Google Ads: rendiment** · Mira quins termes de cerca han gastat sense convertir, i obtén una llista proposada de paraules clau negatives. 9xADN no edita les campanyes. Activa: http://127.0.0.1:18790/?activa=google-ads-performance&lang=ca
+- **GEO: entitat i autoritat** · Mira com els assistents d’IA anomenen i citen la teva marca, amb fets i fonts que pots comprovar. Activa: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=ca
+- **Digital Defense Explorer** · Revisa la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts. Les troballes esperen la teva aprovació abans d’escriure cap nota. Activa: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=ca
 
-Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació conté el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format: mai notes privades, memòria ni historial, i mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets. Pots inspeccionar un exemple sintètic exportat per 9xADN v0.06.1: [digital-defense-explorer.v0047.ca.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json).
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
+
+Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació conté el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format: mai notes privades, memòria ni historial, i mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets. Pots inspeccionar un exemple sintètic exportat per 9xADN v0.06.2: [digital-defense-explorer.v0047.ca.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json).
 
 ## Plantilles especialitzades (.9x-template.json)
 
-Quatre plantilles especialitzades de nivell professional separen l’[EVIDÈNCIA] (dades primàries observades o mesurades amb font, eina i data) de la [HIPÒTESI] (qualsevol inferència o recomanació no validada, amb com es comprovarà). Les pots importar directament a 9xADN v0.06.1 (Configuració → Importa un fitxer .9x).
+Quatre plantilles especialitzades de nivell professional separen l’[EVIDÈNCIA] (dades primàries observades o mesurades amb font, eina i data) de la [HIPÒTESI] (qualsevol inferència o recomanació no validada, amb com es comprovarà). Les pots importar directament a 9xADN v0.06.2 (Configuració → Importa un fitxer .9x).
 
 - [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json) · `seo-technical-guardian.ca.9x-template.json`
 - [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json) · `geo-entity-authority.ca.9x-template.json`
@@ -41,12 +47,12 @@ Les plantilles de nivell 2 afegeixen execució nativa (`organism.execucio`) i re
 
 Replicar, a 9xADN, vol dir que dades `.9x` xifrades es mouen entre els teus propis dispositius autoritzats. Mai vol dir executables, i mai vol dir estendre’s a dispositius que no són teus. Des de la v0.03.2, la sincronització xifrada d’extrem a extrem entre els teus dispositius cobreix tots els organismes, incloent-hi les marques de només lectura, el projecte, les regles humanes, els camps temporals i els esborrats. La governança declarativa personalitzada encara no viatja amb aquesta sincronització: a l’altre dispositiu s’aplica la governança per defecte de la plantilla d’origen.
 
-I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.06.1 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.
+I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.06.2 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.
 
-[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.06.1](https://9xadn.com/ca/descarrega/)
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.06.2](https://9xadn.com/ca/descarrega/)
 
 ## Prova-ho amb l’organisme inicial
 
-Descarrega 9xADN v0.06.1 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
+Descarrega 9xADN v0.06.2 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.06.1](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.06.2](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)

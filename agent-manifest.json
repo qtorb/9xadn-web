@@ -1,19 +1,34 @@
 {
   "name": "9xADN",
-  "version": "0.06.1",
+  "version": "0.06.2",
   "description": "Create, replicate, and govern your own digital organisms. 9xADN is the 2nd generation of personal agents: self-contained .9x digital organisms that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your authorized devices, and govern Claude Desktop and Grok Build. A person approves every note update and file export. Not a ChatGPT web plugin.",
   "website": "https://9xadn.com/",
   "repository": "https://github.com/qtorb/9xadn",
-  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.06.1",
-  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.1/SHA256SUMS.txt",
+  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.06.2",
+  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.2/SHA256SUMS.txt",
   "download_page": "https://9xadn.com/en/download/",
   "download_page_legacy": "https://9xadn.com/xen-node/",
   "try_page": "https://9xadn.com/try/",
+  "homepage_templates": [
+    "multi-llm-context",
+    "integral-defense",
+    "seo-technical-guardian",
+    "google-ads-performance",
+    "geo-entity-authority",
+    "personal"
+  ],
+  "homepage_note": "The homepage shows six starting cards. Digital Defense Explorer stays on the try page. Each card opens http://127.0.0.1:18790/?activa=<template-id>&lang=<en|ca|es>.",
   "compatibility": "Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Not a ChatGPT web plugin.",
-  "digital_organisms": "A personal digital organism (.9x) is a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. It lives on your computer and replicates only to devices you authorize. Data and rules only; never self-replicating code. Create one from scratch, or start from SEO Technical Guardian, Google Ads Performance, GEO Entity & Authority, or Digital Defense Explorer.",
+  "digital_organisms": "A personal digital organism (.9x) is a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. It lives on your computer and replicates only to devices you authorize. Data and rules only; never self-replicating code. Create one from scratch, share memory across your AIs, or start from Integral Defense, SEO Technical Guardian, Google Ads Performance, GEO Entity & Authority, or Digital Defense Explorer.",
   "llms_txt": "https://9xadn.com/llms.txt",
   "example_template": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
   "specialized_templates": [
+    {
+      "name": "Integral Defense",
+      "id": "integral-defense",
+      "summary": "Read-only view of which AI apps and connectors run on your computers, which ones the network can reach, and what changed. You decide. Exploration stays off until you turn it on.",
+      "activate": "http://127.0.0.1:18790/?activa=integral-defense&lang=en"
+    },
     {
       "name": "SEO Technical Guardian",
       "url": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json",
@@ -21,7 +36,9 @@
         "en": "https://9xadn.com/examples/seo-technical-guardian.9x-template.json",
         "ca": "https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json",
         "es": "https://9xadn.com/examples/seo-technical-guardian.es.9x-template.json"
-      }
+      },
+      "id": "seo-technical-guardian",
+      "activate": "http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=en"
     },
     {
       "name": "GEO Entity & Authority",
@@ -30,7 +47,9 @@
         "en": "https://9xadn.com/examples/geo-entity-authority.9x-template.json",
         "ca": "https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json",
         "es": "https://9xadn.com/examples/geo-entity-authority.es.9x-template.json"
-      }
+      },
+      "id": "geo-entity-authority",
+      "activate": "http://127.0.0.1:18790/?activa=geo-entity-authority&lang=en"
     },
     {
       "name": "Google Ads Performance & Spend Control",
@@ -39,7 +58,9 @@
         "en": "https://9xadn.com/examples/google-ads-performance.9x-template.json",
         "ca": "https://9xadn.com/examples/google-ads-performance.ca.9x-template.json",
         "es": "https://9xadn.com/examples/google-ads-performance.es.9x-template.json"
-      }
+      },
+      "id": "google-ads-performance",
+      "activate": "http://127.0.0.1:18790/?activa=google-ads-performance&lang=en"
     },
     {
       "name": "Digital Defense Explorer",
@@ -48,12 +69,18 @@
         "en": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
         "ca": "https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json",
         "es": "https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json"
-      }
+      },
+      "id": "digital-defense-explorer",
+      "activate": "http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=en"
     }
   ],
   "organisms_in_motion": {
     "scheduled_exploration": "off by default",
-    "sensors": ["wifi_posture", "web_launch_audit", "http_audit"],
+    "sensors": [
+      "wifi_posture",
+      "web_launch_audit",
+      "http_audit"
+    ],
     "evidence": "[EVIDENCE] before any note or file change",
     "replication": "Ed25519 signatures across authorized devices only",
     "upgrade_handoff": "local token-authenticated handoff from an older running copy"
@@ -153,7 +180,9 @@
         "en": "https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json",
         "ca": "https://9xadn.com/examples/seo-technical-guardian.v0044.ca.9x-template.json",
         "es": "https://9xadn.com/examples/seo-technical-guardian.v0044.es.9x-template.json"
-      }
+      },
+      "id": "seo-technical-guardian",
+      "activate": "http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=en"
     },
     {
       "name": "GEO Entity & Authority",
@@ -163,7 +192,9 @@
         "en": "https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json",
         "ca": "https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json",
         "es": "https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json"
-      }
+      },
+      "id": "geo-entity-authority",
+      "activate": "http://127.0.0.1:18790/?activa=geo-entity-authority&lang=en"
     },
     {
       "name": "Google Ads Performance & Spend Control",
@@ -173,7 +204,9 @@
         "en": "https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json",
         "ca": "https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json",
         "es": "https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json"
-      }
+      },
+      "id": "google-ads-performance",
+      "activate": "http://127.0.0.1:18790/?activa=google-ads-performance&lang=en"
     },
     {
       "name": "Digital Defense Explorer",
@@ -183,7 +216,26 @@
         "en": "https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json",
         "ca": "https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json",
         "es": "https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json"
-      }
+      },
+      "id": "digital-defense-explorer",
+      "activate": "http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=en"
     }
-  ]
+  ],
+  "template_activation": {
+    "url": "http://127.0.0.1:18790/?activa=<template-id>&lang=<en|ca|es>",
+    "host": "127.0.0.1",
+    "port": 18790,
+    "fallback_ports": "If 18790 is taken, the app uses the next free port up to 18809. Home shows the same templates.",
+    "ids": [
+      "multi-llm-context",
+      "personal",
+      "integral-defense",
+      "seo-technical-guardian",
+      "digital-defense-explorer",
+      "google-ads-performance",
+      "geo-entity-authority"
+    ],
+    "behavior": "The link only opens a confirmation screen in the local app. The person creates the organism there. A website must not fetch or POST to the panel, and must not say the organism is already created. Use 127.0.0.1, not localhost.",
+    "requires": "9xADN installed and open on this computer."
+  }
 }

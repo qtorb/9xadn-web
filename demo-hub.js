@@ -1,5 +1,5 @@
 "use strict";
-// demo-hub: simulació interactiva de 3 escenes del Hub (dades d'exemple, projecte Tramuntana).
+// demo-hub: interactive 3-scene simulation of the panel (example Ads data).
 // No es connecta a cap assistent ni desa res: només canvia l'estat visual del diagrama.
 (function () {
   const root = document.getElementById("demo-hub");

@@ -1,15 +1,15 @@
 Canonical: https://9xadn.com/es/como-funciona/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Cómo funciona 9xADN, con un ejemplo real
 
 Crea, replica y gobierna tus organismos digitales.
 
-9xADN es el creador y gestor de tus organismos digitales personales (.9x). Esta página empieza por el ciclo de vida de un organismo digital: crear, cambiar, reglas humanas de solo lectura, pausar o hibernar, y exportar o importar. El ejemplo de abajo muestra la Plantilla #1, el organismo Multi-LLM Context («Cambia de IA, no de criterio.»). Si trabajas con más de una IA, este es el caso de cada día. Acuerdas con Claude Desktop un criterio para la propuesta Tramuntana, y 9xADN lo guarda en la memoria compartida de tu ordenador. Más tarde abres Grok Build para continuar la propuesta: puede leer el mismo criterio, sin copiar y pegar. Si Grok Build propone un cambio a través de 9xADN, la propuesta espera en el panel hasta que la apruebas o la rechazas.
+9xADN es el creador y gestor de tus organismos digitales personales (.9x). Esta página empieza por el ciclo de vida de un organismo digital: crear, cambiar, reglas humanas de solo lectura, pausar o hibernar, y exportar o importar. Elige una plantilla abajo y actívala en 9xADN en este ordenador. La app abre una pantalla de confirmación. Tú creas el organismo allí. Si más tarde un asistente propone un cambio a través de 9xADN, la propuesta espera en el panel hasta que la apruebas o la rechazas.
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
-[Descarga 9xADN v0.06.1](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#demo-hub)
+[Descarga 9xADN v0.06.2](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#use-cases)
 
 ## 9xADN en resumen
 
@@ -22,11 +22,11 @@ El ciclo de vida de un organismo digital
 
 ## El ciclo de vida de un organismo digital de 9xADN
 
-9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.06.1, cada organismo sigue el mismo ciclo de vida:
+9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.06.2, cada organismo sigue el mismo ciclo de vida:
 
 1. **Crear**
 
-   Crea un organismo desde cero, o parte de Guardián SEO técnico, GEO: entidad y autoridad, Google Ads: rendimiento (20 reglas Meridian) o Digital Defense Explorer.
+   Crea un organismo desde cero, comparte memoria entre tus IA, o parte de Defensa integral, Guardián SEO técnico, GEO: entidad y autoridad, Google Ads: rendimiento o Digital Defense Explorer.
 2. **Cambiar**
 
    Cambia de un organismo a otro con el selector de arriba del panel. Cada organismo conserva su nombre, su misión, su memoria y sus reglas humanas.
@@ -40,51 +40,60 @@ El ciclo de vida de un organismo digital
 
    Exporta cualquier organismo como plantilla `.9x-template.json` limpia, con el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato, nunca notas privadas, memoria, historial ni secretos, o como paquete `.9x` completo (`<slug>.9x.json`) con su identidad, los rasgos, las reglas humanas, la memoria y el estado del ciclo de vida, e importa una plantilla o un paquete con un clic.
 
-Los asistentes se conectan al organismo activo, y tú gobiernas desde el panel lo que proponen a través de 9xADN. El ejemplo de abajo muestra cómo la Plantilla inicial #1, el organismo Multi-LLM Context, conecta Claude Desktop y Grok Build.
+Los asistentes se conectan al organismo activo, y tú gobiernas desde el panel lo que proponen a través de 9xADN. Las plantillas de abajo son la forma de empezar.
 
 
-De un vistazo
+Empieza aquí
 
-## Plantilla #1 · Multi-LLM Context: comparte contexto entre Claude Desktop y Grok Build
+## Elige una plantilla y actívala
 
-Ejemplo: Claude Desktop guarda un criterio en la memoria compartida y Grok Build quiere aplicarlo. 9xADN, en tu ordenador, te muestra la propuesta y espera tu decisión.
+Cada botón Activar abre 9xADN en este ordenador con esa plantilla seleccionada. Tú confirmas antes de que se cree nada.
 
-9xADN · Tu ordenador
+### Crea desde cero
 
-9*x*1 acción espera tu sí
+Escribe tus reglas, memoria y límites. Lleva el mismo organismo a los dispositivos que autorices.
 
-C
+Activar: http://127.0.0.1:18790/?activa=personal&lang=es
 
-**Claude Desktop**Ha guardado un criterio en la memoria compartida
+### Memoria compartida para tus IA
 
-GB
+Una sola memoria y las mismas reglas que Claude Desktop y Grok Build pueden leer. Tú apruebas cualquier cambio.
 
-**Grok Build**Espera tu sí para aplicarlo
+Activar: http://127.0.0.1:18790/?activa=multi-llm-context&lang=es
 
-+
+### Defensa integral
 
-**+ Otros asistentes compatibles**Se conectan al mismo 9xADN de tu ordenador
+Muestra qué apps de IA y conectores se ejecutan en tus ordenadores, cuáles se pueden alcanzar desde tu red y qué ha cambiado. Tú decides. Las comprobaciones son de solo lectura, y la exploración queda apagada hasta que la enciendes.
 
-Comparte memoria
-Lee la memoria
-Pide permiso
+Activar: http://127.0.0.1:18790/?activa=integral-defense&lang=es
 
-9*x*En tu ordenador.9x local
+### Guardián SEO técnico
 
-- Memoria compartida
-- Espera tu sí
+Encuentra problemas técnicos en tu web, como una dirección canónica incorrecta o una redirección rota. Tú revisas los hallazgos antes de que se escriba cualquier nota.
 
-1Pendiente de tu decisión
+Activar: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=es
 
-GB**Grok Build** · propone una acción
+### Google Ads: rendimiento
 
-«Aplicar el criterio que Claude ha guardado en la memoria compartida»
+Mira qué términos de búsqueda han gastado sin convertir, y obtén una lista propuesta de palabras clave negativas. 9xADN no edita tus campañas.
 
-Rechaza✓ ApruebaPausa
+Activar: http://127.0.0.1:18790/?activa=google-ads-performance&lang=es
 
-Diagrama de ejemplo: Claude Desktop guarda un criterio en la memoria compartida .9x de 9xADN, en tu ordenador. Grok Build lee esa memoria y pide permiso para aplicar el criterio. La propuesta aparece en el panel, donde tú decides: Aprueba, Rechaza o Pausa. Otros asistentes compatibles pueden conectarse al mismo 9xADN de tu ordenador.
+### GEO: entidad y autoridad
 
-Paso a paso
+Mira cómo los asistentes de IA nombran y citan tu marca, con hechos y fuentes que puedes comprobar.
+
+Activar: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=es
+
+### Digital Defense Explorer
+
+Revisa la Wi-Fi de este ordenador y una comprobación web de 20 puntos. Los hallazgos esperan tu aprobación antes de escribir cualquier nota.
+
+Activar: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=es
+
+9xADN tiene que estar instalado y abierto en este ordenador. [Descargar 9xADN](https://9xadn.com/es/descarga/)
+
+¿No se abre? Abre 9xADN. Si otro programa usa el puerto 18790, la app elige el siguiente libre (hasta 18809), e Inicio muestra las mismas plantillas.
 
 ## Tres pasos: conecta, comparte y decide
 
@@ -142,7 +151,7 @@ Al terminar, «Cerrar 9xADN» pide confirmación y detiene el programa de forma 
 
 Inicio muestra tus asistentes y las aprobaciones que te esperan. Al lado, cuatro pestañas: Memoria (el cuaderno compartido .9x, con criterios, proyectos e historial), Asistentes (estado de conexión y configuración), Actividad (reservas temporales, historial de propuestas, uso local y propuestas rechazadas) y Configuración (carpetas y copias, auditoría Git y configuración manual MCP).
 
-El panel de 9xADN v0.06.1 está disponible en catalán, español e inglés.
+El panel de 9xADN v0.06.2 está disponible en catalán, español e inglés.
 
 Transparencia
 
@@ -151,7 +160,7 @@ Transparencia
 - **No es un antivirus ni un bloqueo del sistema operativo.** Tu aprobación solo cubre lo que los asistentes proponen a través de 9xADN. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 - **«Pausar la coordinación» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
 - **No es una nube.** No hay ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud; puedes desactivarlos con un clic. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
-- **No está firmado.** La v0.06.1 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
+- **No está firmado.** La v0.06.2 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
 
 La arquitectura
 
