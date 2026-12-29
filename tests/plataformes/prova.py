@@ -869,7 +869,9 @@ def prepare_mac():
             logs = cmd(["log", "show", "--last", "2m", "--style", "compact", "--predicate",
                         '(process == "CoreServicesUIAgent" OR process == "syspolicyd") AND (eventMessage CONTAINS[c] "9xADN" OR eventMessage CONTAINS[c] "xen-node")'],
                        timeout=25)
-            INFO["quarantined_launch"] = {"open": c, "started": started,
+            # Conserva el text de l'avís llegit abans; si no, la comprovació el veia buit.
+            INFO["quarantined_launch"] = {"dialog": INFO.get("quarantined_launch", {}).get("dialog", dialog),
+                                          "open": c, "started": started,
                                           "logs": {"exit": logs["exit"], "output": logs["output"][-5000:]}}
             # Tanca l'avís amb «Done», com faria l'usuari. No mou l'app a la paperera.
             dismiss_js = 'const se = Application("System Events");\nlet found = [];\nfor (const pr of se.processes()) {\n  try {\n    for (const w of pr.windows()) {\n      try {\n        for (const b of w.buttons()) {\n          if (b.name() === "Done" || b.name() === "Cancel") {\n            found.push(pr.name() + ": " + b.name());\n            b.click();\n          }\n        }\n      } catch (e) {}\n    }\n  } catch (e) {}\n}\nfound.join(", ");'
