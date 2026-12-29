@@ -5,8 +5,9 @@ import socket, stat, struct, subprocess, sys, tempfile, threading, time
 import traceback, urllib.error, urllib.request
 from pathlib import Path
 
-TAG = "xen-node-v0.06.4"
-VERSION = "0.06.4"
+TAG = os.environ.get("PROVA_TAG", "xen-node-v0.06.4").strip() or "xen-node-v0.06.4"
+assert re.fullmatch(r"xen-node-v[0-9]+\.[0-9]{2}\.[0-9]+(-rc[0-9]+)?", TAG), TAG
+VERSION = TAG[len("xen-node-v"):].split("-rc")[0]
 BASE_URL = f"https://github.com/qtorb/9xadn-web/releases/download/{TAG}/"
 WIN_SHA = "5a7f031d97f9273df702ccff56528e507dab1ff81431511ad26913c4c30aefbe"
 MAC = sys.platform == "darwin"
@@ -257,7 +258,8 @@ def download():
         actual = hashlib.sha256((DL / name).read_bytes()).hexdigest()
         assert actual == expected, f"SHA-256 incorrecte: {name}: {actual} != {expected}"
         verified[name] = actual
-    assert verified["xen-node-windows-amd64.exe"] == WIN_SHA
+    if TAG == "xen-node-v0.06.4":
+        assert verified["xen-node-windows-amd64.exe"] == WIN_SHA
     INFO["checksums"] = verified
     with open(OUT / "checksums-verificats.txt", "w", encoding="utf-8") as f:
         for name, h in verified.items():
@@ -539,7 +541,12 @@ def ui_tests(browser, n):
         st = org_state(n)
         assert st["primera_vegada"] is False, st
         assert len(st["organismes"]) == 1 and st["organismes"][0]["plantilla_origen"] == "multi-llm-context", st
-        return st["organismes"][0]
+        o0 = st["organismes"][0]
+        assert o0["nom"] == "Memoria compartida", "Nom de l'organisme: " + str(o0["nom"])
+        assert o0["id"] == "multi-llm-context", o0
+        assert "Multi-LLM Context" not in pg.locator("body").inner_text()
+        shot(pg, "04-organisme-memoria-compartida")
+        return o0
     check("Creació de Memoria compartida des de la interfície", create)
 
     def organism():
@@ -697,6 +704,50 @@ def replication(browser, binary):
         return f'A: {sa.get("darrer_estat")}; B: {sb.get("darrer_estat")}; {len(conflicts)} canvi(s) pendent(s) a B, encara no aplicat'
     check("Rèplica d'una regla pendent", sync_rule)
 
+    def replica_rows():
+        vb = api(B, "/api/replica")
+        pg = new_page(browser)
+        try:
+            pg.goto(B["url"] + "/?lang=es", wait_until="domcontentloaded")
+            pg.wait_for_selector("h1")
+            pg.wait_for_timeout(800)
+            assert pg.locator(".barra").count(), "B no mostra el panell"
+            open_replica(pg, B)
+            rows = pg.locator("li.org-f")
+            texts = [rows.nth(i).inner_text() for i in range(rows.count())]
+            revoke = pg.get_by_role("button", name="Revocar", exact=True).count()
+            shot(pg, "09-replica-files-B", full=True)
+        finally:
+            pg.context.close()
+        own = vb.get("device_id")
+        seen = vb.get("dispositius_vistos") or []
+        ids = [d.get("device_id") for d in seen]
+        assert own not in ids, ("aquest ordinador surt a la llista", ids)
+        assert len(ids) == len(set(ids)) == 1, ids
+        assert len(texts) == 1 and revoke == 1, (texts, revoke)
+        assert vb.get("device_name") not in texts[0], texts
+        return f"files: {texts}; Revocar: {revoke}; dispositius_vistos: {len(ids)}"
+    check("Réplica: una fila per ordinador aparellat", replica_rows)
+
+    def pending_text():
+        pg = new_page(browser)
+        try:
+            pg.goto(B["url"] + "/?lang=es", wait_until="domcontentloaded")
+            pg.wait_for_selector("h1")
+            pg.wait_for_timeout(800)
+            open_replica(pg, B)
+            body = pg.locator("body").inner_text()
+            spans = pg.locator(".repl-conflicte-text")
+            shown = [spans.nth(i).inner_text() for i in range(spans.count())]
+            shot(pg, "10-replica-canvi-pendent-B", full=True)
+        finally:
+            pg.context.close()
+        assert rule in body, "el canvi pendent no mostra el text de la regla"
+        assert not re.search(r"regla: rh-", body), "el canvi pendent mostra l'identificador"
+        assert shown and all(x.strip() == rule for x in shown), shown
+        return f"text mostrat: {shown}"
+    check("Canvi pendent amb el text de la regla", pending_text)
+
     def encrypted():
         secrets = ["SECRETO_ORGANISMO_PLATAFORMAS", "SECRETO_MISION_PLATAFORMAS",
                    "SECRETO_TITULO_PLATAFORMAS", rule, "Ask before changing a saved rule",
@@ -780,10 +831,21 @@ def prepare_mac():
                 return "signat amb certificat"
             return "indeterminat"
         g["signature"] = {"app": kind(g["codesign_app"]), "inner": kind(g["codesign_inner"]), "cli": kind(g["codesign_cli"])}
+        g["code_resources"] = (app / "Contents" / "_CodeSignature" / "CodeResources").is_file()
+        g["bundle_files"] = sorted(str(x.relative_to(app)) for x in app.rglob("*") if x.is_file())
         INFO["gatekeeper"] = g
         return json.dumps({"spctl": g["spctl_app"], "signature": g["signature"],
                            "gatekeeper": g["gatekeeper_status"]}, ensure_ascii=False)
     check("Diagnosi de Gatekeeper", gatekeeper)
+
+    def sealed():
+        g = INFO["gatekeeper"]
+        v = g["codesign_verify"]
+        assert g["code_resources"], "falta Contents/_CodeSignature/CodeResources"
+        assert v["exit"] == 0, v
+        assert "valid on disk" in v["output"] and "satisfies its Designated Requirement" in v["output"], v
+        return json.dumps({"codesign_verify": v, "files": g["bundle_files"]}, ensure_ascii=False)
+    check("Signatura del paquet sencer (codesign --verify --deep --strict)", sealed)
     check("Icona nova de l'aplicació", lambda: extract_icon(app))
 
     n = make_node("app")
@@ -800,21 +862,31 @@ def prepare_mac():
             except RuntimeError:
                 pass
             desktop("00-macos-primer-intento-cuarentena")
+            dialog_js = 'const se = Application("System Events");\nlet out = [];\nfor (const pr of se.processes()) {\n  try {\n    for (const w of pr.windows()) {\n      let texts = [], buttons = [], title = "";\n      try { texts = w.staticTexts().map(t => String(t.value() || t.name() || "")); } catch (e) {}\n      try { buttons = w.buttons().map(b => String(b.name() || "")); } catch (e) {}\n      try { title = String(w.name() || ""); } catch (e) {}\n      if (texts.length || buttons.length) out.push(pr.name() + " | " + title + " | " + texts.join(" / ") + " | botons: " + buttons.join(", "));\n    }\n  } catch (e) {}\n}\nout.join("\\n");'
+            dialog = cmd(["osascript", "-l", "JavaScript", "-e", dialog_js], timeout=30)
+            INFO["quarantined_launch"]["dialog"] = dialog
+            (OUT / "00-macos-avis-quarantena.txt").write_text(dialog["output"] + "\n", encoding="utf-8")
             logs = cmd(["log", "show", "--last", "2m", "--style", "compact", "--predicate",
                         '(process == "CoreServicesUIAgent" OR process == "syspolicyd") AND (eventMessage CONTAINS[c] "9xADN" OR eventMessage CONTAINS[c] "xen-node")'],
                        timeout=25)
             INFO["quarantined_launch"] = {"open": c, "started": started,
                                           "logs": {"exit": logs["exit"], "output": logs["output"][-5000:]}}
             # Tanca l'avís amb «Done», com faria l'usuari. No mou l'app a la paperera.
-            dismiss_js = 'const se = Application("System Events");\nlet found = [];\nfor (const pr of se.processes()) {\n  try {\n    for (const w of pr.windows()) {\n      try {\n        for (const b of w.buttons()) {\n          if (b.name() === "Done") {\n            found.push(pr.name() + ": Done");\n            b.click();\n          }\n        }\n      } catch (e) {}\n    }\n  } catch (e) {}\n}\nfound.join(", ");'
+            dismiss_js = 'const se = Application("System Events");\nlet found = [];\nfor (const pr of se.processes()) {\n  try {\n    for (const w of pr.windows()) {\n      try {\n        for (const b of w.buttons()) {\n          if (b.name() === "Done" || b.name() === "Cancel") {\n            found.push(pr.name() + ": " + b.name());\n            b.click();\n          }\n        }\n      } catch (e) {}\n    }\n  } catch (e) {}\n}\nfound.join(", ");'
             dismiss = cmd(["osascript", "-l", "JavaScript", "-e", dismiss_js], timeout=30)
             INFO["quarantined_launch"]["dismiss_attempt"] = dismiss
             time.sleep(1)
         finally:
             stop_all_primary()
             reset_launchctl()
-        return ("L'aplicació amb quarantena ha arrencat sense mostrar cap bloqueig"
-                if started else "L'aplicació amb quarantena no ha arrencat; el sistema l'ha retingut")
+        text = INFO["quarantined_launch"].get("dialog", {}).get("output", "")
+        low = text.lower()
+        assert "damaged" not in low and "dañad" not in low and "malmesa" not in low, "Avís de «malmesa»: " + text
+        if not started:
+            assert "could not verify" in low or "not opened" in low or "cannot be opened" in low, "No s'ha llegit l'avís de Gatekeeper: " + text
+        return (("L'aplicació amb quarantena ha arrencat sense mostrar cap bloqueig"
+                 if started else "L'aplicació amb quarantena no ha arrencat; el sistema l'ha retingut")
+                + " · avís: " + " ".join(text.split()))
     check("Primer intent amb quarantena", quarantined)
 
     def approved():
@@ -869,7 +941,7 @@ def prepare_windows():
         info["zone_after_simulating_browser"] = ps(f"Get-Content -LiteralPath {psq(exe)} -Stream Zone.Identifier")
         info["powershell_sha256"] = ps(f"(Get-FileHash -LiteralPath {psq(exe)} -Algorithm SHA256).Hash")
         assert info["authenticode"]["exit"] == 0, info
-        assert info["powershell_sha256"]["output"].lower() == WIN_SHA
+        assert info["powershell_sha256"]["output"].lower() == INFO["checksums"]["xen-node-windows-amd64.exe"]
         INFO["windows_security"] = info
         return "Authenticode: " + " ".join(info["authenticode"]["output"].split()) + "; SHA-256 correcte"
     check("Diagnosi de Windows SmartScreen", windows_security)
