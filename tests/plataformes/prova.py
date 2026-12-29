@@ -226,9 +226,18 @@ def download():
     ua = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36"
           if WIN else "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15")
     def get(name):
-        c = cmd([curl, "-fL", "--retry", "3", "--retry-delay", "2", "-sS", "-A", ua,
-                 "-o", DL / name, BASE_URL + name], timeout=180)
-        assert c["exit"] == 0, (name, c)
+        failures = []
+        for attempt in range(6):
+            c = cmd([curl, "-fL", "--retry", "3", "--retry-all-errors", "--retry-delay", "2",
+                     "--connect-timeout", "20", "--max-time", "120", "-sS", "-A", ua,
+                     "-o", DL / name, BASE_URL + name], timeout=400)
+            if c["exit"] == 0:
+                if failures:
+                    INFO.setdefault("download_retries", {})[name] = failures
+                return
+            failures.append(c)
+            time.sleep(min(5 * (attempt + 1), 20))
+        raise AssertionError((name, failures))
     get("SHA256SUMS.txt")
     shutil.copy(DL / "SHA256SUMS.txt", OUT / "SHA256SUMS.txt")
     sums = {}
@@ -796,6 +805,11 @@ def prepare_mac():
                        timeout=25)
             INFO["quarantined_launch"] = {"open": c, "started": started,
                                           "logs": {"exit": logs["exit"], "output": logs["output"][-5000:]}}
+            # Tanca l'avís amb «Done», com faria l'usuari. No mou l'app a la paperera.
+            dismiss_js = 'const se = Application("System Events");\nlet found = [];\nfor (const pr of se.processes()) {\n  try {\n    for (const w of pr.windows()) {\n      try {\n        for (const b of w.buttons()) {\n          if (b.name() === "Done") {\n            found.push(pr.name() + ": Done");\n            b.click();\n          }\n        }\n      } catch (e) {}\n    }\n  } catch (e) {}\n}\nfound.join(", ");'
+            dismiss = cmd(["osascript", "-l", "JavaScript", "-e", dismiss_js], timeout=30)
+            INFO["quarantined_launch"]["dismiss_attempt"] = dismiss
+            time.sleep(1)
         finally:
             stop_all_primary()
             reset_launchctl()
@@ -811,6 +825,20 @@ def prepare_mac():
         INFO["quarantine_removed_for_functional_tests"] = {"app": c, "cli": c2}
         try:
             o = mac_open(n, app, browser=True)
+            if o["exit"] != 0:
+                # Si l'avís anterior continua impedint obrir aquest paquet,
+                # es prova una còpia nova del mateix zip verificat.
+                INFO["first_approved_open_error"] = o
+                # Tanquem només el procés dels avisos de seguretat d'aquest runner.
+                INFO["dialog_cleanup"] = cmd(["killall", "CoreServicesUIAgent"])
+                fresh = TMP / "aplicacio-aprovada"
+                fresh.mkdir()
+                c3 = cmd(["ditto", "-x", "-k", z, fresh])
+                assert c3["exit"] == 0, c3
+                fresh_app = fresh / "9xADN.app"
+                cmd(["xattr", "-dr", "com.apple.quarantine", fresh_app])
+                time.sleep(1)
+                o = mac_open(n, fresh_app, browser=True)
             assert o["exit"] == 0, o
             wait_panel(n, seconds=30)
             detail = verify_panel(n)
