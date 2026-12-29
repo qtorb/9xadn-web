@@ -2,7 +2,7 @@
 
 > Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of personal digital organisms: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build. Nothing they propose through 9xADN is written until a person approves it.
 
-Definition: 9xADN is a local desktop app and a local MCP server. The current test release is v0.06.3: free, unsigned. It is not a ChatGPT web plugin.
+Definition: 9xADN is a local desktop app and a local MCP server. The current test release is v0.06.4: free, unsigned. It is not a ChatGPT web plugin.
 - Compatibility: Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Other desktop assistants with local MCP can connect. ChatGPT on the web and Gemini on the web have no direct local MCP connection today.
 - Account: 9xADN has no mandatory account.
 - Storage: organisms, rules, notes and files stay on this computer. Local files rely on the operating system’s disk encryption (FileVault, BitLocker or LUKS).
@@ -15,7 +15,7 @@ MCP: Claude Desktop, Grok Build and other desktop assistants that support local 
 - Secrets: the shared memory refuses secrets, tokens and keys.
 Telemetry: Since v0.04.1, the desktop app sends 10 closed anonymous usage events to Umami Cloud by default (app_first_run, app_day, organism_created, mcp_connect_started, mcp_connected, mcp_connect_failed, first_approval, exploration_run, replication_done, error), with the app version, operating system, architecture, channel and language, plus closed-list values for some events, and no personal data. Anonymous usage metrics are on by default (1-click opt-out) with the toggle at the top of Settings, DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.
 - Remote assistants: whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
-- Known limit: v0.06.3 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened. The Windows build is scanned with Microsoft Defender and has a GitHub Actions build provenance attestation. That attestation is not Authenticode code signing.
+- Known limit: v0.06.4 is not code-signed, so Windows SmartScreen or macOS Gatekeeper may warn the first time it is opened. The Windows build is scanned with Microsoft Defender and has a GitHub Actions build provenance attestation. That attestation is not Authenticode code signing.
 Agent manifest: https://9xadn.com/agent-manifest.json
 Markdown twins: every page has a Markdown twin at the same URL plus `index.md`.
 
@@ -43,7 +43,7 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 - Scheduled exploration is off by default. Stop everything also stops it.
 - Read-only sensors: wifi_posture (this computer only), web_launch_audit (20-point website checklist), http_audit.
 - Findings are recorded as [EVIDENCE]. Notes and exports wait for the Approve click.
-- Replication across authorized devices uses local Ed25519 signatures. Zero mandatory SaaS.
+- Replication across authorized devices is end-to-end encrypted (X25519) and signed (Ed25519). Zero mandatory SaaS.
 - Upgrade handoff: a newer 9xADN can take over from an older running copy through a local token-authenticated handoff.
 
 ## Why own your own digital organism?
@@ -57,12 +57,12 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 
 - Personal digital organisms (`.9x`): a self-contained local entity with a name, a mission, a memory, human rules no AI can overwrite, and executable checks. A `.9x` organism is data and rules, never self-replicating code.
 - Replication means `.9x` data moving between your own authorized devices, never executables.
-- Optional sync between computers you pair yourself works through a synced folder. Each of your authorized computers signs what it shares (Ed25519), and only signed data from computers you paired is accepted. It is not encrypted: anyone who can read the synced folder can read the rules and notes, so use a folder only you control. Data only, never executables. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
+- Optional sync between computers you pair yourself works through a synced folder. Each paired computer encrypts what it shares end-to-end for your other paired computers and signs it (Ed25519). Only signed data from paired computers is accepted. The sync service only sees encrypted files. Data only, never executables. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
 - Background on digital organisms: https://9xadn.com/en/signals/
 
 ## Price, source and status
 
-- Price and source: 9xADN v0.06.3 is a free test release. Source: https://github.com/qtorb/9xadn
+- Price and source: 9xADN v0.06.4 is a free test release. Source: https://github.com/qtorb/9xadn
 - Status: https://9xadn.com/en/status/index.md
 - Download: https://9xadn.com/en/download/
 - Try: https://9xadn.com/try/

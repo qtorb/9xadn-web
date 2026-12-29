@@ -9,7 +9,7 @@ Crea, replica i governa els teus organismes digitals.
 
 Creador i gestor dels teus organismes digitals personals (.9x), als teus propis dispositius.
 
-[Descarrega 9xADN v0.06.3](https://9xadn.com/ca/descarrega/) [Veure la demo interactiva](https://9xadn.com/ca/#use-cases)
+[Descarrega 9xADN v0.06.4](https://9xadn.com/ca/descarrega/) [Veure la demo interactiva](https://9xadn.com/ca/#use-cases)
 
 ## 9xADN en resum
 
@@ -22,7 +22,7 @@ El cicle de vida d’un organisme digital
 
 ## El cicle de vida d’un organisme digital de 9xADN
 
-9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.06.3, cada organisme segueix el mateix cicle de vida:
+9xADN és el creador i gestor local dels teus organismes digitals personals (.9x). A la v0.06.4, cada organisme segueix el mateix cicle de vida:
 
 1. **Crear**
 
@@ -158,7 +158,7 @@ Transparència
 - **No és un antivirus ni un bloqueig del sistema operatiu.** La teva aprovació només cobreix el que els assistents proposen a través de 9xADN. Si un assistent té accés directe al disc fora de 9xADN, el sistema no l’atura.
 - **«Pausa la coordinació» no tanca els teus assistents.** Pausa la coordinació: mentre és actiu, 9xADN rebutja les escriptures, les reserves i les propostes que li arriben dels assistents.
 - **No és un núvol.** No hi ha cap núvol obligatori. Des de la v0.04.1, l’app d’escriptori envia per defecte 10 esdeveniments tancats d’ús anònims a Umami Cloud; els pots desactivar amb un clic. El que envies a un assistent remot, com Claude o ChatGPT, continua anant a aquell proveïdor com sempre.
-- **No està signat.** La v0.06.3 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
+- **No està signat.** La v0.06.4 és una versió de proves sense signatura de codi: Windows o macOS poden mostrar-te un avís la primera vegada que l’obris.
 
 L’arquitectura
 
@@ -174,9 +174,9 @@ Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les da
 
 El nucli i els casos d’ús són en Go, amb la biblioteca estàndard, i parlen amb la resta només a través de ports: el servidor MCP, el panell, els fitxers i la bústia de sincronització.
 
-### Sincronització signada, sense xifratge
+### Sincronització xifrada d’extrem a extrem i signada
 
-Si sincronitzes entre els teus dispositius, les dades viatgen en una instantània per una carpeta que ja sincronitzis. Cadascun dels teus ordinadors autoritzats signa el que comparteix (Ed25519), i només s’accepten dades signades pels ordinadors que has aparellat. No està xifrat: qualsevol persona que pugui llegir la carpeta sincronitzada pot llegir les regles i les notes, així que fes servir una carpeta que només controlis tu. Només dades, mai executables. Només s’actualitzen els organismes que ja existeixen a l’altre ordinador amb el mateix identificador. La governança i els ajustos d’accés mínim per assistent es queden a l’ordinador on els configures.
+Si sincronitzes entre els teus dispositius, les dades viatgen en una instantània per una carpeta que ja sincronitzis. Cada ordinador emparellat xifra d’extrem a extrem el que comparteix per als teus altres ordinadors emparellats i ho signa (Ed25519). Només s’accepten dades signades pels ordinadors emparellats. El servei de sincronització només veu fitxers xifrats. Només dades, mai executables. Només s’actualitzen els organismes que ja existeixen a l’altre ordinador amb el mateix identificador. La governança i els ajustos d’accés mínim per assistent es queden a l’ordinador on els configures.
 
 ### Registre encadenat amb SHA-256
 

@@ -1,11 +1,11 @@
 {
   "name": "9xADN",
-  "version": "0.06.3",
+  "version": "0.06.4",
   "description": "Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of personal digital organisms: self-contained .9x digital organisms that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your authorized devices, and govern Claude Desktop and Grok Build. A person approves every note update and file export. Not a ChatGPT web plugin.",
   "website": "https://9xadn.com/",
   "repository": "https://github.com/qtorb/9xadn",
-  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.06.3",
-  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.3/SHA256SUMS.txt",
+  "release_url": "https://github.com/qtorb/9xadn-web/releases/tag/xen-node-v0.06.4",
+  "checksums_url": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.4/SHA256SUMS.txt",
   "download_page": "https://9xadn.com/en/download/",
   "download_page_legacy": "https://9xadn.com/xen-node/",
   "try_page": "https://9xadn.com/try/",
@@ -82,7 +82,7 @@
       "http_audit"
     ],
     "evidence": "[EVIDENCE] before any note or file change",
-    "replication": "Ed25519 signatures across authorized devices only",
+    "replication": "Each paired computer encrypts what it shares end-to-end for your other paired computers and signs it (Ed25519). Only signed data from paired computers is accepted. The sync service only sees encrypted files. Data only, never executables. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.",
     "upgrade_handoff": "local token-authenticated handoff from an older running copy"
   },
   "markdown_twins": "Every page has a Markdown twin at the same URL plus index.md, advertised in the HTML head with <link rel=\"alternate\" type=\"text/markdown\">.",
