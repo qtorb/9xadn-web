@@ -11,13 +11,19 @@ Verificado contra el código: v0.06.1 · 27 dic 2026
 
 Crea, replica y gobierna tus organismos digitales.
 
-Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. La v0.06.1 te permite crear desde cero, o partir de una plantilla especializada actual:
+Un organismo digital se entiende mejor cuando puedes empezar a partir de uno. Puedes crear desde cero, compartir memoria entre tus IA, o partir de una plantilla actual. Activar abre una pantalla de confirmación en 9xADN en este ordenador. Tú creas el organismo allí.
 
-- **Crea desde cero** · escribe tus reglas, memoria y límites en un archivo .9x portable.
-- **Guardián SEO técnico** · comprobaciones de SEO técnico con [EVIDENCIA] vs [HIPÓTESIS].
-- **GEO: entidad y autoridad** · cómo las IA nombran y citan una marca.
-- **Google Ads: rendimiento** · 20 reglas Meridian.
-- **Digital Defense Explorer** · postura Wi-Fi de solo lectura y auditoría web de 20 puntos.
+- **Crea desde cero** · Escribe tus reglas, memoria y límites. Lleva el mismo organismo a los dispositivos que autorices. Activar: http://127.0.0.1:18790/?activa=personal&lang=es
+- **Memoria compartida para tus IA** · Una sola memoria y las mismas reglas que Claude Desktop y Grok Build pueden leer. Tú apruebas cualquier cambio. Activar: http://127.0.0.1:18790/?activa=multi-llm-context&lang=es
+- **Defensa integral** · Muestra qué apps de IA y conectores se ejecutan en tus ordenadores, cuáles se pueden alcanzar desde tu red y qué ha cambiado. Tú decides. Las comprobaciones son de solo lectura, y la exploración queda apagada hasta que la enciendes. Activar: http://127.0.0.1:18790/?activa=integral-defense&lang=es
+- **Guardián SEO técnico** · Encuentra problemas técnicos en tu web, como una dirección canónica incorrecta o una redirección rota. Tú revisas los hallazgos antes de que se escriba cualquier nota. Activar: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=es
+- **Google Ads: rendimiento** · Mira qué términos de búsqueda han gastado sin convertir, y obtén una lista propuesta de palabras clave negativas. 9xADN no edita tus campañas. Activar: http://127.0.0.1:18790/?activa=google-ads-performance&lang=es
+- **GEO: entidad y autoridad** · Mira cómo los asistentes de IA nombran y citan tu marca, con hechos y fuentes que puedes comprobar. Activar: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=es
+- **Digital Defense Explorer** · Revisa la Wi-Fi de este ordenador y una comprobación web de 20 puntos. Los hallazgos esperan tu aprobación antes de escribir cualquier nota. Activar: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=es
+
+9xADN tiene que estar instalado y abierto en este ordenador. [Descargar 9xADN](https://9xadn.com/es/descarga/)
+
+¿No se abre? Abre 9xADN. Si otro programa usa el puerto 18790, la app elige el siguiente libre (hasta 18809), e Inicio muestra las mismas plantillas.
 
 Cualquier organismo se puede exportar como archivo `.9x-template.json` gratuito, y una plantilla se puede importar con un clic. La exportación contiene el nombre, la misión, la plantilla de origen, las reglas humanas, las reglas de gobernanza opcionales y los metadatos de formato: nunca notas privadas, memoria ni historial, y nunca secretos. 9xADN comprueba el formato y el tamaño (64 KiB como máximo) de una plantilla importada y rechaza los secretos. Puedes inspeccionar un ejemplo sintético exportado por 9xADN v0.06.1: [digital-defense-explorer.v0047.es.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json).
 

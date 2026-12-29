@@ -59,41 +59,95 @@ Human rules no AI can overwrite, per-assistant read boundaries, read-only web ch
 
 ### An asset that compounds over time
 
-Start from scratch, or from a specialized SEO, Google Ads or GEO organism. Every verified audit and approved decision stays in your organism and grows your own digital asset.
+Start from scratch, share memory across your AIs, or from Integral Defense, SEO, Google Ads, GEO or Digital Defense. Every verified audit and approved decision stays in your organism and grows your own digital asset.
 
 ## Create your own digital organism from scratch
 
-Your own rules, memory and boundaries — a portable .9x file across your devices. The four specialized organisms below are concrete proof of what a digital organism can do.
+Pick a template and activate it in 9xADN on this computer. The app opens a confirmation screen. You create the organism there.
 
 ### Create from scratch
 
-Write your own rules, memory and boundaries. Export a portable .9x file and carry the same organism across your authorized devices.
+Write your own rules, memory and limits. Carry the same organism across the devices you authorize.
 
 Example: start blank, write the rules only you can edit, then connect Claude Desktop or Grok Build.
 
+Activate: http://127.0.0.1:18790/?activa=personal&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
+
+### Shared memory for your AIs
+
+Keep one set of rules and notes that Claude Desktop and Grok Build can both read. You approve any change.
+
+Example: save a rule with one assistant, then continue with the other. No copy and paste.
+
+Activate: http://127.0.0.1:18790/?activa=multi-llm-context&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
+
+### Integral Defense
+
+See which AI apps and connectors run on your computers, which ones your network can reach, and what changed. You decide. Checks are read-only, and exploration stays off until you turn it on.
+
+Example: review what is running on this computer, then decide what to keep.
+
+Activate: http://127.0.0.1:18790/?activa=integral-defense&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
+
 ### SEO Technical Guardian
 
-Site checks, redirect maps as CSV, and a hard split between [EVIDENCE] and [HYPOTHESIS].
+Find technical problems on your site, such as a wrong canonical or a broken redirect. You review the findings before any note is written.
 
-Example: flag a canonical mismatch with the live URL and date, then wait for your approval before any note is written.
+Example: flag a page whose preferred address does not match the live URL, with the date.
+
+Activate: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
 
 ### Google Ads Performance
 
-Search terms and wasted spend, Meridian marginal ROI and incrementality rules, negative-keyword CSV.
+See which search terms spent money without a conversion, and get a proposed list of negative keywords. 9xADN does not edit your campaigns.
 
-Example: propose negative-keywords.csv from the search terms report. 9xADN does not edit your campaigns.
+Example: turn a search-terms report into a proposed negative-keyword list for you to approve.
+
+Activate: http://127.0.0.1:18790/?activa=google-ads-performance&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
 
 ### GEO Entity & Authority
 
-How AIs name and cite your brand, using verified facts and sources.
+See how AI assistants name and cite your brand, using facts and sources you can check.
 
 Example: list brand claims on your site that need a source, without inventing citations.
 
+Activate: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
+
 ### Digital Defense Explorer
 
-Read-only Wi-Fi posture and the 20-point website launch audit, recorded as [EVIDENCE].
+Review this computer’s Wi-Fi setup and a 20-point website check. Findings wait for your approval before any note is written.
 
-Example: record this computer’s Wi-Fi posture and a 20-point site check, then wait for your approval before any note is written.
+Example: record this computer’s Wi-Fi setup and a 20-point site check, then wait for your approval.
+
+Activate: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
 
 ## Claude Desktop proposes a file. You approve. Grok Build reads the decision.
 
@@ -103,7 +157,7 @@ Simulation with example Ads data. Scene 1: Claude Desktop proposes negative-keyw
 
 ## Three steps, then you stay in charge
 
-1. **Create your digital organism** Start from scratch, or from SEO, Google Ads, GEO or Digital Defense Explorer. Your memory, rules and boundaries live in a portable .9x file on this computer.
+1. **Create your digital organism** Start from scratch, share memory across your AIs, or from Integral Defense, SEO, Google Ads, GEO or Digital Defense Explorer. Your memory, rules and boundaries live in a portable .9x file on this computer.
 2. **Connect Claude Desktop or Grok Build** The guided setup connects the assistant and keeps a backup of its configuration.
 3. **Approve before anything is written** Read-only checks can run. Notes and CSV exports wait for your approval in 9xADN.
 
@@ -130,7 +184,7 @@ A personal digital organism (.9x) is a self-contained local entity: a name, a mi
 
 ### How do I start an organism?
 
-Create your own digital organism from scratch, or start from SEO Technical Guardian, Google Ads Performance, GEO Entity & Authority, or Digital Defense Explorer.
+Create your own digital organism from scratch, share memory across your AIs, or start from Integral Defense, SEO Technical Guardian, Google Ads Performance, GEO Entity & Authority, or Digital Defense Explorer. Activate opens a confirmation screen in the local app. You create the organism there.
 
 ### What is a digital organism in 9xADN?
 

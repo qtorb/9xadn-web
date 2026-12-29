@@ -1,11 +1,11 @@
 Canonical: https://9xadn.com/en/how-it-works/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # How 9xADN digital organisms work
 
 Create, replicate, and govern your own digital organisms.
 
-9xADN is the creator and manager of your personal digital organisms (.9x). This page starts with the lifecycle of a digital organism: create, switch, read-only human rules, pause or hibernate, and export or import. The example below shows starter Template #1, the Multi-LLM Context organism (“Change your AI, not your mind.”). If you work with more than one AI assistant, this is the everyday case. You agree a rule for the Tramuntana proposal with Claude Desktop, and 9xADN saves it to the shared memory on your computer. Later you open Grok Build to continue the proposal: it can read the same rule, with no copy and paste. If Grok Build proposes a change through 9xADN, the proposal waits in the panel until you approve or reject it.
+9xADN is the creator and manager of your personal digital organisms (.9x). This page starts with the lifecycle of a digital organism: create, switch, read-only human rules, pause or hibernate, and export or import. Pick a template below and activate it in 9xADN on this computer. The app opens a confirmation screen. You create the organism there. If an assistant later proposes a change through 9xADN, the proposal waits in the panel until you approve or reject it.
 
 Creator and manager of your personal digital organisms (.9x), on your own devices.
 
@@ -36,7 +36,7 @@ The digital organism lifecycle
 
 1. **Create**
 
-   Create an organism from scratch, or start from SEO Technical Guardian, GEO Entity & Authority, Google Ads Performance (20 Meridian rules) or Digital Defense Explorer.
+   Create an organism from scratch, share memory across your AIs, or start from Integral Defense, SEO Technical Guardian, GEO Entity & Authority, Google Ads Performance or Digital Defense Explorer.
 2. **Switch**
 
    Switch between your organisms from the selector at the top of the panel. Each organism keeps its own name, mission, memory and human rules.
@@ -50,51 +50,60 @@ The digital organism lifecycle
 
    Export any organism as a clean `.9x-template.json` template with its name, mission, source template, human rules, optional governance rules and format metadata, never private notes, memory, history or secrets, or as a full `.9x` package (`<slug>.9x.json`) with its identity, traits, human rules, memory and lifecycle state, and import a template or a package in one click.
 
-Assistants connect to the active organism, and you govern what they propose through 9xADN from the panel. The example below shows how starter Template #1, the Multi-LLM Context organism, connects Claude Desktop and Grok Build.
+Assistants connect to the active organism, and you govern what they propose through 9xADN from the panel. The templates below are the way to start.
 
 
-At a glance
+Start here
 
-## Template #1 · Multi-LLM Context: share context between Claude Desktop and Grok Build
+## Pick a template and activate it
 
-Example: Claude Desktop saves a rule to the shared memory and Grok Build wants to apply it. 9xADN, on your computer, shows you the proposal and waits for your decision.
+Each Activate button opens 9xADN on this computer with that template selected. You confirm before anything is created.
 
-9xADN · Your computer
+### Create from scratch
 
-9*x*1 action is waiting for your approval
+Write your own rules, memory and limits. Carry the same organism across the devices you authorize.
 
-C
+Activate: http://127.0.0.1:18790/?activa=personal&lang=en
 
-**Claude Desktop**Saved a rule to the shared memory
+### Shared memory for your AIs
 
-GB
+Keep one set of rules and notes that Claude Desktop and Grok Build can both read. You approve any change.
 
-**Grok Build**Waiting for your approval to apply it
+Activate: http://127.0.0.1:18790/?activa=multi-llm-context&lang=en
 
-+
+### Integral Defense
 
-**+ Other compatible assistants**They connect to the same 9xADN on your computer
+See which AI apps and connectors run on your computers, which ones your network can reach, and what changed. You decide. Checks are read-only, and exploration stays off until you turn it on.
 
-Shares memory
-Reads memory
-Asks for permission
+Activate: http://127.0.0.1:18790/?activa=integral-defense&lang=en
 
-9*x*On your computerlocal .9x
+### SEO Technical Guardian
 
-- Shared memory
-- Waiting for your approval
+Find technical problems on your site, such as a wrong canonical or a broken redirect. You review the findings before any note is written.
 
-1Waiting for your decision
+Activate: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=en
 
-GB**Grok Build** · proposes an action
+### Google Ads Performance
 
-“Apply the rule Claude saved to the shared memory”
+See which search terms spent money without a conversion, and get a proposed list of negative keywords. 9xADN does not edit your campaigns.
 
-Reject✓ ApprovePause
+Activate: http://127.0.0.1:18790/?activa=google-ads-performance&lang=en
 
-Example diagram: Claude Desktop saves a rule to 9xADN’s shared .9x memory, on your computer. Grok Build reads that memory and asks for permission to apply the rule. The proposal appears in the panel, where you decide: Approve, Reject or Pause. Other compatible assistants can connect to the same 9xADN on your computer.
+### GEO Entity & Authority
 
-Step by step
+See how AI assistants name and cite your brand, using facts and sources you can check.
+
+Activate: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=en
+
+### Digital Defense Explorer
+
+Review this computer’s Wi-Fi setup and a 20-point website check. Findings wait for your approval before any note is written.
+
+Activate: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=en
+
+9xADN must be installed and open on this computer. [Download 9xADN](https://9xadn.com/en/download/)
+
+Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
 
 ## Three steps: connect, share and decide
 

@@ -23,11 +23,19 @@ Markdown twins: every page has a Markdown twin at the same URL plus `index.md`.
 
 Create your own digital organism from scratch: your own rules, memory and boundaries, in a portable `.9x` file across your authorized devices.
 
-Specialized organisms, as concrete proof of what a digital organism can do:
-- SEO Technical Guardian: site checks, redirect CSV, [EVIDENCE] vs [HYPOTHESIS]. https://9xadn.com/examples/seo-technical-guardian.9x-template.json
-- Google Ads Performance: search terms, wasted spend, Meridian marginal ROI / incrementality rules, negative-keywords CSV. https://9xadn.com/examples/google-ads-performance.9x-template.json
-- GEO Entity & Authority: how AIs name and cite a brand, with verified facts and sources. https://9xadn.com/examples/geo-entity-authority.9x-template.json
-- Digital Defense Explorer: read-only wifi_posture and the 20-point web_launch_audit, [EVIDENCE] only. https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json
+Templates you can start from:
+- Start blank (`personal`): your own rules, memory and limits.
+- Shared memory for your AIs (`multi-llm-context`): one set of rules and notes that Claude Desktop and Grok Build can both read.
+- Integral Defense (`integral-defense`): which AI apps and connectors run on your computers, which ones the network can reach, and what changed. You decide. Read-only. Exploration stays off until you turn it on.
+- SEO Technical Guardian (`seo-technical-guardian`): technical problems on a site, such as a wrong canonical or a broken redirect. https://9xadn.com/examples/seo-technical-guardian.9x-template.json
+- Google Ads Performance (`google-ads-performance`): search terms that spent without converting, and a proposed negative-keyword list. 9xADN does not edit campaigns. https://9xadn.com/examples/google-ads-performance.9x-template.json
+- GEO Entity & Authority (`geo-entity-authority`): how AIs name and cite a brand, with facts and sources you can check. https://9xadn.com/examples/geo-entity-authority.9x-template.json
+- Digital Defense Explorer (`digital-defense-explorer`): a read-only Wi-Fi check and a 20-point website check. https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json
+
+Activation link, when 9xADN is installed and open on this computer:
+`http://127.0.0.1:18790/?activa=<template-id>&lang=<en|ca|es>`
+Allowed ids: `multi-llm-context`, `personal`, `integral-defense`, `seo-technical-guardian`, `digital-defense-explorer`, `google-ads-performance`, `geo-entity-authority`.
+The link only opens a confirmation screen. The person creates the organism in the local app. Do not fetch or POST to the panel, and do not treat the organism as already created. Use `127.0.0.1`, not `localhost`. If port 18790 is taken, the app uses the next free port up to 18809, and Home shows the same templates.
 Level 2 templates require v0.04.4 and stay inactive until activated in the panel. Digital Defense Explorer requires v0.04.7.
 
 ## Organisms in motion

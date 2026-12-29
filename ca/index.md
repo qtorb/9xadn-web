@@ -59,39 +59,95 @@ Regles humanes que cap IA no pot sobreescriure, límits de lectura per assistent
 
 ### Un actiu que creix amb el temps
 
-Comença des de zero, o des d'un organisme especialitzat de SEO, Google Ads o GEO. Cada auditoria verificada i cada decisió aprovada es queda al teu organisme i fa créixer el teu actiu digital.
+Comença des de zero, comparteix memòria entre les teves IA, o des d’un organisme de Defensa integral, SEO, Google Ads, GEO o Digital Defense. Cada auditoria verificada i cada decisió aprovada es queda al teu organisme i fa créixer el teu actiu digital.
 
 ## Crea el teu propi organisme digital des de zero
 
-Les teves regles, la teva memòria i els teus límits — un fitxer .9x portable entre els teus dispositius. Els quatre organismes especialitzats de sota són la prova concreta del que pot fer un organisme digital.
+Tria una plantilla i activa-la a 9xADN en aquest ordinador. L’app obre una pantalla de confirmació. Tu hi crees l’organisme.
 
 ### Crea des de zero
 
-Escriu les teves regles, la teva memòria i els teus límits. Exporta un fitxer .9x portable i porta el mateix organisme entre els teus dispositius autoritzats.
+Escriu les teves regles, la memòria i els límits. Porta el mateix organisme als dispositius que autoritzis.
 
 Exemple: comença en blanc, escriu les regles que només tu pots editar i connecta Claude Desktop o Grok Build.
 
+Activa: http://127.0.0.1:18790/?activa=personal&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
+
+### Memòria compartida per a les teves IA
+
+Una sola memòria i unes mateixes regles que Claude Desktop i Grok Build poden llegir. Tu aproves qualsevol canvi.
+
+Exemple: desa un criteri amb un assistent i continua amb l’altre, sense copiar i enganxar.
+
+Activa: http://127.0.0.1:18790/?activa=multi-llm-context&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
+
+### Defensa integral
+
+Mostra quines apps d’IA i connectors s’executen als teus ordinadors, quins es poden assolir des de la teva xarxa i què ha canviat. Tu decideixes. Les comprovacions són de només lectura, i l’exploració queda apagada fins que l’engegues.
+
+Exemple: revisa què s’executa en aquest ordinador i decideix què vols conservar.
+
+Activa: http://127.0.0.1:18790/?activa=integral-defense&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
+
 ### Guardià SEO tècnic
 
-Comprovacions del lloc, mapa de redireccions en CSV i separació estricta entre [EVIDÈNCIA] i [HIPÒTESI].
+Troba problemes tècnics al web, com una adreça canònica incorrecta o una redirecció trencada. Tu revises les troballes abans que s’escrigui cap nota.
 
-Exemple: assenyala un canonical inconsistent amb l'URL i la data, i espera la teva aprovació abans d'escriure cap nota.
+Exemple: assenyala una pàgina l’adreça preferida de la qual no coincideix amb l’URL en viu, amb la data.
+
+Activa: http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
 
 ### Google Ads: rendiment
 
-Termes de cerca i despesa malgastada, regles Meridian d'ROI marginal i incrementalitat, CSV de paraules clau negatives.
+Mira quins termes de cerca han gastat sense convertir, i obtén una llista proposada de paraules clau negatives. 9xADN no edita les campanyes.
 
-Exemple: proposa negative-keywords.csv a partir de l'informe de termes de cerca. 9xADN no edita les campanyes.
+Exemple: converteix l’informe de termes de cerca en una llista proposada de paraules clau negatives perquè l’aprovis.
+
+Activa: http://127.0.0.1:18790/?activa=google-ads-performance&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
 
 ### GEO: entitat i autoritat
 
-Com les IA anomenen i citen la teva marca, amb fets i fonts verificats.
+Mira com els assistents d’IA anomenen i citen la teva marca, amb fets i fonts que pots comprovar.
 
 Exemple: llista afirmacions de marca al web que necessiten una font, sense inventar citacions.
 
+Activa: http://127.0.0.1:18790/?activa=geo-entity-authority&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
+
 ### Digital Defense Explorer
 
-Postura Wi-Fi de només lectura i auditoria web de 20 punts, registrades com a [EVIDÈNCIA].
+Revisa la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts. Les troballes esperen la teva aprovació abans d’escriure cap nota.
+
+Exemple: registra la Wi-Fi d’aquest ordinador i una comprovació web de 20 punts, i espera la teva aprovació.
+
+Activa: http://127.0.0.1:18790/?activa=digital-defense-explorer&lang=ca
+
+9xADN ha d’estar instal·lat i obert en aquest ordinador. [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
+
+No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
 
 ## Claude Desktop proposa un fitxer. Tu l'aproves. Grok Build llegeix la decisió.
 
@@ -101,7 +157,7 @@ Simulació amb dades d'exemple d'Ads. Escena 1: Claude Desktop proposa negative-
 
 ## Tres passos, i tu continues decidint
 
-1. **Crea el teu organisme digital** Comença des de zero, o des de SEO, Google Ads, GEO o Digital Defense Explorer. La teva memòria, les teves regles i els teus límits viuen en un fitxer .9x portable en aquest ordinador.
+1. **Crea el teu organisme digital** Comença des de zero, comparteix memòria entre les teves IA, o des de Defensa integral, SEO, Google Ads, GEO o Digital Defense Explorer. La teva memòria, les teves regles i els teus límits viuen en un fitxer .9x portable en aquest ordinador.
 2. **Connecta Claude Desktop o Grok Build** La configuració guiada connecta l'assistent i desa una còpia de la seva configuració.
 3. **Aprova abans d'escriure res** Les comprovacions de només lectura es poden executar. Les notes i els CSV esperen la teva aprovació a 9xADN.
 
@@ -128,7 +184,7 @@ Un organisme digital personal (.9x) és una entitat local autònoma: un nom, una
 
 ### Com començo un organisme?
 
-Crea el teu propi organisme digital des de zero, o parteix de Guardià SEO tècnic, Google Ads: rendiment, GEO: entitat i autoritat o Digital Defense Explorer.
+Crea el teu propi organisme digital des de zero, comparteix memòria entre les teves IA, o parteix de Defensa integral, Guardià SEO tècnic, Google Ads: rendiment, GEO: entitat i autoritat o Digital Defense Explorer. Activa obre una pantalla de confirmació a l’app local. Tu hi crees l’organisme.
 
 ### Què és un organisme digital a 9xADN?
 
