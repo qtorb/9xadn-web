@@ -40,9 +40,9 @@ Cada plantilla inclou ara dos playbooks executables, desats com a regles humanes
 
 Les plantilles de nivell 2 afegeixen execució nativa (`organism.execucio`) i requereixen la v0.04.4. En importar-les, les capacitats queden inactives fins que les actives al panell. El domini `example.com` és un marcador: substitueix-lo pel teu domini abans d’activar les comprovacions.
 
-- [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.v0044.ca.9x-template.json) · `seo-technical-guardian.v0044.ca.9x-template.json`
-- [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json) · `geo-entity-authority.v0044.ca.9x-template.json`
-- [Google Ads: rendiment i control de despesa](https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json) · `google-ads-performance.v0044.ca.9x-template.json`
+- [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.level-2.ca.9x-template.json) · `seo-technical-guardian.level-2.ca.9x-template.json`
+- [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.level-2.ca.9x-template.json) · `geo-entity-authority.level-2.ca.9x-template.json`
+- [Google Ads: rendiment i control de despesa](https://9xadn.com/examples/google-ads-performance.level-2.ca.9x-template.json) · `google-ads-performance.level-2.ca.9x-template.json`
 
 
 Replicar, a 9xADN, vol dir que dades `.9x` xifrades es mouen entre els teus propis dispositius autoritzats. Mai vol dir executables, i mai vol dir estendre’s a dispositius que no són teus. Des de la v0.03.2, la sincronització xifrada d’extrem a extrem entre els teus dispositius cobreix tots els organismes, incloent-hi les marques de només lectura, el projecte, les regles humanes, els camps temporals i els esborrats. La governança declarativa personalitzada encara no viatja amb aquesta sincronització: a l’altre dispositiu s’aplica la governança per defecte de la plantilla d’origen.

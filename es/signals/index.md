@@ -1,7 +1,7 @@
 Canonical: https://9xadn.com/es/signals/
 Updated: 2026-12-26
 
-# Signals
+# Señales
 
 Crea, replica y gobierna tus organismos digitales.
 

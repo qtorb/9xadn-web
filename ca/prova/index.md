@@ -28,9 +28,9 @@ No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app t
 També pots descarregar un fitxer .9x-template.json i importar-lo a 9xADN (Configuració → Importa un fitxer .9x). Les capacitats de nivell 2 queden inactives fins que les actives.
 
 - [Digital Defense Explorer](https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json)
-- [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.v0044.ca.9x-template.json)
-- [Google Ads: rendiment](https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json)
-- [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json)
+- [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.level-2.ca.9x-template.json)
+- [Google Ads: rendiment](https://9xadn.com/examples/google-ads-performance.level-2.ca.9x-template.json)
+- [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.level-2.ca.9x-template.json)
 
 ## El teu primer organisme en 4 passos
 

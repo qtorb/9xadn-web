@@ -28,9 +28,9 @@ Not opening? Open 9xADN. If another program uses port 18790, the app picks the n
 You can also download a .9x-template.json file and import it in 9xADN (Settings → Import a .9x file). Level 2 capabilities stay inactive until you activate them.
 
 - [Digital Defense Explorer](https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json) · [CA](https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json) · [ES](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json)
-- [SEO Technical Guardian](https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json)
-- [Google Ads Performance](https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json)
-- [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json)
+- [SEO Technical Guardian](https://9xadn.com/examples/seo-technical-guardian.level-2.9x-template.json)
+- [Google Ads Performance](https://9xadn.com/examples/google-ads-performance.level-2.9x-template.json)
+- [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.level-2.9x-template.json)
 
 ## Your first organism in 4 steps
 

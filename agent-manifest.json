@@ -152,16 +152,23 @@
     "since": "0.04.1",
     "destination": "Umami Cloud",
     "events": [
-      "app_start",
-      "app_organism_created",
-      "app_assistant_connected",
-      "app_sync_paired",
-      "app_template_exported"
+      "app_first_run",
+      "app_day",
+      "organism_created",
+      "mcp_connect_started",
+      "mcp_connected",
+      "mcp_connect_failed",
+      "first_approval",
+      "exploration_run",
+      "replication_done",
+      "error"
     ],
     "sent_with_events": [
       "app version",
       "operating system",
-      "architecture"
+      "architecture",
+      "channel",
+      "language"
     ],
     "opt_out": [
       "panel footer toggle",
@@ -169,17 +176,111 @@
       "XEN_TELEMETRIA=0"
     ],
     "pii": false,
-    "summary": "Since v0.04.1, anonymous usage metrics are on by default (1-click opt-out). The desktop app sends 5 anonymous usage events to Umami Cloud, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0."
+    "summary": "Since v0.04.1, anonymous usage metrics are on by default (1-click opt-out). The desktop app sends 10 closed anonymous usage events to Umami Cloud, with no personal data. You can turn them off with one click in the panel footer, or with DO_NOT_TRACK=1 or XEN_TELEMETRIA=0.",
+    "closed_list_values": {
+      "app_day": {
+        "age": [
+          "0",
+          "1",
+          "2-6",
+          "7-29",
+          "30+"
+        ]
+      },
+      "organism_created": {
+        "origin": [
+          "template",
+          "scratch"
+        ],
+        "template": [
+          "seo",
+          "geo",
+          "google_ads",
+          "digital_defense",
+          "custom",
+          "none"
+        ]
+      },
+      "mcp_connect_started": {
+        "assistant": [
+          "claude_desktop",
+          "grok_build"
+        ]
+      },
+      "mcp_connected": {
+        "assistant": [
+          "claude_desktop",
+          "grok_build"
+        ]
+      },
+      "mcp_connect_failed": {
+        "assistant": [
+          "claude_desktop",
+          "grok_build"
+        ],
+        "code": [
+          "config_not_found",
+          "permission_denied",
+          "parse_error",
+          "write_error",
+          "other"
+        ]
+      },
+      "exploration_run": {
+        "sensor": [
+          "wifi_posture",
+          "web_launch_audit",
+          "http_audit"
+        ],
+        "result": [
+          "ok",
+          "failed"
+        ]
+      },
+      "replication_done": {
+        "result": [
+          "ok",
+          "failed"
+        ]
+      },
+      "error": {
+        "area": [
+          "startup",
+          "mcp",
+          "sensor",
+          "replication"
+        ],
+        "code": [
+          "timeout",
+          "ssrf_blocked",
+          "io_error",
+          "auth_error",
+          "parse_error",
+          "other"
+        ]
+      }
+    },
+    "never_sent": [
+      "free text",
+      "organism names",
+      "notes",
+      "memory content",
+      "file paths",
+      "URLs",
+      "Wi-Fi names",
+      "installation identifiers",
+      "secrets"
+    ]
   },
   "execution_templates": [
     {
       "name": "SEO Technical Guardian",
       "requires": "0.04.4",
-      "url": "https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json",
+      "url": "https://9xadn.com/examples/seo-technical-guardian.level-2.9x-template.json",
       "languages": {
-        "en": "https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json",
-        "ca": "https://9xadn.com/examples/seo-technical-guardian.v0044.ca.9x-template.json",
-        "es": "https://9xadn.com/examples/seo-technical-guardian.v0044.es.9x-template.json"
+        "en": "https://9xadn.com/examples/seo-technical-guardian.level-2.9x-template.json",
+        "ca": "https://9xadn.com/examples/seo-technical-guardian.level-2.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/seo-technical-guardian.level-2.es.9x-template.json"
       },
       "id": "seo-technical-guardian",
       "activate": "http://127.0.0.1:18790/?activa=seo-technical-guardian&lang=en"
@@ -187,11 +288,11 @@
     {
       "name": "GEO Entity & Authority",
       "requires": "0.04.4",
-      "url": "https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json",
+      "url": "https://9xadn.com/examples/geo-entity-authority.level-2.9x-template.json",
       "languages": {
-        "en": "https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json",
-        "ca": "https://9xadn.com/examples/geo-entity-authority.v0044.ca.9x-template.json",
-        "es": "https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json"
+        "en": "https://9xadn.com/examples/geo-entity-authority.level-2.9x-template.json",
+        "ca": "https://9xadn.com/examples/geo-entity-authority.level-2.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/geo-entity-authority.level-2.es.9x-template.json"
       },
       "id": "geo-entity-authority",
       "activate": "http://127.0.0.1:18790/?activa=geo-entity-authority&lang=en"
@@ -199,11 +300,11 @@
     {
       "name": "Google Ads Performance & Spend Control",
       "requires": "0.04.4",
-      "url": "https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json",
+      "url": "https://9xadn.com/examples/google-ads-performance.level-2.9x-template.json",
       "languages": {
-        "en": "https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json",
-        "ca": "https://9xadn.com/examples/google-ads-performance.v0044.ca.9x-template.json",
-        "es": "https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json"
+        "en": "https://9xadn.com/examples/google-ads-performance.level-2.9x-template.json",
+        "ca": "https://9xadn.com/examples/google-ads-performance.level-2.ca.9x-template.json",
+        "es": "https://9xadn.com/examples/google-ads-performance.level-2.es.9x-template.json"
       },
       "id": "google-ads-performance",
       "activate": "http://127.0.0.1:18790/?activa=google-ads-performance&lang=en"

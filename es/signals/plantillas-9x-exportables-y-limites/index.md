@@ -40,9 +40,9 @@ Cada plantilla incluye ahora dos playbooks ejecutables, guardados como reglas hu
 
 Las plantillas de nivel 2 añaden ejecución nativa (`organism.execucio`) y requieren la v0.04.4. Al importarlas, las capacidades quedan inactivas hasta que las activas en el panel. El dominio `example.com` es un marcador: sustitúyelo por tu dominio antes de activar las comprobaciones.
 
-- [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.v0044.es.9x-template.json) · `seo-technical-guardian.v0044.es.9x-template.json`
-- [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json) · `geo-entity-authority.v0044.es.9x-template.json`
-- [Google Ads: rendimiento y control de gasto](https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json) · `google-ads-performance.v0044.es.9x-template.json`
+- [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.level-2.es.9x-template.json) · `seo-technical-guardian.level-2.es.9x-template.json`
+- [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.level-2.es.9x-template.json) · `geo-entity-authority.level-2.es.9x-template.json`
+- [Google Ads: rendimiento y control de gasto](https://9xadn.com/examples/google-ads-performance.level-2.es.9x-template.json) · `google-ads-performance.level-2.es.9x-template.json`
 
 
 Replicar, en 9xADN, significa que datos `.9x` cifrados se mueven entre tus propios dispositivos autorizados. Nunca significa ejecutables, y nunca significa extenderse a dispositivos que no son tuyos. Desde la v0.03.2, la sincronización cifrada de extremo a extremo entre tus dispositivos cubre todos los organismos, incluidas las marcas de solo lectura, el proyecto, las reglas humanas, los campos temporales y los borrados. La gobernanza declarativa personalizada todavía no viaja con esa sincronización: en el otro dispositivo se aplica la gobernanza por defecto de la plantilla de origen.

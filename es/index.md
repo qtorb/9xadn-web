@@ -57,7 +57,7 @@ Necesitas 9xADN abierto en este ordenador. [¿No lo tienes? Descárgalo](https:/
 2. **Activa una plantilla** Desde aquí o desde la app.
 3. **Conecta tu IA** Claude Desktop o Grok Build leen tu organismo.
 
-Explicación más larga: [Cómo funciona](https://9xadn.com/es/como-funciona/) · [Signals](https://9xadn.com/es/signals/)
+Explicación más larga: [Cómo funciona](https://9xadn.com/es/como-funciona/) · [Señales](https://9xadn.com/es/signals/)
 
 ## Confianza
 

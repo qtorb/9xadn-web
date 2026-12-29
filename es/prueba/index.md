@@ -28,9 +28,9 @@ Elige una plantilla. Activar abre una pantalla de confirmación en 9xADN en este
 También puedes descargar un archivo .9x-template.json e importarlo en 9xADN (Configuración → Importar un archivo .9x). Las capacidades de nivel 2 quedan inactivas hasta que las activas.
 
 - [Digital Defense Explorer](https://9xadn.com/examples/digital-defense-explorer.v0047.es.9x-template.json)
-- [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.v0044.es.9x-template.json)
-- [Google Ads: rendimiento](https://9xadn.com/examples/google-ads-performance.v0044.es.9x-template.json)
-- [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.v0044.es.9x-template.json)
+- [Guardián SEO técnico](https://9xadn.com/examples/seo-technical-guardian.level-2.es.9x-template.json)
+- [Google Ads: rendimiento](https://9xadn.com/examples/google-ads-performance.level-2.es.9x-template.json)
+- [GEO: entidad y autoridad](https://9xadn.com/examples/geo-entity-authority.level-2.es.9x-template.json)
 
 ## Tu primer organismo en 4 pasos
 
