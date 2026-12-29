@@ -115,7 +115,7 @@ El panel muestra los asistentes conectados a 9xADN en tu ordenador y las propues
 
 nubes obligatorias
 
-La memoria `.9x` vive en tu ordenador. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud; puedes desactivarlos con un clic.
+La memoria `.9x` vive en tu ordenador. Desde la v0.04.1, la app de escritorio envía por defecto 10 eventos cerrados de uso anónimos a Umami Cloud; puedes desactivarlos con un clic.
 
 1. **Conecta**
 
@@ -159,7 +159,7 @@ Transparencia
 
 - **No es un antivirus ni un bloqueo del sistema operativo.** Tu aprobación solo cubre lo que los asistentes proponen a través de 9xADN. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 - **«Pausar la coordinación» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
-- **No es una nube.** No hay ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 5 eventos de uso anónimos a Umami Cloud; puedes desactivarlos con un clic. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
+- **No es una nube.** No hay ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 10 eventos cerrados de uso anónimos a Umami Cloud; puedes desactivarlos con un clic. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
 - **No está firmado.** La v0.06.2 es una versión de pruebas sin firma de código: Windows o macOS pueden mostrarte un aviso la primera vez que lo abras.
 
 La arquitectura

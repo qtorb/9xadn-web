@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Crea, replica i governa els teus organismes digitals.
 
-Un organisme és un agent personal que treballa només als teus dispositius, amb les teves regles i la teva memòria. Tu decideixes cada canvi.
+Un organisme viu als teus dispositius i dona a les IA que ja fas servir les teves regles i la teva memòria. Tu decideixes cada canvi.
 
 [Tria què vols aconseguir ↓](https://9xadn.com/ca/#use-cases) · [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
 
@@ -57,7 +57,7 @@ Cal tenir 9xADN obert en aquest ordinador. [No el tens? Descarrega'l](https://9x
 2. **Activa una plantilla** Des d'aquí o des de l'app.
 3. **Connecta la teva IA** Claude Desktop o Grok Build llegeixen el teu organisme.
 
-Explicació més llarga: [Com funciona](https://9xadn.com/ca/com-funciona/) · [Signals](https://9xadn.com/ca/signals/)
+Explicació més llarga: [Com funciona](https://9xadn.com/ca/com-funciona/) · [Senyals](https://9xadn.com/ca/signals/)
 
 ## Confiança
 

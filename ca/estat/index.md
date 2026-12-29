@@ -5,7 +5,7 @@ Updated: 2026-12-29
 
 Crea, replica i governa els teus organismes digitals.
 
-Preferim dir-ho clar. Avui pots descarregar **9xADN v0.06.2** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb 4 plantilles especialitzades + crear des de zero, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
+Preferim dir-ho clar. Avui pots descarregar **9xADN v0.06.2** per a Windows, macOS i Linux: el creador i gestor dels teus organismes digitals personals (`.9x`), amb 7 plantilles, inclosa la de començar des de zero, regles humanes de només lectura i el panell on aproves, rebutges o pauses el que els teus assistents d’IA proposen a través de 9xADN. És una versió de proves. La validació en ordinadors reals i amb usuaris ve després, i algunes peces estan en pausa conscient fins a tenir aquestes dades.
 
 [Descarrega 9xADN v0.06.2](https://9xadn.com/ca/descarrega/) [Com funciona](https://9xadn.com/ca/com-funciona/)
 
@@ -15,7 +15,7 @@ Actualitzat el 29/12/2026
 
 ## D’un cop d’ull
 
-1. **Què pots provar avui (v0.06.2)**: Panell local, 4 plantilles especialitzades + crear des de zero, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
+1. **Què pots provar avui (v0.06.2)**: Panell local, 7 plantilles, inclosa la de començar des de zero, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem.
 2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura/notarització del codi.
 3. **Fora d’abast**: Comptes al núvol, propagació no autoritzada i execució en segon pla sense la teva aprovació.
 

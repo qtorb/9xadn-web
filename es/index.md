@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Crea, replica y gobierna tus organismos digitales.
 
-Un organismo es un agente personal que trabaja solo en tus dispositivos, con tus reglas y tu memoria. Tú decides cada cambio.
+Un organismo vive en tus dispositivos y da a las IA que ya usas tus reglas y tu memoria. Tú decides cada cambio.
 
 [Elige qué quieres conseguir ↓](https://9xadn.com/es/#use-cases) · [Descargar 9xADN](https://9xadn.com/es/descarga/)
 
@@ -57,7 +57,7 @@ Necesitas 9xADN abierto en este ordenador. [¿No lo tienes? Descárgalo](https:/
 2. **Activa una plantilla** Desde aquí o desde la app.
 3. **Conecta tu IA** Claude Desktop o Grok Build leen tu organismo.
 
-Explicación más larga: [Cómo funciona](https://9xadn.com/es/como-funciona/) · [Signals](https://9xadn.com/es/signals/)
+Explicación más larga: [Cómo funciona](https://9xadn.com/es/como-funciona/) · [Señales](https://9xadn.com/es/signals/)
 
 ## Confianza
 

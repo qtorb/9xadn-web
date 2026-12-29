@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Create, replicate, and govern your own digital organisms.
 
-An organism is a personal agent that works only on your devices, with your rules and your memory. You decide every change.
+An organism lives on your devices and gives the AIs you already use your rules and your memory. You decide every change.
 
 [Choose what you want to achieve ↓](https://9xadn.com/#use-cases) · [Download 9xADN](https://9xadn.com/en/download/)
 

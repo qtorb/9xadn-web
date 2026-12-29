@@ -5,7 +5,7 @@ Updated: 2026-12-29
 
 Create, replicate, and govern your own digital organisms.
 
-We’d rather say it plainly. Today you can download **9xADN v0.06.2** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with 4 specialized templates + build from scratch, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
+We’d rather say it plainly. Today you can download **9xADN v0.06.2** for Windows, macOS and Linux: the creator and manager of your personal digital organisms (`.9x`), with 7 templates, including starting from scratch, read-only human rules and the panel where you approve, reject or pause what your AI assistants propose through 9xADN. It is a test version. Validation on real computers and with users comes next, and some pieces are deliberately paused until we have that data.
 
 [Download 9xADN v0.06.2](https://9xadn.com/en/download/) [How it works](https://9xadn.com/en/how-it-works/)
 
@@ -15,7 +15,7 @@ Updated on 2026-12-29
 
 ## At a glance
 
-1. **What you can try today (v0.06.2)**: Local panel, 4 specialized templates + build from scratch, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
+1. **What you can try today (v0.06.2)**: Local panel, 7 templates, including starting from scratch, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted sync.
 2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 

@@ -40,9 +40,9 @@ Each template now includes two executable playbooks, stored as read-only human r
 
 Level 2 templates add native execution (`organism.execucio`) and require v0.04.4. Importing them leaves the capabilities inactive until you activate them in the panel. The domain `example.com` is a placeholder: replace it with your domain before you activate the checks.
 
-- [SEO Technical Guardian](https://9xadn.com/examples/seo-technical-guardian.v0044.9x-template.json) · `seo-technical-guardian.v0044.9x-template.json`
-- [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.v0044.9x-template.json) · `geo-entity-authority.v0044.9x-template.json`
-- [Google Ads Performance & Spend Control](https://9xadn.com/examples/google-ads-performance.v0044.9x-template.json) · `google-ads-performance.v0044.9x-template.json`
+- [SEO Technical Guardian](https://9xadn.com/examples/seo-technical-guardian.level-2.9x-template.json) · `seo-technical-guardian.level-2.9x-template.json`
+- [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.level-2.9x-template.json) · `geo-entity-authority.level-2.9x-template.json`
+- [Google Ads Performance & Spend Control](https://9xadn.com/examples/google-ads-performance.level-2.9x-template.json) · `google-ads-performance.level-2.9x-template.json`
 
 
 Replication, in 9xADN, means encrypted `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Since v0.03.2, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
