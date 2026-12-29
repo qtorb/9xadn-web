@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 Por [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verificado contra el código: v0.06.2 · 27 dic 2026
+Verificado contra el código: v0.06.3 · 27 dic 2026
 
 # 9xADN vs. Letta AI: qué comparten y en qué se diferencian
 
@@ -17,14 +17,14 @@ Crea, replica y gobierna tus organismos digitales.
 
 - **Memoria con estado compartida entre agentes.** En Letta, un bloque de memoria se puede adjuntar a varios agentes a la vez, de modo que una actualización es visible en todas partes. En 9xADN, Claude Desktop, Grok Build y otros asistentes MCP locales leen la misma memoria compartida de un organismo digital y proponen cambios en ella.
 - **Memoria de solo lectura.** Letta permite marcar un [bloque de memoria como solo lectura](https://docs.letta.com/guides/agents/memory-blocks/), de modo que el agente puede leerlo pero no puede actualizarlo. 9xADN aplica el mismo principio a las reglas humanas: los asistentes las reciben marcadas `read_only: true`, y solo tú puedes cambiarlas. Consulta la [Nota 4 · Reglas humanas de solo lectura para asistentes de IA](https://9xadn.com/es/signals/reglas-humanas-solo-lectura-ia/).
-- **Núcleo y archivo.** Letta mantiene los [bloques de memoria](https://docs.letta.com/guides/agents/memory-blocks/) siempre visibles en el contexto, mientras que la [memoria de archivo](https://docs.letta.com/guides/agents/archival-memory/) se consulta bajo demanda. 9xADN v0.06.2 organiza la memoria en niveles `core` y `archive`: los asistentes leen por defecto la memoria core, más el número de entradas archivadas, y solo llegan a las entradas del archivo con una búsqueda o si lo piden.
-- **Consolidación de la memoria.** Letta ha explorado la consolidación de la memoria con [sleep-time compute](https://www.letta.com/blog/sleep-time-compute), en la que los agentes aprovechan el tiempo de inactividad para repensar y reescribir su memoria. 9xADN v0.06.2 también consolida, pero de forma determinista y sin ningún modelo: propone limpiar entradas caducadas, duplicadas o sustituidas y promover rechazos repetidos a reglas humanas, y nada cambia hasta que lo apruebas.
+- **Núcleo y archivo.** Letta mantiene los [bloques de memoria](https://docs.letta.com/guides/agents/memory-blocks/) siempre visibles en el contexto, mientras que la [memoria de archivo](https://docs.letta.com/guides/agents/archival-memory/) se consulta bajo demanda. 9xADN v0.06.3 organiza la memoria en niveles `core` y `archive`: los asistentes leen por defecto la memoria core, más el número de entradas archivadas, y solo llegan a las entradas del archivo con una búsqueda o si lo piden.
+- **Consolidación de la memoria.** Letta ha explorado la consolidación de la memoria con [sleep-time compute](https://www.letta.com/blog/sleep-time-compute), en la que los agentes aprovechan el tiempo de inactividad para repensar y reescribir su memoria. 9xADN v0.06.3 también consolida, pero de forma determinista y sin ningún modelo: propone limpiar entradas caducadas, duplicadas o sustituidas y promover rechazos repetidos a reglas humanas, y nada cambia hasta que lo apruebas.
 
 ## En qué se diferencian
 
 **Letta AI** es una plataforma para construir, ejecutar y gestionar agentes con estado, pensada para desarrolladores y equipos que diseñan agentes a medida: sus prompts, herramientas, memoria y configuraciones multiagente. Para ser justos, Letta ya se ejecuta en local: su CLI puede ejecutar agentes dentro del mismo proceso, con todo el estado del agente en el dispositivo y sin ninguna cuenta de Letta obligatoria, además de su App Server autoalojado y de Letta Cloud. Su memoria a largo plazo es [MemFS](https://docs.letta.com/concepts/memfs/), un sistema de archivos de memoria basado en Git, formado por archivos Markdown con historial de versiones completo.
 
-**9xADN** (v0.06.2) es una aplicación de escritorio local en un solo binario para Windows, macOS y Linux, sin Docker, sin base de datos y sin cuenta en la nube. Es para personas que ya usan Claude Desktop, Grok Build y otros asistentes MCP locales y quieren organismos digitales personales `.9x` portables, con memoria bitemporal (las entradas pueden tener fechas de vigencia y consultarse tal como eran en una fecha), consolidación determinista que apruebas tú, un Coverage Ledger local de las decisiones de gobernanza del harness y plantillas `.9x` gratuitas exportables.
+**9xADN** (v0.06.3) es una aplicación de escritorio local en un solo binario para Windows, macOS y Linux, sin Docker, sin base de datos y sin cuenta en la nube. Es para personas que ya usan Claude Desktop, Grok Build y otros asistentes MCP locales y quieren organismos digitales personales `.9x` portables, con memoria bitemporal (las entradas pueden tener fechas de vigencia y consultarse tal como eran en una fecha), consolidación determinista que apruebas tú, un Coverage Ledger local de las decisiones de gobernanza del harness y plantillas `.9x` gratuitas exportables.
 
 |  | 9xADN | Letta AI |
 | --- | --- | --- |
@@ -54,10 +54,10 @@ Elige Letta AI cuando construyes backends de agentes a medida y quieres una plat
 - [Documentación de Letta: autoalojamiento y ejecución local](https://docs.letta.com/self-hosting/)
 - [Documentación de Letta: MemFS](https://docs.letta.com/concepts/memfs/)
 
-[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.06.2](https://9xadn.com/es/descarga/)
+[← Todas las notas de Signals](https://9xadn.com/es/signals/) · [Descarga 9xADN v0.06.3](https://9xadn.com/es/descarga/)
 
 ## Pruébalo con el organismo inicial
 
-Descarga 9xADN v0.06.2 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
+Descarga 9xADN v0.06.3 para Windows, macOS y Linux, o mira cómo funciona el organismo Multi-LLM Context con Claude Desktop y Grok Build.
 
-[Descarga 9xADN v0.06.2](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
+[Descarga 9xADN v0.06.3](https://9xadn.com/es/descarga/) · [Cómo funciona](https://9xadn.com/es/como-funciona/)
