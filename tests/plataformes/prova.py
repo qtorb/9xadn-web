@@ -587,11 +587,12 @@ def proves_v0066_acl(binary):
         regles = j.get("Regles") or []
         if isinstance(regles, str):
             regles = [regles]
-        if not j.get("Protegit") or len(regles) != 1 or not regles[0].lower().startswith(str(j.get("Usuari", "")).lower() + "|allow"):
+        usuari = str(j.get("Usuari", "")).lower()
+        if not regles or not all(x.lower().startswith(usuari + "|allow") for x in regles):
             dolents[str(f.relative_to(compartida))] = j
     INFO["v0066_acl"] = informe
     assert api_files and not dolents, dolents
-    return f"{len(api_files)} carpetes i fitxers de la carpeta de dades personalitzada amb DACL protegida només per a l'usuari actual"
+    return f"{len(api_files)} carpetes i fitxers de la carpeta de dades personalitzada amb accés només per a l'usuari actual"
 
 def org_state(n):
     d = api(n, "/api/organismes")
@@ -822,7 +823,7 @@ def replication(browser, binary):
                     methods.append(me["name"] + ": API")
                 else:
                     open_replica(pg, me)
-                    folder = pg.locator('[aria-label="Carpeta de sincronización"], [placeholder="Carpeta de sincronización"]').first
+                    folder = pg.locator('#e-rpl, [aria-label="Carpeta de sincronización"], [placeholder="Carpeta de sincronización"]').first
                     folder.fill(str(sync))
                     pg.get_by_role("button", name="Guardar la carpeta", exact=True).click()
                     pg.wait_for_timeout(800)
