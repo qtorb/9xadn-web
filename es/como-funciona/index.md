@@ -176,9 +176,9 @@ Arquitectura hexagonal (puertos y adaptadores). El núcleo no sabe de dónde vie
 
 El núcleo y los casos de uso están en Go, con la biblioteca estándar, y hablan con el resto solo a través de puertos: el servidor MCP, el panel, los archivos y el buzón de sincronización.
 
-### Cifrado de extremo a extremo
+### Sincronización firmada, sin cifrado
 
-Si sincronizas entre tus dispositivos, los archivos `.9x` se cifran para cada dispositivo destinatario con X25519 y se firman con Ed25519, y viajan por una carpeta que ya sincronices.
+Si sincronizas entre tus dispositivos, los datos viajan en una instantánea por una carpeta que ya sincronices. Cada uno de tus ordenadores autorizados firma lo que comparte (Ed25519), y solo se aceptan datos firmados por los ordenadores que has emparejado. No está cifrado: cualquier persona que pueda leer la carpeta sincronizada puede leer las reglas y las notas, así que usa una carpeta que solo controles tú. Solo datos, nunca ejecutables. Solo se actualizan los organismos que ya existen en el otro ordenador con el mismo identificador. La gobernanza y los ajustes de acceso mínimo por asistente se quedan en el ordenador donde los configuras.
 
 ### Registro encadenado con SHA-256
 

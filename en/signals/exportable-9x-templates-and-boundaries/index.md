@@ -45,7 +45,7 @@ Level 2 templates add native execution (`organism.execucio`) and require v0.04.4
 - [Google Ads Performance & Spend Control](https://9xadn.com/examples/google-ads-performance.level-2.9x-template.json) · `google-ads-performance.level-2.9x-template.json`
 
 
-Replication, in 9xADN, means encrypted `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Since v0.03.2, end-to-end sync between your own devices covers every organism, including read-only flags, project, human rules, temporal fields and deletions. Custom declarative governance does not yet travel in that sync: on the other device, the source template’s default governance applies.
+Replication, in 9xADN, means `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Each of your authorized computers signs what it shares (Ed25519), and only signed data from computers you paired is accepted. It is not encrypted: anyone who can read the synced folder can read the rules and notes, so use a folder only you control. Data only, never executables. Sync carries your organisms’ human rules and notes. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
 
 And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.06.2 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
 

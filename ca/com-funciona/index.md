@@ -174,9 +174,9 @@ Arquitectura hexagonal (ports i adaptadors). El nucli no sap d’on venen les da
 
 El nucli i els casos d’ús són en Go, amb la biblioteca estàndard, i parlen amb la resta només a través de ports: el servidor MCP, el panell, els fitxers i la bústia de sincronització.
 
-### Xifrat d’extrem a extrem
+### Sincronització signada, sense xifratge
 
-Si sincronitzes entre els teus dispositius, els fitxers `.9x` es xifren per a cada dispositiu destinatari amb X25519 i es signen amb Ed25519, i viatgen per una carpeta que ja sincronitzis.
+Si sincronitzes entre els teus dispositius, les dades viatgen en una instantània per una carpeta que ja sincronitzis. Cadascun dels teus ordinadors autoritzats signa el que comparteix (Ed25519), i només s’accepten dades signades pels ordinadors que has aparellat. No està xifrat: qualsevol persona que pugui llegir la carpeta sincronitzada pot llegir les regles i les notes, així que fes servir una carpeta que només controlis tu. Només dades, mai executables. Només s’actualitzen els organismes que ja existeixen a l’altre ordinador amb el mateix identificador. La governança i els ajustos d’accés mínim per assistent es queden a l’ordinador on els configures.
 
 ### Registre encadenat amb SHA-256
 
