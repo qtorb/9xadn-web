@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Crea, replica i governa els teus organismes digitals.
 
-Un organisme és un agent personal que treballa només als teus dispositius, amb les teves regles i la teva memòria. Tu decideixes cada canvi.
+Un organisme viu als teus dispositius i dona a les IA que ja fas servir les teves regles i la teva memòria. Tu decideixes cada canvi.
 
 [Tria què vols aconseguir ↓](https://9xadn.com/ca/#use-cases) · [Descarrega 9xADN](https://9xadn.com/ca/descarrega/)
 

@@ -3,7 +3,7 @@ Updated: 2026-12-29
 
 # Crea, replica y gobierna tus organismos digitales.
 
-Un organismo es un agente personal que trabaja solo en tus dispositivos, con tus reglas y tu memoria. Tú decides cada cambio.
+Un organismo vive en tus dispositivos y da a las IA que ya usas tus reglas y tu memoria. Tú decides cada cambio.
 
 [Elige qué quieres conseguir ↓](https://9xadn.com/es/#use-cases) · [Descargar 9xADN](https://9xadn.com/es/descarga/)
 

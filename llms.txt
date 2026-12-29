@@ -1,6 +1,6 @@
 # 9xADN
 
-> Create, replicate, and govern your own digital organisms. 9xADN is the 2nd generation of personal agents: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build. Nothing they propose through 9xADN is written until a person approves it.
+> Create, replicate, and govern your own digital organisms. 9xADN is the creator and manager of personal digital organisms: self-contained digital organisms (.9x) that live locally on your computer, carry your memory, immutable rules and executable checks, replicate only across your own authorized devices, and govern Claude Desktop and Grok Build. Nothing they propose through 9xADN is written until a person approves it.
 
 Definition: 9xADN is a local desktop app and a local MCP server. The current test release is v0.06.2: free, unsigned. It is not a ChatGPT web plugin.
 - Compatibility: Desktop app for Windows, macOS and Linux. Works with Claude Desktop and Grok Build. Other desktop assistants with local MCP can connect. ChatGPT on the web and Gemini on the web have no direct local MCP connection today.

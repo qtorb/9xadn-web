@@ -6,7 +6,7 @@ The 9xADN brand color is turquoise `#00A39A`. Tokens live in `:root` in `estil.c
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--brand` | `#00A39A` | The 9 in the logo, eyebrow dot, focus rings and progress indicators |
+| `--brand` | `#00A39A` | The "9x" in the wordmark, the "9x" icon, eyebrow dot, focus rings and progress indicators |
 | `--brand-dark` | `#00756E` | Primary buttons with white text, text links and step numbers |
 | `--brand-hover` | `#00635C` | Primary button hover |
 | `--brand-active` | `#005A54` | Primary button pressed state |
@@ -15,7 +15,8 @@ The 9xADN brand color is turquoise `#00A39A`. Tokens live in `:root` in `estil.c
 
 ### Where to use it
 
-- The 9 in the wordmark. The brand is written as one wordmark, **9xADN**, in bold Inter Tight: the "9" in turquoise `#00A39A` and "xADN" in near-black `#0B0B0B` (light `#F1F2F3` on the dark footer). There is no separate "9x" mark next to the name. The link keeps the accessible name "9xADN".
+- The "9x" in the wordmark. The brand is written as one wordmark, **9xADN**, in bold Inter Tight: the "9x" in turquoise `#00A39A` and "ADN" in near-black `#0B0B0B` (light `#F1F2F3` on the dark footer), in both the header and the footer. There is no separate mark next to the name. The link keeps the accessible name "9xADN".
+- The icon (favicon, app icon and Apple touch icon) is a bold "9x" in turquoise `#00A39A` on white, set in Inter Tight Bold and converted to paths. The letters are large in the frame with tightened spacing so the mark stays readable at 16 px. Icon links carry `?v=` so browsers fetch the new icon.
 - Primary action buttons, including hover and pressed states.
 - Text links, keyboard focus rings, the eyebrow dot and badge, step numbers and progress indicators.
 - The website and, when it is aligned, the app.
@@ -57,5 +58,5 @@ Site files live in `assets/img/organisms/`, as WebP with a JPG fallback.
 
 From left to right: the 9xADN wordmark; Organisms (`/#use-cases` templates) · How it works · Signals; then the EN · CA · ES switcher and the primary "Download 9xADN" button.
 
-- Header navigation links are near-black (ink). The only brand color in the header is the "9" of the wordmark and the Download button (`#00756E` background, white text). A hover underline is fine.
+- Header navigation links are near-black (ink). The only brand color in the header is the "9x" of the wordmark and the Download button (`#00756E` background, white text). A hover underline is fine.
 - Security & FAQ is linked from the footer of every page, not from the header.

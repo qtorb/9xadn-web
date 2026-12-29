@@ -807,7 +807,7 @@ progress::-moz-progress-value{background:var(--brand)}
 .dlb{color:inherit}
 .dlget.sec .dlb:first-child{color:var(--brand-on)}
 
-/* 9xADN wordmark: one name, the 9 in brand turquoise */
+/* 9xADN wordmark: one name, the 9x in brand turquoise */
 .brand{font-size:24px;letter-spacing:-.035em;color:var(--ink)}
 .wm{font-weight:700;letter-spacing:-.035em;white-space:nowrap}
 .wm9{color:var(--brand)}
