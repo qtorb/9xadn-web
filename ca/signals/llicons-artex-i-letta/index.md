@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 Per [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verificat contra el codi: v0.06.4 · 27 des 2026
+Verificat contra el codi: v0.06.5 · 27 des 2026
 
 # Lliçons d’ARTEX i Letta AI
 
@@ -25,10 +25,10 @@ Juntes descriuen el que necessita un organisme digital: una memòria que continu
 - [Cloud Security Alliance, 01/12/2026: Hacking the Hacker’s Agent, target-side code execution against ARTEX](https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-target-side-compromise-20261201-csa/)
 - [Documentació de Letta AI: memory blocks](https://docs.letta.com/guides/agents/memory-blocks)
 
-[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.06.4](https://9xadn.com/ca/descarrega/)
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.06.5](https://9xadn.com/ca/descarrega/)
 
 ## Prova-ho amb l’organisme inicial
 
-Descarrega 9xADN v0.06.4 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
+Descarrega 9xADN v0.06.5 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.06.4](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.06.5](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
