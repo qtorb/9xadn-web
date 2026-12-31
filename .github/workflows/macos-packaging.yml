@@ -221,8 +221,14 @@ jobs:
           security create-keychain -p "${KCP}" "${KC}"
           security set-keychain-settings -lut 3600 "${KC}"
           security unlock-keychain -p "${KCP}" "${KC}"
+          # Desa la llista de cerca de clausers per restaurar-la en netejar.
+          security list-keychains -d user > "${SECRET_DIR}/keychains-original.txt"
           security import "${P12}" -k "${KC}" -P "${CERT_PASSWORD}" -T /usr/bin/codesign
           security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "${KCP}" "${KC}" >/dev/null
+          # Sense el clauer temporal a la llista de cerca de l'usuari, codesign no
+          # troba la identitat encara que se li passi --keychain, i falla amb
+          # «The specified item could not be found in the keychain».
+          security list-keychains -d user -s "${KC}" $(security list-keychains -d user | sed -e 's/^ *"//' -e 's/"$//' | xargs)
           rm -f "${P12}"
           # Els fitxers de signatura de l'app han de ser llegibles per a tothom.
           umask "$UMASK_ANTERIOR"
@@ -284,6 +290,10 @@ jobs:
           set -uo pipefail
           SECRET_DIR="${RUNNER_TEMP}/9xadn-signatura"
           err=0
+          if [ -f "${SECRET_DIR}/keychains-original.txt" ]; then
+            # Torna a deixar la llista de cerca de clausers com estava.
+            security list-keychains -d user -s $(sed -e 's/^ *"//' -e 's/"$//' "${SECRET_DIR}/keychains-original.txt" | xargs) || err=1
+          fi
           if [ -e "${SECRET_DIR}/sign.keychain-db" ]; then
             security delete-keychain "${SECRET_DIR}/sign.keychain-db" || err=1
           fi
