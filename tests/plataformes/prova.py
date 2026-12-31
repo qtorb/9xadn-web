@@ -695,8 +695,18 @@ def go(pg, n, suffix="/"):
     # Passar per una pàgina buida força una càrrega nova encara que només canviï la query.
     pg.goto("about:blank")
     pg.goto(n["url"] + suffix, wait_until="domcontentloaded")
+    if MAC and VERSION >= "0.06.8":
+        # v0.06.8: macOS mostra la benvinguda de la icona de l'escriptori; es continua sense instal·lar.
+        pg.wait_for_selector("h1, button[data-a='locskip']")
+        salta_benvinguda_mac(pg)
     pg.wait_for_selector("h1")
     pg.wait_for_timeout(700)
+
+def salta_benvinguda_mac(pg):
+    skip = pg.locator("button[data-a='locskip']")
+    if skip.count() and skip.first.is_visible():
+        skip.first.click()
+        pg.wait_for_timeout(500)
 
 def nav(pg, label):
     pg.get_by_role("button", name=label, exact=True).first.click()
@@ -905,6 +915,9 @@ def replication(browser, binary):
                 # Creació visual: aquestes instàncies poden mostrar encara la primera pantalla.
                 # Si és així, es configura amb la mateixa API que fa servir el panell.
                 pg.goto(me["url"] + "/?lang=es", wait_until="domcontentloaded")
+                if MAC and VERSION >= "0.06.8":
+                    pg.wait_for_selector("h1, button[data-a='locskip']")
+                    salta_benvinguda_mac(pg)
                 if WIN and VERSION >= "0.06.7":
                     pg.wait_for_selector("h1, button[data-a='winskip']")
                     skip = pg.get_by_role("button", name="Usarlo sin instalar", exact=True)
