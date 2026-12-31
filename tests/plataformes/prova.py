@@ -745,11 +745,27 @@ def ui_tests(browser, n):
 
     def csrf():
         before, disk_before = org_state(n), disk_org(n)
-        code, _ = raw(n, "/api/organismes", {"nom": "PRUEBA_ORIGEN_EXTERNO", "missio": "No debe crearse"},
-                      origin="https://example.org")
+        resets = 0
+        for attempt in range(3):
+            try:
+                code, _ = raw(n, "/api/organismes", {"nom": "PRUEBA_ORIGEN_EXTERNO", "missio": "No debe crearse"},
+                              origin="https://example.org")
+                break
+            except (ConnectionResetError, urllib.error.URLError) as e:
+                reason = e.reason if isinstance(e, urllib.error.URLError) and not isinstance(e, urllib.error.HTTPError) else e
+                if not isinstance(reason, ConnectionResetError):
+                    raise
+                # Windows pot reiniciar la connexió quan el servidor rebutja la petició sense llegir-ne el cos.
+                # Es comprova que no ha canviat res i es torna a exigir un 403.
+                resets += 1
+                assert org_state(n) == before and disk_org(n) == disk_before
+                if attempt == 2:
+                    raise
+                time.sleep(.5)
         assert code == 403, f"HTTP {code}"
         assert org_state(n) == before and disk_org(n) == disk_before
-        return "POST /api/organismes des de https://example.org → 403; cap canvi"
+        extra = f" ({resets} connexions reiniciades abans, sense canvis)" if resets else ""
+        return "POST /api/organismes des de https://example.org → 403; cap canvi" + extra
     check("Protecció contra altres orígens", csrf)
 
     def first():
@@ -889,6 +905,11 @@ def replication(browser, binary):
                 # Creació visual: aquestes instàncies poden mostrar encara la primera pantalla.
                 # Si és així, es configura amb la mateixa API que fa servir el panell.
                 pg.goto(me["url"] + "/?lang=es", wait_until="domcontentloaded")
+                if WIN and VERSION >= "0.06.7":
+                    pg.wait_for_selector("h1, button[data-a='winskip']")
+                    skip = pg.get_by_role("button", name="Usarlo sin instalar", exact=True)
+                    if skip.count() and skip.is_visible():
+                        skip.click()
                 pg.wait_for_selector("h1")
                 if not pg.locator(".barra").count():
                     INFO.setdefault("replica_ui", {})[me["name"]] = pg.locator("body").inner_text()[:800]
