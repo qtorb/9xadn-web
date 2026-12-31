@@ -594,6 +594,71 @@ def proves_v0066_acl(binary):
     assert api_files and not dolents, dolents
     return f"{len(api_files)} carpetes i fitxers de la carpeta de dades personalitzada amb accés només per a l'usuari actual"
 
+def proves_v0067_windows_benvinguda(browser, n):
+    """v0.06.7: Windows ofereix instal·lar l'app; les proves continuen sense instal·lar."""
+    pg = new_page(browser)
+    try:
+        w = api(n, "/api/windows")
+        assert w.get("windows") is True and w.get("mostrar_benvinguda") is True, w
+        pg.goto(n["url"] + "/?lang=es", wait_until="domcontentloaded")
+        inst = pg.get_by_role("button", name="Instalar 9xADN", exact=True)
+        inst.wait_for()
+        skip = pg.get_by_role("button", name="Usarlo sin instalar", exact=True)
+        skip.wait_for()
+        assert pg.locator("#avis-passos").count() == 1
+        shot(pg, "00-windows-v0067-benvinguda")
+        skip.click()
+        pg.wait_for_selector("h1")
+        w = api(n, "/api/windows")
+        assert w.get("mostrar_benvinguda") is False and w.get("installat") is False, w
+        assert org_state(n).get("primera_vegada") is True
+    finally:
+        pg.context.close()
+    return "Windows ofereix instal·lar 9xADN o fer-lo servir sense instal·lar"
+
+def proves_v0067_passos(browser, n):
+    """v0.06.7: passos, obrir una petició no l'aprova, i «masia» no és un secret."""
+    pg = new_page(browser)
+    seen = []
+    try:
+        go(pg, n, "/?lang=es")
+        pg.wait_for_selector(".barra")
+        pg.locator("#avis-passos").first.wait_for()
+        avis = pg.locator(".avis-estat:visible").first
+        avis.wait_for()
+        seen.append("Inicio: " + " ".join(avis.inner_text().split())[:200])
+        shot(pg, "30-v0067-passos-0", full=True)
+
+        def pendents():
+            return [x.get("id") for x in (api(n, "/api/estat").get("aprovacions_pendents") or []) if not x.get("aprovada")]
+        before = pendents()
+        assert before, "No hi ha cap petició pendent"
+        pg.get_by_role("button", name="Revisa la petición", exact=True).click()
+        dlg = pg.locator("dialog[open]")
+        dlg.wait_for()
+        pg.wait_for_timeout(300)
+        pg.keyboard.press("Enter")
+        pg.keyboard.press("Escape")
+        pg.wait_for_timeout(500)
+        assert pendents() == before, (before, pendents())
+
+        code, body = raw(n, "/api/memoria", {"accio": "crea", "clau": "La masia", "valor": "La masia necessita una teulada nova abans de la tardor."})
+        assert 200 <= code < 300, (code, body[:300])
+        secret = "AKIA" + "IOSFODNN7EXAMPLE"
+        code2, body2 = raw(n, "/api/memoria", {"accio": "crea", "clau": "Secret de prova", "valor": secret})
+        assert not (200 <= code2 < 300), (code2, body2[:300])
+
+        nav(pg, "Memoria")
+        pg.get_by_text("La masia necessita una teulada nova abans de la tardor.").first.wait_for()
+        pg.locator(".avis-estat:visible").first.wait_for()
+        seen.append("Memoria: " + " ".join(pg.locator(".avis-estat:visible").first.inner_text().split())[:200])
+        pg.get_by_role("button", name="+ Nueva nota", exact=True).first.click()
+        pg.locator("section.form-bloc .pas-bloc").first.wait_for()
+        shot(pg, "30-v0067-passos-memoria", full=True)
+    finally:
+        pg.context.close()
+    return " | ".join(seen) + " | obrir la petició no l'aprova; nota amb «masia» desada i secret rebutjat"
+
 def org_state(n):
     d = api(n, "/api/organismes")
     return {"primera_vegada": d.get("primera_vegada"),
@@ -637,12 +702,18 @@ def nav(pg, label):
     pg.get_by_role("button", name=label, exact=True).first.click()
     pg.wait_for_timeout(600)
 
+def boto_desa_replica(pg):
+    # v0.06.7 afegeix un botó a l’avís d’estat; es fa servir el del formulari.
+    if VERSION >= "0.06.7":
+        return pg.locator("form[data-rpl='1'] button", has_text="Guardar la carpeta")
+    return pg.get_by_role("button", name="Guardar la carpeta", exact=True)
+
 def open_replica(pg, n):
     go(pg, n, "/?lang=es")
     nav(pg, "Ajustes")
     b = pg.locator("button.set-obrir", has_text="Réplica entre dispositivos").first
     b.click()
-    pg.get_by_role("button", name="Guardar la carpeta", exact=True).wait_for()
+    boto_desa_replica(pg).wait_for()
     pg.wait_for_timeout(500)
 
 def ui_tests(browser, n):
@@ -656,7 +727,11 @@ def ui_tests(browser, n):
         writes = []
         pg.on("request", lambda r: writes.append(r.url) if r.method == "POST" and "/api/organismes" in r.url else None)
         go(pg, n, "/?activa=multi-llm-context&lang=es")
-        pg.get_by_role("heading", name="¿Crear este organismo?").wait_for()
+        if VERSION >= "0.06.7":
+            pg.locator("#avis-estat .avis-tit", has_text="¿Crear este organismo?").wait_for()
+            assert pg.locator("button[data-a='creara1']").is_visible()
+        else:
+            pg.get_by_role("heading", name="¿Crear este organismo?").wait_for()
         pg.wait_for_timeout(1000)
         after = org_state(n)
         assert before.get("primera_vegada") is True and after.get("primera_vegada") is True, (before, after)
@@ -753,7 +828,7 @@ def ui_tests(browser, n):
         api(n, "/api/replica")
         b = pg.locator("button.set-obrir", has_text="Réplica entre dispositivos").first
         b.click()
-        pg.get_by_role("button", name="Guardar la carpeta", exact=True).wait_for()
+        boto_desa_replica(pg).wait_for()
         txt = pg.locator("body").inner_text()
         assert "La réplica está cifrada de extremo a extremo" in txt, txt[:1500]
         shot(pg, "07-ajustes-replica", full=True)
@@ -825,7 +900,7 @@ def replication(browser, binary):
                     open_replica(pg, me)
                     folder = pg.locator('#e-rpl, [aria-label="Carpeta de sincronización"], [placeholder="Carpeta de sincronización"]').first
                     folder.fill(str(sync))
-                    pg.get_by_role("button", name="Guardar la carpeta", exact=True).click()
+                    boto_desa_replica(pg).click()
                     pg.wait_for_timeout(800)
                     code = api(other, "/api/replica")["parell"]
                     field = pg.locator('[aria-label="Pega el código de emparejamiento del otro dispositivo"], [placeholder="Pega el código de emparejamiento del otro dispositivo"]').first
@@ -1155,6 +1230,8 @@ def main():
                     if WIN:
                         time.sleep(2)
                         desktop("00-windows-app-oberta")
+                    if WIN and VERSION >= "0.06.7":
+                        check("v0.06.7: benvinguda de Windows i ús sense instal·lar", lambda: proves_v0067_windows_benvinguda(browser, n))
                     ui_tests(browser, n)
                     check("Dades i claus", lambda: check_data(n))
                     check("MCP del binari de l'aplicació", lambda: mcp_test(n, binary, "app"))
@@ -1166,6 +1243,8 @@ def main():
                         check("v0.06.6: MCP sense arguments amb la carpeta per defecte", lambda: proves_v0066_mcp(binary))
                         if WIN:
                             check("v0.06.6: ACL privada a Windows en carpeta personalitzada", lambda: proves_v0066_acl(binary))
+                    if VERSION >= "0.06.7":
+                        check("v0.06.7: passos i següent acció a cada pantalla", lambda: proves_v0067_passos(browser, n))
                     if cli:
                         check("MCP del binari CLI independent", lambda: mcp_test(n, cli, "cli"))
                     def csrf_after():
