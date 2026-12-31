@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 By [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verified against code: v0.06.7 · 27 Dec 2026
+Verified against code: v0.06.8 · 27 Dec 2026
 
 # Free exportable .9x templates and honest boundaries
 
@@ -25,11 +25,11 @@ A digital organism is easier to understand when you can start from one. You can 
 
 Not opening? Open 9xADN. If another program uses port 18790, the app picks the next free one (up to 18809), and Home shows the same templates.
 
-Any organism can be exported as a free `.9x-template.json` file, and a template can be imported in one click. The export contains the name, the mission, the source template, the human rules, optional governance rules and format metadata: never private notes, memory or history, and never secrets. 9xADN checks the format and the size (64 KiB at most) of an imported template and refuses secrets. You can inspect a synthetic example exported by 9xADN v0.06.7: [digital-defense-explorer.v0047.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json).
+Any organism can be exported as a free `.9x-template.json` file, and a template can be imported in one click. The export contains the name, the mission, the source template, the human rules, optional governance rules and format metadata: never private notes, memory or history, and never secrets. 9xADN checks the format and the size (64 KiB at most) of an imported template and refuses secrets. You can inspect a synthetic example exported by 9xADN v0.06.8: [digital-defense-explorer.v0047.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.9x-template.json).
 
 ## Specialized templates (.9x-template.json)
 
-Four specialized, practitioner-grade templates separate [EVIDENCE] (primary data observed or measured with source, tool and date) from [HYPOTHESIS] (any inference or unvalidated recommendation, with how it will be tested). You can import them directly in 9xADN v0.06.7 (Settings → Import a .9x file).
+Four specialized, practitioner-grade templates separate [EVIDENCE] (primary data observed or measured with source, tool and date) from [HYPOTHESIS] (any inference or unvalidated recommendation, with how it will be tested). You can import them directly in 9xADN v0.06.8 (Settings → Import a .9x file).
 
 - [SEO Technical Guardian](https://9xadn.com/examples/seo-technical-guardian.9x-template.json) · `seo-technical-guardian.9x-template.json`
 - [GEO Entity & Authority](https://9xadn.com/examples/geo-entity-authority.9x-template.json) · `geo-entity-authority.9x-template.json`
@@ -47,12 +47,12 @@ Level 2 templates add native execution (`organism.execucio`) and require v0.04.4
 
 Replication, in 9xADN, means `.9x` data moving between your own authorized devices. It never means executables, and it never means spreading to devices you don’t own. Each paired computer encrypts what it shares end-to-end for your other paired computers and signs it (Ed25519). Only signed data from paired computers is accepted. The sync service only sees encrypted files. Data only, never executables. Sync carries your organisms’ human rules and notes. Only organisms that already exist on the other computer with the same ID are updated. Governance and per-assistant minimum-access settings stay on the computer where you set them.
 
-And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.06.7 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
+And the boundaries stay the same: 9xADN is not an antivirus and does not block what an assistant does directly on disk outside 9xADN. Your approval covers what assistants propose through 9xADN. v0.06.8 is a test release without code signing, and validation on real Windows and macOS computers is still pending.
 
-[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.06.7](https://9xadn.com/en/download/)
+[← All Signals notes](https://9xadn.com/en/signals/) · [Download 9xADN v0.06.8](https://9xadn.com/en/download/)
 
 ## Try it with the starter organism
 
-Download 9xADN v0.06.7 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
+Download 9xADN v0.06.8 for Windows, macOS and Linux, or see how the Multi-LLM Context organism works with Claude Desktop and Grok Build.
 
-[Download 9xADN v0.06.7](https://9xadn.com/en/download/) · [How it works](https://9xadn.com/en/how-it-works/)
+[Download 9xADN v0.06.8](https://9xadn.com/en/download/) · [How it works](https://9xadn.com/en/how-it-works/)

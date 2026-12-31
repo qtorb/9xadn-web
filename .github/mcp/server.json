@@ -3,7 +3,7 @@
   "name": "io.github.qtorb/9xadn",
   "title": "9xADN",
   "description": "Local MCP server for your digital organisms: rules and memory for Claude Desktop and Grok Build.",
-  "version": "0.06.7",
+  "version": "0.06.8",
   "websiteUrl": "https://9xadn.com/",
   "repository": {
     "url": "https://github.com/qtorb/9xadn",
@@ -22,8 +22,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.7/9xADN-0.06.7.mcpb",
-      "fileSha256": "b78f29cb616e9348dff9a6c0d9b3ae311133f5fb2fd324ae112e008fba00499e",
+      "identifier": "https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.8/9xADN-0.06.8.mcpb",
+      "fileSha256": "aeabaea1f14781588028c69676643122874d66cbf37af2596261e6f4e9e5e9a7",
       "transport": {
         "type": "stdio"
       }
