@@ -16,13 +16,13 @@ Actualitzat el 29/12/2026
 ## D’un cop d’ull
 
 1. **Què pots provar avui (v0.06.9)**: Panell local, 7 plantilles, inclosa la de començar des de zero, [exportació/importació .9x](https://9xadn.com/ca/signals/plantilles-9x-exportables-i-limits/), regles humanes de només lectura, servidor MCP local i sincronització xifrada d’extrem a extrem i signada.
-2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura/notarització del codi.
+2. **Validació pendent en ordinadors reals**: Proves d’extrem a extrem en PC Windows i macOS reals amb Claude Desktop i Grok Build, captures reals del panell i signatura del codi de Windows. Les descàrregues de macOS estan signades amb Apple Developer ID i notaritzades per Apple des de l’1 de gener de 2027.
 3. **Fora d’abast**: Comptes al núvol, propagació no autoritzada i execució en segon pla sense la teva aprovació.
 
 
 ## Què ha canviat últimament
 
-1. **31 des 2026 · v0.06.9 — Actualització automàtica i passos més clars amb la teva IA** — Quan obres la versió nova, 9xADN tanca l’anterior de manera ordenada i n’ocupa el lloc a Windows, macOS i Linux, sense perdre les teves dades. Després de copiar una pregunta, 9xADN et diu que l’enganxis a la teva IA i l’enviïs, i el panell mostra quan aquesta IA ha llegit el teu organisme. Si Claude encara fa servir una versió anterior, el panell et demana que el reiniciïs. La teva IA també rep la informació de 9xADN en llenguatge planer, sense seccions buides. Aquesta versió no està signada. **Per què:** Actualitzar no hauria de requerir passos manuals, i cada pantalla t’ha de dir què has de fer després.
+1. **31 des 2026 · v0.06.9 — Actualització automàtica i passos més clars amb la teva IA** — Quan obres la versió nova, 9xADN tanca l’anterior de manera ordenada i n’ocupa el lloc a Windows, macOS i Linux, sense perdre les teves dades. Després de copiar una pregunta, 9xADN et diu que l’enganxis a la teva IA i l’enviïs, i el panell mostra quan aquesta IA ha llegit el teu organisme. Si Claude encara fa servir una versió anterior, el panell et demana que el reiniciïs. La teva IA també rep la informació de 9xADN en llenguatge planer, sense seccions buides. La descàrrega de Windows no està signada. **Per què:** Actualitzar no hauria de requerir passos manuals, i cada pantalla t’ha de dir què has de fer després.
 2. **31 des 2026 · v0.06.8 — Icona a l’escriptori a Windows, macOS i Linux** — 9xADN posa la seva icona a l’escriptori a Windows, macOS i Linux, activada per defecte. La pots treure o tornar a posar a Ajustos, i en desinstal·lar 9xADN desapareix. Mai sobreescriu ni esborra cap fitxer teu amb el mateix nom. A Windows, la pantalla de benvinguda té l’interruptor «Posa una icona a l’escriptori», activat per defecte i visible sense fer scroll. A Linux, el text de l’entrada .desktop és en anglès, amb traducció al català i al castellà. Aquesta versió no està signada. **Per què:** Has de poder obrir 9xADN des de l’escriptori i decidir tu si la icona s’hi queda.
 3. **31 des 2026 · v0.06.7 — App de Windows amb finestra pròpia i passos a totes les pantalles** — 9xADN s’instal·la a Windows, amb una entrada al menú Inici i una finestra pròpia. Cada pantalla mostra els passos: què s’ha fet, la següent acció i si pots tancar. Les notes amb paraules corrents com «masia» ja no es bloquegen com a secrets. El panell t’indica què cal fer a continuació. Obrir una petició no l’aprova mai per accident, i se t’avisa abans de perdre text no desat. Aquesta versió no està signada. **Per què:** Cada pantalla ha de deixar clar què cal fer a continuació i evitar aprovacions accidentals o la pèrdua de text.
 4. **29 des 2026 · v0.06.6 — Etiquetes i plantilles més clares al panell, permisos privats a Windows i paquet per a Claude Desktop** — Ajustes > Réplica mostra una etiqueta visible al camp de la carpeta de sincronització. Una proposta només surt a l’inici del seu organisme. «Veure detall» té la mida dels altres enllaços secundaris. Defensa integral i Defensa digital tenen cadascuna el seu subtítol i la seva il·lustració, i el panell tècnic diu 10 esdeveniments tancats. A Windows, els fitxers privats tenen permisos només per a l’usuari actual, també en una carpeta personalitzada o compartida. `xen-node mcp` pot arrencar sense `--casa`, i la versió inclou un paquet per a Claude Desktop. **Per què:** Cada pantalla ha de dir clarament per a què serveix, i els fitxers privats han de continuar sent privats a tots els sistemes.
@@ -51,7 +51,7 @@ Actualitzat el 29/12/2026
 
 ### v0.06.9
 
-- **9xADN v0.06.9 per a Windows, macOS i Linux** Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), més un paquet per a Claude Desktop (.mcpb), amb les sumes SHA-256 publicades. Els paquets de l’app de macOS se signen sencers (ad hoc) en runners macOS de GitHub. L’.exe de Windows és un programa amb interfície gràfica compilat per GitHub Actions i té una atestació de procedència de compilació de GitHub (execució 52987248545). Provada en runners de GitHub amb macOS 15 (Apple Silicon i Intel) i Windows.
+- **9xADN v0.06.9 per a Windows, macOS i Linux** Paquets per a Windows, macOS (Apple Silicon i Intel) i Linux (.deb i .tar.gz), més un paquet per a Claude Desktop (.mcpb), amb les sumes SHA-256 publicades. Des de l’1 de gener de 2027, els paquets de l’app de macOS i els binaris de terminal estan signats amb Apple Developer ID i notaritzats per Apple; els binaris de macOS dins del paquet per a Claude Desktop (.mcpb) no ho estan. L’.exe de Windows és un programa amb interfície gràfica compilat per GitHub Actions i té una atestació de procedència de compilació de GitHub (execució 52987248545). Provada en runners de GitHub amb macOS 15 (Apple Silicon i Intel) i Windows.
 - **v0.06.9 · Actualització automàtica i passos més clars amb la teva IA** La versió nova substitueix l’anterior automàticament, el panell detecta quan la teva IA ha llegit l’organisme i les preguntes copiades porten unes instruccions clares: enganxa-la i envia-la.
 
 ### v0.06.8
@@ -211,7 +211,7 @@ Actualitzat el 29/12/2026
 2
 
 - **Relay remot (server-beta)**L’aprovació remota des del mòbil fora de casa queda congelada fins a validar l’ús local.
-- **Signatura de codi de pagament**Ajornada fins que es demostri un ús recurrent real. Mentrestant, Windows o macOS poden avisar la primera vegada.
+- **Signatura de codi de pagament**Windows: ajornada fins que es demostri un ús recurrent real, així que Windows pot avisar la primera vegada. macOS: les descàrregues estan signades amb Apple Developer ID i notaritzades per Apple des de l’1 de gener de 2027.
 
 ## El que 9xADN no fa
 
