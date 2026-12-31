@@ -5,12 +5,12 @@ Updated: 2026-12-27
 
 App d'escriptori per a Windows, macOS i Linux. Funciona amb Claude Desktop i Grok Build. No és un connector web de ChatGPT.
 
-Versió de proves gratuïta v0.06.7 · Sense compte de 9xADN · Les regles es queden en aquest ordinador.
+Versió de proves gratuïta v0.06.8 · Sense compte de 9xADN · Les regles es queden en aquest ordinador.
 
-- Windows: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.7/xen-node-windows-amd64.exe
-- macOS Apple Silicon: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.7/9xADN-macos-apple-silicon.zip
-- macOS Intel: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.7/9xADN-macos-intel.zip
-- Linux: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.7/9xADN-linux-amd64.deb
+- Windows: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.8/xen-node-windows-amd64.exe
+- macOS Apple Silicon: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.8/9xADN-macos-apple-silicon.zip
+- macOS Intel: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.8/9xADN-macos-intel.zip
+- Linux: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.8/9xADN-linux-amd64.deb
 
 ## Què passa després
 
@@ -26,15 +26,15 @@ Veus un quadre blau «Windows ha protegit el PC»?
 
 SHA-256 comprova que el fitxer és l'original publicat. No substitueix una signatura de codi.
 
-- `xen-node-windows-amd64.exe`: `a9e628aa0548a5929d54ed54566ee028950f275553a29f399a06544595ce5501`
-- `9xADN-macos-apple-silicon.zip`: `4eb1f4cbcfe4abde944325199ebc1877195bb30a9dfd96dafc390101f88a4e26`
-- `9xADN-macos-intel.zip`: `a65c72ab5c473f7be84ab7cfe3d49ae074e65811a2da1ebd82c97d30e8561d3c`
-- `9xADN-linux-amd64.deb`: `50954a858a94128ebee1a5a672da4246d62dba1550c4afdf330b8e6057b87ddc`
-- `9xADN-linux-amd64.tar.gz`: `84d8265fd11bdd4acca220e2cc484a5c50189af11b3a4414b05c17d45f2f7b54`
-- `xen-node-darwin-arm64`: `5a591fa943878afb88f75b4899d9b37ed7da3e54b29f8b26e22764153c3b5b9b`
-- `xen-node-darwin-amd64`: `9ebb7ed1dd1045ca61432453321521b237e6ae1b7e930dab9bd77e422f682557`
-- `xen-node-linux-amd64`: `8c881d673861cd3ce5d7204ddb2db5cf06ad267e82dcc6b10b39d7297cb5e3cd`
-- SHA256SUMS.txt: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.7/SHA256SUMS.txt
+- `xen-node-windows-amd64.exe`: `4f99253e4d45e30ee87c29614d323da6f1a22e63f7d41ade89ac95a49e11a4b8`
+- `9xADN-macos-apple-silicon.zip`: `64074e5861c008a269601a9de1b9b64e709982359692e2022a128f7d21a870b9`
+- `9xADN-macos-intel.zip`: `4a40e55c7c30cd62cbeffc425039ab9114339f7b235b7c7dca755926cdb7a9c8`
+- `9xADN-linux-amd64.deb`: `5141a22db576192b12ac61f263c38ba49db745e047f48637cc7b7678b01e4534`
+- `9xADN-linux-amd64.tar.gz`: `c0623c6cbc031d79c9ed063a03693bda89d9d6534e41276e44746f883ef7bd7b`
+- `xen-node-darwin-arm64`: `654af9acca7b941f93f4976a1e5b0aac416143c8884cb9b68636919a74e61920`
+- `xen-node-darwin-amd64`: `3225f3a848827236d93d0227469e0a374d24a23dd822c81383a620ee114339a0`
+- `xen-node-linux-amd64`: `423f25ebd68b3694a71c5d5e67182a4b8d388057c5110c8613343cf4d9fd4bc8`
+- SHA256SUMS.txt: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.8/SHA256SUMS.txt
 
 
 gh attestation verify xen-node-windows-amd64.exe --repo qtorb/9xadn
