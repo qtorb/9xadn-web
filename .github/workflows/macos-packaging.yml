@@ -33,6 +33,17 @@ on:
         default: false
         type: boolean
 
+      submissio_existent:
+        description: "Opcional: reutilitza la notarització de l'app (arm64=<id>,amd64=<id>)"
+        required: false
+        default: ""
+        type: string
+      submissio_existent_cli:
+        description: "Opcional: reutilitza la notarització del xen-node solt (arm64=<id>,amd64=<id>)"
+        required: false
+        default: ""
+        type: string
+
 permissions:
   contents: read
 
@@ -172,7 +183,8 @@ jobs:
     environment: release-macos
     name: ${{ matrix.nom }}
     runs-on: ${{ matrix.runner }}
-    timeout-minutes: 60
+    # Màxim de GitHub: les primeres notaritzacions d'un compte nou poden trigar hores.
+    timeout-minutes: 360
     strategy: *estrategia
     env:
       VERSION: ${{ inputs.version }}
@@ -241,6 +253,8 @@ jobs:
 
       - name: Notaritzar amb la clau d'API d'App Store Connect
         env:
+          SUBMISSIO_EXISTENT: ${{ inputs.submissio_existent }}
+          SUBMISSIO_EXISTENT_CLI: ${{ inputs.submissio_existent_cli }}
           API_KEY_P8: ${{ secrets.APPLE_API_KEY_P8 }}
           API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
           API_ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
@@ -256,33 +270,153 @@ jobs:
           # El ticket del staple ha de ser llegible per a tothom.
           umask "$UMASK_ANTERIOR"
 
+          # Llegeix una llista arm64=<id>,amd64=<id>. Una arquitectura que no hi surti
+          # envia una notarització nova.
+          selecciona_submissio() {
+            local valor="${1}" part clau id triada="" vist=","
+            [ -n "${valor}" ] || return 0
+            while :; do
+              part="${valor%%,*}"
+              while [[ "${part}" == [[:space:]]* ]]; do part="${part#?}"; done
+              while [[ "${part}" == *[[:space:]] ]]; do part="${part%?}"; done
+              if [[ ! "${part}" =~ ^(arm64|amd64)=[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$ ]]; then
+                echo "Format de notarització no vàlid: usa arm64=<id>,amd64=<id>." >&2
+                return 1
+              fi
+              clau="${part%%=*}"
+              id="${part#*=}"
+              case "${vist}" in
+                *",${clau},"*)
+                  echo "Arquitectura duplicada a les notaritzacions existents: ${clau}." >&2
+                  return 1
+                  ;;
+              esac
+              vist="${vist}${clau},"
+              if [ "${clau}" = "${ARCH}" ]; then
+                triada="${id}"
+              fi
+              case "${valor}" in
+                *,*) valor="${valor#*,}" ;;
+                *) break ;;
+              esac
+            done
+            printf '%s' "${triada}"
+          }
+
+          ID_APP=$(selecciona_submissio "${SUBMISSIO_EXISTENT:-}")
+          ID_CLI=$(selecciona_submissio "${SUBMISSIO_EXISTENT_CLI:-}")
+
+          # La notarització de l'app i la del binari solt es fan de manera consecutiva. Cada espera és de
+          # 3 hores com a màxim, i entre totes dues comparteixen 330 minuts dins del job
+          # de 360 minuts, per deixar marge a la construcció, la signatura i la neteja.
+          LIMIT_ESPERA=$(( $(date +%s) + 330 * 60 ))
+
           notaritzar() {
             local fitxer="${1}"
+            local existent="${2:-}"
+            local objecte="${3:-}"
             local resultat="${RUNNER_TEMP}/notaritzacio.json"
-            xcrun notarytool submit "${fitxer}" --key "${P8}" --key-id "${API_KEY_ID}" --issuer "${API_ISSUER_ID}" \
-              --wait --timeout 20m --output-format json > "${resultat}"
-            cat "${resultat}"
-            local estat
+            local registre="${RUNNER_TEMP}/notaritzacio-registre.json"
+            local codi=0 restant limit estat id
+            restant=$(( LIMIT_ESPERA - $(date +%s) ))
+            if [ "${restant}" -le 0 ]; then
+              echo "S'ha esgotat el temps d'espera de la notarització." >&2
+              return 124
+            fi
+            if [ "${restant}" -ge 10800 ]; then
+              limit="3h"
+            else
+              limit="${restant}s"
+            fi
+            rm -f "${resultat}" "${registre}"
+
+            if [ -n "${existent}" ]; then
+              echo "Es reutilitza la notarització ${existent}."
+              xcrun notarytool wait "${existent}" --key "${P8}" --key-id "${API_KEY_ID}" --issuer "${API_ISSUER_ID}" \
+                --timeout "${limit}" --output-format json > "${resultat}" || codi=$?
+            else
+              xcrun notarytool submit "${fitxer}" --key "${P8}" --key-id "${API_KEY_ID}" --issuer "${API_ISSUER_ID}" \
+                --wait --timeout "${limit}" --output-format json > "${resultat}" || codi=$?
+            fi
+            if [ -f "${resultat}" ]; then
+              cat "${resultat}"
+            fi
+            if [ "${codi}" -ne 0 ]; then
+              # Mostra l'identificador perquè una altra execució pugui continuar.
+              id="${existent}"
+              if [ -z "${id}" ] && [ -s "${resultat}" ]; then
+                id=$(plutil -extract id raw -o - "${resultat}" || true)
+              fi
+              if [ -n "${id}" ]; then
+                echo "Notarització no completada (arquitectura: ${ARCH}, fitxer: $(basename "${fitxer}"), id: ${id})." >&2
+              fi
+              return "${codi}"
+            fi
+
+            if [ -n "${existent}" ]; then
+              xcrun notarytool info "${existent}" --key "${P8}" --key-id "${API_KEY_ID}" --issuer "${API_ISSUER_ID}" \
+                --output-format json > "${resultat}"
+              cat "${resultat}"
+            fi
+
             estat=$(plutil -extract status raw -o - "${resultat}")
             if [ "${estat}" != "Accepted" ]; then
               echo "Apple no ha acceptat la notarització (estat: ${estat})." >&2
-              local id
-              id=$(plutil -extract id raw -o - "${resultat}" || true)
+              id="${existent}"
+              if [ -z "${id}" ]; then
+                id=$(plutil -extract id raw -o - "${resultat}" || true)
+              fi
               if [ -n "${id}" ]; then
                 xcrun notarytool log "${id}" --key "${P8}" --key-id "${API_KEY_ID}" --issuer "${API_ISSUER_ID}" || true
               fi
               return 1
             fi
+
+            if [ -n "${existent}" ]; then
+              # El binari solt no porta staple: cal comprovar que el ticket correspon
+              # exactament al codi que aquesta execució ha construït i signat.
+              local intent registre_ok=0 signatura cdhash
+              for intent in 1 2 3; do
+                if xcrun notarytool log "${existent}" --key "${P8}" --key-id "${API_KEY_ID}" --issuer "${API_ISSUER_ID}" "${registre}"; then
+                  registre_ok=1
+                  break
+                fi
+                if [ "${intent}" -lt 3 ]; then
+                  sleep 10
+                fi
+              done
+              if [ "${registre_ok}" -ne 1 ]; then
+                echo "No s'ha pogut obtenir el registre de la notarització ${existent}." >&2
+                return 1
+              fi
+              cat "${registre}"
+              signatura=$(codesign -dvvv "${objecte}" 2>&1)
+              cdhash=$(printf '%s\n' "${signatura}" | awk -F= '/^CDHash=/{print $2}')
+              python3 - "${registre}" "${cdhash}" <<'PY'
+          import json
+          import sys
+
+          with open(sys.argv[1], encoding="utf-8") as f:
+              dades = json.load(f)
+          actual = sys.argv[2].strip().lower()
+          for entrada in dades.get("ticketContents") or []:
+              valor = str(entrada.get("cdhash", "")).lower()
+              if len(actual) >= 40 and len(valor) >= 40 and actual[:40] == valor[:40]:
+                  sys.exit(0)
+          print("La notarització reutilitzada no correspon al codi signat d'aquesta execució.", file=sys.stderr)
+          sys.exit(1)
+          PY
+            fi
           }
 
           ditto -c -k --keepParent "${A}" "${RUNNER_TEMP}/notarize.zip"
-          notaritzar "${RUNNER_TEMP}/notarize.zip"
+          notaritzar "${RUNNER_TEMP}/notarize.zip" "${ID_APP}" "${A}"
           xcrun stapler staple "${A}"
           xcrun stapler validate "${A}"
 
           # Un binari solt es notaritza dins d'un zip; no s'hi pot adjuntar el staple.
           ditto -c -k "out/xen-node-darwin-${ARCH}" "${RUNNER_TEMP}/notarize-cli.zip"
-          notaritzar "${RUNNER_TEMP}/notarize-cli.zip"
+          notaritzar "${RUNNER_TEMP}/notarize-cli.zip" "${ID_CLI}" "out/xen-node-darwin-${ARCH}"
 
       - name: Netejar les credencials temporals
         if: always()
@@ -299,7 +433,7 @@ jobs:
           fi
           rm -f "${SECRET_DIR}/developer-id.p12" "${SECRET_DIR}/AuthKey.p8"
           rm -rf "${SECRET_DIR}"
-          rm -f "${RUNNER_TEMP}/notarize.zip" "${RUNNER_TEMP}/notarize-cli.zip" "${RUNNER_TEMP}/notaritzacio.json"
+          rm -f "${RUNNER_TEMP}/notarize.zip" "${RUNNER_TEMP}/notarize-cli.zip" "${RUNNER_TEMP}/notaritzacio.json" "${RUNNER_TEMP}/notaritzacio-registre.json"
           exit "${err}"
 
       - name: Verificar la signatura
