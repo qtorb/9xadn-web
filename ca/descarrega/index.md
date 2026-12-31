@@ -27,12 +27,12 @@ Veus un quadre blau «Windows ha protegit el PC»?
 SHA-256 comprova que el fitxer és l'original publicat. No substitueix una signatura de codi.
 
 - `xen-node-windows-amd64.exe`: `e41d9267d5ee1587d95a27c73528fd037c1b65e95459f86ea51f7d84e8c788b3`
-- `9xADN-macos-apple-silicon.zip`: `abecedf4a5ad3552b664562a75a3b18a8712ab5442fc5d3f1eaa78076635da34`
-- `9xADN-macos-intel.zip`: `6bb2b31f2deb9960eab64dab74e8109fa65620b9589327067b97297fc2ba7db9`
+- `9xADN-macos-apple-silicon.zip`: `99fb9d50fc1aae6ce75d71a168657c0c5d0adf118d20ba4b8f7e3404236af276`
+- `9xADN-macos-intel.zip`: `c14725b4e08e2fed73dbc7dc04b6088725afbba3c043877b88950bc3381f8306`
 - `9xADN-linux-amd64.deb`: `3ca1497ee0370783b8e86e00bc30474855da512e57d8491c0e2f1236a3fa14a8`
 - `9xADN-linux-amd64.tar.gz`: `049619ca73dd988bd62ea495fbac65a1c1ce6fa63172d90b3dd1fcd453c96275`
-- `xen-node-darwin-arm64`: `9b3b1ae7f66411176e44059c4cb940a6732ea27ca39943b6598d34112a3d0915`
-- `xen-node-darwin-amd64`: `fe71b6928eb9f98e776ecc4918deb229bc55bd39e72a48659dc38d193c58e980`
+- `xen-node-darwin-arm64`: `845da0701fef4b10df7219ebc17f139b4e846791db32f6fb642aa2b3522519c7`
+- `xen-node-darwin-amd64`: `cbc300bfdec22c0e58b45e5c25fb0425d28d013ebb23e5047e84820d4fb185ea`
 - `xen-node-linux-amd64`: `5312dc4db162662fe33ff156f64661f012a741fccc67c5c538d364a77763d513`
 - SHA256SUMS.txt: https://github.com/qtorb/9xadn-web/releases/download/xen-node-v0.06.9/SHA256SUMS.txt
 

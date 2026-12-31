@@ -16,13 +16,13 @@ Actualizado el 29/12/2026
 ## De un vistazo
 
 1. **Qué puedes probar hoy (v0.06.9)**: Panel local, 7 plantillas, incluida la de empezar desde cero, [exportación/importación .9x](https://9xadn.com/es/signals/plantillas-9x-exportables-y-limites/), reglas humanas de solo lectura, servidor MCP local y sincronización cifrada de extremo a extremo y firmada.
-2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma/notarización del código.
+2. **Validación pendiente en ordenadores reales**: Pruebas de extremo a extremo en PC Windows y macOS reales con Claude Desktop y Grok Build, capturas reales del panel y firma del código de Windows. Las descargas de macOS están firmadas con Apple Developer ID y notarizadas por Apple desde el 1 de enero de 2027.
 3. **Fuera de alcance**: Cuentas en la nube, propagación no autorizada y ejecución en segundo plano sin tu aprobación.
 
 
 ## Qué ha cambiado últimamente
 
-1. **31 dic 2026 · v0.06.9 — Actualización automática y pasos más claros con tu IA** — Cuando abres la versión nueva, 9xADN cierra la anterior de forma ordenada y ocupa su lugar en Windows, macOS y Linux, sin perder tus datos. Después de copiar una pregunta, 9xADN te dice que la pegues en tu IA y la envíes, y el panel muestra cuándo esa IA ha leído tu organismo. Si Claude todavía usa una versión anterior, el panel te pide que lo reinicies. Tu IA también recibe la información de 9xADN en lenguaje sencillo, sin secciones vacías. Esta versión no está firmada. **Por qué:** Actualizar no debería requerir pasos manuales, y cada pantalla debe decirte qué hacer después.
+1. **31 dic 2026 · v0.06.9 — Actualización automática y pasos más claros con tu IA** — Cuando abres la versión nueva, 9xADN cierra la anterior de forma ordenada y ocupa su lugar en Windows, macOS y Linux, sin perder tus datos. Después de copiar una pregunta, 9xADN te dice que la pegues en tu IA y la envíes, y el panel muestra cuándo esa IA ha leído tu organismo. Si Claude todavía usa una versión anterior, el panel te pide que lo reinicies. Tu IA también recibe la información de 9xADN en lenguaje sencillo, sin secciones vacías. La descarga de Windows no está firmada. **Por qué:** Actualizar no debería requerir pasos manuales, y cada pantalla debe decirte qué hacer después.
 2. **31 dic 2026 · v0.06.8 — Icono en el escritorio en Windows, macOS y Linux** — 9xADN pone su icono en el escritorio en Windows, macOS y Linux, activado por defecto. Puedes quitarlo o volver a ponerlo en Ajustes, y al desinstalar 9xADN desaparece. Nunca sobrescribe ni borra ningún archivo tuyo con el mismo nombre. En Windows, la pantalla de bienvenida tiene el interruptor «Pon un icono en el escritorio», activado por defecto y visible sin hacer scroll. En Linux, el texto de la entrada .desktop está en inglés, con traducción al catalán y al español. Esta versión no está firmada. **Por qué:** Debes poder abrir 9xADN desde el escritorio y decidir tú si el icono se queda.
 3. **31 dic 2026 · v0.06.7 — App de Windows con ventana propia y pasos en todas las pantallas** — 9xADN se instala en Windows, con una entrada en el menú Inicio y su propia ventana. Cada pantalla muestra los pasos: qué se ha hecho, la siguiente acción y si puedes cerrar. Las notas con palabras corrientes como «masia» ya no se bloquean como secretos. El panel te indica qué hacer a continuación. Abrir una solicitud nunca la aprueba por accidente, y se te avisa antes de perder texto sin guardar. Esta versión no está firmada. **Por qué:** Cada pantalla debe dejar claro qué hacer a continuación y evitar aprobaciones accidentales o la pérdida de texto.
 4. **29 dic 2026 · v0.06.6 — Etiquetas y plantillas más claras en el panel, permisos privados en Windows y paquete para Claude Desktop** — Ajustes > Réplica muestra una etiqueta visible en el campo de la carpeta de sincronización. Una propuesta solo aparece en el Inicio de su organismo. «Ver detalle» tiene el tamaño de los demás enlaces secundarios. Defensa integral y Defensa digital tienen cada una su propio subtítulo y su propia ilustración, y el panel técnico dice 10 eventos cerrados. En Windows, los archivos privados tienen permisos solo para el usuario actual, también en una carpeta personalizada o compartida. `xen-node mcp` puede arrancar sin `--casa`, y la versión incluye un paquete para Claude Desktop. **Por qué:** Cada pantalla debe decir claramente para qué sirve, y los archivos privados deben seguir siendo privados en todos los sistemas.
@@ -51,7 +51,7 @@ Actualizado el 29/12/2026
 
 ### v0.06.9
 
-- **9xADN v0.06.9 para Windows, macOS y Linux** Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), más un paquete para Claude Desktop (.mcpb), con las sumas SHA-256 publicadas. Los paquetes de la app de macOS se firman completos (ad hoc) en runners macOS de GitHub. El .exe de Windows es un programa con interfaz gráfica compilado por GitHub Actions y tiene una atestación de procedencia de compilación de GitHub (ejecución 52987248545). Probada en runners de GitHub con macOS 15 (Apple Silicon e Intel) y Windows.
+- **9xADN v0.06.9 para Windows, macOS y Linux** Paquetes para Windows, macOS (Apple Silicon e Intel) y Linux (.deb y .tar.gz), más un paquete para Claude Desktop (.mcpb), con las sumas SHA-256 publicadas. Desde el 1 de enero de 2027, los paquetes de la app de macOS y los binarios de terminal están firmados con Apple Developer ID y notarizados por Apple; los binarios de macOS dentro del paquete para Claude Desktop (.mcpb) no lo están. El .exe de Windows es un programa con interfaz gráfica compilado por GitHub Actions y tiene una atestación de procedencia de compilación de GitHub (ejecución 52987248545). Probada en runners de GitHub con macOS 15 (Apple Silicon e Intel) y Windows.
 - **v0.06.9 · Actualización automática y pasos más claros con tu IA** La versión nueva sustituye a la anterior automáticamente, el panel detecta cuándo tu IA ha leído el organismo y las preguntas copiadas llevan unas instrucciones claras: pégala y envíala.
 
 ### v0.06.8
@@ -211,7 +211,7 @@ Actualizado el 29/12/2026
 2
 
 - **Relay remoto (server-beta)**La aprobación remota desde el móvil fuera de casa queda congelada hasta validar el uso local.
-- **Firma de código de pago**Aplazada hasta que se demuestre un uso recurrente real. Mientras tanto, Windows o macOS pueden avisar la primera vez.
+- **Firma de código de pago**Windows: aplazada hasta que se demuestre un uso recurrente real, así que Windows puede avisar la primera vez. macOS: las descargas están firmadas con Apple Developer ID y notarizadas por Apple desde el 1 de enero de 2027.
 
 ## Lo que 9xADN no hace
 

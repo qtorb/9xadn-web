@@ -16,13 +16,13 @@ Updated on 2026-12-29
 ## At a glance
 
 1. **What you can try today (v0.06.9)**: Local panel, 7 templates, including starting from scratch, [.9x export/import](https://9xadn.com/en/signals/exportable-9x-templates-and-boundaries/), read-only human rules, local MCP server and end-to-end encrypted and signed sync.
-2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and code signing/notarization.
+2. **Pending real-machine validation**: End-to-end tests on real Windows and macOS PCs with Claude Desktop and Grok Build, real panel screenshots, and Windows code signing. The macOS downloads are signed with Apple Developer ID and notarized by Apple since 1 Jan 2027.
 3. **Out of scope**: Cloud accounts, unauthorized propagation, and background execution without your approval.
 
 
 ## What changed last
 
-1. **31 Dec 2026 · v0.06.9 — Automatic updates and clearer steps with your AI** — When you open the new version, 9xADN closes the previous one gracefully and takes its place on Windows, macOS and Linux, keeping your data. After copying a question, 9xADN tells you to paste it into your AI and send it, and the panel shows when that AI has read your organism. If Claude is still using an earlier version, the panel asks you to restart it. Your AI also receives 9xADN information in plain language, without empty sections. This release is unsigned. **Why:** Updating should not need manual steps, and every screen should tell you what to do next.
+1. **31 Dec 2026 · v0.06.9 — Automatic updates and clearer steps with your AI** — When you open the new version, 9xADN closes the previous one gracefully and takes its place on Windows, macOS and Linux, keeping your data. After copying a question, 9xADN tells you to paste it into your AI and send it, and the panel shows when that AI has read your organism. If Claude is still using an earlier version, the panel asks you to restart it. Your AI also receives 9xADN information in plain language, without empty sections. The Windows download is not code-signed. **Why:** Updating should not need manual steps, and every screen should tell you what to do next.
 2. **31 Dec 2026 · v0.06.8 — Desktop icon on Windows, macOS and Linux** — 9xADN adds its icon to your desktop on Windows, macOS and Linux, on by default. You can remove it or add it again in Settings, and uninstalling 9xADN removes it. It never overwrites or deletes a file of yours with the same name. On Windows, the welcome screen has a “Put an icon on the desktop” switch, on by default and visible without scrolling. On Linux, the .desktop entry text is in English, with Catalan and Spanish translations. This release is unsigned. **Why:** You should be able to open 9xADN from the desktop, and decide yourself whether the icon stays.
 3. **31 Dec 2026 · v0.06.7 — Windows app with its own window, and steps on every screen** — 9xADN installs on Windows, with an entry in the Start menu and its own window. Every screen shows the steps: what is done, the next action, and whether you can close. Notes containing ordinary words such as “masia” are no longer blocked as secrets. The panel tells you what to do next. Opening a request never approves it by accident, and you are warned before losing unsaved text. This release is unsigned. **Why:** Each screen should make clear what to do next and prevent accidental approvals or lost text.
 4. **29 Dec 2026 · v0.06.6 — Clearer panel labels and template cards, private Windows permissions, and a Claude Desktop bundle** — Settings > Replica shows a visible label on the sync folder field. A proposal appears only on the Home of its own organism. “View details” has the size of the other secondary links. Integral Defense and Digital Defense each have their own subtitle and illustration, and the technical panel says 10 closed events. On Windows, private files get permissions for the current user only, also in a custom or shared folder. `xen-node mcp` can start without `--casa`, and the release includes a bundle for Claude Desktop. **Why:** Each screen should say clearly what it is for, and private files should stay private on every system.
@@ -51,7 +51,7 @@ Updated on 2026-12-29
 
 ### v0.06.9
 
-- **9xADN v0.06.9 for Windows, macOS and Linux** Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), plus a Claude Desktop bundle (.mcpb), with published SHA-256 sums. The macOS app bundles are signed as a whole (ad hoc) on GitHub macOS runners. The Windows .exe is a GUI program built by GitHub Actions and has a GitHub build provenance attestation (run 52987248545). Tested on GitHub runners with macOS 15 (Apple Silicon and Intel) and Windows.
+- **9xADN v0.06.9 for Windows, macOS and Linux** Packages for Windows, macOS (Apple Silicon and Intel) and Linux (.deb and .tar.gz), plus a Claude Desktop bundle (.mcpb), with published SHA-256 sums. Since 1 Jan 2027, the macOS app bundles and terminal binaries are signed with Apple Developer ID and notarized by Apple; the macOS binaries inside the Claude Desktop bundle (.mcpb) are not. The Windows .exe is a GUI program built by GitHub Actions and has a GitHub build provenance attestation (run 52987248545). Tested on GitHub runners with macOS 15 (Apple Silicon and Intel) and Windows.
 - **v0.06.9 · Automatic updates and clearer steps with your AI** The new version replaces the previous one automatically, the panel detects when your AI has read your organism, and copied questions come with clear instructions: paste and send.
 
 ### v0.06.8
@@ -211,7 +211,7 @@ Updated on 2026-12-29
 2
 
 - **Remote relay (server-beta)**Remote approval from your phone away from home is frozen until local use is validated.
-- **Paid code signing**Postponed until real recurring usage is proven. Meanwhile, Windows or macOS may warn you the first time.
+- **Paid code signing**Windows: postponed until real recurring usage is proven, so Windows may warn you the first time. macOS: the downloads are signed with Apple Developer ID and notarized by Apple since 1 Jan 2027.
 
 ## What 9xADN doesn’t do
 
