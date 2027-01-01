@@ -9,7 +9,7 @@ Create, replicate, and govern your own digital organisms.
 
 Creator and manager of your personal digital organisms (.9x), on your own devices.
 
-[Download 9xADN v0.06.9](https://9xadn.com/en/download/) [See the interactive demo](https://9xadn.com/en/#use-cases)
+[Download 9xADN v0.06.10](https://9xadn.com/en/download/) [See the interactive demo](https://9xadn.com/en/#use-cases)
 
 ## How 9xADN works in 3 seconds
 
@@ -32,7 +32,7 @@ The digital organism lifecycle
 
 ## The lifecycle of a 9xADN digital organism
 
-9xADN is the local creator and manager of your personal digital organisms (.9x). In v0.06.9, every organism follows the same lifecycle:
+9xADN is the local creator and manager of your personal digital organisms (.9x). In v0.06.10, every organism follows the same lifecycle:
 
 1. **Create**
 
@@ -161,7 +161,7 @@ When you’re done, “Close 9xADN” asks for confirmation and shuts the progra
 
 Home shows your assistants and the approvals waiting for you. Next to it, four tabs: Memory (the shared .9x notebook, with rules, projects and history), Assistants (connection status and setup), Activity (temporary reservations, proposal history, local usage and rejected proposals) and Settings (folders and backups, Git audit and manual MCP setup).
 
-The 9xADN v0.06.9 panel is available in Catalan, Spanish and English.
+The 9xADN v0.06.10 panel is available in Catalan, Spanish and English.
 
 Transparency
 
@@ -170,7 +170,7 @@ Transparency
 - **It isn’t an antivirus or an operating-system lock.** Your approval only covers what assistants propose through 9xADN. If an assistant has direct disk access outside 9xADN, the system doesn’t stop it.
 - **“Pause coordination” doesn’t close your assistants.** It pauses coordination: while it is active, 9xADN refuses writes, reservations and proposals that reach it from your assistants.
 - **It isn’t a cloud.** There is no mandatory cloud. Since v0.04.1, the desktop app sends 10 closed anonymous usage events to Umami Cloud by default; you can turn them off in one click. Whatever you send to a remote assistant such as Claude or ChatGPT still goes to that provider as usual.
-- **Windows isn’t signed.** The Windows download of v0.06.9 is a test version without code signing, so Windows may show a warning the first time you open it. The macOS downloads are signed with Apple Developer ID and notarized by Apple.
+- **Windows isn’t signed.** The Windows download of v0.06.10 is a test version without code signing, so Windows may show a warning the first time you open it. The macOS downloads are signed with Apple Developer ID and notarized by Apple.
 
 The architecture
 
