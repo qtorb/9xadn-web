@@ -1,0 +1,5 @@
+.mcprush-badge{display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:100%;margin-top:32px;color:var(--soft)}
+.mcprush-badge a{display:block;flex:none;max-width:100%;border-radius:10px}
+.mcprush-badge img{display:block;width:380px;max-width:100%;height:auto;aspect-ratio:380/200;border:1px solid light-dark(#d9dce0,#555b60);border-radius:10px;box-sizing:border-box}
+.mcprush-badge a:focus-visible{outline:3px solid var(--brand-text);outline-offset:4px}
+.mcprush-badge p{margin:0;font-size:15px;line-height:1.5;color:var(--soft)}
