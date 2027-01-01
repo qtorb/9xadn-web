@@ -1,0 +1,75 @@
+{
+  "name": "Comentaris · CA",
+  "description": "Explica'ns com et va amb 9xADN",
+  "title": "[Comentari] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Aquesta incidència és pública. Tothom la pot llegir, i també veure el teu nom d'usuari de GitHub. Per a informació personal o sensible, escriu a hola@9xadn.com.\n\n**No hi posis dades personals, contrasenyes, fitxers, rutes de fitxers ni la memòria dels teus organismes.**"
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "Versió de 9xADN",
+        "description": "Escriu-hi la teva versió, o «web» si comentes el lloc web.",
+        "placeholder": "la teva versió"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "system",
+      "attributes": {
+        "label": "Sistema",
+        "options": [
+          "macOS",
+          "Linux",
+          "Windows",
+          "Web"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "happened",
+      "attributes": {
+        "label": "Què ha passat",
+        "description": "Descriu què has fet i què ha passat, o comparteix el teu suggeriment. Treu qualsevol informació personal o sensible."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Què esperaves que passés"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "public",
+      "attributes": {
+        "label": "Públic",
+        "options": [
+          {
+            "label": "Entenc que aquesta incidència i els fitxers que hi adjunti seran públics.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

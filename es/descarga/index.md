@@ -22,6 +22,12 @@ Versión de pruebas gratuita v0.06.10 · Sin cuenta de 9xADN · Las reglas se qu
 
 Es normal en versiones independientes sin firmar: haz clic en Más información → Ejecutar de todas formas.
 
+### ¿Algo no ha ido bien o tienes una sugerencia?
+
+Cuéntanoslo por correo privado o en una incidencia pública en GitHub. Los comentarios son opcionales.
+
+[Enviar comentarios](https://9xadn.com/es/comentarios/)
+
 ## Para equipos de IT y seguridad
 
 SHA-256 comprueba que el archivo es el original publicado. No sustituye una firma de código.

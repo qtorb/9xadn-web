@@ -1,0 +1,75 @@
+{
+  "name": "Comentarios · ES",
+  "description": "Cuéntanos cómo te va con 9xADN",
+  "title": "[Comentario] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Esta incidencia es pública. Cualquiera puede leerla y ver tu nombre de usuario de GitHub. Para información personal o sensible, escribe a hola@9xadn.com.\n\n**No incluyas datos personales, contraseñas, archivos, rutas de archivos ni la memoria de tus organismos.**"
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "Versión de 9xADN",
+        "description": "Escribe tu versión, o «web» si comentas la web.",
+        "placeholder": "tu versión"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "system",
+      "attributes": {
+        "label": "Sistema",
+        "options": [
+          "macOS",
+          "Linux",
+          "Windows",
+          "Web"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "happened",
+      "attributes": {
+        "label": "Qué ha pasado",
+        "description": "Describe qué has hecho y qué ha pasado, o comparte tu sugerencia. Elimina cualquier información personal o sensible."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Qué esperabas que pasara"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "public",
+      "attributes": {
+        "label": "Público",
+        "options": [
+          {
+            "label": "Entiendo que esta incidencia y los archivos que adjunte serán públicos.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

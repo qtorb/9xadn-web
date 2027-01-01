@@ -22,6 +22,12 @@ Veus un quadre blau «Windows ha protegit el PC»?
 
 És normal en versions independents sense signar: fes clic a Més informació → Executa igualment.
 
+### Alguna cosa no ha anat bé o tens un suggeriment?
+
+Explica'ns-ho per correu privat o en una incidència pública a GitHub. Els comentaris són opcionals.
+
+[Envia comentaris](https://9xadn.com/ca/comentaris/)
+
 ## Per a equips d'IT i seguretat
 
 SHA-256 comprova que el fitxer és l'original publicat. No substitueix una signatura de codi.

@@ -88,4 +88,7 @@ Level 2 templates require v0.04.4 and stay inactive until activated in the panel
 
 - [Privacy notice](https://9xadn.com/en/privacy/)
 - [Terms of use](https://9xadn.com/en/terms/)
+- [Feedback (English)](https://9xadn.com/en/feedback/): private email or public GitHub issue, and notices of new versions.
+- [Comentaris (Català)](https://9xadn.com/ca/comentaris/)
+- [Comentarios (Español)](https://9xadn.com/es/comentarios/)
 - Contact: hola@9xadn.com

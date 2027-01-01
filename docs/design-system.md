@@ -56,7 +56,7 @@ Site files live in `assets/img/organisms/`, as WebP with a JPG fallback.
 
 ## Header navigation
 
-From left to right: the 9xADN wordmark; Organisms (`/#use-cases` templates) · How it works · Signals; then the EN · CA · ES switcher and the primary "Download 9xADN" button.
+From left to right: the 9xADN wordmark; Organisms (`/#use-cases` templates) · How it works · Signals · Feedback; then the EN · CA · ES switcher and the primary "Download 9xADN" button.
 
 - Header navigation links are near-black (ink). The only brand color in the header is the "9x" of the wordmark and the Download button (`#00756E` background, white text). A hover underline is fine.
 - Security & FAQ is linked from the footer of every page, not from the header.
