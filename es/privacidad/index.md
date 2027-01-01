@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/es/privacidad/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 # Aviso de privacidad · 9xADN
 
@@ -13,9 +13,11 @@ Soy Albert Garcia Pujadas, responsable del tratamiento de tus datos. Puedes escr
 
 **Si me escribes.** Si me envías un correo a hola@9xadn.com, uso tu dirección y tu mensaje solo para leerlo y responderte. OVH aloja el buzón donde lo recibo. Conservo el mensaje solo el tiempo necesario para responderte y hacer el seguimiento de lo que me has pedido, y no lo uso para boletines ni marketing.
 
+**Si publicas un comentario en GitHub.** Las incidencias de qtorb/9xadn-web son públicas: cualquiera puede ver tu nombre de usuario de GitHub y el contenido y los archivos que publiques. GitHub trata estos datos según su declaración de privacidad. El correo preparado también lo revisas y lo envías tú desde tu aplicación de correo. El contenido de los comentarios nunca se envía a Umami.
+
 En esa misma dirección puedes solicitar acceso, rectificación, supresión, limitación y portabilidad de tus datos u oponerte al tratamiento cuando corresponda. También puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es/).
 
-2026-12-28
+2027-01-01
 
 ---
 Descarga 9xADN v0.06.10: https://9xadn.com/es/descarga/ · hola@9xadn.com

@@ -1,0 +1,75 @@
+{
+  "name": "Feedback · EN",
+  "description": "Tell us how 9xADN is working for you",
+  "title": "[Feedback] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "This is a public issue. Anyone can read it, including your GitHub username. For personal or sensitive information, write to hola@9xadn.com instead.\n\n**Do not include personal data, passwords, files, file paths or your organisms' memory.**"
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "9xADN version",
+        "description": "Write your version, or 'website' if you are commenting on the website.",
+        "placeholder": "your version"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "system",
+      "attributes": {
+        "label": "System",
+        "options": [
+          "macOS",
+          "Linux",
+          "Windows",
+          "Web"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "happened",
+      "attributes": {
+        "label": "What happened",
+        "description": "Describe what you did and what happened, or share your suggestion. Remove any personal or sensitive information."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "What you expected"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "public",
+      "attributes": {
+        "label": "Public",
+        "options": [
+          {
+            "label": "I understand that this issue and any attachments will be public.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

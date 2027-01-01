@@ -1,5 +1,5 @@
 Canonical: https://9xadn.com/en/privacy/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 # Privacy notice · 9xADN
 
@@ -13,9 +13,11 @@ I’m Albert Garcia Pujadas, the data controller. You can reach me at [hola@9xad
 
 **If you write to me.** If you email hola@9xadn.com, I use your address and your message only to read it and reply to you. OVH hosts the mailbox where I receive it. I keep the message only as long as needed to answer you and follow up on what you asked, and I don’t use it for newsletters or marketing.
 
+**If you post a comment on GitHub.** Issues in qtorb/9xadn-web are public: anyone can see your GitHub username and the content and attachments you publish. GitHub processes this data under its privacy policy. You also choose and send any prefilled email from your own email app. I never send feedback content to Umami.
+
 You can contact me at that address to request access, correction, erasure, restriction or portability of your data, or to object to processing where applicable. You may lodge a complaint with the [Spanish Data Protection Agency](https://www.aepd.es/).
 
-2026-12-28
+2027-01-01
 
 ---
 Download 9xADN v0.06.10: https://9xadn.com/en/download/ · hola@9xadn.com

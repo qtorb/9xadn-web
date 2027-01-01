@@ -22,6 +22,12 @@ Seeing a blue “Windows protected your PC” box?
 
 Normal for independent unsigned releases: click More info → Run anyway.
 
+### Did something go wrong, or do you have a suggestion?
+
+Tell us by private email or public GitHub issue. Feedback is optional.
+
+[Send feedback](https://9xadn.com/en/feedback/)
+
 ## For IT & Security teams
 
 SHA-256 checks that the file is the published original. It does not replace a code signature.
