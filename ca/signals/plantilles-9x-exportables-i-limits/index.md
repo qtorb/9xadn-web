@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 Per [Albert Garcia Pujadas](https://www.qtorb.com/)
 
-Verificat contra el codi: v0.06.10 · 27 des 2026
+Verificat contra el codi: v0.06.11 · 27 des 2026
 
 # Plantilles .9x gratuïtes exportables i límits honestos
 
@@ -25,11 +25,11 @@ Un organisme digital s’entén millor quan pots començar a partir d’un. Pots
 
 No s’obre? Obre 9xADN. Si un altre programa fa servir el port 18790, l’app tria el següent de lliure (fins a 18809), i Inici mostra les mateixes plantilles.
 
-Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació conté el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format: mai notes privades, memòria ni historial, i mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets. Pots inspeccionar un exemple sintètic exportat per 9xADN v0.06.10: [digital-defense-explorer.v0047.ca.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json).
+Qualsevol organisme es pot exportar com a fitxer `.9x-template.json` gratuït, i una plantilla es pot importar amb un clic. L’exportació conté el nom, la missió, la plantilla d’origen, les regles humanes, les regles de governança opcionals i les metadades de format: mai notes privades, memòria ni historial, i mai secrets. 9xADN comprova el format i la mida (64 KiB com a màxim) d’una plantilla importada i rebutja els secrets. Pots inspeccionar un exemple sintètic exportat per 9xADN v0.06.11: [digital-defense-explorer.v0047.ca.9x-template.json](https://9xadn.com/examples/digital-defense-explorer.v0047.ca.9x-template.json).
 
 ## Plantilles especialitzades (.9x-template.json)
 
-Quatre plantilles especialitzades de nivell professional separen l’[EVIDÈNCIA] (dades primàries observades o mesurades amb font, eina i data) de la [HIPÒTESI] (qualsevol inferència o recomanació no validada, amb com es comprovarà). Les pots importar directament a 9xADN v0.06.10 (Configuració → Importa un fitxer .9x).
+Quatre plantilles especialitzades de nivell professional separen l’[EVIDÈNCIA] (dades primàries observades o mesurades amb font, eina i data) de la [HIPÒTESI] (qualsevol inferència o recomanació no validada, amb com es comprovarà). Les pots importar directament a 9xADN v0.06.11 (Configuració → Importa un fitxer .9x).
 
 - [Guardià SEO tècnic](https://9xadn.com/examples/seo-technical-guardian.ca.9x-template.json) · `seo-technical-guardian.ca.9x-template.json`
 - [GEO: entitat i autoritat](https://9xadn.com/examples/geo-entity-authority.ca.9x-template.json) · `geo-entity-authority.ca.9x-template.json`
@@ -47,12 +47,12 @@ Les plantilles de nivell 2 afegeixen execució nativa (`organism.execucio`) i re
 
 Replicar, a 9xADN, vol dir que dades `.9x` es mouen entre els teus propis dispositius autoritzats. Mai vol dir executables, i mai vol dir estendre’s a dispositius que no són teus. Cada ordinador emparellat xifra d’extrem a extrem el que comparteix per als teus altres ordinadors emparellats i ho signa (Ed25519). Només s’accepten dades signades pels ordinadors emparellats. El servei de sincronització només veu fitxers xifrats. Només dades, mai executables. La sincronització transporta les regles humanes i les notes dels teus organismes. Només s’actualitzen els organismes que ja existeixen a l’altre ordinador amb el mateix identificador. La governança i els ajustos d’accés mínim per assistent es queden a l’ordinador on els configures.
 
-I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.06.10 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.
+I els límits continuen sent els mateixos: 9xADN no és un antivirus i no bloqueja el que un assistent fa directament al disc fora de 9xADN. La teva aprovació cobreix el que els assistents proposen a través de 9xADN. La v0.06.11 és una versió de proves sense signatura de codi, i la validació en ordinadors Windows i macOS reals encara està pendent.
 
-[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.06.10](https://9xadn.com/ca/descarrega/)
+[← Totes les notes de Signals](https://9xadn.com/ca/signals/) · [Descarrega 9xADN v0.06.11](https://9xadn.com/ca/descarrega/)
 
 ## Prova-ho amb l’organisme inicial
 
-Descarrega 9xADN v0.06.10 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
+Descarrega 9xADN v0.06.11 per a Windows, macOS i Linux, o mira com funciona l’organisme Multi-LLM Context amb Claude Desktop i Grok Build.
 
-[Descarrega 9xADN v0.06.10](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
+[Descarrega 9xADN v0.06.11](https://9xadn.com/ca/descarrega/) · [Com funciona](https://9xadn.com/ca/com-funciona/)
