@@ -9,7 +9,7 @@ Crea, replica y gobierna tus organismos digitales.
 
 Creador y gestor de tus organismos digitales personales (.9x), en tus propios dispositivos.
 
-[Descarga 9xADN v0.06.10](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#use-cases)
+[Descarga 9xADN v0.06.11](https://9xadn.com/es/descarga/) [Ver la demo interactiva](https://9xadn.com/es/#use-cases)
 
 ## 9xADN en resumen
 
@@ -22,7 +22,7 @@ El ciclo de vida de un organismo digital
 
 ## El ciclo de vida de un organismo digital de 9xADN
 
-9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.06.10, cada organismo sigue el mismo ciclo de vida:
+9xADN es el creador y gestor local de tus organismos digitales personales (.9x). En la v0.06.11, cada organismo sigue el mismo ciclo de vida:
 
 1. **Crear**
 
@@ -151,7 +151,7 @@ Al terminar, «Cerrar 9xADN» pide confirmación y detiene el programa de forma 
 
 Inicio muestra tus asistentes y las aprobaciones que te esperan. Al lado, cuatro pestañas: Memoria (el cuaderno compartido .9x, con criterios, proyectos e historial), Asistentes (estado de conexión y configuración), Actividad (reservas temporales, historial de propuestas, uso local y propuestas rechazadas) y Configuración (carpetas y copias, auditoría Git y configuración manual MCP).
 
-El panel de 9xADN v0.06.10 está disponible en catalán, español e inglés.
+El panel de 9xADN v0.06.11 está disponible en catalán, español e inglés.
 
 Transparencia
 
@@ -160,7 +160,7 @@ Transparencia
 - **No es un antivirus ni un bloqueo del sistema operativo.** Tu aprobación solo cubre lo que los asistentes proponen a través de 9xADN. Si un asistente tiene acceso directo al disco fuera de 9xADN, el sistema no lo detiene.
 - **«Pausar la coordinación» no cierra tus asistentes.** Pausa la coordinación: mientras está activo, 9xADN rechaza las escrituras, las reservas y las propuestas que le llegan de los asistentes.
 - **No es una nube.** No hay ninguna nube obligatoria. Desde la v0.04.1, la app de escritorio envía por defecto 10 eventos cerrados de uso anónimos a Umami Cloud; puedes desactivarlos con un clic. Lo que envías a un asistente remoto, como Claude o ChatGPT, sigue yendo a ese proveedor como siempre.
-- **Windows no está firmado.** La descarga de Windows de la v0.06.10 es una versión de pruebas sin firma de código: Windows puede mostrarte un aviso la primera vez que lo abras. Las descargas de macOS están firmadas con Apple Developer ID y notarizadas por Apple.
+- **Windows no está firmado.** La descarga de Windows de la v0.06.11 es una versión de pruebas sin firma de código: Windows puede mostrarte un aviso la primera vez que lo abras. Las descargas de macOS están firmadas con Apple Developer ID y notarizadas por Apple.
 
 La arquitectura
 
